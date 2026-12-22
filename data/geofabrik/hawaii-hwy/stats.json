@@ -1,0 +1,28 @@
+{
+  "source": "hawaii.osm.pbf",
+  "sourceSha256": "059abe000440c03bfe8390f05c5d53c5c8d763eff704af2adfa0b002573c5029",
+  "mode": "backbone",
+  "extractSeconds": 3.5,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 395736,
+    "ways_kept": 8675,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 1338,
+    "milestones": 3,
+    "openings": 0,
+    "address_nodes": 0,
+    "nodes_seen": 3945115,
+    "poi_nodes": 4759,
+    "poi_ways": 8463,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "639fb9d9eedcafb9b599ba1dd4694c94f4cda35f5fa3d08e5ac595c3a5889114",
+    "restrictions.jsonl.gz": "0deafe3833c02ed61f702a0ef70f40969f4fab479dfeb51e8682fcad64d0d76d",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "9d2a6be8e939a918de14b83c5f83d6a937629ffaab55aba0c51f81c05fd5773f",
+    "milestones.json": "e1691b0c7f627e830bcb5732590eebd1ddf94185fa26fd91ce005bb28ebc3870",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

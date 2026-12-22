@@ -1,0 +1,28 @@
+{
+  "source": "indiana.osm.pbf",
+  "sourceSha256": "dfed408d204c0675769c72f7eaf7294b13cbdf8978ea92b5176ba1261a2ac8ef",
+  "mode": "backbone",
+  "extractSeconds": 24.7,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 3425431,
+    "ways_kept": 52257,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 4167,
+    "milestones": 54,
+    "openings": 2,
+    "address_nodes": 0,
+    "nodes_seen": 29136424,
+    "poi_nodes": 12149,
+    "poi_ways": 61730,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "c49b06c84382b924156eca67d6079e09cf6d5f25b0d791389df6be89ef0c576d",
+    "restrictions.jsonl.gz": "8f4ce3ed01f60b2f623e450fb7ae2cedcac27f520bf5efc50df6e9228d33f4c5",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "6a25dbb91457342aa00e25ea85b3f0b0c4d4a46c3e6aa86abce0184b22be5a6e",
+    "milestones.json": "f8fe16478478ca1267aaf6345b41cb8b604445ce85dee9cf2d96c9d3eff1cc07",
+    "openings.json": "2e36606dd0c70eaca5eb72bc2045bf95972089190a3a22eb29dd3a49d846feed"
+  }
+}

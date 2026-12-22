@@ -1,0 +1,5 @@
+PASS Burlington VT → Manchester NH: 266.2 km (gc 216.8), 156 min, follow 100%, Geofabrik OSM extract (VERMONT-HWY→NEW-HAMPSHIRE-HWY WNG public roads; edge-based search w [319 ms]
+PASS Montpelier VT → Portland ME: 272.0 km (gc 197.2), 207 min, follow 100%, Geofabrik OSM extract (VERMONT-HWY→NEW-HAMPSHIRE-HWY→MAINE-HWY WNG public roads; edge-base [189 ms]
+PASS Concord NH → Bangor ME: 384.0 km (gc 283.4), 217 min, follow 100%, Geofabrik OSM extract (NEW-HAMPSHIRE-HWY→MAINE-HWY WNG public roads; edge-based search wit [72 ms]
+FAIL Washington DC (same shard) Capitol → Georgetown: no route  [119 ms]
+3/4 pass

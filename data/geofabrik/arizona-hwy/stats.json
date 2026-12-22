@@ -1,0 +1,28 @@
+{
+  "source": "arizona.osm.pbf",
+  "sourceSha256": "3997942663b8dfa2f22d8a6bd657eb36c23f88bed1f7698e479ceb9b86b8b0b9",
+  "mode": "backbone",
+  "extractSeconds": 35.8,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 4741970,
+    "ways_kept": 85018,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 4559,
+    "milestones": 239,
+    "openings": 13,
+    "address_nodes": 0,
+    "nodes_seen": 46227770,
+    "poi_nodes": 17568,
+    "poi_ways": 54958,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "0e35312161aba8e94f247ff1ed30ed78fc9689957d444a7ccd92c2e2be5c627e",
+    "restrictions.jsonl.gz": "426aca7b73436ce3b2f679e181a0040a4807d3865bee7861cacccf000025b17c",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "562a1a418ca566979d16d5a72950eecdb4bf420ae8839f18d06800b91e90ea97",
+    "milestones.json": "c841197b85993a3089396d2f62109405352e09b476e40fefb46b24e11327c019",
+    "openings.json": "7ce74a3f688addf2c4a8ab817465bb08b1eeefdf5080c780ff7f1ef076af7911"
+  }
+}

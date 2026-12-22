@@ -1,0 +1,24 @@
+import { db } from "@/db";
+import { sql } from "drizzle-orm";
+
+export const dynamic = "force-dynamic";
+
+export async function GET() {
+  const started = Date.now();
+  try {
+    await db.execute(sql`select 1`);
+    return Response.json({
+      ok: true,
+      service: "watchnav-studio",
+      release: "glance-r37",
+      db: "up",
+      ts: new Date().toISOString(),
+      ms: Date.now() - started,
+    });
+  } catch {
+    return Response.json(
+      { ok: false, service: "watchnav-studio", db: "down", ts: new Date().toISOString() },
+      { status: 500 },
+    );
+  }
+}

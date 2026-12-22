@@ -1,0 +1,14 @@
+{
+ "passed": true,
+ "testedAt": "2026-12-18T12:22:35.956Z",
+ "checks": [
+  "PASS 1. corner advisory — R 76 m (truth 80) · 0.84 g · advisory 24 mph · 597 m ahead · DEM claims withheld",
+  "PASS 2. inside-line potential — 1.2 m total over 1 bend(s) · 0 surveyed / 1 modelled · sums consistent",
+  "PASS 3. Eco-Glide honesty — no manoeuvre → \"Steady Cruise\" · missing inputs → \"Coasting estimate unavailable here\" (0 km/h, score 0)",
+  "PASS 4. radar classification — exact palette 1–5 · blended samples classified · clutter/transparent ignored",
+  "PASS 5. radar overlay stability — scratch canvas cleared · 6 s cell hold · view-max band reported to the UI chip",
+  "PASS 6. side translucency + Lab HUD — road 0.8 · casing 0.62 · water 0.72 alpha; bottom-right horizontal dock with Eco/Corner/Inside/Radar; horizon label in separate top bar",
+  "PASS 7. railway-first road snap — arterial chosen over closer residential street · right carriageway locked on divided freeway",
+  "PASS 8. red-teamed math + railway track preservation + tallest horizon + Ackermann turn — 1L/2L/3L=2.4/5.3/10.7 m · DEM parity · tallest \"Mount Morrison\" · arc yaw 3.08°"
+ ]
+}

@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "cityhalls": {
+    "id": "us-cityhalls",
+    "path": "/places/us-cityhalls.350a74083cae.bin",
+    "sha256": "350a74083caed6bdb01731a8051940ca2fc12ce92337e9fac7e90ad52b9f4625",
+    "bytes": 539584,
+    "rawBytes": 1711006,
+    "records": 13709,
+    "withTaggedAddress": 7288,
+    "numberAndStreet": 7287,
+    "source": "OpenStreetMap amenity=townhall in US administrative area (ODbL)",
+    "sourceSha256": "61392fb1b6bc1f9a852f0fdbc99c1bbd67a12321d5bdfc53aeb21a93ce4163c4",
+    "retrievedAt": "2026-12-16T06:40:24.404Z",
+    "sourceDataAt": "2026-12-16T06:37:35Z",
+    "bbox": [
+      13.4719715,
+      -170.4840074,
+      71.2892355,
+      145.7545966
+    ],
+    "completenessPercent": null,
+    "note": "Mapped administrative/community halls, not a verified census of every US city hall. Missing address tags remain unknown. Area centers are not verified entrances. No continental address or road coverage is implied.",
+    "installed": false,
+    "availabilityNote": "Historical catalogue entry. No verified local payload on this deployment."
+  },
+  "pharmacy24": {
+    "id": "na-pharmacy24",
+    "path": "/places/na-pharmacy24.71ec36a04185.bin",
+    "sha256": "71ec36a041853beef3f7997880aa52538018d6ca18600d80278ec07d09a81da1",
+    "bytes": 32165,
+    "rawBytes": 79029,
+    "records": 726,
+    "withTaggedAddress": 290,
+    "numberAndStreet": 290,
+    "source": "OpenStreetMap amenity=pharmacy with explicit 24/7 / 00:00-24:00 / 24h opening_hours across North America tiles (ODbL)",
+    "sourceSha256": "5020729c91e4d9e3fd1dab2a898449ff1b35c6a207ed7f7bc2e90d9ff1ffa462",
+    "retrievedAt": "2026-12-18T03:20:44.229Z",
+    "sourceDataAt": "2026-12-18T03:17:53Z",
+    "bbox": [
+      14.5434712,
+      -158.0248361,
+      52.129782,
+      -65.9777954
+    ],
+    "completenessPercent": null,
+    "coverage": {
+      "totalTiles": 11,
+      "retrievedTiles": [
+        "mx-caribbean",
+        "na-se-east",
+        "na-nw",
+        "na-nc",
+        "na-ne-west",
+        "hawaii"
+      ],
+      "missingTiles": [
+        "na-sw",
+        "na-tx-ok",
+        "na-se-west",
+        "na-ne-east",
+        "ak-ca-north"
+      ],
+      "complete": false
+    },
+    "note": "Verified 6/11 bounded source tiles. Other areas are not represented. Hours are mapped, not live opening status. Dedicated compact 24-hour pharmacy directory. Only OSM features explicitly tagged 24/7, 00:00-24:00, or 24h are included, with mapper-entered addresses preserved verbatim (missing addresses stay blank). Real-world pharmacy completeness is unknown.",
+    "installed": true
+  },
+  "museums": {
+    "id": "na-museums",
+    "path": "/places/na-museums.4f8039f4c621.bin",
+    "sha256": "4f8039f4c621f858b331ecebec63d741855e1d9a96220bfd4af1d774200db7b3",
+    "bytes": 547252,
+    "rawBytes": 1478367,
+    "records": 11020,
+    "withTaggedAddress": 5488,
+    "numberAndStreet": 5487,
+    "counts": {
+      "art": 2458,
+      "history": 1194,
+      "science": 73,
+      "museum": 7295
+    },
+    "source": "OpenStreetMap mapped tourism=museum / amenity=museum / tourism=gallery / museum=art|history|science (ODbL)",
+    "sourceSha256": "d0cc38eb7ccc7a9b052cac0f202f9eba4090b23ff58ce288c16ae2fd3766cea8",
+    "retrievedAt": "2026-12-18T03:21:30.157Z",
+    "sourceDataAt": "2026-12-18T03:18:49Z",
+    "bbox": [
+      14.007827,
+      -110.224797,
+      53.5344293,
+      -52.6234768
+    ],
+    "completenessPercent": null,
+    "note": "Deduplicated US+Canada+Mexico/Alaska/Hawaii museum/gallery features returned from complete bounded Overpass tiles. Address values are mapper-entered tags only. This is an OSM snapshot, not all real-world museums; missing addresses and classifications remain unknown. Tile coverage: 4/11; complete count-sentinel set: false. This bounded extract is not a completeness percentage.",
+    "coverage": {
+      "retrievedTiles": [
+        "mx-caribbean",
+        "na-se-west",
+        "na-nc",
+        "na-ne-east"
+      ],
+      "missingTiles": [
+        "na-sw",
+        "na-tx-ok",
+        "na-se-east",
+        "na-nw",
+        "na-ne-west",
+        "ak-ca-north",
+        "hawaii"
+      ],
+      "totalTiles": 11,
+      "complete": false
+    },
+    "installed": true
+  }
+}

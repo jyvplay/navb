@@ -1,0 +1,496 @@
+{
+  "source": "https://drive.google.com/drive/folders/14vfAg70jJ8mE2SKAd-1_wWEm0cgMNQO_",
+  "files": [
+    {
+      "path": "scripts/audit-assets.mjs",
+      "bytes": 7910
+    },
+    {
+      "path": "scripts/audit-continental-connectivity.ts",
+      "bytes": 26133
+    },
+    {
+      "path": "scripts/audit-metro-buildings.ts",
+      "bytes": 2093
+    },
+    {
+      "path": "scripts/build-advosm-sectors.mjs",
+      "bytes": 20884
+    },
+    {
+      "path": "scripts/build-building-scenes.ts",
+      "bytes": 8871
+    },
+    {
+      "path": "scripts/build-city-mainstreets-local.ts",
+      "bytes": 8142
+    },
+    {
+      "path": "scripts/build-city-streets.mjs",
+      "bytes": 11203
+    },
+    {
+      "path": "scripts/build-corridor-bounds.mjs",
+      "bytes": 1564
+    },
+    {
+      "path": "scripts/build-corridor-elevations.mjs",
+      "bytes": 8887
+    },
+    {
+      "path": "scripts/build-corridor-geometries.mjs",
+      "bytes": 11557
+    },
+    {
+      "path": "scripts/build-detailed-road-packs.ts",
+      "bytes": 16514
+    },
+    {
+      "path": "scripts/build-geodata.mjs",
+      "bytes": 9206
+    },
+    {
+      "path": "scripts/build-master-map.mjs",
+      "bytes": 3647
+    },
+    {
+      "path": "scripts/build-na-natural.mjs",
+      "bytes": 9145
+    },
+    {
+      "path": "scripts/build-na-roadnet.mjs",
+      "bytes": 26429
+    },
+    {
+      "path": "scripts/build-nearby-pois.ts",
+      "bytes": 2333
+    },
+    {
+      "path": "scripts/build-neighborhoods.py",
+      "bytes": 0
+    },
+    {
+      "path": "scripts/build-structure-seeds.ts",
+      "bytes": 2587
+    },
+    {
+      "path": "scripts/bundle-tiger-counties.mjs",
+      "bytes": 3819
+    },
+    {
+      "path": "scripts/bundle-tiger-direct.ts",
+      "bytes": 6087
+    },
+    {
+      "path": "scripts/collect-coverage-ledger.ts",
+      "bytes": 1614
+    },
+    {
+      "path": "scripts/compact-zopfli.py",
+      "bytes": 0
+    },
+    {
+      "path": "scripts/compress-city-streets.mjs",
+      "bytes": 1778
+    },
+    {
+      "path": "scripts/compress-tiger-tgr2.mjs",
+      "bytes": 3204
+    },
+    {
+      "path": "scripts/expand-city-streets.mjs",
+      "bytes": 9326
+    },
+    {
+      "path": "scripts/expand-continental-backbone.mjs",
+      "bytes": 11125
+    },
+    {
+      "path": "scripts/expand-county-catalog.py",
+      "bytes": 0
+    },
+    {
+      "path": "scripts/expand-interstates-and-state-routes.mjs",
+      "bytes": 11401
+    },
+    {
+      "path": "scripts/expand-local-streets.mjs",
+      "bytes": 10082
+    },
+    {
+      "path": "scripts/expand-metros.mjs",
+      "bytes": 12683
+    },
+    {
+      "path": "scripts/export-hardware.mjs",
+      "bytes": 1971
+    },
+    {
+      "path": "scripts/fetch-sector-truth.mjs",
+      "bytes": 8977
+    },
+    {
+      "path": "scripts/fetch-terrain-fixture.mjs",
+      "bytes": 2642
+    },
+    {
+      "path": "scripts/field-ledger.mjs",
+      "bytes": 15953
+    },
+    {
+      "path": "scripts/hardware-link.mjs",
+      "bytes": 3011
+    },
+    {
+      "path": "scripts/hardware-test.sh",
+      "bytes": 0
+    },
+    {
+      "path": "scripts/import-reference.py",
+      "bytes": 0
+    },
+    {
+      "path": "scripts/ledger-docs.mjs",
+      "bytes": 4168
+    },
+    {
+      "path": "scripts/ledger-snapshot.mjs",
+      "bytes": 489
+    },
+    {
+      "path": "scripts/ledger-stats.mjs",
+      "bytes": 530
+    },
+    {
+      "path": "scripts/measure-compression-headroom.py",
+      "bytes": 0
+    },
+    {
+      "path": "scripts/measure-corpus.ts",
+      "bytes": 608
+    },
+    {
+      "path": "scripts/measure-drape-live.mjs",
+      "bytes": 7371
+    },
+    {
+      "path": "scripts/measure-pack-headroom.mjs",
+      "bytes": 1694
+    },
+    {
+      "path": "scripts/optimize-city-payloads.mjs",
+      "bytes": 3550
+    },
+    {
+      "path": "scripts/pack-field-data.ts",
+      "bytes": 5486
+    },
+    {
+      "path": "scripts/pack-geo-modules.mjs",
+      "bytes": 11621
+    },
+    {
+      "path": "docs/asset-audit.json",
+      "bytes": 6275
+    },
+    {
+      "path": "docs/city-compression-receipt.json",
+      "bytes": 6240
+    },
+    {
+      "path": "docs/civic-receipt.json",
+      "bytes": 1184
+    },
+    {
+      "path": "docs/COMPRESSION_HONEST.md",
+      "bytes": 2462
+    },
+    {
+      "path": "docs/compression-headroom-tiger.json",
+      "bytes": 693
+    },
+    {
+      "path": "docs/compression-headroom.json",
+      "bytes": 264
+    },
+    {
+      "path": "docs/CONTINENTAL_METHOD.md",
+      "bytes": 8273
+    },
+    {
+      "path": "docs/CURRENT_DESIGN_EVIDENCE.md",
+      "bytes": 4348
+    },
+    {
+      "path": "docs/CURRENT_DRIVE_IMPORT_RECEIPT.json",
+      "bytes": 160194
+    },
+    {
+      "path": "docs/CURRENT_WORKSPACE_IMPORT_RECEIPT.json",
+      "bytes": 239510
+    },
+    {
+      "path": "docs/current-compression-receipt.json",
+      "bytes": 1206
+    },
+    {
+      "path": "docs/DATA_SOURCES.md",
+      "bytes": 15643
+    },
+    {
+      "path": "docs/DRIVE_IMPORT_RECEIPT.json",
+      "bytes": 187363
+    },
+    {
+      "path": "docs/excerpts-pending.json",
+      "bytes": 568
+    },
+    {
+      "path": "docs/FEATURE_LEDGER_EXTRA.md",
+      "bytes": 3919
+    },
+    {
+      "path": "docs/FEATURE_LEDGER.md",
+      "bytes": 6846
+    },
+    {
+      "path": "docs/geo-pack-receipt.json",
+      "bytes": 3198
+    },
+    {
+      "path": "docs/golden-aerial-receipt.json",
+      "bytes": 13401
+    },
+    {
+      "path": "docs/HARDWARE_TESTING.md",
+      "bytes": 4365
+    },
+    {
+      "path": "docs/lane-evidence.json",
+      "bytes": 1195
+    },
+    {
+      "path": "docs/PERSISTENCE_VERIFIED.md",
+      "bytes": 2572
+    },
+    {
+      "path": "docs/prisec-compression-receipt.json",
+      "bytes": 9008
+    },
+    {
+      "path": "docs/recompress-receipt.json",
+      "bytes": 903
+    },
+    {
+      "path": "docs/REFERENCE_FEATURE_LEDGER_IMPORTED.md",
+      "bytes": 17848
+    },
+    {
+      "path": "docs/REFERENCE_FEATURE_LEDGER.md",
+      "bytes": 15111
+    },
+    {
+      "path": "docs/REFERENCE_HISTORY.md",
+      "bytes": 29052
+    },
+    {
+      "path": "docs/REFERENCE_IMPORT_src_docs_public_data_scripts.json",
+      "bytes": 117953
+    },
+    {
+      "path": "docs/REFERENCE_TIGER_AUDIT.json",
+      "bytes": 6816
+    },
+    {
+      "path": "docs/reference-coverage-snapshot.json",
+      "bytes": 92514
+    },
+    {
+      "path": "docs/reference-drive-manifest.json",
+      "bytes": 55312
+    },
+    {
+      "path": "docs/reference-neighborhood-catalog.json",
+      "bytes": 397685
+    },
+    {
+      "path": "docs/reference-unrecovered-scenes.json",
+      "bytes": 4624
+    },
+    {
+      "path": "docs/routing-recompress-receipt.json",
+      "bytes": 29346
+    },
+    {
+      "path": "docs/ROUTING.md",
+      "bytes": 18778
+    },
+    {
+      "path": "docs/shard-container-receipt.json",
+      "bytes": 24911
+    },
+    {
+      "path": "docs/shard-rejects.json",
+      "bytes": 79
+    },
+    {
+      "path": "docs/STARTER_ASSETS_RECEIPT.json",
+      "bytes": 12900
+    },
+    {
+      "path": "docs/TASK_LEDGER.md",
+      "bytes": 4936
+    },
+    {
+      "path": "docs/terrain-restoration.json",
+      "bytes": 7342
+    },
+    {
+      "path": "docs/tiger-bundle-receipt.json",
+      "bytes": 1368
+    },
+    {
+      "path": "docs/tiger-zopfli-receipt.json",
+      "bytes": 380
+    },
+    {
+      "path": "docs/UI_ICON_POLICY.md",
+      "bytes": 3181
+    },
+    {
+      "path": "docs/VERIFICATION.md",
+      "bytes": 6490
+    },
+    {
+      "path": "docs/WEATHER.md",
+      "bytes": 5447
+    },
+    {
+      "path": "docs/WORKSPACE_IMPORT.json",
+      "bytes": 90706
+    },
+    {
+      "path": "docs/WORKSPACE_VERIFICATION.md",
+      "bytes": 4643
+    },
+    {
+      "path": "public/accelerometer-probe.html",
+      "bytes": 0
+    },
+    {
+      "path": "public/asset-audit.json",
+      "bytes": 5272
+    },
+    {
+      "path": "public/continental-connectivity.json",
+      "bytes": 57815
+    },
+    {
+      "path": "public/coverage.json",
+      "bytes": 82083
+    },
+    {
+      "path": "public/hosted-assets.json",
+      "bytes": 22651
+    },
+    {
+      "path": "public/icon.svg",
+      "bytes": 679
+    },
+    {
+      "path": "public/manifest.webmanifest",
+      "bytes": 979
+    },
+    {
+      "path": "public/master-map.json",
+      "bytes": 18795
+    },
+    {
+      "path": "public/neighborhood-demos.json",
+      "bytes": 7135
+    },
+    {
+      "path": "public/neighborhoods.json",
+      "bytes": 46488
+    },
+    {
+      "path": "public/offline.html",
+      "bytes": 0
+    },
+    {
+      "path": "public/raster-edge-model.js",
+      "bytes": 0
+    },
+    {
+      "path": "public/raster-gl-refine.js",
+      "bytes": 0
+    },
+    {
+      "path": "public/raster-refine.worker.js",
+      "bytes": 0
+    },
+    {
+      "path": "public/studio-contours.svg",
+      "bytes": 285323
+    },
+    {
+      "path": "public/sw.js",
+      "bytes": 0
+    }
+  ],
+  "errors": [
+    [
+      "scripts/build-neighborhoods.py",
+      "Received HTML instead of source"
+    ],
+    [
+      "scripts/compact-zopfli.py",
+      "Received HTML instead of source"
+    ],
+    [
+      "scripts/expand-county-catalog.py",
+      "Received HTML instead of source"
+    ],
+    [
+      "scripts/hardware-test.sh",
+      "Received HTML instead of source"
+    ],
+    [
+      "scripts/import-reference.py",
+      "Received HTML instead of source"
+    ],
+    [
+      "scripts/measure-compression-headroom.py",
+      "Received HTML instead of source"
+    ],
+    [
+      "public/accelerometer-probe.html",
+      "Received HTML instead of source"
+    ],
+    [
+      "public/offline.html",
+      "Received HTML instead of source"
+    ],
+    [
+      "public/raster-gl-refine.js",
+      "Received HTML instead of source"
+    ],
+    [
+      "public/raster-edge-model.js",
+      "Received HTML instead of source"
+    ],
+    [
+      "public/raster-refine.worker.js",
+      "Received HTML instead of source"
+    ],
+    [
+      "public/sw.js",
+      "Received HTML instead of source"
+    ]
+  ],
+  "excluded": [
+    "src/app/api/health/route.ts",
+    "src/db/index.ts",
+    "src/instrumentation.ts"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source": "rhode-island.osm.pbf",
+  "sourceSha256": "9d178f09d4ee6d6b7cd03bcf5bf5f84415a3e5947728058737f6609586cfb412",
+  "mode": "full",
+  "extractSeconds": 7.3,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 520115,
+    "ways_kept": 36068,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 1376,
+    "milestones": 1,
+    "openings": 0,
+    "address_nodes": 3712,
+    "nodes_seen": 5872465,
+    "poi_nodes": 1893,
+    "poi_ways": 6584,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "cc724859ec3252bacd0bea9c98e963256f95ff0ee3852719addf9681f5665f2f",
+    "restrictions.jsonl.gz": "4744d21e1164632ade8f7585914a3ee5f9a6a933a77bbe7679cce7ddd8f98456",
+    "addresses.jsonl.gz": "e4d2e732f8f5763653a8667f698e237e72d63a66ea1fd60c3f028ff6acb4281b",
+    "pois.jsonl.gz": "0fd75776d2cb07897aeb3edcebbf4161724642ff6134d802d6d6878244cb9531",
+    "milestones.json": "ff53954306a4e6edf8f19c5720a7d5af03944bb022b3ce185325701b2f49ecf5",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

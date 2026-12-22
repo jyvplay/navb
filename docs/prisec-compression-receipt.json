@@ -1,0 +1,321 @@
+{
+  "at": "2026-12-18T03:06:21.663Z",
+  "files": 52,
+  "before": 16046856,
+  "after": 11545445,
+  "saved": 4501411,
+  "receipts": [
+    {
+      "state": "AK",
+      "before": 65598,
+      "after": 45521,
+      "decodedSha256": "4ab29f4f252be333fbc50d1ed31503126e2ac6925d8b4590a0edd2ae92467d34"
+    },
+    {
+      "state": "AL",
+      "before": 369051,
+      "after": 256902,
+      "decodedSha256": "f64f371d41094977e3c31fc124b03746c44c83696c9c921786c58f8e80b3efd6"
+    },
+    {
+      "state": "AR",
+      "before": 438386,
+      "after": 321057,
+      "decodedSha256": "421462c80f9b267f3653a9f9ee8d528ce325c53013428ad56aad94f36d190a5c"
+    },
+    {
+      "state": "AZ",
+      "before": 127594,
+      "after": 90910,
+      "decodedSha256": "b2101ffdf300636b501f162a51b614c2f81b9aa2da3c6404e4216f041d382397"
+    },
+    {
+      "state": "CA",
+      "before": 624282,
+      "after": 453865,
+      "decodedSha256": "95c17ccc57b46e7c5c2a6c4e5f63c29d266e5727e2821df9e45202f6ca87dc4d"
+    },
+    {
+      "state": "CO",
+      "before": 201431,
+      "after": 151366,
+      "decodedSha256": "9a07a9f16a6f4e11987d97e2c46de95a6dae2b674f82dbc77c4898658e89ffda"
+    },
+    {
+      "state": "CT",
+      "before": 198227,
+      "after": 139733,
+      "decodedSha256": "2e9107d584068aaf7199fcf72493f07d6baf6b0c4ba096afc01c0b6dfb277938"
+    },
+    {
+      "state": "DC",
+      "before": 5175,
+      "after": 3860,
+      "decodedSha256": "8977ca586ab355b24b4b3580ff8e7e5e9af53d31cf9ed2b8215cb1e13d0e7311"
+    },
+    {
+      "state": "DE",
+      "before": 49672,
+      "after": 38654,
+      "decodedSha256": "e008cb2f92985f8958b3631ab2d0503fc94746ce0046f4599257088e00a7c9f8"
+    },
+    {
+      "state": "FL",
+      "before": 458433,
+      "after": 317404,
+      "decodedSha256": "c4583e4f8591d329538138c291a28135c205bf3caa242f1d69590b8ec642dbc7"
+    },
+    {
+      "state": "GA",
+      "before": 712448,
+      "after": 497095,
+      "decodedSha256": "03bb94c47d1602b288f1d7b67d6e5814eaaaa076f03ba19855320fd3efefd9e6"
+    },
+    {
+      "state": "HI",
+      "before": 55527,
+      "after": 41310,
+      "decodedSha256": "db28ad24a925d1cd87b22df2fd3c6b3cef07843cbd9f6bd5351d79d77488d01a"
+    },
+    {
+      "state": "IA",
+      "before": 184433,
+      "after": 136200,
+      "decodedSha256": "b3a4a73fa0037bc1b216a200c208f29b9ab88a1000af06c910ee18d92721b103"
+    },
+    {
+      "state": "ID",
+      "before": 106785,
+      "after": 80483,
+      "decodedSha256": "20c0bfb0702cc2626ba5771498d693560839ac59aabb4f683bc3f4f67927949a"
+    },
+    {
+      "state": "IL",
+      "before": 391733,
+      "after": 283772,
+      "decodedSha256": "010bed1d7ae23ab5c1ad29bd080dde3ef97282578c728339cbcc8eaa52f32080"
+    },
+    {
+      "state": "IN",
+      "before": 312025,
+      "after": 225517,
+      "decodedSha256": "70df711977a42ddc02e10694e6847658fcbe1b1b36de1bf79e1456b3f3952433"
+    },
+    {
+      "state": "KS",
+      "before": 182133,
+      "after": 132997,
+      "decodedSha256": "f8fb6598f03120b2911adf74f469564b3e361a15c978355fa6b93e04ffa76d7a"
+    },
+    {
+      "state": "KY",
+      "before": 1061596,
+      "after": 786371,
+      "decodedSha256": "bc2353e7f1e9df604bf0555547bb5db3b3a8d5a6fd4ce7d1f051f2ff75168d32"
+    },
+    {
+      "state": "LA",
+      "before": 539618,
+      "after": 385479,
+      "decodedSha256": "3ad55887a8a9872708fd057b71bd5eb2953df66d622bd2eabf97ba8dd5a75332"
+    },
+    {
+      "state": "MA",
+      "before": 276390,
+      "after": 195520,
+      "decodedSha256": "9ec045295f01ca05fd89abd46b6eb0b84dbfc179f81bc6a5ba1cd39000584036"
+    },
+    {
+      "state": "MD",
+      "before": 285539,
+      "after": 198507,
+      "decodedSha256": "17b8ca2b9b6ef214e059ccd657c4eee41ed7f0e6fa2d54a215a1d8ebb15033d3"
+    },
+    {
+      "state": "ME",
+      "before": 266855,
+      "after": 183466,
+      "decodedSha256": "723caa6bcbe85145bb470a7e247868241203f84b60d31bf09d08483a0e4e913e"
+    },
+    {
+      "state": "MI",
+      "before": 245158,
+      "after": 175391,
+      "decodedSha256": "a663d2338a14bdc092a2cf5d9c0d0c0b80b2e3d0690fb23d0dd809d021fb3f04"
+    },
+    {
+      "state": "MN",
+      "before": 238646,
+      "after": 175147,
+      "decodedSha256": "7aa88ffbd01fcdfbc62ff0db82ee8829c6bf383a156590b45b66ce90529a7706"
+    },
+    {
+      "state": "MO",
+      "before": 367525,
+      "after": 274764,
+      "decodedSha256": "375b9a30661a8b26730f3c7e1d900d6ded4bf6431a18e7f31de8f850a105f95a"
+    },
+    {
+      "state": "MS",
+      "before": 301448,
+      "after": 214438,
+      "decodedSha256": "295622dfffcc862dc4043c72cf1b58ad493a74f85a7d01e0ae84130cadacc01a"
+    },
+    {
+      "state": "MT",
+      "before": 120244,
+      "after": 89448,
+      "decodedSha256": "ef95ec383301d55d068b34eff4fb1efafd9771922eeafe31d77683a4ecf8d57b"
+    },
+    {
+      "state": "NC",
+      "before": 544015,
+      "after": 389875,
+      "decodedSha256": "26d7d83b718f0e9896dde22f6b5a01f0b0ff06652f7cece413345eb350b4e828"
+    },
+    {
+      "state": "ND",
+      "before": 100256,
+      "after": 73459,
+      "decodedSha256": "24aef2f173f41029190ed060cf3e6e024e3406c8105c709a20032f067e2babef"
+    },
+    {
+      "state": "NE",
+      "before": 140827,
+      "after": 108323,
+      "decodedSha256": "24960caeef07829aa4e14a6f98b9b189e02c9205dc16839bc5e7b3e4b79ab269"
+    },
+    {
+      "state": "NH",
+      "before": 159959,
+      "after": 109903,
+      "decodedSha256": "f54f6e1e1d1ffef5cf43d01b34a0309c93fd534c3456eeb1205ed395ecc5688d"
+    },
+    {
+      "state": "NJ",
+      "before": 149493,
+      "after": 108076,
+      "decodedSha256": "65978794e899118200ccfd7d59de7a77055a4b4d95ce2f6bbeb56036132a4ee7"
+    },
+    {
+      "state": "NM",
+      "before": 204616,
+      "after": 153098,
+      "decodedSha256": "422bd50b3de967c70aa95ed40371c9815e0a8475133588d1d483c4e0c276834d"
+    },
+    {
+      "state": "NV",
+      "before": 88505,
+      "after": 66278,
+      "decodedSha256": "183c43280a5a1676db1f8bed39566e985726ac6e218f95de83b299b0a156a322"
+    },
+    {
+      "state": "NY",
+      "before": 619987,
+      "after": 442315,
+      "decodedSha256": "3bdbfef32d06160dfa500452d6e94f64408c37a8cd862861c4104c8592d1555b"
+    },
+    {
+      "state": "OH",
+      "before": 625836,
+      "after": 452719,
+      "decodedSha256": "dcb75931d7508f8419b220bc5344b0c1aa097e6b23059f1e98cd62b27aa88ce0"
+    },
+    {
+      "state": "OK",
+      "before": 266775,
+      "after": 192588,
+      "decodedSha256": "8ee34c894b17f3e4ff023100891473d5e3c76964c4470c2e3adc6aa87bb076b9"
+    },
+    {
+      "state": "OR",
+      "before": 270351,
+      "after": 175263,
+      "decodedSha256": "448603f66e74a407fd3ea0116e575c816bb9626875f1f01f58b47816ead84e0a"
+    },
+    {
+      "state": "PA",
+      "before": 880607,
+      "after": 634214,
+      "decodedSha256": "aae1799e2f5796621ae9e6c7ba6a31c84400a512f3085ac9c9a272deaad676ab"
+    },
+    {
+      "state": "PR",
+      "before": 91184,
+      "after": 67477,
+      "decodedSha256": "ffb7f4d8ff0695988c16a4dd475c49588c96fb20642e159c30f094a41e961e42"
+    },
+    {
+      "state": "RI",
+      "before": 47727,
+      "after": 37531,
+      "decodedSha256": "f50725d354f603734b2aaffbe677870e362c256827e272ab3083ee91eff1908e"
+    },
+    {
+      "state": "SC",
+      "before": 329055,
+      "after": 237241,
+      "decodedSha256": "4f1f6bc58cd1271b0f22c5802312466c9c94dda1d26c1b569dee3e31d6ad624e"
+    },
+    {
+      "state": "SD",
+      "before": 106581,
+      "after": 80271,
+      "decodedSha256": "abd50b0220f57f0f7c42fa883a6f5b48e53623af5ce3360b2a28e64921e203a8"
+    },
+    {
+      "state": "TN",
+      "before": 619864,
+      "after": 439825,
+      "decodedSha256": "0f5cfdc7357603aab585afc970518e35f994e3cbd63b483b48d7f0d1bac70da3"
+    },
+    {
+      "state": "TX",
+      "before": 777304,
+      "after": 560026,
+      "decodedSha256": "cea1fb6835ba0fc4bf606d31636792be1d7c4f11f5949a79b0eceb0f11571d73"
+    },
+    {
+      "state": "UT",
+      "before": 143190,
+      "after": 106449,
+      "decodedSha256": "e2861e56151b751fd54fb85bc31729528eef782299b6c50235b7184e9c2fdebf"
+    },
+    {
+      "state": "VA",
+      "before": 580319,
+      "after": 405495,
+      "decodedSha256": "b9a55f407cac4271205ae6ce889d10b02a682850be810b649353f1d568c393f6"
+    },
+    {
+      "state": "VT",
+      "before": 104528,
+      "after": 78227,
+      "decodedSha256": "e05c99c0d3b12e30f15521947a6a9815f0cbd1ba76e576a532c43980836aec68"
+    },
+    {
+      "state": "WA",
+      "before": 206126,
+      "after": 150717,
+      "decodedSha256": "6b64d451dc77fcb24f6ff57f904c169d9fcb712a60e791566801378d3d17df2c"
+    },
+    {
+      "state": "WI",
+      "before": 328736,
+      "after": 241120,
+      "decodedSha256": "206dea11188334d4df957803a45e9634b8703ccc4a981fad0a05528406e56af1"
+    },
+    {
+      "state": "WV",
+      "before": 344751,
+      "after": 242447,
+      "decodedSha256": "8f03b148c56c3dbf6c37bb5a7fb29ac71c9ccf139989dab8f07b2a4d6c661e07"
+    },
+    {
+      "state": "WY",
+      "before": 130312,
+      "after": 97331,
+      "decodedSha256": "8a513597040a4d06f14188ad924a1e25b79d105cea559e5b7c2a5ee9ac2e3f54"
+    }
+  ]
+}

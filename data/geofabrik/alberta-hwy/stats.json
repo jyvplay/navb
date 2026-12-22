@@ -1,0 +1,28 @@
+{
+  "source": "alberta.osm.pbf",
+  "sourceSha256": "d2147b393795d86acbaf3bac1d4e6e76f3e9dc9ed92309ad43831cc0c5221d18",
+  "mode": "backbone",
+  "extractSeconds": 26.5,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 3661123,
+    "ways_kept": 49045,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 7850,
+    "milestones": 11,
+    "openings": 0,
+    "address_nodes": 0,
+    "nodes_seen": 44841595,
+    "poi_nodes": 11643,
+    "poi_ways": 24479,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "891dc657c9c8d11cb3b29f622fa44e4c16ec27bfabbf01c5de4dbc3a133275b5",
+    "restrictions.jsonl.gz": "1ff5f17442478310f34322430bed583f6e21da7fa279f847742cbd6cbbf3e371",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "662a623df40b9bd4ef6b937d7b93dd79b5c2a5e58bba9e0186b9dac2df201015",
+    "milestones.json": "0c1c82e1f97020018896521a87def92c52df8847641190af02916ad805a7dba1",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

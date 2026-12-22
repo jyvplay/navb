@@ -1,0 +1,154 @@
+[
+  {
+    "id": "dc-georgetown-residential",
+    "bbox": [
+      -77.074,
+      38.9,
+      -77.054,
+      38.914
+    ],
+    "buildings": 3913,
+    "recordedHeights": 79,
+    "sourceUrl": "https://download.geofabrik.de/north-america/us/district-of-columbia-latest.osm.pbf",
+    "sourceSha256": "f47a8e88d3298b8c62b1ebdbdf03d85bc4284d2381f28daff61cb606577d1484",
+    "asset": {
+      "path": "/scenes/dc-georgetown-residential.2af222143636.deflate",
+      "bytes": 270248,
+      "rawBytes": 1486950,
+      "sha256": "2af22214363677df5a7c6c1bf059c6d80c86b72a20196690906b27034fbed494"
+    }
+  },
+  {
+    "id": "wilmington-residential",
+    "bbox": [
+      -75.575,
+      39.737,
+      -75.555,
+      39.751
+    ],
+    "buildings": 918,
+    "recordedHeights": 413,
+    "sourceUrl": "https://download.geofabrik.de/north-america/us/delaware-latest.osm.pbf",
+    "sourceSha256": "9b5da00de0d6b454b9dc1f1f9f3c0114cf6017b6a03045856b90269f26357662",
+    "asset": {
+      "path": "/scenes/wilmington-residential.d791d5e1fcde.deflate",
+      "bytes": 57777,
+      "rawBytes": 335625,
+      "sha256": "d791d5e1fcde841fe3fb58043a8abd19fad2082fdcd39fbc6f84dbf0be119fce"
+    }
+  },
+  {
+    "id": "providence-residential",
+    "bbox": [
+      -71.428,
+      41.817,
+      -71.408,
+      41.831
+    ],
+    "buildings": 1350,
+    "recordedHeights": 248,
+    "sourceUrl": "https://download.geofabrik.de/north-america/us/rhode-island-latest.osm.pbf",
+    "sourceSha256": "40be9ede34329c66fc48db8b4a57f1e38db69d92d75b69219c7271db5949fe90",
+    "asset": {
+      "path": "/scenes/providence-residential.15d2af836188.deflate",
+      "bytes": 95222,
+      "rawBytes": 501212,
+      "sha256": "15d2af83618859e665c7bf813e665592985471140ce593e5533ff4ff3803c230"
+    }
+  },
+  {
+    "id": "burlington-residential",
+    "bbox": [
+      -73.228,
+      44.471,
+      -73.208,
+      44.485
+    ],
+    "buildings": 1613,
+    "recordedHeights": 1509,
+    "sourceUrl": "https://download.geofabrik.de/north-america/us/vermont-latest.osm.pbf",
+    "sourceSha256": "c645cb26857e8ec981e04747c909272d0708d20ddb890977be20f3caf534c6df",
+    "asset": {
+      "path": "/scenes/burlington-residential.580020ca647e.deflate",
+      "bytes": 95989,
+      "rawBytes": 535618,
+      "sha256": "580020ca647edd7a5038bc8a5d2da19f1dfa5b7408e7c3d5f2f2b6dd21e309e7"
+    }
+  },
+  {
+    "id": "manchester-residential",
+    "bbox": [
+      -71.477,
+      42.985,
+      -71.457,
+      42.999
+    ],
+    "buildings": 1235,
+    "recordedHeights": 257,
+    "sourceUrl": "https://download.geofabrik.de/north-america/us/new-hampshire-latest.osm.pbf",
+    "sourceSha256": "b09db75b3a647c47c258f82540a4fdd8186e9a74d541a5235737accb204ff33f",
+    "asset": {
+      "path": "/scenes/manchester-residential.9c51694ec520.deflate",
+      "bytes": 89731,
+      "rawBytes": 507260,
+      "sha256": "9c51694ec5201a0daf1f6c2e925c2f7ce0a4cafe27e7427dbd5fb9d35b5e2fc7"
+    }
+  },
+  {
+    "id": "portland-me-residential",
+    "bbox": [
+      -70.279,
+      43.65,
+      -70.259,
+      43.664
+    ],
+    "buildings": 1310,
+    "recordedHeights": 122,
+    "sourceUrl": "https://download.geofabrik.de/north-america/us/maine-latest.osm.pbf",
+    "sourceSha256": "f191f4e7a5f9a7993d64c9fe7eee9306a9e68ef7da0b50cb9de345d47302cd73",
+    "asset": {
+      "path": "/scenes/portland-me-residential.097ba66949f9.deflate",
+      "bytes": 101298,
+      "rawBytes": 525604,
+      "sha256": "097ba66949f9e606819093d6515b1b50263e187093e324adfcfd3210bea28099"
+    }
+  },
+  {
+    "id": "jackson-residential",
+    "bbox": [
+      -90.203,
+      32.296,
+      -90.183,
+      32.31
+    ],
+    "buildings": 296,
+    "recordedHeights": 115,
+    "sourceUrl": "https://download.geofabrik.de/north-america/us/mississippi-latest.osm.pbf",
+    "sourceSha256": "fcf9f79ef7027bea79177d1c252e01d4e99cb4a0d97c64db148f7340564f5190",
+    "asset": {
+      "path": "/scenes/jackson-residential.5a6f8d1a50a9.deflate",
+      "bytes": 21236,
+      "rawBytes": 116094,
+      "sha256": "5a6f8d1a50a98643b28addbaf3a9d3eb474fede7ecf7392589b333cdc62f24ae"
+    }
+  },
+  {
+    "id": "charleston-wv-residential",
+    "bbox": [
+      -81.645,
+      38.34,
+      -81.625,
+      38.354
+    ],
+    "buildings": 1063,
+    "recordedHeights": 100,
+    "sourceUrl": "https://download.geofabrik.de/north-america/us/west-virginia-latest.osm.pbf",
+    "sourceSha256": "595509802ba19774b7fcf69761c0264b268169072c1027991c5c85a0312f3fcf",
+    "asset": {
+      "path": "/scenes/charleston-wv-residential.3f7fbf9d18ed.deflate",
+      "bytes": 60308,
+      "rawBytes": 358810,
+      "sha256": "3f7fbf9d18ed4d9127466ae5abb14a78b815098c52897813cbf0d8b54be175b7"
+    }
+  }
+]

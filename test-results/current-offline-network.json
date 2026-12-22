@@ -1,0 +1,174 @@
+{
+  "testedAt": "2026-12-18T12:22:43.645Z",
+  "passed": true,
+  "runtimeWidth": 410,
+  "forbiddenNetworkRequests": 0,
+  "capitolOffRoadRejected": true,
+  "results": [
+    {
+      "name": "Denver → Albuquerque, represented road vertices",
+      "passed": true,
+      "a": {
+        "point": {
+          "lat": 39.7384658,
+          "lon": -104.9902907
+        },
+        "source": "colorado",
+        "offsetFromNamedPlaceM": 82
+      },
+      "b": {
+        "point": {
+          "lat": 35.084405,
+          "lon": -106.650425
+        },
+        "source": "new-mexico",
+        "offsetFromNamedPlaceM": 2
+      },
+      "km": 698.2854527317936,
+      "maneuvers": 73,
+      "guidance": "STREET",
+      "sourceShards": [
+        "colorado-hwy",
+        "new-mexico-hwy"
+      ],
+      "policy": "all",
+      "ms": 692,
+      "warnings": [
+        "Offline OSM route. Represented simple via-node turn restrictions and one-way rules are enforced. Border joins, missing or via-way/conditional restrictions, time-based access, lane legality and live closures are not certified. Verify road signs.",
+        "Segmented shard chain: each leg is an exact directed search inside one saved graph and legs meet on the same OSM way in both graphs. The crossing choice is heuristic, so the path follows represented graph constraints, but current legality and the globally fastest route are not verified."
+      ]
+    },
+    {
+      "name": "Bangor ME → Saint John NB, represented road vertices",
+      "passed": true,
+      "a": {
+        "point": {
+          "lat": 44.8016129,
+          "lon": -68.7713352
+        },
+        "source": "maine-hwy",
+        "offsetFromNamedPlaceM": 11
+      },
+      "b": {
+        "point": {
+          "lat": 45.2729235,
+          "lon": -66.0633242
+        },
+        "source": "new-brunswick",
+        "offsetFromNamedPlaceM": 42
+      },
+      "km": 268.9690551870145,
+      "maneuvers": 31,
+      "guidance": "PREVIEW",
+      "sourceShards": [
+        "maine-hwy",
+        "new-brunswick-hwy"
+      ],
+      "policy": "all",
+      "ms": 243,
+      "warnings": [
+        "International OSM planning preview only: border access, restrictions, hours and current operations are not verified.",
+        "Offline OSM route. Represented simple via-node turn restrictions and one-way rules are enforced. Border joins, missing or via-way/conditional restrictions, time-based access, lane legality and live closures are not certified. Verify road signs."
+      ]
+    },
+    {
+      "name": "Tucson AZ → Hermosillo MX, represented road vertices",
+      "passed": true,
+      "a": {
+        "point": {
+          "lat": 32.221516,
+          "lon": -110.9750705
+        },
+        "source": "arizona-hwy",
+        "offsetFromNamedPlaceM": 125
+      },
+      "b": {
+        "point": {
+          "lat": 29.072793,
+          "lon": -110.9558281
+        },
+        "source": "mexico-hwy",
+        "offsetFromNamedPlaceM": 14
+      },
+      "km": 386.2917596758066,
+      "maneuvers": 32,
+      "guidance": "PREVIEW",
+      "sourceShards": [
+        "arizona-hwy",
+        "mexico-hwy-cell-60-34",
+        "mexico-hwy-cell-59-34"
+      ],
+      "policy": "all",
+      "ms": 272,
+      "warnings": [
+        "International OSM planning preview only: border access, restrictions, hours and current operations are not verified.",
+        "Offline OSM route. Represented simple via-node turn restrictions and one-way rules are enforced. Border joins, missing or via-way/conditional restrictions, time-based access, lane legality and live closures are not certified. Verify road signs."
+      ]
+    },
+    {
+      "name": "Golden → Denver, unnumbered local roads only",
+      "passed": true,
+      "a": {
+        "point": {
+          "lat": 39.7560109,
+          "lon": -105.2202486
+        },
+        "source": "colorado",
+        "offsetFromNamedPlaceM": 52
+      },
+      "b": {
+        "point": {
+          "lat": 39.7384658,
+          "lon": -104.9902907
+        },
+        "source": "colorado",
+        "offsetFromNamedPlaceM": 82
+      },
+      "km": 24.337945345367544,
+      "maneuvers": 21,
+      "guidance": "STREET",
+      "sourceShards": [
+        "colorado-cell-64-37-2-3"
+      ],
+      "policy": "unnumbered-local",
+      "ms": 180,
+      "warnings": [
+        "Offline OSM route. Represented simple via-node turn restrictions and one-way rules are enforced. Border joins, missing or via-way/conditional restrictions, time-based access, lane legality and live closures are not certified. Verify road signs.",
+        "Local-only uses unnumbered ordinary OSM motor roads, including city arterials; motorway, trunk and link classes are excluded. Missing ref tags are not proof of administrative ownership or current legality."
+      ]
+    },
+    {
+      "name": "Golden → Denver, no Interstate or state route",
+      "passed": true,
+      "a": {
+        "point": {
+          "lat": 39.7560109,
+          "lon": -105.2202486
+        },
+        "source": "colorado",
+        "offsetFromNamedPlaceM": 52
+      },
+      "b": {
+        "point": {
+          "lat": 39.7384658,
+          "lon": -104.9902907
+        },
+        "source": "colorado",
+        "offsetFromNamedPlaceM": 82
+      },
+      "km": 23.61022699232457,
+      "maneuvers": 13,
+      "guidance": "STREET",
+      "sourceShards": [
+        "colorado-cell-64-37-2-3"
+      ],
+      "policy": "noInterstateNoState",
+      "ms": 90,
+      "warnings": [
+        "Offline OSM route. Represented simple via-node turn restrictions and one-way rules are enforced. Border joins, missing or via-way/conditional restrictions, time-based access, lane legality and live closures are not certified. Verify road signs.",
+        "Road policy noInterstateNoState: edges are classified from OSM ref and road class (Canada and Mexico treat motorways as Interstate-equivalent). Unknown unsigned freeway arcs are excluded when avoiding Interstates."
+      ]
+    }
+  ],
+  "note": "Routing ran against local files only with compact transfer/RAM policies. Endpoints are explicitly selected imported road vertices near the named places, not proof of arbitrary-address coverage. Border-law, closures, hardware performance and global optimality remain unverified."
+}

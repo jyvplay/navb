@@ -1,0 +1,28 @@
+{
+  "source": "newfoundland-and-labrador.osm.pbf",
+  "sourceSha256": "7dff21ea5ccef144c5670426a82a1ac4093bb55b903bd839fca02feae4560c08",
+  "mode": "backbone",
+  "extractSeconds": 15.5,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 2553538,
+    "ways_kept": 7962,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 1784,
+    "milestones": 1,
+    "openings": 0,
+    "address_nodes": 0,
+    "nodes_seen": 38801938,
+    "poi_nodes": 2682,
+    "poi_ways": 4095,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "351401a23153adfd656444ddb1e85d738dd5408469bd5dc0623cb3c38b084670",
+    "restrictions.jsonl.gz": "441265a4c9c8eddde39de3c302b0088ff91748b091e87251551c2526cf4ef959",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "297b6244d91a6329b49e60a9f3a2126802e3fb871b01b676e51e11a84bcf8719",
+    "milestones.json": "2c41497a4b14f70975b4e23952b0af298ca56fa9ec50ed6460379bfc028fbfab",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

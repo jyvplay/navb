@@ -1,0 +1,261 @@
+{
+  "metrics": {
+    "measuredAt": "2026-12-18T12:21:26.451Z",
+    "roadWayIds": 2274216,
+    "taggedAddressNodes": 2508290,
+    "poiRecords": 897568,
+    "roadLengthKm": 1228694.904000017,
+    "verifiedGraphShards": 293,
+    "neighborhoods": 46,
+    "cityPacks": 106,
+    "cityCatalogEntries": 181,
+    "countyPacks": 3233,
+    "countyRoadLineFeatures": 17864880,
+    "countyCatalogEntries": 3233,
+    "primarySecondarySources": 52,
+    "primarySecondaryEdges": 637846,
+    "elevationTiles": 44,
+    "aerialWindows": 4,
+    "realWorldRoadCountPercentage": null,
+    "realWorldAddressCompletenessPercentage": null,
+    "lineworkToReferenceLengthRatioPct": 14.8035531,
+    "addressCountToMixedReferenceRatioPct": 1.1479588
+  },
+  "features": [
+    [
+      "Reference application",
+      "Byte-exact import baseline; continuation modified",
+      "1,090 files (24,771,466 bytes) enumerated through the Drive files.list API across 168 folders, each compared to the Drive md5Checksum (0 mismatches). SHA-256 receipt in docs/workspace-import.json. The Drive never contained the large binary payloads its catalogs reference; those were rebuilt from source (see binary persistence task). Credentials, runtime state and Git history were not part of the share."
+    ],
+    [
+      "Real-world coverage (honest denominators)",
+      "Measured; partial",
+      "Roads: 2,274,216 distinct OSM way IDs in PostgreSQL; no authoritative North America OSM-way denominator exists, so a road-count percentage is not claimed. Census PRISEC planning linework 1,542,241 km = 22.84% of ~6.75M km US public road length (FHWA HM-20, 2022) and 100% of the Census primary/secondary source set (Interstates, U.S. and state routes). Addresses: 2,508,290 tagged nodes = 1.148% of a ~218.5M US+Canada+Mexico delivery-point/dwelling reference (mixed units; indicative only)."
+    ],
+    [
+      "Self-healing offline map restorer",
+      "Implemented; runs on server start",
+      "scripts/self-heal-assets.mjs restores only missing SHA-indexed payloads from authoritative sources (AWS Terrarium, USGS National Map, US Census TIGER, Geofabrik), never fabricating geometry; failed steps leave rows installed:false. Disable with WATCHNAV_AUTO_RESTORE=0; choose graph regions with WATCHNAV_RESTORE_REGIONS."
+    ],
+    [
+      "Desktop navigation console",
+      "Implemented; browser-tested",
+      "Functional watch bezel, native-size presets, adjustable preview, profile selection, simulation, orbit, layer toggles, settings, Classic workbench, map library, and saved routes. The full runtime HUD and simple glance HUD remain one tap apart."
+    ],
+    [
+      "Wrist PWA",
+      "Implemented; hardware testing required",
+      "/wrist?wearable=1 has a bezel-free instrument, watch viewport metadata, responsive controls, and a route-specific offline shell. HTTPS/browser support is required. HTML cannot guarantee native watchOS installation, permanent fullscreen, background GPS, or retention."
+    ],
+    [
+      "Offline A-to-B routing",
+      "Regional, directed",
+      "293 verified WNG graphs; exact segment snapping, partial endpoint arcs, mapped one-ways and supported via-node restrictions. 1055 hash-bound joins across 37 disconnected shard groups. Off-network access is not fabricated. Conditional/via-way restrictions, current closures and all ingress points are not comprehensive."
+    ],
+    [
+      "New Golden local graph",
+      "Verified bounded pack",
+      "5,661 OSM ways; 9,088 contracted edges; 780 in-bounds tagged address nodes. Graph 233,453 bytes; address book 8,301 bytes. Point extent verified in docs/golden-address-extent.json."
+    ],
+    [
+      "Endpoint and exact address search",
+      "Implemented; current WNA1 equivalence tested",
+      "96 current exact-address checks over 2,500,007 source rows. Low-allocation lookup avoids 36 bytes/address of typed column storage plus per-record house-number strings; one bounded payload is still inflated. The old edge-index receipt is historical unless it was rerun against the current graph."
+    ],
+    [
+      "Online driving and walking",
+      "Provider-backed; not a production SLA",
+      "/api/route validates inputs and returned geometry, distance totals, endpoint snap distance, continuity and lane fields. Public sample providers can be unavailable. Self-hosted OSRM endpoints are configurable. Coordinates are sent to the provider when online routing is requested."
+    ],
+    [
+      "Coordinates and address lookup",
+      "Implemented, bounded by installed sources",
+      "Decimal and N/S/E/W hemisphere input retain distinct coordinate identities. Tagged WNA1 address points are not verified entrances. WNR1 is a smaller approximate range index with interpolated coordinates, not an exact address book; exact navigation uses WNA1 node packs only."
+    ],
+    [
+      "JCV and main-map lane models",
+      "Shared source logic; not field-certified",
+      "Direction-specific lane evidence, maneuver geometry, and source-date evaluation are shared. Unknown markings stay unknown; a retrieval or OSM edit date is not a lane survey. See scripts/test-lane-cohesion.ts."
+    ],
+    [
+      "Topo, trekking and satellite",
+      "Functional regional layers",
+      "44 verified elevation tiles, 4 Golden aerial windows, 32,731 excerpt footprints. Hiking tools include waypoints, calibration and GPX handling. Offline trails and geographic imagery coverage are incomplete. Heights may be estimated."
+    ],
+    [
+      "Weather and radar",
+      "Online, source-dependent",
+      "Live overlay and route forecasts have timestamps and availability states. No offline radar or fresh meteorological coverage is promised."
+    ],
+    [
+      "JJ’s Lab",
+      "Original tools restored; advisory",
+      "Cornering model, inside-line analysis, Eco-Glide, F1/vehicle telemetry, sensors and infrastructure panels are retained. Simulation is distinguished from sensed values. Fuel, grip, clearance and safe-speed estimates are not certifications."
+    ],
+    [
+      "Battery and RAM management",
+      "Implemented policies; hardware unmeasured",
+      "Bounded graph/tile caches, hidden-view pause, timer-based idle pacing, 60/30/15/5/1 FPS controls, compact budgets and UltraTrac. Glance mode skips passive place-directory loading; explicit nearby searches remain available. 20 current modeled watch checks; no claim of measured watch battery life."
+    ],
+    [
+      "Saved journeys",
+      "PostgreSQL / Drizzle, browser-tested",
+      "Workspace-cookie-scoped creation, readback after reload, owner isolation, and confirmed deletion. Not a synchronized cross-device account."
+    ],
+    [
+      "Offline storage",
+      "Hash-checked; browser-tested",
+      "Explicit pack saves verify byte size and SHA-256, then read back cached bytes before issuing a saved receipt. Compact /wrist relaunch is tested without a network. Eviction, private browsing and hardware retention remain platform-dependent."
+    ],
+    [
+      "Source-built place directories",
+      "Partial mapped coverage",
+      "0 mapped 24-hour-tagged pharmacies; 0 museums/galleries. Only complete source responses are accepted per tile, not a physical-world census. The omitted national town-hall payload is not counted."
+    ],
+    [
+      "Portable project",
+      "Export available; Docker hardware run pending",
+      "Open on watch offers a direct URL and downloadable source/map archive. Secrets and runtime state are excluded. Starting a public tunnel is disabled unless explicitly enabled by the host operator."
+    ]
+  ],
+  "tasks": [
+    [
+      "P0",
+      "Physical watchOS 26 validation",
+      "Open",
+      "Open /wrist from Messages/Mail on actual supported watches; test link-viewer behavior, location permissions, cache retention, thermal limits, full-screen behavior, long-trip RAM and battery. Record device/build, date and results."
+    ],
+    [
+      "P0",
+      "Navigation suitability and current road laws",
+      "Open",
+      "Validate representative routes on authoritative current restrictions and field observations. Complete access/conditional/via-way/closure handling. Do not promote planning or historic demo geometry to live guidance."
+    ],
+    [
+      "P1",
+      "All North America offline A-to-B",
+      "Partial",
+      "293 directed shards; 37 disconnected groups remain. Add bounded regions with original topology, explicit source hashes, exact reachable junctions, and cross-boundary regression routes. Do not bridge gaps with straight lines. Current installed-data route evidence is in test-results/current-offline-network.json. The original DC Capitol→Georgetown fixture is off the public motor graph: nearest source junction ~243 m, beyond the 100 m limit; correct rejection is tested, not bypassed. Never label generalized Census/Natural Earth previews as street guidance. Re-run scripts/geofabrik/build-seam-table.ts after every graph rebuild because seams pin shard SHA-256."
+    ],
+    [
+      "P1",
+      "State/province and local street coverage",
+      "Partial",
+      "52/52 US Census primary/secondary source files are present for planning. 3233/3233 US county files and 106/181 city entries are hosted. Canada/Mexico local coverage is limited. Continue resumable regional imports without treating all source files as legal turn coverage."
+    ],
+    [
+      "P1",
+      "Complete offline address search",
+      "Partial",
+      "2,508,290 tagged nodes are present. Add licensed address sources, bounded lookup indexes and verified access points; measure source overlap. No complete real-world address denominator is available."
+    ],
+    [
+      "P1",
+      "Lane / large-map evidence",
+      "Partial",
+      "Shared approach and freshness code is implemented. Collect dated authoritative lane records, reconcile conflicting evidence, and leave unverified/current-unknown lanes unlabeled."
+    ],
+    [
+      "P1",
+      "Topographic and satellite coverage",
+      "Partial",
+      "Expand source-licensed elevation, trails and aerial windows with acquisition dates and checksums. Add trail-specific access, seasonal closures and off-grid failure testing. Render resolution is not source accuracy."
+    ],
+    [
+      "P1",
+      "Source and binary parity",
+      "Partial",
+      "All publicly listed source attachments have receipts; original Git history and omitted binary payloads have not been verified byte-for-byte. Keep source parity separate from restored feature behavior."
+    ],
+    [
+      "P2",
+      "POI coverage",
+      "Partial",
+      "Pharmacy source tiles: see receipt/11; museums: see receipt/11. Retry only missing tiles, respect upstream limits, and restore the national town-hall file only with a verified source. Never imply opening status is live."
+    ],
+    [
+      "P2",
+      "Production routing and forecast providers",
+      "Open",
+      "Deploy a licensed or self-hosted routing service, operational monitoring, source refresh policy, backups, quotas and availability monitoring. Public demo servers are not an SLA."
+    ],
+    [
+      "P2",
+      "Lab calibration",
+      "Open",
+      "Check each sensor on hardware. Validate models with measured vehicle inputs; maintain clear separation between simulation, inferred data and observations."
+    ],
+    [
+      "P1",
+      "Saved snapshots across source/catalog upgrades",
+      "Open",
+      "Bytes survive browser restart and shell rotation, but independently test routing with saved historical digests after a source/seam-catalog update. Persist version-compatible graph metadata and seam manifests; never treat different source geometry as interchangeable."
+    ],
+    [
+      "P1",
+      "Exact address paging on compact hardware",
+      "Open",
+      "The low-allocation WNA1 reader is equivalence-tested and verified raw-size budgets are enforced. Very large regional books still exceed compact lookup budgets. Add exact lossless street-prefix/spatial pages and test on real watches; do not replace missing numbers with interpolated ranges."
+    ],
+    [
+      "P2",
+      "Historical CLI and fixture compatibility",
+      "Tracked",
+      "The current Drizzle rehydration path and named current suites pass. Some imported auxiliary scripts reference older database exports or old binary fixtures. Audit/port those before treating the entire inherited script collection as a supported production toolchain."
+    ],
+    [
+      "P2",
+      "Development toolchain",
+      "Tracked",
+      "Review current npm audit evidence in docs/DEPENDENCY_AUDIT.json; do not apply unreviewed breaking updates. Runtime audit does not certify application security."
+    ],
+    [
+      "P1",
+      "Binary persistence across workspace restores",
+      "Mitigated",
+      "Index catalogs survive restores; large payloads have not. scripts/self-heal-assets.mjs (spawned 20 s after server start, single-instance lock, log data/self-heal-log.jsonl) rebuilds only missing SHA-indexed payloads: terrain seeds, Golden aerial, 52 Census PRISEC files, verified TIGER counties and WATCHNAV_RESTORE_REGIONS graphs, then reconciles flags and re-seeds PostgreSQL. Requires outbound internet on the server once per restore; a CDN mirror (MAP_ASSET_UPSTREAM_BASE) is the production answer."
+    ],
+    [
+      "Done",
+      "National Census county source set",
+      "Measured",
+      "3233/3233 files verified by size and SHA-256. Mostly 2024; Bradford FL explicitly rebuilt from 2026 after the 2024 server returned HTML. This is source-file completeness for display/search/planning, NOT complete current road laws or turn-by-turn navigation."
+    ],
+    [
+      "Done",
+      "Lossless watch graph partitioner",
+      "Verified source-field preservation",
+      "12 parent graphs partitioned; 212 compact cells. Every retained vertex, name/ref, OSM way ID, direction, distance, speed and represented restriction is checked with the production decoder. Whole-way overlap and restriction-target closure retain all represented incoming constraints. Parent files remain; overlap adds storage. Modeled RAM is not hardware-measured."
+    ],
+    [
+      "Done",
+      "Current offline route regression",
+      "Measured",
+      "5/5 installed-data routes passed with all fetches intercepted to local files at compact width. Includes US state crossing, US/Canada, US/Mexico, no-Interstate/no-state and local-only scenarios where tested. Endpoints are explicitly mapped source vertices, not arbitrary verified addresses. Cross-border results stay PREVIEW."
+    ],
+    [
+      "Done",
+      "Browser .bin persistence",
+      "Measured",
+      "Persistent Chromium profile: PASS; verified map readback after browser close/reopen with network disabled, independent of shell-cache rotation; deliberate corruption detected. 530877 bytes checked. This is not an Apple Watch eviction/retention guarantee."
+    ],
+    [
+      "P1",
+      "City main-street sectors",
+      "Partial",
+      "106/181 downtown sectors hosted. Rebuilt from Overpass per catalog bbox (scripts/rebuild-hosted-mainstreets.mjs); public Overpass timeouts leave rows installed:false. Missing cells are compiled on demand by /api/map-asset when online. Next: resume the remaining cities, prefer a self-hosted Overpass or regional PBF clip to avoid public-endpoint timeouts."
+    ],
+    [
+      "Done",
+      "This continuation (resumed expansion)",
+      "Measured",
+      "Verified existing .bin survival; expanded official Census county maps to 3233/3233; added adjoining US/CA/MX Geofabrik layers, 106 verified city windows and exact compact graph cells. Added independent exact-address downloads, low-allocation exact lookup, runtime catalog refresh, shared measured network status, fixed PWA install assets and broken reseed entry point. Recompressed 207 payloads with exact raw-byte comparisons (1,584,730 bytes saved). Current software and browser receipts are under test-results/current-*.json."
+    ],
+    [
+      "Done",
+      "Previous continuation (imported)",
+      "Historical",
+      "Imported the actual reference, compiled Census state roads and metro counties, added four directed state graphs plus four highway shards, expanded to 226 TIGER counties, corrected clipped point books, enforced exact-only address navigation, improved bounded snapping, added wrist-specific offline boot, and verified persistent journeys. Its binary payloads did not survive into this workspace; counts above are re-measured, not inherited."
+    ]
+  ]
+}

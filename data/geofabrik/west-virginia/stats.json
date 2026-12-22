@@ -1,0 +1,28 @@
+{
+  "source": "west-virginia.osm.pbf",
+  "sourceSha256": "85b0aae5473a8ca7ec586473f6ca4e78dfc060011155c45733548bda40e6477d",
+  "mode": "full",
+  "extractSeconds": 21.7,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 980158,
+    "ways_kept": 122999,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 787,
+    "milestones": 65,
+    "openings": 0,
+    "address_nodes": 7674,
+    "nodes_seen": 18213733,
+    "poi_nodes": 7064,
+    "poi_ways": 14231,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "ae600e551f4b6274ee7d10eecddbb110ae839488242e263ebc09553b0c988b75",
+    "restrictions.jsonl.gz": "16110917bab69654e2b9900d9e478555a0bf80c48c8d50ec3cab430e3bf69322",
+    "addresses.jsonl.gz": "b318f8380cdfda6620e3b645548209da5a74e7d9aad54b33f460de9c0bd5ebbb",
+    "pois.jsonl.gz": "18fef9f673bae5ce562a049a42a7eca93ecf2fee5e7c3efdbe38fc6cd8c4297f",
+    "milestones.json": "80e4a2cbfb2ee40a8dc187963f70f003e523bc47a87e39d6ac2924722efa5ed1",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

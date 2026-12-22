@@ -1,0 +1,28 @@
+{
+  "source": "british-columbia.osm.pbf",
+  "sourceSha256": "82015cd06481162e8c34e46fe8dc448eedb21b201092411086e8b7fb47cb1a08",
+  "mode": "backbone",
+  "extractSeconds": 58.9,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 6548133,
+    "ways_kept": 47719,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 11235,
+    "milestones": 843,
+    "openings": 0,
+    "address_nodes": 0,
+    "nodes_seen": 150988702,
+    "poi_nodes": 24824,
+    "poi_ways": 35965,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "72ff6d057a5c5931a777fad60b905489895defe5944075cf802dc07dc4816585",
+    "restrictions.jsonl.gz": "18d7d58dc028a06b5a967ded75110050c1a8d0e14ed2265e958d3c101ea7f745",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "ea6635e7a487a20e068e2ac5c643235788cebecace7a89ce5b332949df787194",
+    "milestones.json": "ca6ec4287c00256c931fba6c5b5b2c46000255e3d81e934e20be491ca95c9aaa",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

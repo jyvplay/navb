@@ -1,0 +1,23 @@
+{
+  "source": "iowa.osm.pbf",
+  "sourceSha256": "f27df97b596a08e7a95596f89b38f54757c4df5b0d170d14d472d6df0db67619",
+  "extractSeconds": 26.6,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 1677954,
+    "ways_kept": 189150,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 895,
+    "milestones": 6,
+    "openings": 0,
+    "address_nodes": 28588,
+    "nodes_seen": 18945714
+  },
+  "files": {
+    "ways.jsonl.gz": "e16cb22f5e3482f6bc42759992b15b10d6498d497fa26ee9b6364aebf9cd14c4",
+    "restrictions.jsonl.gz": "a5248d290d7c6f85c27f1aae6e8b500f31e69112498615f0a5d6e18d7f9d7a92",
+    "addresses.jsonl.gz": "c0776b37452a8c8e5e251daf0c3d02ca57622859111d72d4b346c5a470ee986b",
+    "milestones.json": "d99faaf6c28a737ea8c8a7231377cc66f8a67e0a8ea233222cc742d02e4a73df",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

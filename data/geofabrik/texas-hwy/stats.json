@@ -1,0 +1,28 @@
+{
+  "source": "texas.osm.pbf",
+  "sourceSha256": "ffdeb18786ab470640589800842673c69392062f130f723472d618b815a3e197",
+  "mode": "backbone",
+  "extractSeconds": 85.4,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 11959035,
+    "ways_kept": 338807,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 15127,
+    "milestones": 175,
+    "openings": 0,
+    "address_nodes": 0,
+    "nodes_seen": 96187860,
+    "poi_nodes": 43723,
+    "poi_ways": 128125,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "bd8783456dcacfdbb047257e8b0ad6c704fd0fc7a5a7ff17a34fa55c43234932",
+    "restrictions.jsonl.gz": "715f7e5cfc6f4388c031e0c3d5537ab1f29f4d6968703a327c057d90c91c4b71",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "a770eb0f824e2dab0badd27700a53fbf011f6f68666b1eedbb5934f40ec34770",
+    "milestones.json": "ee3864ad41c99e318264995f6b81752b50eaf461a253b93a447b73d9e3ed594e",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

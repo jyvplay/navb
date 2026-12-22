@@ -1,0 +1,1282 @@
+{
+  "generatedAt": "2026-12-11T05:24:55.093Z",
+  "format": "WNZ1 (raw payload bytes + raw-DEFLATE meta; payloads unchanged, SHA-256 verified)",
+  "shards": 254,
+  "jsonBytes": 8201595,
+  "wnzBytes": 6098245,
+  "savedBytes": 2103350,
+  "savedPct": 25.65,
+  "lossless": "toLegacyDoc(decode(wnz)) reproduces the original JSON text byte-for-byte (gate in scripts/pack-shard-containers.ts); payload SHA-256 re-verified",
+  "rows": [
+    {
+      "id": "abingdon-va-center",
+      "jsonBytes": 12076,
+      "wnzBytes": 8848
+    },
+    {
+      "id": "akron-oh-center",
+      "jsonBytes": 25405,
+      "wnzBytes": 18856
+    },
+    {
+      "id": "albany-ny-center",
+      "jsonBytes": 47780,
+      "wnzBytes": 35635
+    },
+    {
+      "id": "albuquerque-center",
+      "jsonBytes": 30196,
+      "wnzBytes": 22433
+    },
+    {
+      "id": "allentown-pa-center",
+      "jsonBytes": 63696,
+      "wnzBytes": 47561
+    },
+    {
+      "id": "amarillo-center",
+      "jsonBytes": 22536,
+      "wnzBytes": 16696
+    },
+    {
+      "id": "anchorage-center",
+      "jsonBytes": 21856,
+      "wnzBytes": 16182
+    },
+    {
+      "id": "ann-arbor-mi-center",
+      "jsonBytes": 41467,
+      "wnzBytes": 30893
+    },
+    {
+      "id": "annapolis-md-center",
+      "jsonBytes": 74696,
+      "wnzBytes": 55808
+    },
+    {
+      "id": "arlington-tx-center",
+      "jsonBytes": 19411,
+      "wnzBytes": 14352
+    },
+    {
+      "id": "asheville-nc-center",
+      "jsonBytes": 30098,
+      "wnzBytes": 22366
+    },
+    {
+      "id": "atlanta-center",
+      "jsonBytes": 32914,
+      "wnzBytes": 24483
+    },
+    {
+      "id": "augusta-ga-center",
+      "jsonBytes": 19004,
+      "wnzBytes": 14047
+    },
+    {
+      "id": "augusta-me-center",
+      "jsonBytes": 31765,
+      "wnzBytes": 23622
+    },
+    {
+      "id": "austin-center",
+      "jsonBytes": 36547,
+      "wnzBytes": 27215
+    },
+    {
+      "id": "bakersfield-ca-center",
+      "jsonBytes": 19375,
+      "wnzBytes": 14310
+    },
+    {
+      "id": "baltimore-center",
+      "jsonBytes": 49331,
+      "wnzBytes": 36791
+    },
+    {
+      "id": "baton-rouge-center",
+      "jsonBytes": 23633,
+      "wnzBytes": 17520
+    },
+    {
+      "id": "beckley-wv-center",
+      "jsonBytes": 17483,
+      "wnzBytes": 12909
+    },
+    {
+      "id": "bellingham-wa-center",
+      "jsonBytes": 28628,
+      "wnzBytes": 21250
+    },
+    {
+      "id": "bend-or-center",
+      "jsonBytes": 34841,
+      "wnzBytes": 25929
+    },
+    {
+      "id": "billings-center",
+      "jsonBytes": 24463,
+      "wnzBytes": 18138
+    },
+    {
+      "id": "birmingham-center",
+      "jsonBytes": 21845,
+      "wnzBytes": 16180
+    },
+    {
+      "id": "bismarck-center",
+      "jsonBytes": 19836,
+      "wnzBytes": 14671
+    },
+    {
+      "id": "blacksburg-va-center",
+      "jsonBytes": 45103,
+      "wnzBytes": 33613
+    },
+    {
+      "id": "bluefield-east-river-center",
+      "jsonBytes": 3386,
+      "wnzBytes": 2360
+    },
+    {
+      "id": "bluefield-wv-center",
+      "jsonBytes": 12102,
+      "wnzBytes": 8865
+    },
+    {
+      "id": "boise-center",
+      "jsonBytes": 47507,
+      "wnzBytes": 35430
+    },
+    {
+      "id": "boone-nc-center",
+      "jsonBytes": 26943,
+      "wnzBytes": 20007
+    },
+    {
+      "id": "boston-center",
+      "jsonBytes": 72822,
+      "wnzBytes": 54418
+    },
+    {
+      "id": "boulder-co-center",
+      "jsonBytes": 41961,
+      "wnzBytes": 31255
+    },
+    {
+      "id": "bozeman-mt-center",
+      "jsonBytes": 34297,
+      "wnzBytes": 25516
+    },
+    {
+      "id": "bridgeport-ct-center",
+      "jsonBytes": 23686,
+      "wnzBytes": 17550
+    },
+    {
+      "id": "bristol-tn-center",
+      "jsonBytes": 16687,
+      "wnzBytes": 12310
+    },
+    {
+      "id": "bristol-virginia-center",
+      "jsonBytes": 21101,
+      "wnzBytes": 15605
+    },
+    {
+      "id": "bryson-city-nc-center",
+      "jsonBytes": 18089,
+      "wnzBytes": 13353
+    },
+    {
+      "id": "buffalo-ny-center",
+      "jsonBytes": 35074,
+      "wnzBytes": 26102
+    },
+    {
+      "id": "burlington-center",
+      "jsonBytes": 40364,
+      "wnzBytes": 30063
+    },
+    {
+      "id": "calgary-center",
+      "jsonBytes": 43537,
+      "wnzBytes": 32445
+    },
+    {
+      "id": "carson-city-nv-center",
+      "jsonBytes": 21438,
+      "wnzBytes": 15856
+    },
+    {
+      "id": "casper-center",
+      "jsonBytes": 16826,
+      "wnzBytes": 12420
+    },
+    {
+      "id": "cedar-rapids-ia-center",
+      "jsonBytes": 21816,
+      "wnzBytes": 16142
+    },
+    {
+      "id": "champaign-il-center",
+      "jsonBytes": 26218,
+      "wnzBytes": 19449
+    },
+    {
+      "id": "charleston-center",
+      "jsonBytes": 90583,
+      "wnzBytes": 67728
+    },
+    {
+      "id": "charleston-wv-center",
+      "jsonBytes": 29553,
+      "wnzBytes": 21951
+    },
+    {
+      "id": "charlotte-center",
+      "jsonBytes": 47845,
+      "wnzBytes": 35678
+    },
+    {
+      "id": "charlottesville-va-center",
+      "jsonBytes": 48480,
+      "wnzBytes": 36134
+    },
+    {
+      "id": "chattanooga-center",
+      "jsonBytes": 21814,
+      "wnzBytes": 16149
+    },
+    {
+      "id": "cheyenne-center",
+      "jsonBytes": 25033,
+      "wnzBytes": 18570
+    },
+    {
+      "id": "chicago-center",
+      "jsonBytes": 46293,
+      "wnzBytes": 34523
+    },
+    {
+      "id": "christiansburg-va-center",
+      "jsonBytes": 36053,
+      "wnzBytes": 26821
+    },
+    {
+      "id": "cincinnati-oh-center",
+      "jsonBytes": 48265,
+      "wnzBytes": 35981
+    },
+    {
+      "id": "cleveland-center",
+      "jsonBytes": 24758,
+      "wnzBytes": 18361
+    },
+    {
+      "id": "colorado-springs-center",
+      "jsonBytes": 27985,
+      "wnzBytes": 20758
+    },
+    {
+      "id": "columbia-sc-center",
+      "jsonBytes": 24592,
+      "wnzBytes": 18236
+    },
+    {
+      "id": "columbus-center",
+      "jsonBytes": 74482,
+      "wnzBytes": 55657
+    },
+    {
+      "id": "concord-nh-center",
+      "jsonBytes": 31301,
+      "wnzBytes": 23272
+    },
+    {
+      "id": "corpus-christi-tx-center",
+      "jsonBytes": 19257,
+      "wnzBytes": 14226
+    },
+    {
+      "id": "cumberland-md-center",
+      "jsonBytes": 29877,
+      "wnzBytes": 22190
+    },
+    {
+      "id": "dallas-center",
+      "jsonBytes": 26064,
+      "wnzBytes": 19348
+    },
+    {
+      "id": "danville-va-center",
+      "jsonBytes": 21049,
+      "wnzBytes": 15579
+    },
+    {
+      "id": "dayton-oh-center",
+      "jsonBytes": 26808,
+      "wnzBytes": 19901
+    },
+    {
+      "id": "denver-center",
+      "jsonBytes": 67860,
+      "wnzBytes": 50695
+    },
+    {
+      "id": "des-moines-center",
+      "jsonBytes": 33664,
+      "wnzBytes": 25038
+    },
+    {
+      "id": "detroit-center",
+      "jsonBytes": 35373,
+      "wnzBytes": 26325
+    },
+    {
+      "id": "dover-de-center",
+      "jsonBytes": 25358,
+      "wnzBytes": 18819
+    },
+    {
+      "id": "duluth-center",
+      "jsonBytes": 25320,
+      "wnzBytes": 18794
+    },
+    {
+      "id": "durham-nc-center",
+      "jsonBytes": 27129,
+      "wnzBytes": 20147
+    },
+    {
+      "id": "edmonton-center",
+      "jsonBytes": 36722,
+      "wnzBytes": 27334
+    },
+    {
+      "id": "el-paso-center",
+      "jsonBytes": 28290,
+      "wnzBytes": 21019
+    },
+    {
+      "id": "erie-pa-center",
+      "jsonBytes": 37360,
+      "wnzBytes": 27820
+    },
+    {
+      "id": "eugene-center",
+      "jsonBytes": 23569,
+      "wnzBytes": 17470
+    },
+    {
+      "id": "evansville-in-center",
+      "jsonBytes": 26703,
+      "wnzBytes": 19813
+    },
+    {
+      "id": "fairbanks-ak2-center",
+      "jsonBytes": 17672,
+      "wnzBytes": 13040
+    },
+    {
+      "id": "fairbanks-center",
+      "jsonBytes": 23792,
+      "wnzBytes": 17634
+    },
+    {
+      "id": "fargo-center",
+      "jsonBytes": 23176,
+      "wnzBytes": 17191
+    },
+    {
+      "id": "fayetteville-ar-center",
+      "jsonBytes": 35760,
+      "wnzBytes": 26606
+    },
+    {
+      "id": "fayetteville-wv-center",
+      "jsonBytes": 16978,
+      "wnzBytes": 12516
+    },
+    {
+      "id": "flagstaff-center",
+      "jsonBytes": 50671,
+      "wnzBytes": 37795
+    },
+    {
+      "id": "fort-collins-co-center",
+      "jsonBytes": 39328,
+      "wnzBytes": 29274
+    },
+    {
+      "id": "fort-lauderdale-fl-center",
+      "jsonBytes": 21119,
+      "wnzBytes": 15614
+    },
+    {
+      "id": "fort-wayne-center",
+      "jsonBytes": 28105,
+      "wnzBytes": 20878
+    },
+    {
+      "id": "fort-worth-center",
+      "jsonBytes": 27026,
+      "wnzBytes": 20065
+    },
+    {
+      "id": "frankfort-ky-center",
+      "jsonBytes": 15822,
+      "wnzBytes": 11660
+    },
+    {
+      "id": "fresno-center",
+      "jsonBytes": 18156,
+      "wnzBytes": 13411
+    },
+    {
+      "id": "gainesville-fl-center",
+      "jsonBytes": 23939,
+      "wnzBytes": 17738
+    },
+    {
+      "id": "galax-va-center",
+      "jsonBytes": 24233,
+      "wnzBytes": 17978
+    },
+    {
+      "id": "golden-approach-center",
+      "jsonBytes": 43093,
+      "wnzBytes": 32097
+    },
+    {
+      "id": "golden-center",
+      "jsonBytes": 29741,
+      "wnzBytes": 22105
+    },
+    {
+      "id": "golden-sixth-center",
+      "jsonBytes": 26408,
+      "wnzBytes": 19594
+    },
+    {
+      "id": "golden-south-table-center",
+      "jsonBytes": 58077,
+      "wnzBytes": 43325
+    },
+    {
+      "id": "grand-junction-co-center",
+      "jsonBytes": 33366,
+      "wnzBytes": 24793
+    },
+    {
+      "id": "grand-rapids-center",
+      "jsonBytes": 25153,
+      "wnzBytes": 18658
+    },
+    {
+      "id": "green-bay-center",
+      "jsonBytes": 24731,
+      "wnzBytes": 18350
+    },
+    {
+      "id": "greensboro-center",
+      "jsonBytes": 25479,
+      "wnzBytes": 18902
+    },
+    {
+      "id": "greenville-sc-center",
+      "jsonBytes": 35725,
+      "wnzBytes": 26580
+    },
+    {
+      "id": "guadalajara-center",
+      "jsonBytes": 27420,
+      "wnzBytes": 20348
+    },
+    {
+      "id": "halifax-center",
+      "jsonBytes": 36345,
+      "wnzBytes": 27058
+    },
+    {
+      "id": "hamilton-on-center",
+      "jsonBytes": 56875,
+      "wnzBytes": 42446
+    },
+    {
+      "id": "harrisburg-pa-center",
+      "jsonBytes": 46883,
+      "wnzBytes": 34947
+    },
+    {
+      "id": "harrisonburg-va-center",
+      "jsonBytes": 27487,
+      "wnzBytes": 20394
+    },
+    {
+      "id": "hartford-center",
+      "jsonBytes": 43339,
+      "wnzBytes": 32297
+    },
+    {
+      "id": "helena-mt-center",
+      "jsonBytes": 42641,
+      "wnzBytes": 31770
+    },
+    {
+      "id": "hickory-nc-center",
+      "jsonBytes": 18414,
+      "wnzBytes": 13607
+    },
+    {
+      "id": "hillsville-va-center",
+      "jsonBytes": 9250,
+      "wnzBytes": 6723
+    },
+    {
+      "id": "hilo-center",
+      "jsonBytes": 14848,
+      "wnzBytes": 10940
+    },
+    {
+      "id": "honolulu-center",
+      "jsonBytes": 29490,
+      "wnzBytes": 21911
+    },
+    {
+      "id": "houston-center",
+      "jsonBytes": 21794,
+      "wnzBytes": 16143
+    },
+    {
+      "id": "huntington-wv-center",
+      "jsonBytes": 32512,
+      "wnzBytes": 24170
+    },
+    {
+      "id": "huntsville-al-center",
+      "jsonBytes": 24320,
+      "wnzBytes": 18024
+    },
+    {
+      "id": "idaho-falls-id-center",
+      "jsonBytes": 35152,
+      "wnzBytes": 26138
+    },
+    {
+      "id": "indianapolis-center",
+      "jsonBytes": 23484,
+      "wnzBytes": 17394
+    },
+    {
+      "id": "jackson-center",
+      "jsonBytes": 19205,
+      "wnzBytes": 14204
+    },
+    {
+      "id": "jacksonville-center",
+      "jsonBytes": 37119,
+      "wnzBytes": 27625
+    },
+    {
+      "id": "jefferson-city-mo-center",
+      "jsonBytes": 19708,
+      "wnzBytes": 14560
+    },
+    {
+      "id": "jersey-city-nj-center",
+      "jsonBytes": 35406,
+      "wnzBytes": 26342
+    },
+    {
+      "id": "johnson-city-tn-center",
+      "jsonBytes": 36005,
+      "wnzBytes": 26784
+    },
+    {
+      "id": "juneau-ak-center",
+      "jsonBytes": 22339,
+      "wnzBytes": 16543
+    },
+    {
+      "id": "kalamazoo-mi-center",
+      "jsonBytes": 24405,
+      "wnzBytes": 18095
+    },
+    {
+      "id": "kansas-city-center",
+      "jsonBytes": 26378,
+      "wnzBytes": 19579
+    },
+    {
+      "id": "kingsport-tn-center",
+      "jsonBytes": 15070,
+      "wnzBytes": 11086
+    },
+    {
+      "id": "knoxville-tn-center",
+      "jsonBytes": 26996,
+      "wnzBytes": 20037
+    },
+    {
+      "id": "lansing-mi-center",
+      "jsonBytes": 17653,
+      "wnzBytes": 13038
+    },
+    {
+      "id": "laramie-wy-center",
+      "jsonBytes": 31055,
+      "wnzBytes": 23084
+    },
+    {
+      "id": "laredo-tx-center",
+      "jsonBytes": 23981,
+      "wnzBytes": 17784
+    },
+    {
+      "id": "las-cruces-nm-center",
+      "jsonBytes": 16399,
+      "wnzBytes": 12084
+    },
+    {
+      "id": "las-vegas-center",
+      "jsonBytes": 26781,
+      "wnzBytes": 19882
+    },
+    {
+      "id": "lewisburg-wv-center",
+      "jsonBytes": 20138,
+      "wnzBytes": 14898
+    },
+    {
+      "id": "lexington-ky-center",
+      "jsonBytes": 34068,
+      "wnzBytes": 25341
+    },
+    {
+      "id": "lincoln-center",
+      "jsonBytes": 24775,
+      "wnzBytes": 18381
+    },
+    {
+      "id": "little-rock-center",
+      "jsonBytes": 19200,
+      "wnzBytes": 14195
+    },
+    {
+      "id": "logan-wv-center",
+      "jsonBytes": 15211,
+      "wnzBytes": 11211
+    },
+    {
+      "id": "long-beach-ca-center",
+      "jsonBytes": 34345,
+      "wnzBytes": 25543
+    },
+    {
+      "id": "los-angeles-center",
+      "jsonBytes": 32223,
+      "wnzBytes": 23955
+    },
+    {
+      "id": "louisville-center",
+      "jsonBytes": 33118,
+      "wnzBytes": 24635
+    },
+    {
+      "id": "lubbock-center",
+      "jsonBytes": 25036,
+      "wnzBytes": 18575
+    },
+    {
+      "id": "lynchburg-va-center",
+      "jsonBytes": 38020,
+      "wnzBytes": 28303
+    },
+    {
+      "id": "macon-ga-center",
+      "jsonBytes": 22687,
+      "wnzBytes": 16817
+    },
+    {
+      "id": "madison-center",
+      "jsonBytes": 77537,
+      "wnzBytes": 57954
+    },
+    {
+      "id": "manchester-nh-center",
+      "jsonBytes": 68896,
+      "wnzBytes": 51456
+    },
+    {
+      "id": "manhattan-center",
+      "jsonBytes": 95476,
+      "wnzBytes": 71403
+    },
+    {
+      "id": "martinsville-va-center",
+      "jsonBytes": 20264,
+      "wnzBytes": 14979
+    },
+    {
+      "id": "memphis-tn-center",
+      "jsonBytes": 20226,
+      "wnzBytes": 14962
+    },
+    {
+      "id": "merida-mx-center",
+      "jsonBytes": 13521,
+      "wnzBytes": 9946
+    },
+    {
+      "id": "mesa-az-center",
+      "jsonBytes": 17724,
+      "wnzBytes": 13088
+    },
+    {
+      "id": "mexico-city-center",
+      "jsonBytes": 51521,
+      "wnzBytes": 38430
+    },
+    {
+      "id": "miami-center",
+      "jsonBytes": 36282,
+      "wnzBytes": 27012
+    },
+    {
+      "id": "milwaukee-center",
+      "jsonBytes": 73983,
+      "wnzBytes": 55277
+    },
+    {
+      "id": "minneapolis-center",
+      "jsonBytes": 33071,
+      "wnzBytes": 24585
+    },
+    {
+      "id": "missoula-center",
+      "jsonBytes": 27672,
+      "wnzBytes": 20545
+    },
+    {
+      "id": "moab-center",
+      "jsonBytes": 15491,
+      "wnzBytes": 11421
+    },
+    {
+      "id": "mobile-center",
+      "jsonBytes": 18173,
+      "wnzBytes": 13434
+    },
+    {
+      "id": "monterrey-center",
+      "jsonBytes": 24606,
+      "wnzBytes": 18254
+    },
+    {
+      "id": "montgomery-center",
+      "jsonBytes": 21198,
+      "wnzBytes": 15690
+    },
+    {
+      "id": "montpelier-center",
+      "jsonBytes": 32510,
+      "wnzBytes": 24174
+    },
+    {
+      "id": "montreal-center",
+      "jsonBytes": 60253,
+      "wnzBytes": 44988
+    },
+    {
+      "id": "morgantown-wv-center",
+      "jsonBytes": 28244,
+      "wnzBytes": 20971
+    },
+    {
+      "id": "mount-airy-nc-center",
+      "jsonBytes": 13198,
+      "wnzBytes": 9693
+    },
+    {
+      "id": "nashville-center",
+      "jsonBytes": 22980,
+      "wnzBytes": 17029
+    },
+    {
+      "id": "new-haven-center",
+      "jsonBytes": 40155,
+      "wnzBytes": 29910
+    },
+    {
+      "id": "new-orleans-center",
+      "jsonBytes": 64635,
+      "wnzBytes": 48265
+    },
+    {
+      "id": "newark-center",
+      "jsonBytes": 30221,
+      "wnzBytes": 22468
+    },
+    {
+      "id": "nogales-arizona-center",
+      "jsonBytes": 44325,
+      "wnzBytes": 33020
+    },
+    {
+      "id": "nogales-sonora-center",
+      "jsonBytes": 49703,
+      "wnzBytes": 37055
+    },
+    {
+      "id": "norfolk-center",
+      "jsonBytes": 26362,
+      "wnzBytes": 19571
+    },
+    {
+      "id": "oakland-ca-center",
+      "jsonBytes": 48097,
+      "wnzBytes": 35863
+    },
+    {
+      "id": "ogden-ut-center",
+      "jsonBytes": 21560,
+      "wnzBytes": 15962
+    },
+    {
+      "id": "oklahoma-city-center",
+      "jsonBytes": 23274,
+      "wnzBytes": 17233
+    },
+    {
+      "id": "olympia-wa-center",
+      "jsonBytes": 36677,
+      "wnzBytes": 27298
+    },
+    {
+      "id": "omaha-center",
+      "jsonBytes": 24802,
+      "wnzBytes": 18407
+    },
+    {
+      "id": "orlando-center",
+      "jsonBytes": 25054,
+      "wnzBytes": 18590
+    },
+    {
+      "id": "ottawa-center",
+      "jsonBytes": 57031,
+      "wnzBytes": 42575
+    },
+    {
+      "id": "pensacola-fl-center",
+      "jsonBytes": 25374,
+      "wnzBytes": 18818
+    },
+    {
+      "id": "peoria-il-center",
+      "jsonBytes": 21749,
+      "wnzBytes": 16108
+    },
+    {
+      "id": "philadelphia-center",
+      "jsonBytes": 61873,
+      "wnzBytes": 46192
+    },
+    {
+      "id": "phoenix-center",
+      "jsonBytes": 28008,
+      "wnzBytes": 20804
+    },
+    {
+      "id": "pierre-sd-center",
+      "jsonBytes": 29976,
+      "wnzBytes": 22276
+    },
+    {
+      "id": "pittsburgh-center",
+      "jsonBytes": 29302,
+      "wnzBytes": 21772
+    },
+    {
+      "id": "plano-tx-center",
+      "jsonBytes": 18296,
+      "wnzBytes": 13522
+    },
+    {
+      "id": "portland-maine-center",
+      "jsonBytes": 42377,
+      "wnzBytes": 31563
+    },
+    {
+      "id": "portland-or-center",
+      "jsonBytes": 53501,
+      "wnzBytes": 39907
+    },
+    {
+      "id": "portsmouth-center",
+      "jsonBytes": 38918,
+      "wnzBytes": 28982
+    },
+    {
+      "id": "princeton-wv-center",
+      "jsonBytes": 23160,
+      "wnzBytes": 17163
+    },
+    {
+      "id": "providence-center",
+      "jsonBytes": 35500,
+      "wnzBytes": 26416
+    },
+    {
+      "id": "provo-ut-center",
+      "jsonBytes": 26508,
+      "wnzBytes": 19678
+    },
+    {
+      "id": "puebla-mx-center",
+      "jsonBytes": 56548,
+      "wnzBytes": 42209
+    },
+    {
+      "id": "pueblo-co-center",
+      "jsonBytes": 21182,
+      "wnzBytes": 15674
+    },
+    {
+      "id": "pulaski-va-center",
+      "jsonBytes": 9954,
+      "wnzBytes": 7254
+    },
+    {
+      "id": "quebec-city-qc-center",
+      "jsonBytes": 59291,
+      "wnzBytes": 44252
+    },
+    {
+      "id": "raleigh-center",
+      "jsonBytes": 34866,
+      "wnzBytes": 25950
+    },
+    {
+      "id": "rapid-city-center",
+      "jsonBytes": 24254,
+      "wnzBytes": 17983
+    },
+    {
+      "id": "regina-sk-center",
+      "jsonBytes": 31119,
+      "wnzBytes": 23132
+    },
+    {
+      "id": "reno-center",
+      "jsonBytes": 31130,
+      "wnzBytes": 23152
+    },
+    {
+      "id": "richmond-center",
+      "jsonBytes": 33520,
+      "wnzBytes": 24938
+    },
+    {
+      "id": "riverside-ca-center",
+      "jsonBytes": 30670,
+      "wnzBytes": 22784
+    },
+    {
+      "id": "roanoke-va-center",
+      "jsonBytes": 26102,
+      "wnzBytes": 19373
+    },
+    {
+      "id": "rochester-center",
+      "jsonBytes": 39661,
+      "wnzBytes": 29540
+    },
+    {
+      "id": "rochester-mn-center",
+      "jsonBytes": 18594,
+      "wnzBytes": 13726
+    },
+    {
+      "id": "rockford-il-center",
+      "jsonBytes": 21356,
+      "wnzBytes": 15806
+    },
+    {
+      "id": "sacramento-center",
+      "jsonBytes": 26754,
+      "wnzBytes": 19849
+    },
+    {
+      "id": "salem-or-center",
+      "jsonBytes": 43580,
+      "wnzBytes": 32476
+    },
+    {
+      "id": "salt-lake-city-center",
+      "jsonBytes": 28911,
+      "wnzBytes": 21464
+    },
+    {
+      "id": "san-antonio-center",
+      "jsonBytes": 25098,
+      "wnzBytes": 18617
+    },
+    {
+      "id": "san-diego-center",
+      "jsonBytes": 35623,
+      "wnzBytes": 26507
+    },
+    {
+      "id": "san-francisco-center",
+      "jsonBytes": 59599,
+      "wnzBytes": 44482
+    },
+    {
+      "id": "san-jose-center",
+      "jsonBytes": 84905,
+      "wnzBytes": 63476
+    },
+    {
+      "id": "santa-ana-ca-center",
+      "jsonBytes": 37781,
+      "wnzBytes": 28124
+    },
+    {
+      "id": "santa-fe-center",
+      "jsonBytes": 48339,
+      "wnzBytes": 36055
+    },
+    {
+      "id": "saskatoon-sk-center",
+      "jsonBytes": 26622,
+      "wnzBytes": 19746
+    },
+    {
+      "id": "savannah-center",
+      "jsonBytes": 51333,
+      "wnzBytes": 38296
+    },
+    {
+      "id": "scranton-pa-center",
+      "jsonBytes": 27844,
+      "wnzBytes": 20679
+    },
+    {
+      "id": "seattle-center",
+      "jsonBytes": 61820,
+      "wnzBytes": 46162
+    },
+    {
+      "id": "shreveport-center",
+      "jsonBytes": 5120,
+      "wnzBytes": 3676
+    },
+    {
+      "id": "sioux-falls-center",
+      "jsonBytes": 20813,
+      "wnzBytes": 15406
+    },
+    {
+      "id": "spokane-center",
+      "jsonBytes": 19827,
+      "wnzBytes": 14666
+    },
+    {
+      "id": "springfield-center",
+      "jsonBytes": 38808,
+      "wnzBytes": 28891
+    },
+    {
+      "id": "st-george-ut-center",
+      "jsonBytes": 23028,
+      "wnzBytes": 17057
+    },
+    {
+      "id": "st-johns-nl-center",
+      "jsonBytes": 39147,
+      "wnzBytes": 29155
+    },
+    {
+      "id": "st-louis-center",
+      "jsonBytes": 25650,
+      "wnzBytes": 19041
+    },
+    {
+      "id": "st-petersburg-fl-center",
+      "jsonBytes": 22044,
+      "wnzBytes": 16314
+    },
+    {
+      "id": "state-college-pa-center",
+      "jsonBytes": 44795,
+      "wnzBytes": 33381
+    },
+    {
+      "id": "statesville-nc-center",
+      "jsonBytes": 30480,
+      "wnzBytes": 22645
+    },
+    {
+      "id": "staunton-va-center",
+      "jsonBytes": 40047,
+      "wnzBytes": 29822
+    },
+    {
+      "id": "stockton-ca-center",
+      "jsonBytes": 23111,
+      "wnzBytes": 17125
+    },
+    {
+      "id": "summersville-wv-center",
+      "jsonBytes": 20169,
+      "wnzBytes": 14914
+    },
+    {
+      "id": "syracuse-ny-center",
+      "jsonBytes": 31131,
+      "wnzBytes": 23143
+    },
+    {
+      "id": "tacoma-wa-center",
+      "jsonBytes": 47907,
+      "wnzBytes": 35724
+    },
+    {
+      "id": "tallahassee-center",
+      "jsonBytes": 21437,
+      "wnzBytes": 15863
+    },
+    {
+      "id": "tampa-center",
+      "jsonBytes": 32680,
+      "wnzBytes": 24311
+    },
+    {
+      "id": "texarkana-arkansas-grid-center",
+      "jsonBytes": 15205,
+      "wnzBytes": 11157
+    },
+    {
+      "id": "texarkana-texas-grid-center",
+      "jsonBytes": 13091,
+      "wnzBytes": 9584
+    },
+    {
+      "id": "tijuana-mx-center",
+      "jsonBytes": 65616,
+      "wnzBytes": 49002
+    },
+    {
+      "id": "toledo-oh-center",
+      "jsonBytes": 20824,
+      "wnzBytes": 15414
+    },
+    {
+      "id": "topeka-center",
+      "jsonBytes": 17854,
+      "wnzBytes": 13189
+    },
+    {
+      "id": "toronto-center",
+      "jsonBytes": 79455,
+      "wnzBytes": 59386
+    },
+    {
+      "id": "trenton-nj-center",
+      "jsonBytes": 33751,
+      "wnzBytes": 25106
+    },
+    {
+      "id": "tucson-center",
+      "jsonBytes": 39663,
+      "wnzBytes": 29544
+    },
+    {
+      "id": "tulsa-center",
+      "jsonBytes": 23204,
+      "wnzBytes": 17205
+    },
+    {
+      "id": "vancouver-center",
+      "jsonBytes": 70578,
+      "wnzBytes": 52728
+    },
+    {
+      "id": "victoria-bc-center",
+      "jsonBytes": 46644,
+      "wnzBytes": 34770
+    },
+    {
+      "id": "waco-tx-center",
+      "jsonBytes": 17457,
+      "wnzBytes": 12899
+    },
+    {
+      "id": "washington-center",
+      "jsonBytes": 34215,
+      "wnzBytes": 25454
+    },
+    {
+      "id": "waynesville-nc-center",
+      "jsonBytes": 13916,
+      "wnzBytes": 10223
+    },
+    {
+      "id": "wheeling-wv-center",
+      "jsonBytes": 22459,
+      "wnzBytes": 16640
+    },
+    {
+      "id": "wichita-center",
+      "jsonBytes": 16549,
+      "wnzBytes": 12215
+    },
+    {
+      "id": "wilmington-center",
+      "jsonBytes": 32398,
+      "wnzBytes": 24093
+    },
+    {
+      "id": "wilmington-nc-center",
+      "jsonBytes": 23711,
+      "wnzBytes": 17574
+    },
+    {
+      "id": "winchester-va-center",
+      "jsonBytes": 46070,
+      "wnzBytes": 34336
+    },
+    {
+      "id": "winnipeg-center",
+      "jsonBytes": 62986,
+      "wnzBytes": 47034
+    },
+    {
+      "id": "winston-salem-nc-center",
+      "jsonBytes": 22900,
+      "wnzBytes": 16955
+    },
+    {
+      "id": "worcester-ma-center",
+      "jsonBytes": 30357,
+      "wnzBytes": 22554
+    },
+    {
+      "id": "wytheville-va-center",
+      "jsonBytes": 11184,
+      "wnzBytes": 8174
+    },
+    {
+      "id": "youngstown-oh-center",
+      "jsonBytes": 20203,
+      "wnzBytes": 14935
+    },
+    {
+      "id": "yuma-az-center",
+      "jsonBytes": 18987,
+      "wnzBytes": 14039
+    }
+  ]
+}

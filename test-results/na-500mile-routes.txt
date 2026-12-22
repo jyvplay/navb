@@ -1,0 +1,213 @@
+NA offline road network: 68210 nodes, 97943 named edges, decode+index 393 ms, resident 6.95 MiB
+Places gazetteer: 10727 cities/towns
+Gazetteer coverage by nearest signed road: ≤2km 93.0% · ≤5km 98.5% · ≤10km 99.7% · ≤15km 99.9% · ≤25km 100.0% · >25km 0.0% (cumulative; last bin = uncovered)
+Towns ≥20k farther than 25 km from any signed road in the source data (0): 
+
+== Fixed reference pairs ==
+✗ [fixed] New York City, NY → Los Angeles, CA: 2769 mi (gc 2446 mi, ratio 1.13), 42 h 45 min, 75 steps, 1888 pts, 41 ms, 36467 states, access 7 m / 25 m | via I-78 → US-1 → I-81 → US-11 → I-76 → I-70 → I-470 → I-65 → I-57
+     diagnostics not a complete offline road route
+✗ [fixed] Miami, FL → Seattle, WA: 3330 mi (gc 2731 mi, ratio 1.22), 50 h 17 min, 89 steps, 2292 pts, 39 ms, 32999 states, access 156 m / 17 m | via I-95 → I-75 → I-475 → I-24 → US-64 → I-40 → I-65 → I-57 → I-64
+     diagnostics not a complete offline road route
+✗ [fixed] Boston, MA → San Diego, CA: 3017 mi (gc 2579 mi, ratio 1.17), 46 h 37 min, 102 steps, 2227 pts, 25 ms, 41110 states, access 9 m / 32 m | via US-20 → I-90 → I-84 → I-91 → I-95 → US-1 → US-46 → I-78 → I-81
+     diagnostics not a complete offline road route
+✗ [fixed] Toronto, ON → Vancouver, BC: 2711 mi (gc 2087 mi, ratio 1.30), 41 h 8 min, 77 steps, 2140 pts, 14 ms, 27053 states, access 205 m / 103 m | via ON Hwy 401 → ON Hwy 3 → I-96 → US-23 → US-BUS23 → I-94 → I-90 → I-694 → I-35E
+     diagnostics not a complete offline road route
+✗ [fixed] Mexico City, Mexico City → Chicago, IL: 2100 mi (gc 1689 mi, ratio 1.24), 34 h 15 min, 72 steps, 1181 pts, 6 ms, 9252 states, access 131 m / 416 m | via MEX-57D → MEX-45D → MEX-57 → MEX-40 → MEX-85 → MEX-85D → US-81 → I-35 → I-10
+     diagnostics not a complete offline road route
+✗ [fixed] Halifax, NS → Houston, TX: 2520 mi (gc 2010 mi, ratio 1.25), 38 h 8 min, 96 steps, 2066 pts, 14 ms, 27542 states, access 45 m / 9 m | via NS Hwy 111 → NS Hwy 118 → NS Hwy 102 → NS Hwy 104 → NB Hwy 2 → NB Hwy 95 → I-95 → I-295 → I-495
+     diagnostics not a complete offline road route
+✗ [fixed] Anchorage, AK → Calgary, AB: 2124 mi (gc 1521 mi, ratio 1.40), 42 h 31 min, 57 steps, 2017 pts, 2 ms, 772 states, access 46 m / 964 m | via YT Hwy 1 → BC Hwy 97 → BC Hwy 2 → AB Hwy 43 → AB Hwy 16 → AB Hwy 216 → AB Hwy 2
+     diagnostics not a complete offline road route
+✗ [fixed] Portland, ME → Portland, OR: 3187 mi (gc 2536 mi, ratio 1.26), 48 h 54 min, 81 steps, 2400 pts, 17 ms, 36301 states, access 431 m / 59 m | via US-1 → I-295 → I-95 → I-495 → I-290 → I-90 → I-84 → I-81 → I-80
+     diagnostics not a complete offline road route
+✓ [fixed] Denver, CO → Atlanta, GA: 1397 mi (gc 1210 mi, ratio 1.15), 21 h 57 min, 35 steps, 879 pts, 3 ms, 4595 states, access 76 m / 244 m | via US-40 → I-70 → I-470 → I-670 → I-64 → I-57 → I-24 → I-65 → I-40
+✗ [fixed] Winnipeg, MB → Monterrey, Nuevo León: 1863 mi (gc 1681 mi, ratio 1.11), 29 h 18 min, 65 steps, 1032 pts, 5 ms, 7567 states, access 76 m / 2 m | via MB Hwy 42 → MB Hwy 75 → I-29 → US-75 → US-36 → I-70 → I-470 → I-335 → I-35
+     diagnostics not a complete offline road route
+✓ [trek] Sacramento → Reno on foot: 190 mi (gc 111 mi, ratio 1.71), 65 h 41 min, 22 steps, 338 pts, 2 ms, 1623 states, access 53 m / 33 m | via US-50 → US-395 — freeway km 0 vs car 207
+✓ [avoid-hwy] Sacramento → Reno avoiding freeways: 197 mi (gc 111 mi, ratio 1.77), 4 h 18 min, 22 steps, 333 pts, 15 ms, 449 states, access 53 m / 33 m | via US-395 → US-50
+
+== Randomised ≥ 500 mi pairs ==
+✗ [r1.1 seed=7919] Terre Haute, IN → Winter Springs, FL: 952 mi (gc 821 mi, ratio 1.16), 15 h 8 min, 39 steps, 705 pts, 6 ms, 5168 states, access 10 m / 34 m | via US-41 → US-68 → I-24 → I-65 → I-40 → US-64 → I-75 → I-475 → US-27
+     diagnostics not a complete offline road route
+✗ [r1.2 seed=7919] Fresno, CA → East Amherst, NY: 2665 mi (gc 2198 mi, ratio 1.21), 41 h 33 min, 55 steps, 1887 pts, 15 ms, 17803 states, access 232 m / 13 m | via I-15 → I-70 → I-76 → I-80 → I-29 → I-235 → I-90
+     diagnostics not a complete offline road route
+✗ [r1.3 seed=7919] Ajax, ON → Apan, Hidalgo: 2610 mi (gc 2009 mi, ratio 1.30), 43 h 30 min, 105 steps, 1676 pts, 27 ms, 42944 states, access 193 m / 107 m | via ON Hwy 401 → ON Hwy 3 → I-75 → I-280 → I-71 → I-65 → I-40 → I-240 → I-440
+     diagnostics not a complete offline road route
+✗ [r1.4 seed=7919] Mason City, IA → Tlajomulco de Zúñiga, Jalisco: 1968 mi (gc 1675 mi, ratio 1.17), 33 h 39 min, 71 steps, 1133 pts, 10 ms, 16161 states, access 26 m / 4934 m | via US-65 → US-18 → I-35 → I-235 → I-29 → I-35W → I-10 → US-81 → MEX-85
+     diagnostics not a complete offline road route
+✗ [r1.5 seed=7919] Surrey, BC → Milton, GA: 2801 mi (gc 2211 mi, ratio 1.27), 43 h 39 min, 92 steps, 2074 pts, 12 ms, 17740 states, access 76 m / 2950 m | via BC Hwy 10 → BC Hwy 1A → BC Hwy 99A → BC Hwy 99 → I-5 → I-90 → I-82 → I-84 → I-15
+     diagnostics not a complete offline road route
+✓ [r1.6 seed=7919] Scotch Plains, NJ → Ellendale, TN: 1056 mi (gc 919 mi, ratio 1.15), 16 h 54 min, 35 steps, 906 pts, 7 ms, 9087 states, access 753 m / 1219 m | via US-22 → I-78 → I-81 → I-64 → I-77 → I-40 → US-64 → US-70
+✗ [r1.7 seed=7919] East Hartford, CT → Palm Harbor, FL: 1255 mi (gc 1106 mi, ratio 1.14), 20 h 34 min, 60 steps, 991 pts, 7 ms, 11676 states, access 368 m / 262 m | via US-44 → US-5 → I-91 → I-95 → US-1 → US-46 → I-276 → US-40 → I-295
+     diagnostics not a complete offline road route
+✗ [r1.8 seed=7919] Koreatown, CA → Salvatierra, Guanajuato: 1758 mi (gc 1432 mi, ratio 1.23), 30 h 19 min, 58 steps, 1032 pts, 6 ms, 6759 states, access 430 m / 122 m | via I-10 → I-19 → MEX-15 → MEX-15D → MEX-40 → MEX-43 → MEX-52 → MEX-51
+     diagnostics not a complete offline road route
+✓ [r1.9 seed=7919] Franklin, WI → Fort Hamilton, NY: 878 mi (gc 738 mi, ratio 1.19), 13 h 27 min, 42 steps, 842 pts, 5 ms, 5574 states, access 4 m / 264 m | via US-36 → I-94 → I-90 → I-80 → I-280 → I-95 → US-1 → I-78 → I-278
+✗ [r1.10 seed=7919] Ladner, BC → Chesapeake, VA: 3077 mi (gc 2469 mi, ratio 1.25), 46 h 29 min, 77 steps, 2593 pts, 12 ms, 23513 states, access 202 m / 112 m | via BC Hwy 99 → I-5 → I-90 → I-15 → I-94 → I-694 → I-35E → I-80 → I-76
+     diagnostics not a complete offline road route
+✓ [r2.1 seed=112648] Hastings, MN → Cloverleaf, TX: 1241 mi (gc 1042 mi, ratio 1.19), 19 h 50 min, 43 steps, 750 pts, 3 ms, 5797 states, access 50 m / 845 m | via US-61 → I-35E → I-35 → I-235 → I-29 → I-45 → I-10
+✗ [r2.2 seed=112648] Corsicana, TX → Xicotepec de Juárez, Puebla: 993 mi (gc 822 mi, ratio 1.21), 19 h 25 min, 35 steps, 693 pts, 2 ms, 4415 states, access 235 m / 491 m | via US-84 → I-35 → I-37 → US-281 → US-83 → MEX-97 → MEX-180 → MEX-180D → MEX-130
+     diagnostics not a complete offline road route
+✗ [r2.3 seed=112648] Lodi, NJ → Bountiful, UT: 2172 mi (gc 1959 mi, ratio 1.11), 33 h 41 min, 52 steps, 1533 pts, 10 ms, 23304 states, access 10 m / 1255 m | via US-46 → I-80 → I-235 → I-29 → I-15
+     diagnostics not a complete offline road route
+✓ [r2.4 seed=112648] Pawtucket, RI → Anaheim, CA: 2945 mi (gc 2566 mi, ratio 1.15), 44 h 29 min, 91 steps, 2122 pts, 25 ms, 38528 states, access 193 m / 4 m | via I-95 → US-1 → US-46 → I-78 → I-81 → US-11 → I-76 → I-70 → I-470
+✗ [r2.5 seed=112648] Eugene, OR → Belleville, IL: 2193 mi (gc 1748 mi, ratio 1.25), 33 h 25 min, 61 steps, 1428 pts, 7 ms, 8819 states, access 8 m / 4 m | via I-5 → I-84 → I-15 → I-80 → US-77 → US-6 → US-34 → US-75 → I-29
+     diagnostics not a complete offline road route
+✗ [r2.6 seed=112648] Chilpancingo, Guerrero → Bismarck, ND: 2553 mi (gc 2023 mi, ratio 1.26), 42 h 5 min, 84 steps, 1486 pts, 9 ms, 12663 states, access 317 m / 4 m | via MEX-93 → MEX-95D → MEX-57D → MEX-45D → MEX-57 → MEX-40 → MEX-85 → MEX-85D → US-81
+     diagnostics not a complete offline road route
+✗ [r2.7 seed=112648] Rosenberg, TX → La Piedad de Cabadas, Michoacán: 983 mi (gc 746 mi, ratio 1.32), 19 h 36 min, 44 steps, 525 pts, 3 ms, 3702 states, access 9 m / 160 m | via US-90A → I-10 → I-35 → US-81 → MEX-85 → MEX-85D → MEX-40 → MEX-54 → MEX-49
+     diagnostics not a complete offline road route
+✗ [r2.8 seed=112648] Prince George, BC → Ciudad Sabinas Hidalgo, Nuevo León: 2837 mi (gc 2216 mi, ratio 1.28), 50 h 33 min, 102 steps, 2002 pts, 14 ms, 21494 states, access 54 m / 108 m | via BC Hwy 16 → AB Hwy 16 → AB Hwy 93 → AB Hwy 1 (Trans-Canada) → AB Hwy 8 → AB Hwy 2 → AB Hwy 3 → AB Hwy 4 → I-15
+     diagnostics not a complete offline road route
+✗ [r2.9 seed=112648] Coon Rapids, MN → York University Heights, ON: 928 mi (gc 686 mi, ratio 1.35), 14 h 22 min, 42 steps, 674 pts, 5 ms, 6012 states, access 1303 m / 199 m | via US-10 → I-35W → I-694 → I-35E → I-94 → I-90 → US-BUS23 → US-23 → I-96
+     diagnostics not a complete offline road route
+✗ [r2.10 seed=112648] Brentwood Estates, TN → San Pedro, Coahuila: 1432 mi (gc 1192 mi, ratio 1.20), 23 h 55 min, 60 steps, 815 pts, 7 ms, 9937 states, access 543 m / 297 m | via I-65 → I-40 → I-240 → I-440 → I-30 → I-35E → I-35 → I-10 → US-81
+     diagnostics not a complete offline road route
+✗ [r3.1 seed=217377] Beverly Cove, MA → Heroica Ciudad de Juchitán de Zaragoza, Oaxaca: 3101 mi (gc 2300 mi, ratio 1.35), 54 h 34 min, 129 steps, 2557 pts, 32 ms, 46694 states, access 2189 m / 1045 m | via I-95 → I-90 → I-84 → I-91 → US-1 → US-46 → I-78 → I-81 → I-64
+     diagnostics not a complete offline road route
+✗ [r3.2 seed=217377] Sherwood, AR → Amozoc de Mota, Puebla: 1547 mi (gc 1146 mi, ratio 1.35), 26 h 18 min, 75 steps, 957 pts, 7 ms, 9690 states, access 995 m / 169 m | via I-30 → I-35E → I-35 → I-10 → US-81 → MEX-85 → MEX-85D → MEX-40 → MEX-57D
+     diagnostics not a complete offline road route
+✓ [r3.3 seed=217377] Saint-Bruno-de-Montarville, QC → Pleasure Ridge Park, KY: 949 mi (gc 820 mi, ratio 1.16), 15 h 32 min, 44 steps, 752 pts, 6 ms, 8165 states, access 115 m / 1585 m | via QC Hwy 116 → QC Hwy 112 → QC Hwy 10 → QC Hwy 720 → QC Hwy 20 → ON Hwy 401 → I-81 → I-690 → I-90
+✓ [r3.4 seed=217377] Haines City, FL → Belmont Cragin, IL: 1172 mi (gc 1015 mi, ratio 1.15), 18 h 44 min, 38 steps, 858 pts, 5 ms, 6053 states, access 220 m / 1822 m | via US-17 → US-27 → I-75 → I-475 → I-24 → US-64 → I-40 → I-65 → I-90
+✓ [r3.5 seed=217377] Goose Creek, SC → Brunswick, OH: 701 mi (gc 579 mi, ratio 1.21), 11 h 44 min, 27 steps, 759 pts, 2 ms, 2660 states, access 190 m / 34 m | via US-52 → I-26 → I-77 → I-64 → I-76 → US-42
+✗ [r3.6 seed=217377] Altamira, Tamaulipas → Le Plateau-Mont-Royal, QC: 2578 mi (gc 2105 mi, ratio 1.22), 42 h 41 min, 81 steps, 1707 pts, 21 ms, 28868 states, access 331 m / 524 m | via MEX-180 → MEX-97 → US-83 → US-281 → I-37 → I-35 → I-35E → I-30 → I-440
+     diagnostics not a complete offline road route
+✗ [r3.7 seed=217377] Panorama Hills, AB → Antioch, CA: 1423 mi (gc 983 mi, ratio 1.45), 24 h 34 min, 60 steps, 1346 pts, 5 ms, 5385 states, access 610 m / 87 m | via AB Hwy 1 (Trans-Canada) → AB Hwy 93 → BC Hwy 93 → BC Hwy 3 → BC Hwy 95 → US-95 → US-2 → I-90 → US-395
+     diagnostics not a complete offline road route
+✗ [r3.8 seed=217377] Sapulpa, OK → West Springfield, VA: 1219 mi (gc 1053 mi, ratio 1.16), 19 h 36 min, 52 steps, 984 pts, 6 ms, 7776 states, access 1 m / 1578 m | via US-75 → I-44 → I-55 → I-70 → I-57 → I-65 → I-470 → I-79 → US-40
+     diagnostics not a complete offline road route
+✗ [r3.9 seed=217377] Northdale, FL → Hanover, MD: 922 mi (gc 835 mi, ratio 1.10), 14 h 18 min, 35 steps, 649 pts, 4 ms, 2544 states, access 344 m / 1000 m | via US-41 → I-75 → US-441 → US-301 → US-90 → I-95 → I-64 → I-395 → I-295
+     diagnostics not a complete offline road route
+✓ [r3.10 seed=217377] Imperial Beach, CA → Plainfield, NJ: 2791 mi (gc 2408 mi, ratio 1.16), 42 h 16 min, 74 steps, 1932 pts, 16 ms, 22014 states, access 23 m / 735 m | via I-5 → I-8 → I-10 → I-17 → I-40 → I-35 → I-44 → I-55 → I-70
+✗ [r4.1 seed=322106] Richmond, BC → Hanover Park, IL: 2173 mi (gc 1746 mi, ratio 1.24), 33 h 46 min, 57 steps, 1770 pts, 5 ms, 6747 states, access 174 m / 19 m | via BC Hwy 99 → I-5 → I-90 → I-15 → I-94 → I-694 → I-35E → US-20
+     diagnostics not a complete offline road route
+✓ [r4.2 seed=322106] Brentwood, TN → South Old Bridge, NJ: 872 mi (gc 738 mi, ratio 1.18), 13 h 8 min, 43 steps, 837 pts, 4 ms, 6018 states, access 74 m / 318 m | via I-65 → I-40 → I-81 → I-77 → I-64 → I-66 → I-495 → I-95 → US-1
+✗ [r4.3 seed=322106] Chinatown, CA → Valle de Bravo, México: 2241 mi (gc 1856 mi, ratio 1.21), 38 h 50 min, 79 steps, 1459 pts, 5 ms, 10378 states, access 113 m / 145 m | via I-80 → I-580 → I-880 → I-5 → I-210 → I-10 → I-19 → MEX-15 → MEX-15D
+     diagnostics not a complete offline road route
+✗ [r4.4 seed=322106] Silver Firs, WA → Zapopan, Jalisco: 2720 mi (gc 2147 mi, ratio 1.27), 44 h 35 min, 88 steps, 1822 pts, 6 ms, 13292 states, access 1569 m / 43 m | via I-5 → I-210 → I-10 → I-19 → MEX-15 → MEX-15D → MEX-40
+     diagnostics not a complete offline road route
+✗ [r4.5 seed=322106] Oak Forest, IL → Chicoloapan de Juárez, México: 2095 mi (gc 1667 mi, ratio 1.26), 34 h 26 min, 73 steps, 1166 pts, 11 ms, 24960 states, access 40 m / 835 m | via US-6 → US-30 → I-57 → I-55 → I-40 → I-440 → I-30 → I-35E → I-35
+     diagnostics not a complete offline road route
+✓ [r4.6 seed=322106] Coventry, RI → Barstow, CA: 2819 mi (gc 2474 mi, ratio 1.14), 43 h 38 min, 81 steps, 2007 pts, 17 ms, 35145 states, access 74 m / 16 m | via I-395 → I-95 → US-1 → US-46 → I-78 → I-81 → US-11 → I-76 → I-70
+✗ [r4.7 seed=322106] Middletown, OH → San Isidro, México: 2117 mi (gc 1641 mi, ratio 1.29), 35 h 35 min, 89 steps, 1333 pts, 12 ms, 26808 states, access 151 m / 537 m | via I-75 → I-71 → I-65 → I-40 → I-240 → I-440 → I-30 → I-35E → I-35
+     diagnostics not a complete offline road route
+✗ [r4.8 seed=322106] Williamsburg, NY → Biloxi, MS: 1254 mi (gc 1098 mi, ratio 1.14), 19 h 50 min, 64 steps, 994 pts, 5 ms, 11112 states, access 51 m / 332 m | via I-278 → I-95 → I-276 → US-40 → I-295 → I-395 → I-64 → I-85 → I-40
+     diagnostics not a complete offline road route
+✗ [r4.9 seed=322106] Pompano Beach, FL → Etobicoke, ON: 1481 mi (gc 1203 mi, ratio 1.23), 23 h 59 min, 58 steps, 1304 pts, 6 ms, 13584 states, access 690 m / 52 m | via US-441 → I-95 → US-301 → US-21 → US-601 → I-26 → I-77 → I-64 → US-19
+     diagnostics not a complete offline road route
+✓ [r4.10 seed=322106] Ardmore, OK → Fort Collins, CO: 827 mi (gc 621 mi, ratio 1.33), 13 h 31 min, 17 steps, 392 pts, 1 ms, 2075 states, access 16 m / 629 m | via I-35 → I-135 → I-70 → I-270 → US-36 → US-287
+✗ [r5.1 seed=426835] Cedar City, UT → Coral Terrace, FL: 2642 mi (gc 2081 mi, ratio 1.27), 40 h 48 min, 62 steps, 1903 pts, 9 ms, 18278 states, access 90 m / 1336 m | via I-15 → I-70 → I-470 → I-670 → I-64 → I-57 → I-24 → I-65 → I-40
+     diagnostics not a complete offline road route
+✗ [r5.2 seed=426835] North Little Rock, AR → Coyotepec, México: 1424 mi (gc 1119 mi, ratio 1.27), 24 h 4 min, 57 steps, 825 pts, 4 ms, 7579 states, access 32 m / 900 m | via I-30 → I-35E → I-35 → I-10 → US-81 → MEX-85 → MEX-85D → MEX-40 → MEX-57D
+     diagnostics not a complete offline road route
+✗ [r5.3 seed=426835] Bradford, ON → Woodburn, OR: 2667 mi (gc 2104 mi, ratio 1.27), 40 h 23 min, 72 steps, 1745 pts, 12 ms, 23550 states, access 30 m / 19 m | via ON Hwy 407 → ON Hwy 401 → ON Hwy 3 → I-96 → US-23 → US-BUS23 → I-94 → I-80 → I-235
+     diagnostics not a complete offline road route
+✗ [r5.4 seed=426835] Benito Juárez, Mexico City → Lockport, IL: 2104 mi (gc 1668 mi, ratio 1.26), 35 h 42 min, 74 steps, 1268 pts, 5 ms, 10250 states, access 1655 m / 4 m | via MEX-57D → MEX-45D → MEX-57 → MEX-40 → MEX-85 → MEX-85D → US-81 → I-35 → I-10
+     diagnostics not a complete offline road route
+✓ [r5.5 seed=426835] Baie-Comeau, QC → Santa Rosa Beach, FL: 1950 mi (gc 1607 mi, ratio 1.21), 32 h 16 min, 76 steps, 1658 pts, 12 ms, 26328 states, access 688 m / 2435 m | via QC Hwy 138A → QC Hwy 138 → QC Hwy 40 → QC Hwy 440 → QC Hwy 20 → ON Hwy 401 → I-81 → I-690 → I-90
+✓ [r5.6 seed=426835] Hercules, CA → Issaquah, WA: 787 mi (gc 657 mi, ratio 1.20), 12 h 56 min, 34 steps, 773 pts, 2 ms, 2737 states, access 991 m / 317 m | via I-80 → I-505 → I-5 → I-405
+✗ [r5.7 seed=426835] Hesperia, CA → Johnston, IA: 1614 mi (gc 1373 mi, ratio 1.18), 24 h 12 min, 29 steps, 1177 pts, 3 ms, 4496 states, access 528 m / 2313 m | via US-395 → I-15 → I-70 → I-76 → I-80 → I-29 → I-35
+     diagnostics not a complete offline road route
+✗ [r5.8 seed=426835] Citrus Park, FL → Ixtapa-Zihuatanejo, Guerrero: 2259 mi (gc 1404 mi, ratio 1.61), 39 h 4 min, 84 steps, 1583 pts, 11 ms, 17396 states, access 87 m / 846 m | via US-41 → I-75 → US-90 → US-441 → I-10 → I-12 → I-35 → US-81 → MEX-85
+     diagnostics not a complete offline road route
+✓ [r5.9 seed=426835] Orangevale, CA → Central, LA: 2233 mi (gc 1797 mi, ratio 1.24), 34 h 36 min, 68 steps, 1153 pts, 7 ms, 10398 states, access 10 m / 6826 m | via US-50 → I-5 → I-210 → I-10 → I-110 → US-190
+✗ [r5.10 seed=426835] Dover, NH → Menlo Park, CA: 3185 mi (gc 2689 mi, ratio 1.18), 48 h 53 min, 91 steps, 2386 pts, 21 ms, 38176 states, access 1651 m / 5 m | via US-4 → I-95 → I-495 → I-290 → I-90 → I-84 → I-81 → I-80 → I-235
+     diagnostics not a complete offline road route
+✗ [r6.1 seed=531564] Saint George, UT → East Harlem, NY: 2404 mi (gc 2127 mi, ratio 1.13), 36 h 10 min, 51 steps, 1915 pts, 7 ms, 12268 states, access 640 m / 1 m | via I-15 → I-70 → I-76 → I-80 → I-29 → I-235 → I-95
+     diagnostics not a complete offline road route
+✗ [r6.2 seed=531564] Guadalupe, Zacatecas → Manteca, CA: 1777 mi (gc 1519 mi, ratio 1.17), 31 h 58 min, 72 steps, 988 pts, 3 ms, 5588 states, access 486 m / 5 m | via MEX-49 → MEX-45D → MEX-45 → MEX-40D → MEX-49D → MEX-10D → MEX-10 → MEX-2 → MEX-17
+     diagnostics not a complete offline road route
+✗ [r6.3 seed=531564] Easton, MA → San Francisco Coaxusco, México: 2878 mi (gc 2291 mi, ratio 1.26), 46 h 10 min, 124 steps, 2163 pts, 21 ms, 41787 states, access 52 m / 667 m | via I-495 → I-95 → US-1 → US-46 → I-78 → I-81 → I-64 → I-77 → I-40
+     diagnostics not a complete offline road route
+✗ [r6.4 seed=531564] Rialto, CA → Billings, MT: 1184 mi (gc 932 mi, ratio 1.27), 19 h 46 min, 29 steps, 846 pts, 3 ms, 4482 states, access 35 m / 33 m | via I-210 → I-215 → I-15 → US-20 → US-89 → I-90
+     diagnostics not a complete offline road route
+✗ [r6.5 seed=531564] Guadalupe, Nuevo León → Plymouth, MN: 1567 mi (gc 1389 mi, ratio 1.13), 24 h 13 min, 54 steps, 914 pts, 3 ms, 5143 states, access 351 m / 71 m | via MEX-54 → MEX-85 → MEX-85D → US-81 → I-35 → I-10 → I-35W → I-29 → I-235
+     diagnostics not a complete offline road route
+✗ [r6.6 seed=531564] Haines City, FL → San Jorge Pueblo Nuevo, México: 2030 mi (gc 1291 mi, ratio 1.57), 34 h 35 min, 68 steps, 1125 pts, 6 ms, 12318 states, access 220 m / 456 m | via US-17 → US-27 → I-75 → US-90 → US-441 → I-10 → I-12 → I-35 → US-81
+     diagnostics not a complete offline road route
+✗ [r6.7 seed=531564] Saint John, NB → Plainview, TX: 2383 mi (gc 2023 mi, ratio 1.18), 37 h 46 min, 107 steps, 1975 pts, 15 ms, 30209 states, access 23 m / 27 m | via NB Hwy 1 (Trans-Canada) → US-1 → US-ALT1 → I-395 → I-95 → I-295 → I-495 → I-290 → I-90
+     diagnostics not a complete offline road route
+✗ [r6.8 seed=531564] Tijuana, Baja California → Santiago Teyahualco, México: 1830 mi (gc 1417 mi, ratio 1.29), 31 h 25 min, 70 steps, 1162 pts, 4 ms, 7800 states, access 1051 m / 2895 m | via I-5 → I-805 → I-8 → I-10 → I-19 → MEX-15 → MEX-15D → MEX-40 → MEX-55
+     diagnostics not a complete offline road route
+✓ [r6.9 seed=531564] New Berlin, WI → Pembroke Pines, FL: 1452 mi (gc 1254 mi, ratio 1.16), 22 h 55 min, 42 steps, 1030 pts, 6 ms, 10430 states, access 2 m / 584 m | via I-43 → I-894 → I-94 → I-90 → I-65 → I-24 → I-40 → US-64 → I-75
+✗ [r6.10 seed=531564] Wasaga Beach, ON → Parker, CO: 1579 mi (gc 1311 mi, ratio 1.20), 24 h 17 min, 39 steps, 882 pts, 5 ms, 9606 states, access 1010 m / 291 m | via ON Hwy 26 → ON Hwy 400 → ON Hwy 401 → ON Hwy 3 → I-96 → US-23 → US-BUS23 → I-94 → I-80
+     diagnostics not a complete offline road route
+✓ [r7.1 seed=636293] New Brighton, MN → South Euclid, OH: 761 mi (gc 636 mi, ratio 1.20), 12 h 39 min, 24 steps, 569 pts, 3 ms, 3352 states, access 48 m / 327 m | via I-694 → I-35E → I-94 → I-90 → I-80 → US-322 → US-20
+✗ [r7.2 seed=636293] Atlixco, Puebla → Junction City, KS: 1716 mi (gc 1394 mi, ratio 1.23), 29 h 48 min, 70 steps, 1044 pts, 3 ms, 5140 states, access 119 m / 47 m | via MEX-190D → MEX-190 → MEX-119 → MEX-150D → MEX-136 → MEX-57D → MEX-45D → MEX-57 → MEX-40
+     diagnostics not a complete offline road route
+✗ [r7.3 seed=636293] Deltona, FL → Coatepec, Veracruz: 1941 mi (gc 1183 mi, ratio 1.64), 34 h 26 min, 65 steps, 1310 pts, 7 ms, 14213 states, access 1116 m / 708 m | via I-4 → I-95 → I-10 → I-12 → US-59 → US-77 → I-37 → MEX-180 → MEX-180D
+     diagnostics not a complete offline road route
+✗ [r7.4 seed=636293] Minnetonka Mills, MN → Okotoks, AB: 1262 mi (gc 1029 mi, ratio 1.23), 21 h 15 min, 30 steps, 782 pts, 3 ms, 5361 states, access 1196 m / 147 m | via I-494 → I-94 → US-87 → US-89 → I-315 → I-15 → AB Hwy 4 → AB Hwy 3 → AB Hwy 2
+     diagnostics not a complete offline road route
+✗ [r7.5 seed=636293] Rock Hill, SC → Lincoln, RI: 835 mi (gc 708 mi, ratio 1.18), 13 h 45 min, 66 steps, 810 pts, 4 ms, 6989 states, access 40 m / 1342 m | via US-21 → I-77 → I-277 → US-29 → I-85 → I-BUS85 → I-BUS40 → I-40 → I-95
+     diagnostics not a complete offline road route
+✓ [r7.6 seed=636293] Oak Ridge, TN → Los Gatos, CA: 2445 mi (gc 2079 mi, ratio 1.18), 38 h 30 min, 58 steps, 1602 pts, 13 ms, 24609 states, access 13 m / 24 m | via I-40 → I-240 → I-35 → I-15 → US-101 → I-280
+✓ [r7.7 seed=636293] San Carlos, CA → Davie, FL: 3095 mi (gc 2568 mi, ratio 1.21), 46 h 28 min, 64 steps, 1596 pts, 11 ms, 19286 states, access 79 m / 1802 m | via I-580 → I-5 → I-210 → I-10 → I-12 → US-441 → US-90 → I-75
+✓ [r7.8 seed=636293] Pine Bluff, AR → Denver, CO: 1002 mi (gc 810 mi, ratio 1.24), 15 h 9 min, 28 steps, 549 pts, 5 ms, 2917 states, access 26 m / 76 m | via US-65 → I-530 → I-30 → I-40 → US-64 → I-75 → I-244 → US-412 → I-35
+✗ [r7.9 seed=636293] Huauchinango, Puebla → Woodridge, IL: 2013 mi (gc 1601 mi, ratio 1.26), 35 h 43 min, 65 steps, 1340 pts, 6 ms, 10958 states, access 44 m / 355 m | via MEX-130 → MEX-130D → MEX-180 → MEX-180D → MEX-97 → US-83 → US-281 → I-37 → I-35
+     diagnostics not a complete offline road route
+✗ [r7.10 seed=636293] Randolph, NJ → Bothell, WA: 2816 mi (gc 2364 mi, ratio 1.19), 43 h 32 min, 69 steps, 2337 pts, 18 ms, 34455 states, access 1173 m / 160 m | via US-46 → I-80 → I-90 → I-94 → I-694 → I-35E → I-15 → I-405
+     diagnostics not a complete offline road route
+✗ [r8.1 seed=741022] Livingston, NJ → Santa Rosa Beach, FL: 1189 mi (gc 980 mi, ratio 1.21), 19 h 40 min, 72 steps, 1013 pts, 8 ms, 15302 states, access 0 m / 2435 m | via I-280 → I-95 → I-276 → US-40 → I-295 → I-395 → I-64 → I-85 → I-40
+     diagnostics not a complete offline road route
+✓ [r8.2 seed=741022] Wildwood, MO → Columbine, CO: 864 mi (gc 775 mi, ratio 1.11), 13 h 10 min, 21 steps, 438 pts, 1 ms, 1436 states, access 373 m / 1679 m | via US-40 → I-70 → I-670 → I-470 → I-225 → I-25 → US-285
+✗ [r8.3 seed=741022] Santo Domingo Tehuantepec, Oaxaca → Bushwick, NY: 2887 mi (gc 2112 mi, ratio 1.37), 50 h 30 min, 114 steps, 2282 pts, 8 ms, 18907 states, access 22 m / 405 m | via MEX-190 → MEX-200 → MEX-185 → MEX-147 → MEX-175 → MEX-145 → MEX-145D → MEX-150D → MEX-140
+     diagnostics not a complete offline road route
+✗ [r8.4 seed=741022] Natick, MA → García, Nuevo León: 2337 mi (gc 2008 mi, ratio 1.16), 36 h 55 min, 100 steps, 1783 pts, 16 ms, 35224 states, access 8 m / 78 m | via I-90 → I-84 → I-91 → I-95 → US-1 → US-46 → I-78 → I-81 → I-64
+     diagnostics not a complete offline road route
+✓ [r8.5 seed=741022] Florence, AL → Glastonbury, CT: 1093 mi (gc 945 mi, ratio 1.16), 17 h 52 min, 56 steps, 1031 pts, 5 ms, 10013 states, access 161 m / 40 m | via US-43 → US-72 → I-565 → I-24 → I-75 → I-40 → I-81 → I-77 → I-64
+✓ [r8.6 seed=741022] Cheyenne, WY → Ferry Pass, FL: 1630 mi (gc 1226 mi, ratio 1.33), 25 h 60 min, 43 steps, 997 pts, 5 ms, 11118 states, access 131 m / 7 m | via US-85 → I-180 → I-80 → US-77 → US-6 → US-34 → US-75 → I-29 → I-70
+✗ [r8.7 seed=741022] Piedras Negras, Coahuila → Margate, FL: 1498 mi (gc 1255 mi, ratio 1.19), 23 h 8 min, 36 steps, 770 pts, 3 ms, 5064 states, access 22 m / 475 m | via MEX-57 → US-57 → US-277 → I-35 → I-10 → I-12 → US-441 → US-90 → I-75
+     diagnostics not a complete offline road route
+✗ [r8.8 seed=741022] San Bernardino Tlaxcalancingo, Puebla → Peoria, AZ: 1619 mi (gc 1323 mi, ratio 1.22), 28 h 13 min, 68 steps, 1039 pts, 2 ms, 4458 states, access 104 m / 90 m | via MEX-190D → MEX-190 → MEX-119 → MEX-150D → MEX-136 → MEX-57D → MEX-15 → MEX-15D → MEX-55
+     diagnostics not a complete offline road route
+✓ [r8.9 seed=741022] Avon Lake, OH → Tewksbury, MA: 670 mi (gc 559 mi, ratio 1.20), 10 h 26 min, 19 steps, 579 pts, 3 ms, 7335 states, access 540 m / 177 m | via US-6 → I-90 → I-95
+✗ [r8.10 seed=741022] Redding, CA → Salamanca, Guanajuato: 2280 mi (gc 1861 mi, ratio 1.23), 38 h 45 min, 70 steps, 1301 pts, 4 ms, 9821 states, access 97 m / 78 m | via I-5 → I-210 → I-10 → I-19 → MEX-15 → MEX-15D → MEX-40 → MEX-90 → MEX-110
+     diagnostics not a complete offline road route
+✗ [r9.1 seed=845751] Ottawa, ON → Chilpancingo, Guerrero: 2993 mi (gc 2362 mi, ratio 1.27), 48 h 12 min, 112 steps, 2061 pts, 21 ms, 44179 states, access 252 m / 317 m | via ON Hwy 417 → ON Hwy 416 → ON Hwy 401 → I-81 → I-690 → I-90 → I-271 → I-71 → I-70
+     diagnostics not a complete offline road route
+✗ [r9.2 seed=845751] Lynnwood, WA → Wellington, FL: 3288 mi (gc 2690 mi, ratio 1.22), 50 h 41 min, 88 steps, 2266 pts, 12 ms, 25899 states, access 8 m / 2491 m | via I-5 → I-90 → I-82 → I-84 → I-15 → I-80 → US-77 → US-6 → US-34
+     diagnostics not a complete offline road route
+✓ [r9.3 seed=845751] Sarasota, FL → Brushy Creek, TX: 1224 mi (gc 945 mi, ratio 1.30), 19 h 40 min, 39 steps, 728 pts, 2 ms, 3749 states, access 31 m / 417 m | via US-301 → US-41 → I-75 → US-90 → US-441 → I-10 → I-12 → I-35
+✗ [r9.4 seed=845751] Strathroy, ON → Aberdeen, SD: 1069 mi (gc 851 mi, ratio 1.26), 17 h 21 min, 39 steps, 753 pts, 5 ms, 9506 states, access 687 m / 321 m | via ON Hwy 402 → I-94 → I-90 → I-35E → I-35W → I-394 → US-12 → US-281
+     diagnostics not a complete offline road route
+✓ [r9.5 seed=845751] Rocky River, OH → Carrollwood, FL: 1108 mi (gc 928 mi, ratio 1.19), 17 h 20 min, 49 steps, 1028 pts, 4 ms, 9204 states, access 323 m / 1098 m | via US-20 → US-6 → US-422 → US-87 → I-77 → I-76 → I-64 → I-26 → US-601
+✗ [r9.6 seed=845751] Hilton Head, SC → Oklahoma City, OK: 1129 mi (gc 987 mi, ratio 1.14), 18 h 5 min, 43 steps, 807 pts, 4 ms, 6301 states, access 13 m / 307 m | via US-278 → US-17 → I-16 → I-75 → I-85 → US-19 → I-20 → US-78 → US-4
+     diagnostics not a complete offline road route
+✓ [r9.7 seed=845751] West Lynchburg, VA → North Hills, CA: 2514 mi (gc 2197 mi, ratio 1.14), 38 h 58 min, 68 steps, 1728 pts, 15 ms, 23829 states, access 34 m / 56 m | via US-221 → US-29 → US-460 → I-581 → I-81 → I-77 → I-40 → I-240 → I-35
+✗ [r9.8 seed=845751] Tampa, FL → Elmont, NY: 1143 mi (gc 1011 mi, ratio 1.13), 18 h 36 min, 51 steps, 849 pts, 4 ms, 5983 states, access 3 m / 779 m | via I-275 → I-75 → US-441 → US-301 → US-90 → I-95 → I-64 → I-395 → I-295
+     diagnostics not a complete offline road route
+✗ [r9.9 seed=845751] Wilmington, CA → Torrington, CT: 2890 mi (gc 2497 mi, ratio 1.16), 44 h 38 min, 66 steps, 2262 pts, 16 ms, 29456 states, access 23 m / 46 m | via I-110 → I-105 → I-605 → I-210 → I-15 → I-70 → I-76 → I-80 → I-29
+     diagnostics not a complete offline road route
+✗ [r9.10 seed=845751] San Francisco del Rincón, Guanajuato → Urbandale, IA: 1739 mi (gc 1501 mi, ratio 1.16), 29 h 10 min, 58 steps, 1007 pts, 3 ms, 6193 states, access 95 m / 296 m | via MEX-45D → MEX-45 → MEX-49 → MEX-54 → MEX-40 → MEX-85 → MEX-85D → US-81 → I-35
+     diagnostics not a complete offline road route
+✗ [r10.1 seed=950480] Seaside, CA → Saginaw, MI: 2514 mi (gc 2041 mi, ratio 1.23), 38 h 12 min, 82 steps, 1681 pts, 7 ms, 13044 states, access 153 m / 107 m | via US-156 → US-101 → I-680 → I-80 → I-15 → I-29 → I-235 → I-94 → I-194
+     diagnostics not a complete offline road route
+✗ [r10.2 seed=950480] Olympia, WA → Havelock, NC: 3035 mi (gc 2502 mi, ratio 1.21), 47 h 32 min, 125 steps, 2610 pts, 16 ms, 24548 states, access 9 m / 331 m | via I-5 → I-90 → I-15 → I-94 → I-694 → I-35E → I-65 → I-70 → US-35
+     diagnostics not a complete offline road route
+✓ [r10.3 seed=950480] Lake Charles, LA → Fairland, MD: 1279 mi (gc 1105 mi, ratio 1.16), 19 h 12 min, 42 steps, 950 pts, 5 ms, 6464 states, access 1405 m / 334 m | via I-10 → I-12 → I-59 → I-20 → I-24 → I-75 → I-40 → I-81 → I-77
+✗ [r10.4 seed=950480] Auburn Gresham, IL → Melrose, MA: 991 mi (gc 850 mi, ratio 1.16), 15 h 9 min, 44 steps, 975 pts, 8 ms, 13035 states, access 490 m / 235 m | via I-94 → I-80 → I-81 → I-84 → I-90 → US-3
+     diagnostics not a complete offline road route
+✓ [r10.5 seed=950480] Conway, SC → Mexicali, Baja California: 2377 mi (gc 2095 mi, ratio 1.13), 36 h 43 min, 54 steps, 1277 pts, 9 ms, 15548 states, access 7 m / 140 m | via US-501 → US-576 → US-76 → I-20S → I-20 → I-10 → I-8 → MEX-2
+✗ [r10.6 seed=950480] Carlsbad, NM → Stanton, CA: 960 mi (gc 802 mi, ratio 1.20), 15 h 20 min, 36 steps, 467 pts, 1 ms, 1865 states, access 10 m / 47 m | via US-285 → US-62 → I-10 → I-215
+     diagnostics not a complete offline road route
+✓ [r10.7 seed=950480] Townline, BC → South Chicago, IL: 2190 mi (gc 1745 mi, ratio 1.25), 33 h 57 min, 52 steps, 1759 pts, 5 ms, 6629 states, access 1020 m / 1010 m | via BC Hwy 1 (Trans-Canada) → BC Hwy 13 → I-5 → I-90 → I-15 → I-94 → I-694 → I-35E
+✗ [r10.8 seed=950480] Tultitlán de Mariano Escobedo, México → Shelby, NC: 2035 mi (gc 1524 mi, ratio 1.34), 33 h 21 min, 69 steps, 1160 pts, 6 ms, 8855 states, access 1534 m / 62 m | via MEX-57 → MEX-57D → MEX-45D → MEX-40 → MEX-85 → MEX-85D → US-81 → I-35 → I-10
+     diagnostics not a complete offline road route
+✓ [r10.9 seed=950480] League City, TX → Massillon, OH: 1320 mi (gc 1091 mi, ratio 1.21), 21 h 46 min, 62 steps, 965 pts, 7 ms, 9902 states, access 15 m / 33 m | via I-45 → I-10 → US-59 → US-59B → I-30 → I-440 → I-40 → I-240 → I-65
+✗ [r10.10 seed=950480] Greenburgh, NY → Palm City, FL: 1198 mi (gc 1025 mi, ratio 1.17), 18 h 13 min, 52 steps, 847 pts, 6 ms, 8314 states, access 27 m / 328 m | via I-95 → US-1 → US-46 → I-276 → US-40 → I-295 → I-395 → I-64
+     diagnostics not a complete offline road route
+
+== Gazetteer search ==
+✓ "los angeles" → Los Angeles, CA | East Los Angeles, CA | Lake Los Angeles, CA
+✓ "new york" → New York City, NY | East New York, NY | West New York, NJ
+✓ "toronto" → Toronto, ON | New Toronto, ON | University of Toronto, ON
+✓ "monterrey" → Monterrey, Nuevo León
+✓ "portland or" → Portland, OR | Portland, ME | Portland, IN
+✓ "san jose ca" → San Jose, CA | South San Jose Hills, CA | San José del Cabo, Baja California Sur
+✓ "anchorage" → Anchorage, AK
+✓ "bozeman" → Bozeman, MT
+✓ "moab" → Moab, UT
+✓ "whitehorse" → Whitehorse, YT
+
+43/122 checks passed in 2.3 s (10 rounds × 10 random ≥ 500 mi pairs + 10 fixed + profile + gazetteer checks). Build host: Node v22.23.4; watch timings differ.

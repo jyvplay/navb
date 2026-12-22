@@ -1,0 +1,23 @@
+{
+  "source": "alabama.osm.pbf",
+  "sourceSha256": "39fcb7b90bc37a2bb6f47e2cfe367b1be98266d91e34f2a0aa1b5e4052a4e7a1",
+  "extractSeconds": 29.8,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 1904492,
+    "ways_kept": 300396,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 3965,
+    "milestones": 31,
+    "openings": 0,
+    "address_nodes": 11568,
+    "nodes_seen": 22661281
+  },
+  "files": {
+    "ways.jsonl.gz": "4434f257a4538784150450db5855a2bc59d5d3a8f59c1012d8a562e1adfa4275",
+    "restrictions.jsonl.gz": "b9eca9e01848496a2aeeb1f6c4a326b304e6e631b9befb699214c3dfb6a50a57",
+    "addresses.jsonl.gz": "2cf24dee16e3f67cf5ffc17ef63b336ed41d8f739c95d35558b7ead8bf0722fd",
+    "milestones.json": "5c2d8d33371dc9d1c6c989f8c634d9a5a995985c03ebca91f264724cee85e3c0",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "source": "yukon.osm.pbf",
+  "sourceSha256": "93f78e862cd1d186b52750c3fe0db13d0039b5a8fed3e0339c994677f7ca9448",
+  "mode": "backbone",
+  "extractSeconds": 3.1,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 296080,
+    "ways_kept": 1167,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 149,
+    "milestones": 7,
+    "openings": 2,
+    "address_nodes": 0,
+    "nodes_seen": 8558493,
+    "poi_nodes": 509,
+    "poi_ways": 535,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "bb18ff5571d27ac2a44c191dc860d8bfddf71164ef80d0e0f530e3b9e8202468",
+    "restrictions.jsonl.gz": "ddf34a692c980fc98478e0a0948d51b21a04a0b721a17a99f7e28d8d922bb827",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "970d78dcf84c18922640f0341a6c704b79142b1aa1cc4442ac91dd48da6e861b",
+    "milestones.json": "de8522e0f7dada8892e0dcd7eba7566c90b0f568f1b0cc3ab0f64afb852b7daa",
+    "openings.json": "a09046d1b3c5e449e3f1c23699437a5dce51c67a55e03ecba4e5e6920e7ada0e"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "source": "kentucky.osm.pbf",
+  "sourceSha256": "20ac5101911fdf62da14bb71ade4558df619e778336b2adbe5028750ab791e7f",
+  "extractSeconds": 43.7,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 1856675,
+    "ways_kept": 232101,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 3070,
+    "milestones": 6,
+    "openings": 0,
+    "address_nodes": 253184,
+    "nodes_seen": 20611975
+  },
+  "files": {
+    "ways.jsonl.gz": "01dac80a5259b1030dec7bb98f1b48c60b1e7238c70060bf5f218c3f39a6c09b",
+    "restrictions.jsonl.gz": "ba6a4db11f545de32604c06e8bf5aaf5a071aa4213c09d2d3cf18dbdf41b17b2",
+    "addresses.jsonl.gz": "bb91da608165217e7c558ec36ada523b962da2d4ed1c5ab50558c30c3f3a78b4",
+    "milestones.json": "e5f8bc056c51ba798ab22318d3b5f80ce3e85a2c051b9ea8efd34ff796654b20",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

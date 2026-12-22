@@ -1,0 +1,28 @@
+{
+  "source": "oklahoma.osm.pbf",
+  "sourceSha256": "0781fabc846748d7a0663c7aa8776711b849626506a072d2761bbfcb1e87dcb1",
+  "mode": "backbone",
+  "extractSeconds": 23.1,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 1842505,
+    "ways_kept": 84137,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 5908,
+    "milestones": 144,
+    "openings": 0,
+    "address_nodes": 0,
+    "nodes_seen": 20459582,
+    "poi_nodes": 7817,
+    "poi_ways": 34746,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "8abc909b9a2a1292c7f6d5ab41a413aac03cda703fbe3ff234a2e7fde14cfb28",
+    "restrictions.jsonl.gz": "2f031c008a39490e8596a61175e4bd8853e32d7a9ace1bdf2d2532803155dcd5",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "0f293da37f0fda07d07fba6c0b3939fbb2ea5c6565d6f215ca9b4dc9f029a411",
+    "milestones.json": "f054a8aef0cb651334e93d312dee6de21f440a9e9feefcf7d72d3ba9f341f06c",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

@@ -1,0 +1,3484 @@
+{
+  "version": 2,
+  "generatedAt": "2026-12-18T12:21:26.451Z",
+  "civic": null,
+  "method": "Layers have separate source coverage, quality and device cache requirements. Hosted, saved, and legally routable are different properties.",
+  "referenceNaRoadKm": 8300000,
+  "tiers": [
+    {
+      "tier": 3,
+      "name": "Directed OpenStreetMap (Geofabrik regions and local excerpts)",
+      "partitions": 293,
+      "compactPacks": [
+        {
+          "id": "colorado-cell-63-35",
+          "parentRegion": "colorado",
+          "country": "US",
+          "ways": 3155,
+          "edges": 5526,
+          "addressNodes": 0,
+          "bytes": 273950,
+          "peakEstimate": 1418928,
+          "bbox": [
+            36.966729,
+            -109.1801794,
+            38.2241198,
+            -107.948334
+          ]
+        },
+        {
+          "id": "colorado-cell-63-36",
+          "parentRegion": "colorado",
+          "country": "US",
+          "ways": 9331,
+          "edges": 16508,
+          "addressNodes": 0,
+          "bytes": 713891,
+          "peakEstimate": 4046078,
+          "bbox": [
+            36.8083334,
+            -108.0873727,
+            38.1315146,
+            -105.8745087
+          ]
+        },
+        {
+          "id": "colorado-cell-63-37",
+          "parentRegion": "colorado",
+          "country": "US",
+          "ways": 8941,
+          "edges": 16745,
+          "addressNodes": 0,
+          "bytes": 700314,
+          "peakEstimate": 4055890,
+          "bbox": [
+            36.918545,
+            -106.1435196,
+            38.1826015,
+            -103.7881695
+          ]
+        },
+        {
+          "id": "colorado-cell-63-38",
+          "parentRegion": "colorado",
+          "country": "US",
+          "ways": 3209,
+          "edges": 6408,
+          "addressNodes": 0,
+          "bytes": 191926,
+          "peakEstimate": 1376984,
+          "bbox": [
+            36.915466,
+            -104.2752922,
+            38.0976777,
+            -101.761357
+          ]
+        },
+        {
+          "id": "colorado-cell-63-39",
+          "parentRegion": "colorado",
+          "country": "US",
+          "ways": 15,
+          "edges": 23,
+          "addressNodes": 0,
+          "bytes": 2939,
+          "peakEstimate": 10488,
+          "bbox": [
+            37.010356,
+            -102.046342,
+            38.017371,
+            -101.761357
+          ]
+        },
+        {
+          "id": "colorado-cell-64-35",
+          "parentRegion": "colorado",
+          "country": "US",
+          "ways": 13707,
+          "edges": 22753,
+          "addressNodes": 0,
+          "bytes": 981579,
+          "peakEstimate": 5560702,
+          "bbox": [
+            37.7747513,
+            -109.2741078,
+            40.1109852,
+            -107.778358
+          ]
+        },
+        {
+          "id": "colorado-cell-64-36",
+          "parentRegion": "colorado",
+          "country": "US",
+          "ways": 21132,
+          "edges": 36144,
+          "addressNodes": 0,
+          "bytes": 1863738,
+          "peakEstimate": 9526000,
+          "bbox": [
+            37.8357578,
+            -108.1539006,
+            40.0551901,
+            -105.8941347
+          ]
+        },
+        {
+          "id": "colorado-cell-64-37-0",
+          "parentRegion": "colorado",
+          "country": "US",
+          "ways": 8002,
+          "edges": 15180,
+          "addressNodes": 0,
+          "bytes": 660733,
+          "peakEstimate": 3748248,
+          "bbox": [
+            37.8517111,
+            -106.1435196,
+            39.1295086,
+            -104.8964185
+          ]
+        },
+        {
+          "id": "colorado-cell-64-37-1",
+          "parentRegion": "colorado",
+          "country": "US",
+          "ways": 33569,
+          "edges": 63901,
+          "addressNodes": 0,
+          "bytes": 1620209,
+          "peakEstimate": 13003500,
+          "bbox": [
+            37.897214,
+            -105.0798069,
+            39.1694517,
+            -103.7881695
+          ]
+        },
+        {
+          "id": "colorado-cell-64-37-2-0",
+          "parentRegion": "colorado",
+          "country": "US",
+          "ways": 1601,
+          "edges": 3425,
+          "addressNodes": 0,
+          "bytes": 218477,
+          "peakEstimate": 1012046,
+          "bbox": [
+            38.6940898,
+            -106.181991,
+            39.5651811,
+            -105.4304874
+          ]
+        },
+        {
+          "id": "colorado-cell-64-37-2-1",
+          "parentRegion": "colorado",
+          "country": "US",
+          "ways": 3781,
+          "edges": 7150,
+          "addressNodes": 0,
+          "bytes": 350343,
+          "peakEstimate": 1861820,
+          "bbox": [
+            38.9331619,
+            -105.7869392,
+            39.5419643,
+            -104.9427436
+          ]
+        },
+        {
+          "id": "colorado-cell-64-37-2-2",
+          "parentRegion": "colorado",
+          "country": "US",
+          "ways": 3533,
+          "edges": 5646,
+          "addressNodes": 0,
+          "bytes": 303374,
+          "peakEstimate": 1539302,
+          "bbox": [
+            39.4566956,
+            -106.1057568,
+            40.0577223,
+            -105.40788
+          ]
+        },
+        {
+          "id": "colorado-cell-64-37-2-3",
+          "parentRegion": "colorado",
+          "country": "US",
+          "ways": 61319,
+          "edges": 99313,
+          "addressNodes": 0,
+          "bytes": 2472405,
+          "peakEstimate": 20057526,
+          "bbox": [
+            39.4491665,
+            -105.6107145,
+            40.0485134,
+            -104.9589472
+          ]
+        },
+        {
+          "id": "colorado-cell-64-37-3-0",
+          "parentRegion": "colorado",
+          "country": "US",
+          "ways": 16322,
+          "edges": 28603,
+          "addressNodes": 0,
+          "bytes": 1002487,
+          "peakEstimate": 6505402,
+          "bbox": [
+            38.9472681,
+            -105.1183829,
+            39.5659395,
+            -104.3689402
+          ]
+        },
+        {
+          "id": "colorado-cell-64-37-3-1",
+          "parentRegion": "colorado",
+          "country": "US",
+          "ways": 1061,
+          "edges": 2126,
+          "addressNodes": 0,
+          "bytes": 80824,
+          "peakEstimate": 496730,
+          "bbox": [
+            38.8629628,
+            -104.5509675,
+            39.5649422,
+            -103.7209525
+          ]
+        },
+        {
+          "id": "colorado-cell-64-37-3-2-0",
+          "parentRegion": "colorado",
+          "country": "US",
+          "ways": 45297,
+          "edges": 72873,
+          "addressNodes": 0,
+          "bytes": 1772579,
+          "peakEstimate": 14556078,
+          "bbox": [
+            39.4658029,
+            -105.0348207,
+            39.7821836,
+            -104.7081812
+          ]
+        },
+        {
+          "id": "colorado-cell-64-37-3-2-1",
+          "parentRegion": "colorado",
+          "country": "US",
+          "ways": 9404,
+          "edges": 15863,
+          "addressNodes": 0,
+          "bytes": 514694,
+          "peakEstimate": 3484094,
+          "bbox": [
+            39.4629051,
+            -104.7919493,
+            39.810512,
+            -104.4331944
+          ]
+        },
+        {
+          "id": "colorado-cell-64-37-3-2-2",
+          "parentRegion": "colorado",
+          "country": "US",
+          "ways": 33141,
+          "edges": 54672,
+          "addressNodes": 0,
+          "bytes": 1119842,
+          "peakEstimate": 10436664,
+          "bbox": [
+            39.7162314,
+            -105.0388863,
+            40.0728977,
+            -104.67805
+          ]
+        },
+        {
+          "id": "colorado-cell-64-37-3-2-3",
+          "parentRegion": "colorado",
+          "country": "US",
+          "ways": 5512,
+          "edges": 9428,
+          "addressNodes": 0,
+          "bytes": 207180,
+          "peakEstimate": 1841910,
+          "bbox": [
+            39.715268,
+            -104.7970553,
+            40.0993339,
+            -104.338422
+          ]
+        },
+        {
+          "id": "colorado-cell-64-37-3-3",
+          "parentRegion": "colorado",
+          "country": "US",
+          "ways": 1669,
+          "edges": 2985,
+          "addressNodes": 0,
+          "bytes": 90226,
+          "peakEstimate": 648572,
+          "bbox": [
+            39.4043802,
+            -104.602708,
+            40.116811,
+            -103.8445844
+          ]
+        },
+        {
+          "id": "colorado-cell-64-38",
+          "parentRegion": "colorado",
+          "country": "US",
+          "ways": 10877,
+          "edges": 22770,
+          "addressNodes": 0,
+          "bytes": 585919,
+          "peakEstimate": 4630430,
+          "bbox": [
+            37.8239983,
+            -104.0760035,
+            40.351208,
+            -101.696897
+          ]
+        },
+        {
+          "id": "colorado-cell-64-39",
+          "parentRegion": "colorado",
+          "country": "US",
+          "ways": 39,
+          "edges": 54,
+          "addressNodes": 0,
+          "bytes": 4951,
+          "peakEstimate": 20498,
+          "bbox": [
+            38.015301,
+            -102.0539784,
+            40.003095,
+            -101.696897
+          ]
+        },
+        {
+          "id": "colorado-cell-65-35",
+          "parentRegion": "colorado",
+          "country": "US",
+          "ways": 973,
+          "edges": 1728,
+          "addressNodes": 0,
+          "bytes": 189355,
+          "peakEstimate": 669484,
+          "bbox": [
+            39.837102,
+            -109.3304634,
+            41.4899309,
+            -107.8190971
+          ]
+        },
+        {
+          "id": "colorado-cell-65-36",
+          "parentRegion": "colorado",
+          "country": "US",
+          "ways": 4747,
+          "edges": 8177,
+          "addressNodes": 0,
+          "bytes": 588112,
+          "peakEstimate": 2509954,
+          "bbox": [
+            39.8740467,
+            -108.1151941,
+            41.1792684,
+            -105.875464
+          ]
+        },
+        {
+          "id": "colorado-cell-65-37",
+          "parentRegion": "colorado",
+          "country": "US",
+          "ways": 51225,
+          "edges": 90590,
+          "addressNodes": 0,
+          "bytes": 2575025,
+          "peakEstimate": 19127298,
+          "bbox": [
+            39.7389043,
+            -106.1057568,
+            41.1647085,
+            -103.8397158
+          ]
+        },
+        {
+          "id": "colorado-cell-65-38",
+          "parentRegion": "colorado",
+          "country": "US",
+          "ways": 6665,
+          "edges": 16555,
+          "addressNodes": 0,
+          "bytes": 427995,
+          "peakEstimate": 3374560,
+          "bbox": [
+            39.7060149,
+            -104.2008677,
+            41.1850346,
+            -101.725828
+          ]
+        },
+        {
+          "id": "colorado-cell-65-39",
+          "parentRegion": "colorado",
+          "country": "US",
+          "ways": 18,
+          "edges": 20,
+          "addressNodes": 0,
+          "bytes": 6336,
+          "peakEstimate": 17716,
+          "bbox": [
+            39.9846992,
+            -102.0518257,
+            40.9887614,
+            -101.725828
+          ]
+        },
+        {
+          "id": "connecticut-cell-65-53-0",
+          "parentRegion": "connecticut",
+          "country": "US",
+          "ways": 628,
+          "edges": 1089,
+          "addressNodes": 0,
+          "bytes": 33378,
+          "peakEstimate": 238612,
+          "bbox": [
+            40.9908224,
+            -73.6715105,
+            41.0376933,
+            -73.5204193
+          ]
+        },
+        {
+          "id": "connecticut-cell-65-53-2",
+          "parentRegion": "connecticut",
+          "country": "US",
+          "ways": 44188,
+          "edges": 79544,
+          "addressNodes": 0,
+          "bytes": 2833184,
+          "peakEstimate": 18099302,
+          "bbox": [
+            40.9908224,
+            -73.7289765,
+            42.0499264,
+            -72.9497363
+          ]
+        },
+        {
+          "id": "connecticut-cell-65-53-3-0",
+          "parentRegion": "connecticut",
+          "country": "US",
+          "ways": 14485,
+          "edges": 26158,
+          "addressNodes": 0,
+          "bytes": 858993,
+          "peakEstimate": 5809956,
+          "bbox": [
+            41.2047682,
+            -73.047832,
+            41.5542154,
+            -72.4548303
+          ]
+        },
+        {
+          "id": "connecticut-cell-65-53-3-1",
+          "parentRegion": "connecticut",
+          "country": "US",
+          "ways": 8075,
+          "edges": 14615,
+          "addressNodes": 0,
+          "bytes": 537025,
+          "peakEstimate": 3396560,
+          "bbox": [
+            41.2567444,
+            -72.5643513,
+            41.5800605,
+            -71.9541312
+          ]
+        },
+        {
+          "id": "connecticut-cell-65-53-3-2",
+          "parentRegion": "connecticut",
+          "country": "US",
+          "ways": 33362,
+          "edges": 58405,
+          "addressNodes": 0,
+          "bytes": 1870701,
+          "peakEstimate": 12752442,
+          "bbox": [
+            41.4550318,
+            -73.0661656,
+            42.0577017,
+            -72.4411751
+          ]
+        },
+        {
+          "id": "connecticut-cell-65-53-3-3",
+          "parentRegion": "connecticut",
+          "country": "US",
+          "ways": 11149,
+          "edges": 20039,
+          "addressNodes": 0,
+          "bytes": 885422,
+          "peakEstimate": 4943222,
+          "bbox": [
+            41.4378539,
+            -72.5568387,
+            42.0344465,
+            -71.9395561
+          ]
+        },
+        {
+          "id": "connecticut-cell-65-54",
+          "parentRegion": "connecticut",
+          "country": "US",
+          "ways": 5727,
+          "edges": 9985,
+          "addressNodes": 0,
+          "bytes": 449746,
+          "peakEstimate": 2493280,
+          "bbox": [
+            41.3070086,
+            -72.0692224,
+            42.0395353,
+            -71.626869
+          ]
+        },
+        {
+          "id": "connecticut-cell-66-53",
+          "parentRegion": "connecticut",
+          "country": "US",
+          "ways": 2806,
+          "edges": 4851,
+          "addressNodes": 0,
+          "bytes": 234263,
+          "peakEstimate": 1245588,
+          "bbox": [
+            41.9376033,
+            -73.488892,
+            42.090669,
+            -71.9541849
+          ]
+        },
+        {
+          "id": "connecticut-cell-66-54",
+          "parentRegion": "connecticut",
+          "country": "US",
+          "ways": 362,
+          "edges": 665,
+          "addressNodes": 0,
+          "bytes": 36614,
+          "peakEstimate": 180664,
+          "bbox": [
+            41.9389892,
+            -72.0589301,
+            42.070362,
+            -71.783165
+          ]
+        },
+        {
+          "id": "golden-front-range-local",
+          "parentRegion": "colorado",
+          "country": "US",
+          "ways": 5661,
+          "edges": 9088,
+          "addressNodes": 780,
+          "bytes": 241754,
+          "bbox": [
+            39.6631358,
+            -105.3953318,
+            39.8404343,
+            -105.1096735
+          ]
+        },
+        {
+          "id": "maine-cell-66-54",
+          "parentRegion": "maine",
+          "country": "US",
+          "ways": 24132,
+          "edges": 45234,
+          "addressNodes": 0,
+          "bytes": 1857342,
+          "peakEstimate": 10884848,
+          "bbox": [
+            43.0706833,
+            -71.0740784,
+            44.107805,
+            -69.965451
+          ]
+        },
+        {
+          "id": "maine-cell-66-55",
+          "parentRegion": "maine",
+          "country": "US",
+          "ways": 6162,
+          "edges": 11076,
+          "addressNodes": 0,
+          "bytes": 390776,
+          "peakEstimate": 2577102,
+          "bbox": [
+            43.70137,
+            -70.064568,
+            44.1086641,
+            -68.6019068
+          ]
+        },
+        {
+          "id": "maine-cell-67-54",
+          "parentRegion": "maine",
+          "country": "US",
+          "ways": 15342,
+          "edges": 27390,
+          "addressNodes": 0,
+          "bytes": 1096268,
+          "peakEstimate": 6597404,
+          "bbox": [
+            43.8664095,
+            -71.1286452,
+            46.0928655,
+            -69.8380959
+          ]
+        },
+        {
+          "id": "maine-cell-67-55",
+          "parentRegion": "maine",
+          "country": "US",
+          "ways": 34430,
+          "edges": 61139,
+          "addressNodes": 0,
+          "bytes": 2367971,
+          "peakEstimate": 14420018,
+          "bbox": [
+            43.8620881,
+            -70.1672165,
+            46.1094288,
+            -67.8592657
+          ]
+        },
+        {
+          "id": "maine-cell-67-56",
+          "parentRegion": "maine",
+          "country": "US",
+          "ways": 4806,
+          "edges": 8220,
+          "addressNodes": 0,
+          "bytes": 378307,
+          "peakEstimate": 2092444,
+          "bbox": [
+            44.3800403,
+            -68.2529114,
+            46.1019038,
+            -66.876676
+          ]
+        },
+        {
+          "id": "maine-cell-68-54",
+          "parentRegion": "maine",
+          "country": "US",
+          "ways": 95,
+          "edges": 109,
+          "addressNodes": 0,
+          "bytes": 19914,
+          "peakEstimate": 59774,
+          "bbox": [
+            45.8804857,
+            -70.3488535,
+            46.6020761,
+            -69.8659035
+          ]
+        },
+        {
+          "id": "maine-cell-68-55",
+          "parentRegion": "maine",
+          "country": "US",
+          "ways": 4752,
+          "edges": 8022,
+          "addressNodes": 0,
+          "bytes": 540509,
+          "peakEstimate": 2412044,
+          "bbox": [
+            45.864281,
+            -70.1146115,
+            47.4879931,
+            -67.8509071
+          ]
+        },
+        {
+          "id": "maine-cell-68-56",
+          "parentRegion": "maine",
+          "country": "US",
+          "ways": 3033,
+          "edges": 5622,
+          "addressNodes": 0,
+          "bytes": 212501,
+          "peakEstimate": 1330262,
+          "bbox": [
+            45.864281,
+            -68.1654937,
+            47.2767682,
+            -67.6663802
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-52-41",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 488,
+          "edges": 658,
+          "addressNodes": 0,
+          "bytes": 71344,
+          "peakEstimate": 252924,
+          "bbox": [
+            15.6616856,
+            -97.5837783,
+            16.1303103,
+            -95.9617513
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-52-42",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 44,
+          "edges": 44,
+          "addressNodes": 0,
+          "bytes": 6559,
+          "peakEstimate": 20962,
+          "bbox": [
+            15.8131958,
+            -96.0650058,
+            16.0472614,
+            -95.3992777
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-52-43",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 1252,
+          "edges": 1697,
+          "addressNodes": 0,
+          "bytes": 121092,
+          "peakEstimate": 514534,
+          "bbox": [
+            14.5626182,
+            -93.8094583,
+            16.1056661,
+            -91.9648809
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-52-44",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 24,
+          "edges": 26,
+          "addressNodes": 0,
+          "bytes": 4634,
+          "peakEstimate": 14224,
+          "bbox": [
+            15.6398964,
+            -92.048606,
+            16.1056661,
+            -91.7110783
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-53-38",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 355,
+          "edges": 512,
+          "addressNodes": 0,
+          "bytes": 14004,
+          "peakEstimate": 104528,
+          "bbox": [
+            17.9326832,
+            -102.494559,
+            18.0281118,
+            -101.964728
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-53-39",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 830,
+          "edges": 1175,
+          "addressNodes": 0,
+          "bytes": 81494,
+          "peakEstimate": 350082,
+          "bbox": [
+            16.8988573,
+            -102.0555856,
+            18.1160587,
+            -99.9195378
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-53-40",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 2882,
+          "edges": 3869,
+          "addressNodes": 0,
+          "bytes": 351463,
+          "peakEstimate": 1340944,
+          "bbox": [
+            16.1905096,
+            -100.0535136,
+            18.1077892,
+            -97.7819923
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-53-41",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 3386,
+          "edges": 3970,
+          "addressNodes": 0,
+          "bytes": 482582,
+          "peakEstimate": 1643052,
+          "bbox": [
+            15.9434082,
+            -98.0459095,
+            18.077543,
+            -95.9214592
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-53-42",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 2318,
+          "edges": 3002,
+          "addressNodes": 0,
+          "bytes": 229567,
+          "peakEstimate": 946048,
+          "bbox": [
+            15.9593666,
+            -96.0644598,
+            18.0966349,
+            -93.9362356
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-53-43",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 4334,
+          "edges": 6355,
+          "addressNodes": 0,
+          "bytes": 414360,
+          "peakEstimate": 1828828,
+          "bbox": [
+            15.8583325,
+            -94.0735169,
+            18.1168203,
+            -91.7341138
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-53-44",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 641,
+          "edges": 792,
+          "addressNodes": 0,
+          "bytes": 109672,
+          "peakEstimate": 354440,
+          "bbox": [
+            15.8583325,
+            -92.2537127,
+            18.2486203,
+            -90.4052698
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-53-45",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 16,
+          "edges": 16,
+          "addressNodes": 0,
+          "bytes": 6268,
+          "peakEstimate": 16380,
+          "bbox": [
+            17.8594064,
+            -89.4594236,
+            18.4949724,
+            -88.8018331
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-54-37",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 1213,
+          "edges": 1611,
+          "addressNodes": 0,
+          "bytes": 83212,
+          "peakEstimate": 415378,
+          "bbox": [
+            18.8759793,
+            -105.3471139,
+            20.0432411,
+            -103.9051236
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-54-38",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 4665,
+          "edges": 6181,
+          "addressNodes": 0,
+          "bytes": 355906,
+          "peakEstimate": 1686364,
+          "bbox": [
+            17.9663004,
+            -104.0627989,
+            20.2902773,
+            -101.9049351
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-54-39",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 5821,
+          "edges": 7403,
+          "addressNodes": 0,
+          "bytes": 553526,
+          "peakEstimate": 2312898,
+          "bbox": [
+            17.9369535,
+            -102.067536,
+            20.1309979,
+            -99.8179317
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-54-40",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 48971,
+          "edges": 63883,
+          "addressNodes": 0,
+          "bytes": 2164004,
+          "peakEstimate": 14053878,
+          "bbox": [
+            17.8546359,
+            -100.1507419,
+            20.038873,
+            -97.9243465
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-54-41",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 8932,
+          "edges": 11826,
+          "addressNodes": 0,
+          "bytes": 766579,
+          "peakEstimate": 3428832,
+          "bbox": [
+            17.9248261,
+            -98.1014595,
+            20.1441873,
+            -95.7804558
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-54-42",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 1978,
+          "edges": 2847,
+          "addressNodes": 0,
+          "bytes": 156343,
+          "peakEstimate": 761256,
+          "bbox": [
+            17.9348233,
+            -96.1018781,
+            19.0618587,
+            -93.8147089
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-54-43",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 1789,
+          "edges": 2811,
+          "addressNodes": 0,
+          "bytes": 129496,
+          "peakEstimate": 688898,
+          "bbox": [
+            17.8901437,
+            -94.0434681,
+            18.6650111,
+            -91.7341138
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-54-44",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 1520,
+          "edges": 2621,
+          "addressNodes": 0,
+          "bytes": 111205,
+          "peakEstimate": 621866,
+          "bbox": [
+            17.8902876,
+            -92.1033161,
+            20.0291119,
+            -89.882186
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-54-45",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 1013,
+          "edges": 1688,
+          "addressNodes": 0,
+          "bytes": 88108,
+          "peakEstimate": 434462,
+          "bbox": [
+            17.8872411,
+            -90.2744132,
+            20.1425195,
+            -87.7590553
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-54-46",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 47,
+          "edges": 51,
+          "addressNodes": 0,
+          "bytes": 9266,
+          "peakEstimate": 27732,
+          "bbox": [
+            18.2686907,
+            -88.1109461,
+            20.1279514,
+            -87.4305068
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-55-37",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 3799,
+          "edges": 4960,
+          "addressNodes": 0,
+          "bytes": 229495,
+          "peakEstimate": 1229514,
+          "bbox": [
+            19.9303026,
+            -105.5497691,
+            22.0768612,
+            -103.940348
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-55-38",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 14984,
+          "edges": 20791,
+          "addressNodes": 0,
+          "bytes": 689787,
+          "peakEstimate": 4543688,
+          "bbox": [
+            19.913331,
+            -104.0726669,
+            22.3592896,
+            -101.6532581
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-55-39",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 18460,
+          "edges": 24918,
+          "addressNodes": 0,
+          "bytes": 746791,
+          "peakEstimate": 5285930,
+          "bbox": [
+            19.9123144,
+            -102.1613003,
+            22.2816061,
+            -99.9167241
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-55-40",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 7266,
+          "edges": 9542,
+          "addressNodes": 0,
+          "bytes": 611066,
+          "peakEstimate": 2743626,
+          "bbox": [
+            19.8399048,
+            -100.1632683,
+            22.3810706,
+            -97.8838464
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-55-41",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 2736,
+          "edges": 3318,
+          "addressNodes": 0,
+          "bytes": 277957,
+          "peakEstimate": 1101378,
+          "bbox": [
+            19.928675,
+            -98.1714443,
+            22.1701352,
+            -96.5866746
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-55-44",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 451,
+          "edges": 662,
+          "addressNodes": 0,
+          "bytes": 26116,
+          "peakEstimate": 152430,
+          "bbox": [
+            19.8047811,
+            -90.4533849,
+            21.1667781,
+            -89.7323209
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-55-45",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 6874,
+          "edges": 9973,
+          "addressNodes": 0,
+          "bytes": 306177,
+          "peakEstimate": 2106222,
+          "bbox": [
+            19.7591682,
+            -90.3808934,
+            21.5951331,
+            -87.450031
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-55-46",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 4868,
+          "edges": 7642,
+          "addressNodes": 0,
+          "bytes": 189243,
+          "peakEstimate": 1509788,
+          "bbox": [
+            19.8028528,
+            -88.3341381,
+            21.4424337,
+            -86.7460177
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-56-34",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 291,
+          "edges": 327,
+          "addressNodes": 0,
+          "bytes": 24548,
+          "peakEstimate": 101684,
+          "bbox": [
+            22.9136517,
+            -110.3008072,
+            24.0459523,
+            -109.8940945
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-56-35",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 931,
+          "edges": 1376,
+          "addressNodes": 0,
+          "bytes": 57236,
+          "peakEstimate": 323910,
+          "bbox": [
+            22.8781182,
+            -110.1196307,
+            24.0277073,
+            -109.4278544
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-56-36",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 1388,
+          "edges": 2000,
+          "addressNodes": 0,
+          "bytes": 92832,
+          "peakEstimate": 494652,
+          "bbox": [
+            22.8674082,
+            -107.0283215,
+            24.0944683,
+            -105.9585332
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-56-37",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 1914,
+          "edges": 2480,
+          "addressNodes": 0,
+          "bytes": 201824,
+          "peakEstimate": 810832,
+          "bbox": [
+            21.9596908,
+            -106.059005,
+            24.0512189,
+            -103.8699058
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-56-38",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 4560,
+          "edges": 6567,
+          "addressNodes": 0,
+          "bytes": 290916,
+          "peakEstimate": 1609682,
+          "bbox": [
+            21.8132282,
+            -104.0501516,
+            24.1300796,
+            -101.6875841
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-56-39",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 4120,
+          "edges": 6020,
+          "addressNodes": 0,
+          "bytes": 215212,
+          "peakEstimate": 1347132,
+          "bbox": [
+            21.8763692,
+            -102.2482402,
+            24.3597249,
+            -99.8663855
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-56-40",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 2376,
+          "edges": 3357,
+          "addressNodes": 0,
+          "bytes": 213874,
+          "peakEstimate": 964004,
+          "bbox": [
+            21.804513,
+            -100.1632683,
+            24.2243591,
+            -97.7731711
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-56-41",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 957,
+          "edges": 1569,
+          "addressNodes": 0,
+          "bytes": 58076,
+          "peakEstimate": 354518,
+          "bbox": [
+            21.855513,
+            -98.0922491,
+            23.8234608,
+            -97.7322292
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-57-33",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 12,
+          "edges": 13,
+          "addressNodes": 0,
+          "bytes": 6002,
+          "peakEstimate": 15120,
+          "bbox": [
+            24.7899793,
+            -112.2347805,
+            26.1814656,
+            -111.6771466
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-57-34",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 732,
+          "edges": 1162,
+          "addressNodes": 0,
+          "bytes": 58484,
+          "peakEstimate": 295760,
+          "bbox": [
+            23.8480688,
+            -112.1234286,
+            26.1814656,
+            -109.9493498
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-57-35",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 1753,
+          "edges": 2275,
+          "addressNodes": 0,
+          "bytes": 92906,
+          "peakEstimate": 540048,
+          "bbox": [
+            23.9592811,
+            -110.1196307,
+            26.0804741,
+            -107.9335056
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-57-36",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 2840,
+          "edges": 3956,
+          "addressNodes": 0,
+          "bytes": 241679,
+          "peakEstimate": 1115862,
+          "bbox": [
+            23.9363164,
+            -108.1023668,
+            26.0391615,
+            -105.965769
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-57-37",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 2208,
+          "edges": 3098,
+          "addressNodes": 0,
+          "bytes": 197098,
+          "peakEstimate": 887860,
+          "bbox": [
+            23.8514345,
+            -106.2217896,
+            26.0512973,
+            -103.8577382
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-57-38",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 4494,
+          "edges": 6303,
+          "addressNodes": 0,
+          "bytes": 221212,
+          "peakEstimate": 1400966,
+          "bbox": [
+            23.8675008,
+            -104.1649805,
+            26.2086761,
+            -101.6419114
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-57-39",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 13179,
+          "edges": 18400,
+          "addressNodes": 0,
+          "bytes": 595169,
+          "peakEstimate": 3981972,
+          "bbox": [
+            23.7432317,
+            -102.2454697,
+            26.1972329,
+            -99.8900235
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-57-40",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 2195,
+          "edges": 3106,
+          "addressNodes": 0,
+          "bytes": 231036,
+          "peakEstimate": 965404,
+          "bbox": [
+            23.7432317,
+            -100.1126827,
+            26.1442748,
+            -97.72119
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-57-41",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 1072,
+          "edges": 1624,
+          "addressNodes": 0,
+          "bytes": 59272,
+          "peakEstimate": 366144,
+          "bbox": [
+            24.4916175,
+            -98.2183206,
+            26.049472,
+            -97.1535265
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-58-32",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 49,
+          "edges": 61,
+          "addressNodes": 0,
+          "bytes": 8636,
+          "peakEstimate": 27500,
+          "bbox": [
+            27.1385976,
+            -114.8978489,
+            28.0588765,
+            -113.5302579
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-58-33",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 209,
+          "edges": 263,
+          "addressNodes": 0,
+          "bytes": 31977,
+          "peakEstimate": 108006,
+          "bbox": [
+            25.7499049,
+            -114.0689354,
+            28.0588765,
+            -111.9466319
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-58-34",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 931,
+          "edges": 1244,
+          "addressNodes": 0,
+          "bytes": 69014,
+          "peakEstimate": 333642,
+          "bbox": [
+            25.7499049,
+            -112.1234286,
+            28.2203075,
+            -109.8952076
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-58-35",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 2041,
+          "edges": 2566,
+          "addressNodes": 0,
+          "bytes": 116346,
+          "peakEstimate": 635304,
+          "bbox": [
+            25.9366982,
+            -110.1577997,
+            28.121657,
+            -107.8881669
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-58-36",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 601,
+          "edges": 713,
+          "addressNodes": 0,
+          "bytes": 133853,
+          "peakEstimate": 405694,
+          "bbox": [
+            25.9154329,
+            -108.0713752,
+            28.083148,
+            -105.7947022
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-58-37",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 1341,
+          "edges": 1801,
+          "addressNodes": 0,
+          "bytes": 117095,
+          "peakEstimate": 521756,
+          "bbox": [
+            25.9591649,
+            -106.1999202,
+            28.2068225,
+            -103.8169545
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-58-38",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 108,
+          "edges": 141,
+          "addressNodes": 0,
+          "bytes": 24393,
+          "peakEstimate": 73190,
+          "bbox": [
+            25.833344,
+            -104.0764877,
+            27.9931658,
+            -101.7326407
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-58-39",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 1437,
+          "edges": 2047,
+          "addressNodes": 0,
+          "bytes": 104308,
+          "peakEstimate": 527112,
+          "bbox": [
+            25.9018998,
+            -102.0507735,
+            28.123398,
+            -99.7798364
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-58-40",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 2795,
+          "edges": 4387,
+          "addressNodes": 0,
+          "bytes": 146822,
+          "peakEstimate": 963788,
+          "bbox": [
+            25.9026254,
+            -100.1205942,
+            28.0065428,
+            -97.9558289
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-58-41",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 132,
+          "edges": 171,
+          "addressNodes": 0,
+          "bytes": 9857,
+          "peakEstimate": 46046,
+          "bbox": [
+            25.9335281,
+            -98.028091,
+            26.0871542,
+            -97.1832784
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-59-32",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 76,
+          "edges": 83,
+          "addressNodes": 0,
+          "bytes": 11790,
+          "peakEstimate": 37880,
+          "bbox": [
+            27.9738016,
+            -115.3051908,
+            30.0629622,
+            -113.9153942
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-59-33",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 92,
+          "edges": 111,
+          "addressNodes": 0,
+          "bytes": 19308,
+          "peakEstimate": 58356,
+          "bbox": [
+            27.8553998,
+            -114.1511629,
+            30.0899087,
+            -111.9287692
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-59-34",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 2045,
+          "edges": 3202,
+          "addressNodes": 0,
+          "bytes": 146154,
+          "peakEstimate": 783622,
+          "bbox": [
+            27.8175845,
+            -112.4654518,
+            30.107238,
+            -109.6404567
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-59-35",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 442,
+          "edges": 498,
+          "addressNodes": 0,
+          "bytes": 138873,
+          "peakEstimate": 385194,
+          "bbox": [
+            27.8175845,
+            -110.144079,
+            30.1178655,
+            -107.8066599
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-59-36",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 4434,
+          "edges": 6902,
+          "addressNodes": 0,
+          "bytes": 295613,
+          "peakEstimate": 1659170,
+          "bbox": [
+            27.9263935,
+            -108.0506095,
+            30.0750837,
+            -105.8381347
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-59-37",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 1757,
+          "edges": 2626,
+          "addressNodes": 0,
+          "bytes": 125901,
+          "peakEstimate": 661784,
+          "bbox": [
+            27.9119636,
+            -106.0908629,
+            30.0501712,
+            -103.7960402
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-59-38",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 59,
+          "edges": 59,
+          "addressNodes": 0,
+          "bytes": 10858,
+          "peakEstimate": 32470,
+          "bbox": [
+            27.4531629,
+            -104.0990853,
+            29.5052826,
+            -101.9067402
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-59-39",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 986,
+          "edges": 1532,
+          "addressNodes": 0,
+          "bytes": 66881,
+          "peakEstimate": 368540,
+          "bbox": [
+            27.9336834,
+            -102.0250726,
+            29.8172284,
+            -100.0016476
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-59-40",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 1,
+          "edges": 1,
+          "addressNodes": 0,
+          "bytes": 432,
+          "peakEstimate": 1388,
+          "bbox": [
+            27.9698102,
+            -100.0282194,
+            28.0065428,
+            -100.0016476
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-60-31",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 1109,
+          "edges": 1641,
+          "addressNodes": 0,
+          "bytes": 57562,
+          "peakEstimate": 363230,
+          "bbox": [
+            30.6597679,
+            -116.8773022,
+            32.0931335,
+            -115.7658413
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-60-32",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 300,
+          "edges": 363,
+          "addressNodes": 0,
+          "bytes": 32608,
+          "peakEstimate": 123878,
+          "bbox": [
+            29.8910796,
+            -116.1372552,
+            32.3677888,
+            -113.8522625
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-60-33",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 453,
+          "edges": 605,
+          "addressNodes": 0,
+          "bytes": 37063,
+          "peakEstimate": 168568,
+          "bbox": [
+            29.9268542,
+            -114.5180807,
+            32.0372785,
+            -111.8756813
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-60-34",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 1459,
+          "edges": 1819,
+          "addressNodes": 0,
+          "bytes": 102049,
+          "peakEstimate": 490324,
+          "bbox": [
+            29.9326001,
+            -112.0947741,
+            31.6859747,
+            -109.9306342
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-60-35",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 636,
+          "edges": 802,
+          "addressNodes": 0,
+          "bytes": 71662,
+          "peakEstimate": 275132,
+          "bbox": [
+            29.8869345,
+            -110.0751047,
+            31.5682947,
+            -107.9078047
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-60-36",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 3811,
+          "edges": 6176,
+          "addressNodes": 0,
+          "bytes": 188796,
+          "peakEstimate": 1308248,
+          "bbox": [
+            29.9048238,
+            -108.1874885,
+            31.7890993,
+            -105.9670213
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-60-37",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 61,
+          "edges": 66,
+          "addressNodes": 0,
+          "bytes": 8112,
+          "peakEstimate": 27912,
+          "bbox": [
+            29.577257,
+            -106.0945858,
+            31.4454097,
+            -104.3769968
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-61-31",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 6456,
+          "edges": 8889,
+          "addressNodes": 0,
+          "bytes": 265976,
+          "peakEstimate": 1880770,
+          "bbox": [
+            31.9519629,
+            -117.1227618,
+            32.6391224,
+            -115.9606411
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-61-32",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 3758,
+          "edges": 5457,
+          "addressNodes": 0,
+          "bytes": 145303,
+          "peakEstimate": 1114438,
+          "bbox": [
+            31.7052499,
+            -116.039712,
+            32.7332624,
+            -113.9505687
+          ]
+        },
+        {
+          "id": "mexico-hwy-cell-61-33",
+          "parentRegion": "mexico",
+          "country": "MX",
+          "ways": 25,
+          "edges": 25,
+          "addressNodes": 0,
+          "bytes": 2676,
+          "peakEstimate": 9694,
+          "bbox": [
+            31.9738752,
+            -114.0256834,
+            32.2260917,
+            -113.1315896
+          ]
+        },
+        {
+          "id": "new-hampshire-cell-66-53",
+          "parentRegion": "new-hampshire",
+          "country": "US",
+          "ways": 10991,
+          "edges": 18850,
+          "addressNodes": 0,
+          "bytes": 869516,
+          "peakEstimate": 4788228,
+          "bbox": [
+            42.69541,
+            -72.5666923,
+            44.034604,
+            -71.9052271
+          ]
+        },
+        {
+          "id": "new-hampshire-cell-66-54",
+          "parentRegion": "new-hampshire",
+          "country": "US",
+          "ways": 49982,
+          "edges": 89714,
+          "addressNodes": 0,
+          "bytes": 3860934,
+          "peakEstimate": 21775688,
+          "bbox": [
+            42.6737377,
+            -72.0832614,
+            44.0415128,
+            -70.7114083
+          ]
+        },
+        {
+          "id": "new-hampshire-cell-67-53",
+          "parentRegion": "new-hampshire",
+          "country": "US",
+          "ways": 444,
+          "edges": 820,
+          "addressNodes": 0,
+          "bytes": 42358,
+          "peakEstimate": 218668,
+          "bbox": [
+            43.9066584,
+            -72.1503217,
+            44.327532,
+            -71.9135673
+          ]
+        },
+        {
+          "id": "new-hampshire-cell-67-54",
+          "parentRegion": "new-hampshire",
+          "country": "US",
+          "ways": 7344,
+          "edges": 12329,
+          "addressNodes": 0,
+          "bytes": 633191,
+          "peakEstimate": 3276030,
+          "bbox": [
+            43.945593,
+            -72.0794914,
+            45.2932011,
+            -70.9706884
+          ]
+        },
+        {
+          "id": "new-mexico-cell-60-35",
+          "parentRegion": "new-mexico",
+          "country": "US",
+          "ways": 612,
+          "edges": 1214,
+          "addressNodes": 0,
+          "bytes": 90230,
+          "peakEstimate": 382342,
+          "bbox": [
+            31.2613417,
+            -109.1286547,
+            32.1834,
+            -107.8629079
+          ]
+        },
+        {
+          "id": "new-mexico-cell-60-36",
+          "parentRegion": "new-mexico",
+          "country": "US",
+          "ways": 2278,
+          "edges": 5549,
+          "addressNodes": 0,
+          "bytes": 122995,
+          "peakEstimate": 1098302,
+          "bbox": [
+            31.7664074,
+            -108.1358451,
+            32.1220094,
+            -105.9703419
+          ]
+        },
+        {
+          "id": "new-mexico-cell-60-37",
+          "parentRegion": "new-mexico",
+          "country": "US",
+          "ways": 162,
+          "edges": 372,
+          "addressNodes": 0,
+          "bytes": 35096,
+          "peakEstimate": 135440,
+          "bbox": [
+            31.7453706,
+            -105.9890788,
+            32.1739883,
+            -103.98111
+          ]
+        },
+        {
+          "id": "new-mexico-cell-60-38",
+          "parentRegion": "new-mexico",
+          "country": "US",
+          "ways": 19,
+          "edges": 37,
+          "addressNodes": 0,
+          "bytes": 7533,
+          "peakEstimate": 22262,
+          "bbox": [
+            31.8726411,
+            -104.030208,
+            32.215697,
+            -103.0449839
+          ]
+        },
+        {
+          "id": "new-mexico-cell-61-35",
+          "parentRegion": "new-mexico",
+          "country": "US",
+          "ways": 4667,
+          "edges": 9239,
+          "addressNodes": 0,
+          "bytes": 630678,
+          "peakEstimate": 2850988,
+          "bbox": [
+            31.8663932,
+            -109.1813644,
+            34.344007,
+            -107.7943624
+          ]
+        },
+        {
+          "id": "new-mexico-cell-61-36",
+          "parentRegion": "new-mexico",
+          "country": "US",
+          "ways": 16615,
+          "edges": 37262,
+          "addressNodes": 0,
+          "bytes": 1160647,
+          "peakEstimate": 8097482,
+          "bbox": [
+            31.9275754,
+            -108.329078,
+            34.178647,
+            -105.8571372
+          ]
+        },
+        {
+          "id": "new-mexico-cell-61-37",
+          "parentRegion": "new-mexico",
+          "country": "US",
+          "ways": 16956,
+          "edges": 38333,
+          "addressNodes": 0,
+          "bytes": 1499493,
+          "peakEstimate": 9071140,
+          "bbox": [
+            31.7453706,
+            -106.1106068,
+            34.2771503,
+            -103.7692319
+          ]
+        },
+        {
+          "id": "new-mexico-cell-61-38",
+          "parentRegion": "new-mexico",
+          "country": "US",
+          "ways": 3834,
+          "edges": 10185,
+          "addressNodes": 0,
+          "bytes": 331094,
+          "peakEstimate": 2254698,
+          "bbox": [
+            31.8726411,
+            -104.364463,
+            34.1703805,
+            -102.6721849
+          ]
+        },
+        {
+          "id": "new-mexico-cell-62-35",
+          "parentRegion": "new-mexico",
+          "country": "US",
+          "ways": 8311,
+          "edges": 15545,
+          "addressNodes": 0,
+          "bytes": 723984,
+          "peakEstimate": 3931348,
+          "bbox": [
+            33.8188679,
+            -109.3533059,
+            36.1136554,
+            -107.8481035
+          ]
+        },
+        {
+          "id": "new-mexico-cell-62-36",
+          "parentRegion": "new-mexico",
+          "country": "US",
+          "ways": 52602,
+          "edges": 103075,
+          "addressNodes": 0,
+          "bytes": 2891936,
+          "peakEstimate": 21887142,
+          "bbox": [
+            33.7237764,
+            -108.329078,
+            36.1072748,
+            -105.4755645
+          ]
+        },
+        {
+          "id": "new-mexico-cell-62-37",
+          "parentRegion": "new-mexico",
+          "country": "US",
+          "ways": 15608,
+          "edges": 30780,
+          "addressNodes": 0,
+          "bytes": 1140614,
+          "peakEstimate": 7127830,
+          "bbox": [
+            33.8366775,
+            -106.2356859,
+            36.3054375,
+            -103.740125
+          ]
+        },
+        {
+          "id": "new-mexico-cell-62-38",
+          "parentRegion": "new-mexico",
+          "country": "US",
+          "ways": 7784,
+          "edges": 18806,
+          "addressNodes": 0,
+          "bytes": 457382,
+          "peakEstimate": 3788972,
+          "bbox": [
+            33.8786447,
+            -104.408635,
+            36.086224,
+            -102.7592896
+          ]
+        },
+        {
+          "id": "new-mexico-cell-63-35",
+          "parentRegion": "new-mexico",
+          "country": "US",
+          "ways": 7555,
+          "edges": 14690,
+          "addressNodes": 0,
+          "bytes": 482425,
+          "peakEstimate": 3242370,
+          "bbox": [
+            35.7414076,
+            -109.1927971,
+            37.0534017,
+            -107.7065486
+          ]
+        },
+        {
+          "id": "new-mexico-cell-63-36",
+          "parentRegion": "new-mexico",
+          "country": "US",
+          "ways": 12404,
+          "edges": 25006,
+          "addressNodes": 0,
+          "bytes": 1104849,
+          "peakEstimate": 6127640,
+          "bbox": [
+            35.786687,
+            -108.1849849,
+            37.0999213,
+            -105.8945002
+          ]
+        },
+        {
+          "id": "new-mexico-cell-63-37",
+          "parentRegion": "new-mexico",
+          "country": "US",
+          "ways": 7054,
+          "edges": 13594,
+          "addressNodes": 0,
+          "bytes": 543426,
+          "peakEstimate": 3237096,
+          "bbox": [
+            35.8336175,
+            -106.0732321,
+            37.1851897,
+            -103.828721
+          ]
+        },
+        {
+          "id": "new-mexico-cell-63-38",
+          "parentRegion": "new-mexico",
+          "country": "US",
+          "ways": 1498,
+          "edges": 3158,
+          "addressNodes": 0,
+          "bytes": 156278,
+          "peakEstimate": 827790,
+          "bbox": [
+            35.7328289,
+            -104.4977227,
+            37.0275534,
+            -102.786919
+          ]
+        },
+        {
+          "id": "west-virginia-cell-63-48",
+          "parentRegion": "west-virginia",
+          "country": "US",
+          "ways": 3297,
+          "edges": 5672,
+          "addressNodes": 0,
+          "bytes": 271305,
+          "peakEstimate": 1465612,
+          "bbox": [
+            37.305651,
+            -82.599652,
+            38.1348116,
+            -81.8398989
+          ]
+        },
+        {
+          "id": "west-virginia-cell-63-49",
+          "parentRegion": "west-virginia",
+          "country": "US",
+          "ways": 24118,
+          "edges": 41805,
+          "addressNodes": 0,
+          "bytes": 1921545,
+          "peakEstimate": 10565016,
+          "bbox": [
+            37.143007,
+            -82.1578842,
+            38.1081949,
+            -79.9636203
+          ]
+        },
+        {
+          "id": "west-virginia-cell-63-50",
+          "parentRegion": "west-virginia",
+          "country": "US",
+          "ways": 4,
+          "edges": 14,
+          "addressNodes": 0,
+          "bytes": 2158,
+          "peakEstimate": 6900,
+          "bbox": [
+            37.9544194,
+            -80.1069352,
+            38.1052692,
+            -79.9636203
+          ]
+        },
+        {
+          "id": "west-virginia-cell-64-48",
+          "parentRegion": "west-virginia",
+          "country": "US",
+          "ways": 11461,
+          "edges": 19630,
+          "addressNodes": 0,
+          "bytes": 820727,
+          "peakEstimate": 4796344,
+          "bbox": [
+            37.867957,
+            -82.688987,
+            39.0393697,
+            -81.8398989
+          ]
+        },
+        {
+          "id": "west-virginia-cell-64-49-0",
+          "parentRegion": "west-virginia",
+          "country": "US",
+          "ways": 21953,
+          "edges": 38724,
+          "addressNodes": 0,
+          "bytes": 1677258,
+          "peakEstimate": 9490060,
+          "bbox": [
+            37.947762,
+            -82.1074967,
+            39.0730602,
+            -80.8018172
+          ]
+        },
+        {
+          "id": "west-virginia-cell-64-49-1",
+          "parentRegion": "west-virginia",
+          "country": "US",
+          "ways": 10111,
+          "edges": 16817,
+          "addressNodes": 0,
+          "bytes": 1134466,
+          "peakEstimate": 5048008,
+          "bbox": [
+            37.8738021,
+            -81.0964647,
+            39.0594968,
+            -79.9348551
+          ]
+        },
+        {
+          "id": "west-virginia-cell-64-49-2",
+          "parentRegion": "west-virginia",
+          "country": "US",
+          "ways": 6920,
+          "edges": 12648,
+          "addressNodes": 0,
+          "bytes": 549377,
+          "peakEstimate": 3097440,
+          "bbox": [
+            38.8810284,
+            -82.0333332,
+            39.6390975,
+            -80.9145488
+          ]
+        },
+        {
+          "id": "west-virginia-cell-64-49-3",
+          "parentRegion": "west-virginia",
+          "country": "US",
+          "ways": 18741,
+          "edges": 33238,
+          "addressNodes": 0,
+          "bytes": 1511479,
+          "peakEstimate": 8329014,
+          "bbox": [
+            38.9476574,
+            -81.1083191,
+            40.0425222,
+            -79.9375947
+          ]
+        },
+        {
+          "id": "west-virginia-cell-64-50",
+          "parentRegion": "west-virginia",
+          "country": "US",
+          "ways": 23506,
+          "edges": 40575,
+          "addressNodes": 0,
+          "bytes": 2091955,
+          "peakEstimate": 10700356,
+          "bbox": [
+            37.9544194,
+            -80.1069352,
+            39.7647037,
+            -77.8715004
+          ]
+        },
+        {
+          "id": "west-virginia-cell-64-51",
+          "parentRegion": "west-virginia",
+          "country": "US",
+          "ways": 6955,
+          "edges": 13491,
+          "addressNodes": 0,
+          "bytes": 413222,
+          "peakEstimate": 2970460,
+          "bbox": [
+            39.1160798,
+            -78.0763923,
+            39.6455299,
+            -77.6979248
+          ]
+        },
+        {
+          "id": "west-virginia-cell-65-49",
+          "parentRegion": "west-virginia",
+          "country": "US",
+          "ways": 6294,
+          "edges": 11803,
+          "addressNodes": 0,
+          "bytes": 419085,
+          "peakEstimate": 2736054,
+          "bbox": [
+            39.9478391,
+            -80.774023,
+            40.6448591,
+            -80.4116459
+          ]
+        },
+        {
+          "id": "maryland-cell-64-51-0",
+          "parentRegion": "maryland",
+          "country": "US",
+          "ways": 14150,
+          "edges": 25073,
+          "addressNodes": 0,
+          "bytes": 732876,
+          "peakEstimate": 5357054,
+          "bbox": [
+            38.255036,
+            -77.324819,
+            39.040038,
+            -76.937968
+          ]
+        },
+        {
+          "id": "maryland-cell-64-51-1",
+          "parentRegion": "maryland",
+          "country": "US",
+          "ways": 56055,
+          "edges": 99938,
+          "addressNodes": 0,
+          "bytes": 3102751,
+          "peakEstimate": 22010222,
+          "bbox": [
+            37.954149,
+            -77.1276584,
+            39.0549834,
+            -75.879564
+          ]
+        },
+        {
+          "id": "maryland-cell-64-51-2",
+          "parentRegion": "maryland",
+          "country": "US",
+          "ways": 45231,
+          "edges": 78642,
+          "addressNodes": 0,
+          "bytes": 2430766,
+          "peakEstimate": 17035276,
+          "bbox": [
+            38.9673394,
+            -78.0458202,
+            39.7807737,
+            -76.9125039
+          ]
+        },
+        {
+          "id": "maryland-cell-64-51-3-0-0",
+          "parentRegion": "maryland",
+          "country": "US",
+          "ways": 20595,
+          "edges": 34533,
+          "addressNodes": 0,
+          "bytes": 999529,
+          "peakEstimate": 7348606,
+          "bbox": [
+            38.961084,
+            -77.05986,
+            39.2842357,
+            -76.7084371
+          ]
+        },
+        {
+          "id": "maryland-cell-64-51-3-0-1",
+          "parentRegion": "maryland",
+          "country": "US",
+          "ways": 20928,
+          "edges": 35253,
+          "addressNodes": 0,
+          "bytes": 913305,
+          "peakEstimate": 7282706,
+          "bbox": [
+            38.9638709,
+            -76.800051,
+            39.2835614,
+            -76.4458168
+          ]
+        },
+        {
+          "id": "maryland-cell-64-51-3-0-2",
+          "parentRegion": "maryland",
+          "country": "US",
+          "ways": 11307,
+          "edges": 19448,
+          "addressNodes": 0,
+          "bytes": 646576,
+          "peakEstimate": 4359748,
+          "bbox": [
+            39.2111196,
+            -77.0689531,
+            39.5587392,
+            -76.6959321
+          ]
+        },
+        {
+          "id": "maryland-cell-64-51-3-0-3",
+          "parentRegion": "maryland",
+          "country": "US",
+          "ways": 31575,
+          "edges": 51253,
+          "addressNodes": 0,
+          "bytes": 1287249,
+          "peakEstimate": 10323628,
+          "bbox": [
+            39.2113897,
+            -76.8378323,
+            39.5587392,
+            -76.4540175
+          ]
+        },
+        {
+          "id": "maryland-cell-64-51-3-1",
+          "parentRegion": "maryland",
+          "country": "US",
+          "ways": 18791,
+          "edges": 31579,
+          "addressNodes": 0,
+          "bytes": 938532,
+          "peakEstimate": 6777030,
+          "bbox": [
+            38.9256984,
+            -76.5526609,
+            39.5405607,
+            -75.8812506
+          ]
+        },
+        {
+          "id": "maryland-cell-64-51-3-2",
+          "parentRegion": "maryland",
+          "country": "US",
+          "ways": 5685,
+          "edges": 8981,
+          "addressNodes": 0,
+          "bytes": 459023,
+          "peakEstimate": 2360826,
+          "bbox": [
+            39.4324698,
+            -77.0979328,
+            39.7599904,
+            -76.3876573
+          ]
+        },
+        {
+          "id": "maryland-cell-64-51-3-3",
+          "parentRegion": "maryland",
+          "country": "US",
+          "ways": 9325,
+          "edges": 14775,
+          "addressNodes": 0,
+          "bytes": 581382,
+          "peakEstimate": 3484308,
+          "bbox": [
+            39.4605977,
+            -76.5439903,
+            39.7670398,
+            -75.933004
+          ]
+        },
+        {
+          "id": "maryland-cell-64-50",
+          "parentRegion": "maryland",
+          "country": "US",
+          "ways": 7395,
+          "edges": 13486,
+          "addressNodes": 0,
+          "bytes": 696491,
+          "peakEstimate": 3593482,
+          "bbox": [
+            39.1699658,
+            -79.5145164,
+            39.9031226,
+            -77.9294454
+          ]
+        },
+        {
+          "id": "maryland-cell-64-52",
+          "parentRegion": "maryland",
+          "country": "US",
+          "ways": 15965,
+          "edges": 30052,
+          "addressNodes": 0,
+          "bytes": 1153678,
+          "peakEstimate": 7010690,
+          "bbox": [
+            37.9646267,
+            -76.090461,
+            39.749182,
+            -75.049959
+          ]
+        },
+        {
+          "id": "maryland-cell-63-52",
+          "parentRegion": "maryland",
+          "country": "US",
+          "ways": 421,
+          "edges": 789,
+          "addressNodes": 0,
+          "bytes": 40019,
+          "peakEstimate": 205544,
+          "bbox": [
+            37.957222,
+            -76.0250977,
+            38.1724824,
+            -75.3729885
+          ]
+        },
+        {
+          "id": "maryland-cell-63-51",
+          "parentRegion": "maryland",
+          "country": "US",
+          "ways": 88,
+          "edges": 130,
+          "addressNodes": 0,
+          "bytes": 7372,
+          "peakEstimate": 36700,
+          "bbox": [
+            37.8944807,
+            -76.516463,
+            38.024643,
+            -76.0212424
+          ]
+        },
+        {
+          "id": "massachusetts-cell-66-54-0-0",
+          "parentRegion": "massachusetts",
+          "country": "US",
+          "ways": 24396,
+          "edges": 43596,
+          "addressNodes": 0,
+          "bytes": 1741290,
+          "peakEstimate": 10351302,
+          "bbox": [
+            41.9646484,
+            -72.050461,
+            42.5493791,
+            -71.447571
+          ]
+        },
+        {
+          "id": "massachusetts-cell-66-54-0-1-0",
+          "parentRegion": "massachusetts",
+          "country": "US",
+          "ways": 9504,
+          "edges": 17575,
+          "addressNodes": 0,
+          "bytes": 622771,
+          "peakEstimate": 4003990,
+          "bbox": [
+            41.9495698,
+            -71.544688,
+            42.3078491,
+            -71.199001
+          ]
+        },
+        {
+          "id": "massachusetts-cell-66-54-0-1-1",
+          "parentRegion": "massachusetts",
+          "country": "US",
+          "ways": 18213,
+          "edges": 33119,
+          "addressNodes": 0,
+          "bytes": 991702,
+          "peakEstimate": 7061500,
+          "bbox": [
+            41.9363126,
+            -71.2995665,
+            42.3078491,
+            -70.947137
+          ]
+        },
+        {
+          "id": "massachusetts-cell-66-54-0-1-2",
+          "parentRegion": "massachusetts",
+          "country": "US",
+          "ways": 14958,
+          "edges": 26138,
+          "addressNodes": 0,
+          "bytes": 957725,
+          "peakEstimate": 5963796,
+          "bbox": [
+            42.179386,
+            -71.556697,
+            42.542133,
+            -71.199001
+          ]
+        },
+        {
+          "id": "massachusetts-cell-66-54-0-1-3",
+          "parentRegion": "massachusetts",
+          "country": "US",
+          "ways": 45587,
+          "edges": 76838,
+          "addressNodes": 0,
+          "bytes": 2087504,
+          "peakEstimate": 15763326,
+          "bbox": [
+            42.2132131,
+            -71.3049054,
+            42.5422273,
+            -70.9662881
+          ]
+        },
+        {
+          "id": "massachusetts-cell-66-54-0-2",
+          "parentRegion": "massachusetts",
+          "country": "US",
+          "ways": 8164,
+          "edges": 14278,
+          "addressNodes": 0,
+          "bytes": 610254,
+          "peakEstimate": 3464396,
+          "bbox": [
+            42.448352,
+            -72.1016502,
+            42.7534662,
+            -71.44795
+          ]
+        },
+        {
+          "id": "massachusetts-cell-66-54-0-3",
+          "parentRegion": "massachusetts",
+          "country": "US",
+          "ways": 26788,
+          "edges": 48963,
+          "addressNodes": 0,
+          "bytes": 1613366,
+          "peakEstimate": 10818392,
+          "bbox": [
+            42.464528,
+            -71.5672768,
+            42.896109,
+            -70.9394851
+          ]
+        },
+        {
+          "id": "massachusetts-cell-66-54-1",
+          "parentRegion": "massachusetts",
+          "country": "US",
+          "ways": 34772,
+          "edges": 63085,
+          "addressNodes": 0,
+          "bytes": 1990037,
+          "peakEstimate": 13778118,
+          "bbox": [
+            41.9363126,
+            -71.0504929,
+            42.899122,
+            -70.021019
+          ]
+        },
+        {
+          "id": "massachusetts-cell-66-53",
+          "parentRegion": "massachusetts",
+          "country": "US",
+          "ways": 38127,
+          "edges": 66174,
+          "addressNodes": 0,
+          "bytes": 2787627,
+          "peakEstimate": 16074066,
+          "bbox": [
+            41.9823106,
+            -73.508404,
+            42.8046084,
+            -71.924599
+          ]
+        },
+        {
+          "id": "massachusetts-cell-65-54",
+          "parentRegion": "massachusetts",
+          "country": "US",
+          "ways": 48733,
+          "edges": 93780,
+          "addressNodes": 0,
+          "bytes": 3099389,
+          "peakEstimate": 20920318,
+          "bbox": [
+            41.2402198,
+            -72.0100215,
+            42.0727725,
+            -69.9549387
+          ]
+        },
+        {
+          "id": "massachusetts-cell-65-55",
+          "parentRegion": "massachusetts",
+          "country": "US",
+          "ways": 3222,
+          "edges": 6081,
+          "addressNodes": 0,
+          "bytes": 183709,
+          "peakEstimate": 1324814,
+          "bbox": [
+            41.2402198,
+            -70.0903591,
+            42.002714,
+            -69.9372182
+          ]
+        },
+        {
+          "id": "massachusetts-cell-65-53",
+          "parentRegion": "massachusetts",
+          "country": "US",
+          "ways": 161,
+          "edges": 300,
+          "addressNodes": 0,
+          "bytes": 26643,
+          "peakEstimate": 103316,
+          "bbox": [
+            41.9823106,
+            -73.4724277,
+            42.0577017,
+            -71.9806741
+          ]
+        },
+        {
+          "id": "massachusetts-cell-66-55",
+          "parentRegion": "massachusetts",
+          "country": "US",
+          "ways": 6,
+          "edges": 9,
+          "addressNodes": 0,
+          "bytes": 1082,
+          "peakEstimate": 3798,
+          "bbox": [
+            41.970327,
+            -70.033489,
+            42.002714,
+            -70.021019
+          ]
+        },
+        {
+          "id": "new-jersey-cell-65-52-0",
+          "parentRegion": "new-jersey",
+          "country": "US",
+          "ways": 4969,
+          "edges": 9105,
+          "addressNodes": 0,
+          "bytes": 345279,
+          "peakEstimate": 2111618,
+          "bbox": [
+            39.9675779,
+            -75.2050369,
+            41.039092,
+            -74.9286378
+          ]
+        },
+        {
+          "id": "new-jersey-cell-65-52-1-0",
+          "parentRegion": "new-jersey",
+          "country": "US",
+          "ways": 29573,
+          "edges": 53067,
+          "addressNodes": 0,
+          "bytes": 1560372,
+          "peakEstimate": 11281016,
+          "bbox": [
+            39.9542214,
+            -75.0558317,
+            40.578293,
+            -74.4495447
+          ]
+        },
+        {
+          "id": "new-jersey-cell-65-52-1-1",
+          "parentRegion": "new-jersey",
+          "country": "US",
+          "ways": 45498,
+          "edges": 89159,
+          "addressNodes": 0,
+          "bytes": 2240712,
+          "peakEstimate": 18113352,
+          "bbox": [
+            39.9488333,
+            -74.5628553,
+            40.5370251,
+            -73.9737646
+          ]
+        },
+        {
+          "id": "new-jersey-cell-65-52-1-2",
+          "parentRegion": "new-jersey",
+          "country": "US",
+          "ways": 27173,
+          "edges": 47993,
+          "addressNodes": 0,
+          "bytes": 1674204,
+          "peakEstimate": 10849716,
+          "bbox": [
+            40.4525227,
+            -75.0785095,
+            41.0500163,
+            -74.4399628
+          ]
+        },
+        {
+          "id": "new-jersey-cell-65-52-1-3-0",
+          "parentRegion": "new-jersey",
+          "country": "US",
+          "ways": 28426,
+          "edges": 54353,
+          "addressNodes": 0,
+          "bytes": 1189598,
+          "peakEstimate": 10582010,
+          "bbox": [
+            40.4651211,
+            -74.562651,
+            40.7876402,
+            -74.2118008
+          ]
+        },
+        {
+          "id": "new-jersey-cell-65-52-1-3-1",
+          "parentRegion": "new-jersey",
+          "country": "US",
+          "ways": 18505,
+          "edges": 32086,
+          "addressNodes": 0,
+          "bytes": 664085,
+          "peakEstimate": 6082912,
+          "bbox": [
+            40.4756017,
+            -74.2985736,
+            40.786485,
+            -73.9967634
+          ]
+        },
+        {
+          "id": "new-jersey-cell-65-52-1-3-2",
+          "parentRegion": "new-jersey",
+          "country": "US",
+          "ways": 19149,
+          "edges": 33731,
+          "addressNodes": 0,
+          "bytes": 933510,
+          "peakEstimate": 7068426,
+          "bbox": [
+            40.716731,
+            -74.5708112,
+            41.0500163,
+            -74.2083125
+          ]
+        },
+        {
+          "id": "new-jersey-cell-65-52-1-3-3",
+          "parentRegion": "new-jersey",
+          "country": "US",
+          "ways": 40889,
+          "edges": 75020,
+          "addressNodes": 0,
+          "bytes": 1576259,
+          "peakEstimate": 14427336,
+          "bbox": [
+            40.7147406,
+            -74.3274221,
+            41.04038,
+            -73.963633
+          ]
+        },
+        {
+          "id": "new-jersey-cell-65-52-2",
+          "parentRegion": "new-jersey",
+          "country": "US",
+          "ways": 126,
+          "edges": 225,
+          "addressNodes": 0,
+          "bytes": 17987,
+          "peakEstimate": 72298,
+          "bbox": [
+            40.960245,
+            -75.1373331,
+            41.1409659,
+            -74.9154607
+          ]
+        },
+        {
+          "id": "new-jersey-cell-65-52-3",
+          "parentRegion": "new-jersey",
+          "country": "US",
+          "ways": 16371,
+          "edges": 30636,
+          "addressNodes": 0,
+          "bytes": 970374,
+          "peakEstimate": 6736952,
+          "bbox": [
+            40.942823,
+            -75.046182,
+            41.3699566,
+            -73.967636
+          ]
+        },
+        {
+          "id": "new-jersey-cell-65-53",
+          "parentRegion": "new-jersey",
+          "country": "US",
+          "ways": 12330,
+          "edges": 25037,
+          "addressNodes": 0,
+          "bytes": 528744,
+          "peakEstimate": 4831244,
+          "bbox": [
+            40.1392459,
+            -74.060062,
+            41.0536971,
+            -73.9066311
+          ]
+        },
+        {
+          "id": "new-jersey-cell-64-52-1",
+          "parentRegion": "new-jersey",
+          "country": "US",
+          "ways": 2148,
+          "edges": 5041,
+          "addressNodes": 0,
+          "bytes": 97728,
+          "peakEstimate": 951664,
+          "bbox": [
+            38.9299908,
+            -74.9706493,
+            39.043085,
+            -74.7868967
+          ]
+        },
+        {
+          "id": "new-jersey-cell-64-52-2",
+          "parentRegion": "new-jersey",
+          "country": "US",
+          "ways": 27935,
+          "edges": 56030,
+          "addressNodes": 0,
+          "bytes": 1391691,
+          "peakEstimate": 11282048,
+          "bbox": [
+            39.1936873,
+            -75.5555044,
+            40.0307745,
+            -74.882677
+          ]
+        },
+        {
+          "id": "new-jersey-cell-64-52-3",
+          "parentRegion": "new-jersey",
+          "country": "US",
+          "ways": 46677,
+          "edges": 96323,
+          "addressNodes": 0,
+          "bytes": 2412655,
+          "peakEstimate": 19603100,
+          "bbox": [
+            38.9624647,
+            -75.085094,
+            40.05712,
+            -74.0538267
+          ]
+        },
+        {
+          "id": "pennsylvania-hwy-cell-64-52",
+          "parentRegion": "pennsylvania",
+          "country": "US",
+          "ways": 12460,
+          "edges": 13074,
+          "addressNodes": 0,
+          "bytes": 376151,
+          "peakEstimate": 2734364,
+          "bbox": [
+            39.685092,
+            -76.075885,
+            40.0762045,
+            -75.02718
+          ]
+        },
+        {
+          "id": "pennsylvania-hwy-cell-65-52",
+          "parentRegion": "pennsylvania",
+          "country": "US",
+          "ways": 34761,
+          "edges": 37217,
+          "addressNodes": 0,
+          "bytes": 1397754,
+          "peakEstimate": 8520722,
+          "bbox": [
+            39.9656854,
+            -76.0891655,
+            42.0868991,
+            -74.6930603
+          ]
+        },
+        {
+          "id": "pennsylvania-hwy-cell-65-51",
+          "parentRegion": "pennsylvania",
+          "country": "US",
+          "ways": 25824,
+          "edges": 28022,
+          "addressNodes": 0,
+          "bytes": 1379544,
+          "peakEstimate": 7132412,
+          "bbox": [
+            39.9136206,
+            -78.110225,
+            42.0809796,
+            -75.8800206
+          ]
+        },
+        {
+          "id": "pennsylvania-hwy-cell-64-51",
+          "parentRegion": "pennsylvania",
+          "country": "US",
+          "ways": 4866,
+          "edges": 5193,
+          "addressNodes": 0,
+          "bytes": 240716,
+          "peakEstimate": 1282458,
+          "bbox": [
+            39.6399343,
+            -78.0591867,
+            40.0526713,
+            -75.9447077
+          ]
+        },
+        {
+          "id": "pennsylvania-hwy-cell-65-49",
+          "parentRegion": "pennsylvania",
+          "country": "US",
+          "ways": 14464,
+          "edges": 15531,
+          "addressNodes": 0,
+          "bytes": 615792,
+          "peakEstimate": 3621240,
+          "bbox": [
+            39.939634,
+            -80.574952,
+            42.0654926,
+            -79.8442943
+          ]
+        },
+        {
+          "id": "pennsylvania-hwy-cell-65-50",
+          "parentRegion": "pennsylvania",
+          "country": "US",
+          "ways": 23146,
+          "edges": 25712,
+          "addressNodes": 0,
+          "bytes": 1367528,
+          "peakEstimate": 6756202,
+          "bbox": [
+            39.939634,
+            -80.1343185,
+            42.0654926,
+            -77.8186478
+          ]
+        },
+        {
+          "id": "pennsylvania-hwy-cell-66-51",
+          "parentRegion": "pennsylvania",
+          "country": "US",
+          "ways": 240,
+          "edges": 258,
+          "addressNodes": 0,
+          "bytes": 18064,
+          "peakEstimate": 77134,
+          "bbox": [
+            41.9274129,
+            -77.8946146,
+            42.0809796,
+            -75.9597382
+          ]
+        },
+        {
+          "id": "pennsylvania-hwy-cell-66-52",
+          "parentRegion": "pennsylvania",
+          "country": "US",
+          "ways": 53,
+          "edges": 56,
+          "addressNodes": 0,
+          "bytes": 12213,
+          "peakEstimate": 35186,
+          "bbox": [
+            41.9156891,
+            -76.0147101,
+            42.0868991,
+            -75.2958465
+          ]
+        },
+        {
+          "id": "pennsylvania-hwy-cell-64-50",
+          "parentRegion": "pennsylvania",
+          "country": "US",
+          "ways": 2310,
+          "edges": 2619,
+          "addressNodes": 0,
+          "bytes": 164574,
+          "peakEstimate": 738880,
+          "bbox": [
+            39.6635362,
+            -80.096123,
+            40.0767579,
+            -77.9656906
+          ]
+        },
+        {
+          "id": "pennsylvania-hwy-cell-64-49",
+          "parentRegion": "pennsylvania",
+          "country": "US",
+          "ways": 706,
+          "edges": 764,
+          "addressNodes": 0,
+          "bytes": 49016,
+          "peakEstimate": 219420,
+          "bbox": [
+            39.6644925,
+            -80.5511953,
+            40.0636021,
+            -79.9507946
+          ]
+        },
+        {
+          "id": "pennsylvania-hwy-cell-66-50",
+          "parentRegion": "pennsylvania",
+          "country": "US",
+          "ways": 818,
+          "edges": 879,
+          "addressNodes": 0,
+          "bytes": 43646,
+          "peakEstimate": 222016,
+          "bbox": [
+            41.8929582,
+            -80.042768,
+            42.281185,
+            -78.115314
+          ]
+        },
+        {
+          "id": "pennsylvania-hwy-cell-66-49",
+          "parentRegion": "pennsylvania",
+          "country": "US",
+          "ways": 1680,
+          "edges": 1776,
+          "addressNodes": 0,
+          "bytes": 64455,
+          "peakEstimate": 397882,
+          "bbox": [
+            41.9302981,
+            -80.4424693,
+            42.179678,
+            -79.950716
+          ]
+        },
+        {
+          "id": "virginia-hwy-cell-63-51",
+          "parentRegion": "virginia",
+          "country": "US",
+          "ways": 39005,
+          "edges": 44381,
+          "addressNodes": 0,
+          "bytes": 2104597,
+          "peakEstimate": 11153688,
+          "bbox": [
+            36.4490654,
+            -78.208522,
+            38.1336615,
+            -75.948856
+          ]
+        },
+        {
+          "id": "virginia-hwy-cell-64-51",
+          "parentRegion": "virginia",
+          "country": "US",
+          "ways": 33673,
+          "edges": 37476,
+          "addressNodes": 0,
+          "bytes": 1504082,
+          "peakEstimate": 8752282,
+          "bbox": [
+            37.778228,
+            -78.208522,
+            39.3263766,
+            -76.463154
+          ]
+        },
+        {
+          "id": "virginia-hwy-cell-63-50",
+          "parentRegion": "virginia",
+          "country": "US",
+          "ways": 12728,
+          "edges": 16282,
+          "addressNodes": 0,
+          "bytes": 1614268,
+          "peakEstimate": 6087896,
+          "bbox": [
+            36.449739,
+            -80.091259,
+            38.0822796,
+            -77.870124
+          ]
+        },
+        {
+          "id": "virginia-hwy-cell-63-49",
+          "parentRegion": "virginia",
+          "country": "US",
+          "ways": 7428,
+          "edges": 9208,
+          "addressNodes": 0,
+          "bytes": 1035337,
+          "peakEstimate": 3779024,
+          "bbox": [
+            36.5027557,
+            -82.1135891,
+            37.9474838,
+            -79.911158
+          ]
+        },
+        {
+          "id": "virginia-hwy-cell-63-48",
+          "parentRegion": "virginia",
+          "country": "US",
+          "ways": 2974,
+          "edges": 3787,
+          "addressNodes": 0,
+          "bytes": 529798,
+          "peakEstimate": 1828416,
+          "bbox": [
+            36.5673363,
+            -83.661994,
+            37.5651874,
+            -81.8913668
+          ]
+        },
+        {
+          "id": "virginia-hwy-cell-64-50",
+          "parentRegion": "virginia",
+          "country": "US",
+          "ways": 8742,
+          "edges": 10957,
+          "addressNodes": 0,
+          "bytes": 931060,
+          "peakEstimate": 3668230,
+          "bbox": [
+            37.778228,
+            -79.9500228,
+            39.4451725,
+            -77.88444
+          ]
+        },
+        {
+          "id": "virginia-hwy-cell-63-52",
+          "parentRegion": "virginia",
+          "country": "US",
+          "ways": 1927,
+          "edges": 2503,
+          "addressNodes": 0,
+          "bytes": 113456,
+          "peakEstimate": 617266,
+          "bbox": [
+            36.5392987,
+            -76.051977,
+            38.1573112,
+            -75.343806
+          ]
+        },
+        {
+          "id": "virginia-hwy-cell-64-52",
+          "parentRegion": "virginia",
+          "country": "US",
+          "ways": 50,
+          "edges": 102,
+          "addressNodes": 0,
+          "bytes": 8745,
+          "peakEstimate": 33920,
+          "bbox": [
+            37.934034,
+            -75.613954,
+            38.1573112,
+            -75.377517
+          ]
+        }
+      ],
+      "verifiedRegionalGraphs": [
+        "colorado",
+        "connecticut",
+        "delaware",
+        "district-of-columbia",
+        "maine",
+        "maryland",
+        "massachusetts",
+        "new-hampshire",
+        "new-jersey",
+        "new-mexico",
+        "rhode-island",
+        "vermont",
+        "west-virginia",
+        "wyoming"
+      ],
+      "neighborhoodShards": 46,
+      "dbRoadKm": 1228694.904000017,
+      "dbWayRecords": 2274216,
+      "dbAddressNodes": 2508290,
+      "policy": "Enforces mapped one-ways and supported via-node restrictions. Coverage, access, live closures and lane legality are not certified."
+    },
+    {
+      "tier": 2,
+      "name": "TIGER county streets",
+      "partitions": 3233,
+      "usCounties": 3233,
+      "roadFeatures": 17864880,
+      "bytes": 1005644670,
+      "policy": "Offline display and street search after saving. Linework is not legal-turn guidance."
+    },
+    {
+      "tier": 1,
+      "name": "TIGER PRISECROADS primary and secondary routes",
+      "partitions": 52,
+      "edges": 637846,
+      "roadKm": 1542241,
+      "bytes": 16046856,
+      "policy": "U.S., D.C. and Puerto Rico source areas. Planning-only topology; no verified turn restrictions or lanes."
+    },
+    {
+      "tier": 0,
+      "name": "Natural Earth North America overview",
+      "partitions": 1,
+      "edges": 97943,
+      "roadKm": 1053853,
+      "policy": "Generalized source geometry and simulated planning only. Not live turn-by-turn guidance."
+    }
+  ],
+  "totals": {
+    "neighborhoodShards": 46,
+    "geofabrikGraphs": 247,
+    "highwayBackbones": 19,
+    "compactGeofabrikPacks": 213,
+    "tigerChunks": 3233,
+    "prisecStates": 52,
+    "dbOsmRoadKm": 1228694.904000017,
+    "dbOsmRoadKmPctOfUsCanadaMexicoReference": 14.8035531,
+    "allLayerUniqueKm": null,
+    "allLayerTrueRoadCoveragePct": null,
+    "note": "Road layers overlap; there is no valid sum. The OSM length ratio to the US/Canada/Mexico road inventory is not a coverage or accuracy percentage."
+  },
+  "persistence": "SHA-256 verified explicitly saved map parts in watchnav-explicit-maps-v1. The small Golden starter is separate; devices may evict storage."
+}

@@ -1,0 +1,23 @@
+{
+  "source": "georgia.osm.pbf",
+  "sourceSha256": "d2e658ef136a4c13ce1a04d2284a63e2de818d71f29b90647448298c4adfe644",
+  "extractSeconds": 66.1,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 5435508,
+    "ways_kept": 473695,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 15443,
+    "milestones": 354,
+    "openings": 8,
+    "address_nodes": 156242,
+    "nodes_seen": 45570343
+  },
+  "files": {
+    "ways.jsonl.gz": "65e10611748e38f79291fc85b820d54809a886993200e10199df5553775d1c06",
+    "restrictions.jsonl.gz": "68d8bd8d4ecaea1099f85e5db3ff017884554ec054e1246900bd4ae36567a952",
+    "addresses.jsonl.gz": "2c53d97d2d04bd6f29e4fa7db3a3318e63d0e272425c8f58722be904c6563db7",
+    "milestones.json": "9bd35b73ba358dbcfdb709cddb56afac7aa87c4f9ed66ab8a8145e3b7309b4db",
+    "openings.json": "893460ba326f6d55ce30a834e36436840d4c59cbbf356cd643aa46bdbeca3d06"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "source": "alaska.osm.pbf",
+  "sourceSha256": "b1ec68fa9d9242b803f76f863a3dc44a891d48a307959091428396a6ecaaee79",
+  "mode": "backbone",
+  "extractSeconds": 9.9,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 1197109,
+    "ways_kept": 6338,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 236,
+    "milestones": 155,
+    "openings": 2,
+    "address_nodes": 0,
+    "nodes_seen": 26106996,
+    "poi_nodes": 3624,
+    "poi_ways": 10609,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "afed8d005417219662f3d6cae1d09d7b9532cf1536cc052b6c47dc27b0e59c5a",
+    "restrictions.jsonl.gz": "415ab5fb01cfd12ceb94271ae7e657d1495bad9014d4b6ce8a9c7bf3ebf5d0c2",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "357caa3a3bc9254f01c0d4754cb5a3d5d2f20fa57c417fcd935819dd405a347d",
+    "milestones.json": "1922cf07e11bcb88b0765abe50858036b65245c08ffa89d13a5d506134aaba5c",
+    "openings.json": "a09046d1b3c5e449e3f1c23699437a5dce51c67a55e03ecba4e5e6920e7ada0e"
+  }
+}

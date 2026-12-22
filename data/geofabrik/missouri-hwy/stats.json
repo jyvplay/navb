@@ -1,0 +1,28 @@
+{
+  "source": "missouri.osm.pbf",
+  "sourceSha256": "bc76d7ebfdfb777f9d2ede6bcc93dcabc766e8ac72c20e6027c875c8686bfa18",
+  "mode": "backbone",
+  "extractSeconds": 22.9,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 2551636,
+    "ways_kept": 65064,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 6129,
+    "milestones": 202,
+    "openings": 0,
+    "address_nodes": 0,
+    "nodes_seen": 27503394,
+    "poi_nodes": 12727,
+    "poi_ways": 42733,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "b6db54191bce03933375e5a3541bd9997efd3aa87fd842e468919fd342a8a4bf",
+    "restrictions.jsonl.gz": "0f26db1d657bd1cb8dcb39d2c24c5b3f898e2f51fd4f351dde0327f0bd609c2c",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "ab1ee9ba0c20b96634e0e655e12592e535412c62da1163320a8d59df5e6d8eb8",
+    "milestones.json": "2926371cba8a66b481d2d9749b5f5c6962a43123230b3651e89a65e2ecf50186",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

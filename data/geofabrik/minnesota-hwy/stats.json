@@ -1,0 +1,28 @@
+{
+  "source": "minnesota.osm.pbf",
+  "sourceSha256": "7a8fef9399bd2af795ea1a7c0ae20efcb6e1919aa61e0d8ba09d9d86e265b713",
+  "mode": "backbone",
+  "extractSeconds": 29,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 3421981,
+    "ways_kept": 79091,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 2722,
+    "milestones": 27,
+    "openings": 1,
+    "address_nodes": 0,
+    "nodes_seen": 40094795,
+    "poi_nodes": 13565,
+    "poi_ways": 49883,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "c687e8d90a30bdbf8828f9f77dc6052d528c863b4fd8ac3d6fed053da71d8121",
+    "restrictions.jsonl.gz": "87c953452801ff78c118d0571cc4f71f552568c0b54b758bc266bc0ebd2a4c54",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "f2c33744503d60969ab8748bad5e03e240abb1857e995b0513c95798477a2c5a",
+    "milestones.json": "8f574a46a3f4cc7a4198e573e2888bba55b89c292b28ebb8d80bb5aa4ba50685",
+    "openings.json": "453770b07895a21746806a9c8d0c9ee207c768f198bbd746c7767bb9b798b758"
+  }
+}

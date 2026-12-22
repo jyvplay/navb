@@ -1,0 +1,31 @@
+{
+  "type": "Decorative topographic plate, not used for routing",
+  "intervalMetres": 25,
+  "source": "Mapzen / Tilezen Terrarium, AWS Open Data; USGS 3DEP and other sources as covered.",
+  "tiles": [
+    {
+      "x": 849,
+      "y": 1554,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/849/1554.png",
+      "sha256": "52e2f62bee78f5bd5c1d8248f90d0bdafb3fe63ed5ab83843dd027a41fdbc876"
+    },
+    {
+      "x": 850,
+      "y": 1554,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/850/1554.png",
+      "sha256": "5f5aae1fae84a7fff605ecd8ef94c166d75fa2cbcd7029fc282ee2061892560a"
+    },
+    {
+      "x": 849,
+      "y": 1555,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/849/1555.png",
+      "sha256": "d5934547076e9ff055166e389c2a9845ffd0cf5917ace01e696aad6bbb19ac98"
+    },
+    {
+      "x": 850,
+      "y": 1555,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/850/1555.png",
+      "sha256": "3ac97f3e4c01b3024bbe8cc7b8d4bcb18943bbd113738b585e3ebb50673ee090"
+    }
+  ]
+}

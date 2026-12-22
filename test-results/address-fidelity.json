@@ -1,0 +1,13 @@
+{
+  "testedAt": "2026-12-18T05:17:21.019Z",
+  "passed": true,
+  "exactAddresses": 21773,
+  "exactSample": {
+    "label": "1600 Pennsylvania Avenue Northwest, Washington",
+    "lat": 38.8974728,
+    "lon": -77.0365505,
+    "osmNodeId": 4957653990
+  },
+  "rangeInterpolated": true,
+  "navigationUsesOnlyExactWna1": true
+}

@@ -1,0 +1,28 @@
+{
+  "source": "vermont.osm.pbf",
+  "sourceSha256": "fceaa5ee04739504cb4a520d1a28d69e1d8c6771269ef9c905a9f4fbc14d94d7",
+  "mode": "backbone",
+  "extractSeconds": 5,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 439211,
+    "ways_kept": 7781,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 705,
+    "milestones": 6,
+    "openings": 1,
+    "address_nodes": 0,
+    "nodes_seen": 6131753,
+    "poi_nodes": 3296,
+    "poi_ways": 7801,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "952629fc2ec26eedbdb18d778b28c5a7ed1c1c1d3de5d39fc5c22162643c6b5a",
+    "restrictions.jsonl.gz": "602fcab8ddc6a40c3e1e28b39997f9802426e495e25f37a68c327b5181782f92",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "fd5c6937da387b5bc935d4a0b879f15d2231cc16c5181de3c84323db413cf53b",
+    "milestones.json": "a835700ac47f070117dcf19618bc51f625c6ab0d3a035972534bfa1c7c7fdf50",
+    "openings.json": "876f83803a7e77b3d7aed35733c918f05c41973d55df88506a8a4c96f8ee85e9"
+  }
+}

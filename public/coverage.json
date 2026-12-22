@@ -1,0 +1,6196 @@
+{
+  "measuredAt": "2026-12-18T12:21:26.451Z",
+  "civic": null,
+  "pharmacy24": null,
+  "museums": null,
+  "directedGraphs": {
+    "shards": 293,
+    "neighborhoods": 46,
+    "regionalAndMetro": 247,
+    "states": 15,
+    "subregions": 213,
+    "backbones": 19,
+    "bytes": 297274038,
+    "addressNodes": 2500007,
+    "seamGroups": 37,
+    "verifiedJoins": 1055,
+    "crossings": 38724,
+    "note": "SHA-256 verified directed graph files. Seam groups are connectivity of installed shards, not continental access or legal-turn certification."
+  },
+  "routing": {
+    "cataloged": 407,
+    "installedVerified": 46,
+    "regions": [
+      "albuquerque-center",
+      "austin-center",
+      "boise-center",
+      "boston-center",
+      "calgary-center",
+      "chicago-center",
+      "cleveland-center",
+      "columbus-center",
+      "dallas-center",
+      "denver-center",
+      "detroit-center",
+      "golden-approach-center",
+      "golden-center",
+      "golden-sixth-center",
+      "golden-south-table-center",
+      "guadalajara-center",
+      "houston-center",
+      "indianapolis-center",
+      "jacksonville-center",
+      "kansas-city-center",
+      "los-angeles-center",
+      "madison-center",
+      "manhattan-center",
+      "mexico-city-center",
+      "miami-center",
+      "milwaukee-center",
+      "minneapolis-center",
+      "moab-center",
+      "monterrey-center",
+      "montreal-center",
+      "nashville-center",
+      "new-orleans-center",
+      "omaha-center",
+      "philadelphia-center",
+      "phoenix-center",
+      "pittsburgh-center",
+      "raleigh-center",
+      "san-francisco-center",
+      "savannah-center",
+      "seattle-center",
+      "springfield-center",
+      "st-louis-center",
+      "toronto-center",
+      "tulsa-center",
+      "vancouver-center",
+      "wichita-center"
+    ],
+    "addrPacksVerified": 46,
+    "addrRecords": 17183,
+    "addrBytes": 190683,
+    "v4Shards": 46,
+    "ways": 9245,
+    "edges": 11894,
+    "nodes": 9343,
+    "bytes": 333528,
+    "restrictionTriples": 703,
+    "restrictionRelations": 1498,
+    "restrictionRelationsEnforced": 703,
+    "usCaSubdivisionPct": 46.875
+  },
+  "tiger": {
+    "cataloged": 3233,
+    "installedVerified": 3233,
+    "usCounties": 3233,
+    "intlMetros": 0,
+    "roads": 17864880,
+    "usRoads": 17864880,
+    "bytes": 1005644670,
+    "usCountyPct": 100,
+    "usTigerRoadFeaturePctApprox": 100.0031
+  },
+  "catalogs": {
+    "cachedTerrain": {
+      "verified": 44,
+      "bytes": 4710682
+    },
+    "starterAerial": {
+      "verified": 4,
+      "bytes": 1137976
+    },
+    "city": {
+      "cataloged": 181,
+      "present": 106,
+      "roads": 144299,
+      "bytes": 2799350
+    },
+    "packs": {
+      "cataloged": 30,
+      "present": 0,
+      "ways": 0,
+      "addresses": 0,
+      "bytes": 0
+    },
+    "detailedScenes": {
+      "cataloged": 12,
+      "present": 0,
+      "buildings": 0,
+      "bytes": 0
+    },
+    "regionalScenes": {
+      "verified": 0,
+      "footprints": 0,
+      "recordedHeights": 0,
+      "bytes": 0
+    },
+    "structureSeeds": {
+      "cataloged": 11,
+      "present": 0,
+      "buildings": 0,
+      "bytes": 0
+    },
+    "prisec": {
+      "cataloged": 52,
+      "present": 52,
+      "edges": 637846,
+      "nodes": 296118,
+      "km": 1542241,
+      "bytes": 16046856,
+      "states": [
+        "AK",
+        "AL",
+        "AR",
+        "AZ",
+        "CA",
+        "CO",
+        "CT",
+        "DC",
+        "DE",
+        "FL",
+        "GA",
+        "HI",
+        "IA",
+        "ID",
+        "IL",
+        "IN",
+        "KS",
+        "KY",
+        "LA",
+        "MA",
+        "MD",
+        "ME",
+        "MI",
+        "MN",
+        "MO",
+        "MS",
+        "MT",
+        "NC",
+        "ND",
+        "NE",
+        "NH",
+        "NJ",
+        "NM",
+        "NV",
+        "NY",
+        "OH",
+        "OK",
+        "OR",
+        "PA",
+        "PR",
+        "RI",
+        "SC",
+        "SD",
+        "TN",
+        "TX",
+        "UT",
+        "VA",
+        "VT",
+        "WA",
+        "WI",
+        "WV",
+        "WY"
+      ]
+    }
+  },
+  "postgres": {
+    "osmWays": 2274216,
+    "geofabrikWays": 1698691,
+    "addresses": 2508290,
+    "regionReceipts": 176,
+    "highwayMilestones": 19413,
+    "medianCrossovers": 213,
+    "citySectors": 185,
+    "roadPacks": 0,
+    "towns": 10727,
+    "naturalFeatures": 33147,
+    "pois": 897568,
+    "poiByCategory": {
+      "autorepair": {
+        "places": 17108,
+        "taggedAddress": 9641,
+        "named": 15163
+      },
+      "bar": {
+        "places": 12620,
+        "taggedAddress": 6198,
+        "named": 11950
+      },
+      "campsite": {
+        "places": 29213,
+        "taggedAddress": 825,
+        "named": 10245
+      },
+      "cityhall": {
+        "places": 5587,
+        "taggedAddress": 2755,
+        "named": 5298
+      },
+      "college": {
+        "places": 7615,
+        "taggedAddress": 1878,
+        "named": 7153
+      },
+      "emergency": {
+        "places": 16326,
+        "taggedAddress": 6029,
+        "named": 14868
+      },
+      "food": {
+        "places": 146064,
+        "taggedAddress": 82659,
+        "named": 138776
+      },
+      "fuel": {
+        "places": 38403,
+        "taggedAddress": 10380,
+        "named": 30233
+      },
+      "landmark": {
+        "places": 12220,
+        "taggedAddress": 3140,
+        "named": 11289
+      },
+      "mall": {
+        "places": 3288,
+        "taggedAddress": 717,
+        "named": 2320
+      },
+      "park": {
+        "places": 47005,
+        "taggedAddress": 4881,
+        "named": 47005
+      },
+      "parking": {
+        "places": 429964,
+        "taggedAddress": 3204,
+        "named": 17165
+      },
+      "pharmacy24": {
+        "places": 458,
+        "taggedAddress": 160,
+        "named": 457
+      },
+      "rvpark": {
+        "places": 1522,
+        "taggedAddress": 460,
+        "named": 1114
+      },
+      "school": {
+        "places": 3699,
+        "taggedAddress": 1694,
+        "named": 3690
+      },
+      "service": {
+        "places": 48838,
+        "taggedAddress": 12547,
+        "named": 27261
+      },
+      "trailhead": {
+        "places": 3083,
+        "taggedAddress": 39,
+        "named": 2253
+      },
+      "viewpoint": {
+        "places": 8485,
+        "taggedAddress": 13,
+        "named": 2997
+      },
+      "worship": {
+        "places": 66070,
+        "taggedAddress": 23440,
+        "named": 57191
+      }
+    },
+    "regions": "arizona-hwy, austin-center, boise-center, calgary-center, chicago-center, cleveland-center, colorado, columbus-center, connecticut, dallas-center, delaware, detroit-center, district-of-columbia, guadalajara-center, houston-center, indianapolis-center, jacksonville-center, kansas-city-center, los-angeles-center, madison-center, maine, manhattan-center, maryland, massachusetts, mexico-city-center, mexico-hwy-cell-52-41, mexico-hwy-cell-52-42, mexico-hwy-cell-52-43, mexico-hwy-cell-52-44, mexico-hwy-cell-53-38, mexico-hwy-cell-53-39, mexico-hwy-cell-53-40, mexico-hwy-cell-53-41, mexico-hwy-cell-53-42, mexico-hwy-cell-53-43, mexico-hwy-cell-53-44, mexico-hwy-cell-53-45, mexico-hwy-cell-54-37, mexico-hwy-cell-54-38, mexico-hwy-cell-54-39, mexico-hwy-cell-54-40, mexico-hwy-cell-54-41, mexico-hwy-cell-54-42, mexico-hwy-cell-54-43, mexico-hwy-cell-54-44, mexico-hwy-cell-54-45, mexico-hwy-cell-54-46, mexico-hwy-cell-55-37, mexico-hwy-cell-55-38, mexico-hwy-cell-55-39, mexico-hwy-cell-55-40, mexico-hwy-cell-55-41, mexico-hwy-cell-55-44, mexico-hwy-cell-55-45, mexico-hwy-cell-55-46, mexico-hwy-cell-56-34, mexico-hwy-cell-56-35, mexico-hwy-cell-56-36, mexico-hwy-cell-56-37, mexico-hwy-cell-56-38, mexico-hwy-cell-56-39, mexico-hwy-cell-56-40, mexico-hwy-cell-56-41, mexico-hwy-cell-57-33, mexico-hwy-cell-57-34, mexico-hwy-cell-57-35, mexico-hwy-cell-57-36, mexico-hwy-cell-57-37, mexico-hwy-cell-57-38, mexico-hwy-cell-57-39, mexico-hwy-cell-57-40, mexico-hwy-cell-57-41, mexico-hwy-cell-58-32, mexico-hwy-cell-58-33, mexico-hwy-cell-58-34, mexico-hwy-cell-58-35, mexico-hwy-cell-58-36, mexico-hwy-cell-58-37, mexico-hwy-cell-58-38, mexico-hwy-cell-58-39, mexico-hwy-cell-58-40, mexico-hwy-cell-58-41, mexico-hwy-cell-59-32, mexico-hwy-cell-59-33, mexico-hwy-cell-59-34, mexico-hwy-cell-59-35, mexico-hwy-cell-59-36, mexico-hwy-cell-59-37, mexico-hwy-cell-59-38, mexico-hwy-cell-59-39, mexico-hwy-cell-59-40, mexico-hwy-cell-60-31, mexico-hwy-cell-60-32, mexico-hwy-cell-60-33, mexico-hwy-cell-60-34, mexico-hwy-cell-60-35, mexico-hwy-cell-60-36, mexico-hwy-cell-60-37, mexico-hwy-cell-61-31, mexico-hwy-cell-61-32, mexico-hwy-cell-61-33, miami-center, milwaukee-center, minneapolis-center, moab-center, monterrey-center, montreal-center, nashville-center, new-brunswick, new-hampshire, new-jersey, new-mexico, new-orleans-center, omaha-center, pennsylvania-hwy-cell-64-49, pennsylvania-hwy-cell-64-50, pennsylvania-hwy-cell-64-51, pennsylvania-hwy-cell-64-52, pennsylvania-hwy-cell-65-49, pennsylvania-hwy-cell-65-50, pennsylvania-hwy-cell-65-51, pennsylvania-hwy-cell-65-52, pennsylvania-hwy-cell-66-49, pennsylvania-hwy-cell-66-50, pennsylvania-hwy-cell-66-51, pennsylvania-hwy-cell-66-52, philadelphia-center, phoenix-center, pittsburgh-center, raleigh-center, rhode-island, san-francisco-center, savannah-center, seattle-center, springfield-center, st-louis-center, toronto-center, tulsa-center, vancouver-center, vermont, virginia-hwy-cell-63-48, virginia-hwy-cell-63-49, virginia-hwy-cell-63-50, virginia-hwy-cell-63-51, virginia-hwy-cell-63-52, virginia-hwy-cell-64-50, virginia-hwy-cell-64-51, virginia-hwy-cell-64-52, west-virginia, wichita-center, wyoming"
+  },
+  "realWorldPercentages": {
+    "osmWaysVsAllNaRoads": null,
+    "addressNodesVsAllPhysicalNaAddresses": null,
+    "routableRoadKmPctOfNorthAmerica": 14.8035531,
+    "routableRoadKmPctOfUS": 15.0287747,
+    "addressPctOfNorthAmerica": 1.1479588,
+    "addressPctOfUSDeliveryPoints": 1.4907545,
+    "usCountiesWithTigerChunk": 3233,
+    "usTigerRoadFeaturesApprox": 17864880,
+    "usCaSubdivisionsWithRoutableShard": 30,
+    "countySourceDirectoryPct": 100,
+    "usRoadKm": 1015945.1680999974,
+    "usAddressNodes": 2489560,
+    "note": "US ratios use the DB rows assigned to verified US routing areas. The North America comparison is to US/Canada/Mexico reference totals only (not all of geographic North America). Mapped centreline lengths and tagged nodes are not a survey of physical roads or addresses.",
+    "denominators": {
+      "usPublicRoadKm": 6760000,
+      "canadaRoadKm": 1130000,
+      "mexicoRoadKm": 410000,
+      "usAddresses": 167000000,
+      "canadaDwellings": 16300000,
+      "mexicoDwellings": 35200000,
+      "usCounties": 3233,
+      "usCanadaSubdivisions": 64,
+      "usTigerRoadFeaturesApprox": 17864334,
+      "northAmericaAddresses": 218500000,
+      "northAmericaRoadKm": 8300000
+    }
+  },
+  "naOverview": {
+    "source": "Natural Earth 10m Roads – North America supplement v4.1 (public domain; signed routes + unnumbered secondary/local connectors)",
+    "builtAt": "2026-12-09T07:33:08.545Z",
+    "nodes": 68210,
+    "edges": 97943,
+    "signedEdges": 65812,
+    "unnumberedEdges": 32131,
+    "names": 9201,
+    "signedDesignations": 8847,
+    "vertices": 758831,
+    "totalKm": 1053853,
+    "signedKm": 806482,
+    "unnumberedKm": 247371,
+    "datasetSharePct": 99.96,
+    "mainComponent": 0,
+    "mainComponentPct": 98.1,
+    "components": 180,
+    "bridges": {
+      "A": 399,
+      "C": 38,
+      "D": 29,
+      "F": 985
+    },
+    "binaryBytes": 4002730,
+    "snapM": 45,
+    "simplifyDeg": 0.0007,
+    "coordScale": 100000,
+    "geomScale": 10000,
+    "lenUnitM": 10,
+    "unnamedExcluded": 0,
+    "unnumberedIncluded": 20685,
+    "indexBits": 32,
+    "typeKm": {
+      "Unpaved": 54107,
+      "OtherPaved": 345490,
+      "Secondary": 286707,
+      "Primary": 244862,
+      "Freeway": 98460,
+      "Ferry": 4144,
+      "Winter": 3776,
+      "Tollway": 16306
+    }
+  },
+  "fieldAtlas": {
+    "neighborhoods": 46,
+    "locations": [
+      "Albuquerque, NM",
+      "Austin, TX",
+      "Boise, ID",
+      "Boston, MA",
+      "Calgary, AB",
+      "Chicago, IL",
+      "Cleveland, OH",
+      "Columbus, OH",
+      "Dallas, TX",
+      "Denver, CO",
+      "Detroit, MI",
+      "Golden US-6 approach, CO",
+      "Golden, CO",
+      "Golden Sixth Avenue corridor, CO",
+      "Golden South Table streets, CO",
+      "Guadalajara, JAL",
+      "Houston, TX",
+      "Indianapolis, IN",
+      "Jacksonville, FL",
+      "Kansas City, MO",
+      "Los Angeles, CA",
+      "Madison, WI",
+      "New York, NY",
+      "Mexico City, CMX",
+      "Miami, FL",
+      "Milwaukee, WI",
+      "Minneapolis, MN",
+      "Moab, UT",
+      "Monterrey, NL",
+      "Montreal, QC",
+      "Nashville, TN",
+      "New Orleans, LA",
+      "Omaha, NE",
+      "Philadelphia, PA",
+      "Phoenix, AZ",
+      "Pittsburgh, PA",
+      "Raleigh, NC",
+      "San Francisco, CA",
+      "Savannah, GA",
+      "Seattle, WA",
+      "Springfield, IL",
+      "St. Louis, MO",
+      "Toronto, ON",
+      "Tulsa, OK",
+      "Vancouver, BC",
+      "Wichita, KS"
+    ],
+    "countySources": 3233,
+    "countyUniverse": 3233,
+    "bundledBuildings": 32731,
+    "bundledBytes": 2475294,
+    "roadKm": 1228694.904000017,
+    "wholeStatesInstalled": 14,
+    "structureSeedCells": 0,
+    "structureSeedBuildings": 0,
+    "structureSeedBytes": 0
+  },
+  "upstreamCatalog": {
+    "regions": 38,
+    "ways": 7409231,
+    "edges": 13991399,
+    "nodes": 10989647,
+    "addressNodes": 4908654,
+    "restrictions": 132311,
+    "bytes": 472260990,
+    "milestones": 7112,
+    "openings": 47,
+    "note": "Geofabrik catalog totals include archived receipts. See separately measured verified regional packs for available files."
+  },
+  "backbone": {
+    "regions": 19,
+    "byCountry": {
+      "US": 17,
+      "CA": 1,
+      "MX": 1
+    },
+    "ways": 948088,
+    "edges": 1115187,
+    "bytes": 51173615,
+    "poiBytes": 12201039,
+    "pois": 899623,
+    "poiCategories": {
+      "college": 7619,
+      "bar": 12638,
+      "worship": 66199,
+      "school": 3705,
+      "mall": 3290,
+      "park": 47164,
+      "rvpark": 1532,
+      "campsite": 29366,
+      "autorepair": 17136,
+      "pharmacy24": 458
+    },
+    "poiRegionsWithNewCategories": 19,
+    "poiNamed": 407334,
+    "poiTaggedAddress": 171004,
+    "regionIds": [
+      "arizona-hwy",
+      "colorado-hwy",
+      "connecticut-hwy",
+      "delaware-hwy",
+      "district-of-columbia-hwy",
+      "maine-hwy",
+      "maryland-hwy",
+      "massachusetts-hwy",
+      "mexico-hwy",
+      "new-brunswick-hwy",
+      "new-hampshire-hwy",
+      "new-jersey-hwy",
+      "new-mexico-hwy",
+      "pennsylvania-hwy",
+      "rhode-island-hwy",
+      "vermont-hwy",
+      "virginia-hwy",
+      "west-virginia-hwy",
+      "wyoming-hwy"
+    ],
+    "note": "Highway tier: motorway to secondary plus tertiary roads that carry a ref. Not local streets. Places are OSM-tagged nodes and closed ways; relations are not resolved. High-school/mall/park categories exist only in poiRegionsWithNewCategories regions."
+  },
+  "internationalRegional": [
+    {
+      "id": "new-brunswick",
+      "country": "CA",
+      "ways": 46054,
+      "edges": 69369,
+      "addressNodes": 18269,
+      "bytes": 2703881
+    }
+  ],
+  "geofabrikSummary": {
+    "catalogedStates": 36,
+    "totalUsJurisdictions": 51,
+    "remainingStates": [
+      {
+        "id": "alabama",
+        "abbr": "AL",
+        "name": "Alabama"
+      },
+      {
+        "id": "alaska",
+        "abbr": "AK",
+        "name": "Alaska"
+      },
+      {
+        "id": "arizona",
+        "abbr": "AZ",
+        "name": "Arizona"
+      },
+      {
+        "id": "arkansas",
+        "abbr": "AR",
+        "name": "Arkansas"
+      },
+      {
+        "id": "california",
+        "abbr": "CA",
+        "name": "California"
+      },
+      {
+        "id": "florida",
+        "abbr": "FL",
+        "name": "Florida"
+      },
+      {
+        "id": "georgia",
+        "abbr": "GA",
+        "name": "Georgia"
+      },
+      {
+        "id": "hawaii",
+        "abbr": "HI",
+        "name": "Hawaii"
+      },
+      {
+        "id": "idaho",
+        "abbr": "ID",
+        "name": "Idaho"
+      },
+      {
+        "id": "illinois",
+        "abbr": "IL",
+        "name": "Illinois"
+      },
+      {
+        "id": "indiana",
+        "abbr": "IN",
+        "name": "Indiana"
+      },
+      {
+        "id": "iowa",
+        "abbr": "IA",
+        "name": "Iowa"
+      },
+      {
+        "id": "kansas",
+        "abbr": "KS",
+        "name": "Kansas"
+      },
+      {
+        "id": "kentucky",
+        "abbr": "KY",
+        "name": "Kentucky"
+      },
+      {
+        "id": "louisiana",
+        "abbr": "LA",
+        "name": "Louisiana"
+      },
+      {
+        "id": "michigan",
+        "abbr": "MI",
+        "name": "Michigan"
+      },
+      {
+        "id": "minnesota",
+        "abbr": "MN",
+        "name": "Minnesota"
+      },
+      {
+        "id": "mississippi",
+        "abbr": "MS",
+        "name": "Mississippi"
+      },
+      {
+        "id": "missouri",
+        "abbr": "MO",
+        "name": "Missouri"
+      },
+      {
+        "id": "montana",
+        "abbr": "MT",
+        "name": "Montana"
+      },
+      {
+        "id": "nebraska",
+        "abbr": "NE",
+        "name": "Nebraska"
+      },
+      {
+        "id": "nevada",
+        "abbr": "NV",
+        "name": "Nevada"
+      },
+      {
+        "id": "new-york",
+        "abbr": "NY",
+        "name": "New York"
+      },
+      {
+        "id": "north-carolina",
+        "abbr": "NC",
+        "name": "North Carolina"
+      },
+      {
+        "id": "north-dakota",
+        "abbr": "ND",
+        "name": "North Dakota"
+      },
+      {
+        "id": "ohio",
+        "abbr": "OH",
+        "name": "Ohio"
+      },
+      {
+        "id": "oklahoma",
+        "abbr": "OK",
+        "name": "Oklahoma"
+      },
+      {
+        "id": "oregon",
+        "abbr": "OR",
+        "name": "Oregon"
+      },
+      {
+        "id": "pennsylvania",
+        "abbr": "PA",
+        "name": "Pennsylvania"
+      },
+      {
+        "id": "south-carolina",
+        "abbr": "SC",
+        "name": "South Carolina"
+      },
+      {
+        "id": "south-dakota",
+        "abbr": "SD",
+        "name": "South Dakota"
+      },
+      {
+        "id": "tennessee",
+        "abbr": "TN",
+        "name": "Tennessee"
+      },
+      {
+        "id": "texas",
+        "abbr": "TX",
+        "name": "Texas"
+      },
+      {
+        "id": "utah",
+        "abbr": "UT",
+        "name": "Utah"
+      },
+      {
+        "id": "virginia",
+        "abbr": "VA",
+        "name": "Virginia"
+      },
+      {
+        "id": "washington",
+        "abbr": "WA",
+        "name": "Washington"
+      },
+      {
+        "id": "wisconsin",
+        "abbr": "WI",
+        "name": "Wisconsin"
+      }
+    ],
+    "installedStatePacks": 14,
+    "installedStateIds": [
+      "colorado",
+      "connecticut",
+      "delaware",
+      "district-of-columbia",
+      "maine",
+      "maryland",
+      "massachusetts",
+      "new-hampshire",
+      "new-jersey",
+      "new-mexico",
+      "rhode-island",
+      "vermont",
+      "west-virginia",
+      "wyoming"
+    ],
+    "verifiedSubregions": [
+      {
+        "id": "colorado-cell-63-35",
+        "parentRegion": "colorado",
+        "country": "US",
+        "ways": 3155,
+        "edges": 5526,
+        "addressNodes": 0,
+        "bytes": 273950,
+        "peakEstimate": 1418928,
+        "bbox": [
+          36.966729,
+          -109.1801794,
+          38.2241198,
+          -107.948334
+        ]
+      },
+      {
+        "id": "colorado-cell-63-36",
+        "parentRegion": "colorado",
+        "country": "US",
+        "ways": 9331,
+        "edges": 16508,
+        "addressNodes": 0,
+        "bytes": 713891,
+        "peakEstimate": 4046078,
+        "bbox": [
+          36.8083334,
+          -108.0873727,
+          38.1315146,
+          -105.8745087
+        ]
+      },
+      {
+        "id": "colorado-cell-63-37",
+        "parentRegion": "colorado",
+        "country": "US",
+        "ways": 8941,
+        "edges": 16745,
+        "addressNodes": 0,
+        "bytes": 700314,
+        "peakEstimate": 4055890,
+        "bbox": [
+          36.918545,
+          -106.1435196,
+          38.1826015,
+          -103.7881695
+        ]
+      },
+      {
+        "id": "colorado-cell-63-38",
+        "parentRegion": "colorado",
+        "country": "US",
+        "ways": 3209,
+        "edges": 6408,
+        "addressNodes": 0,
+        "bytes": 191926,
+        "peakEstimate": 1376984,
+        "bbox": [
+          36.915466,
+          -104.2752922,
+          38.0976777,
+          -101.761357
+        ]
+      },
+      {
+        "id": "colorado-cell-63-39",
+        "parentRegion": "colorado",
+        "country": "US",
+        "ways": 15,
+        "edges": 23,
+        "addressNodes": 0,
+        "bytes": 2939,
+        "peakEstimate": 10488,
+        "bbox": [
+          37.010356,
+          -102.046342,
+          38.017371,
+          -101.761357
+        ]
+      },
+      {
+        "id": "colorado-cell-64-35",
+        "parentRegion": "colorado",
+        "country": "US",
+        "ways": 13707,
+        "edges": 22753,
+        "addressNodes": 0,
+        "bytes": 981579,
+        "peakEstimate": 5560702,
+        "bbox": [
+          37.7747513,
+          -109.2741078,
+          40.1109852,
+          -107.778358
+        ]
+      },
+      {
+        "id": "colorado-cell-64-36",
+        "parentRegion": "colorado",
+        "country": "US",
+        "ways": 21132,
+        "edges": 36144,
+        "addressNodes": 0,
+        "bytes": 1863738,
+        "peakEstimate": 9526000,
+        "bbox": [
+          37.8357578,
+          -108.1539006,
+          40.0551901,
+          -105.8941347
+        ]
+      },
+      {
+        "id": "colorado-cell-64-37-0",
+        "parentRegion": "colorado",
+        "country": "US",
+        "ways": 8002,
+        "edges": 15180,
+        "addressNodes": 0,
+        "bytes": 660733,
+        "peakEstimate": 3748248,
+        "bbox": [
+          37.8517111,
+          -106.1435196,
+          39.1295086,
+          -104.8964185
+        ]
+      },
+      {
+        "id": "colorado-cell-64-37-1",
+        "parentRegion": "colorado",
+        "country": "US",
+        "ways": 33569,
+        "edges": 63901,
+        "addressNodes": 0,
+        "bytes": 1620209,
+        "peakEstimate": 13003500,
+        "bbox": [
+          37.897214,
+          -105.0798069,
+          39.1694517,
+          -103.7881695
+        ]
+      },
+      {
+        "id": "colorado-cell-64-37-2-0",
+        "parentRegion": "colorado",
+        "country": "US",
+        "ways": 1601,
+        "edges": 3425,
+        "addressNodes": 0,
+        "bytes": 218477,
+        "peakEstimate": 1012046,
+        "bbox": [
+          38.6940898,
+          -106.181991,
+          39.5651811,
+          -105.4304874
+        ]
+      },
+      {
+        "id": "colorado-cell-64-37-2-1",
+        "parentRegion": "colorado",
+        "country": "US",
+        "ways": 3781,
+        "edges": 7150,
+        "addressNodes": 0,
+        "bytes": 350343,
+        "peakEstimate": 1861820,
+        "bbox": [
+          38.9331619,
+          -105.7869392,
+          39.5419643,
+          -104.9427436
+        ]
+      },
+      {
+        "id": "colorado-cell-64-37-2-2",
+        "parentRegion": "colorado",
+        "country": "US",
+        "ways": 3533,
+        "edges": 5646,
+        "addressNodes": 0,
+        "bytes": 303374,
+        "peakEstimate": 1539302,
+        "bbox": [
+          39.4566956,
+          -106.1057568,
+          40.0577223,
+          -105.40788
+        ]
+      },
+      {
+        "id": "colorado-cell-64-37-2-3",
+        "parentRegion": "colorado",
+        "country": "US",
+        "ways": 61319,
+        "edges": 99313,
+        "addressNodes": 0,
+        "bytes": 2472405,
+        "peakEstimate": 20057526,
+        "bbox": [
+          39.4491665,
+          -105.6107145,
+          40.0485134,
+          -104.9589472
+        ]
+      },
+      {
+        "id": "colorado-cell-64-37-3-0",
+        "parentRegion": "colorado",
+        "country": "US",
+        "ways": 16322,
+        "edges": 28603,
+        "addressNodes": 0,
+        "bytes": 1002487,
+        "peakEstimate": 6505402,
+        "bbox": [
+          38.9472681,
+          -105.1183829,
+          39.5659395,
+          -104.3689402
+        ]
+      },
+      {
+        "id": "colorado-cell-64-37-3-1",
+        "parentRegion": "colorado",
+        "country": "US",
+        "ways": 1061,
+        "edges": 2126,
+        "addressNodes": 0,
+        "bytes": 80824,
+        "peakEstimate": 496730,
+        "bbox": [
+          38.8629628,
+          -104.5509675,
+          39.5649422,
+          -103.7209525
+        ]
+      },
+      {
+        "id": "colorado-cell-64-37-3-2-0",
+        "parentRegion": "colorado",
+        "country": "US",
+        "ways": 45297,
+        "edges": 72873,
+        "addressNodes": 0,
+        "bytes": 1772579,
+        "peakEstimate": 14556078,
+        "bbox": [
+          39.4658029,
+          -105.0348207,
+          39.7821836,
+          -104.7081812
+        ]
+      },
+      {
+        "id": "colorado-cell-64-37-3-2-1",
+        "parentRegion": "colorado",
+        "country": "US",
+        "ways": 9404,
+        "edges": 15863,
+        "addressNodes": 0,
+        "bytes": 514694,
+        "peakEstimate": 3484094,
+        "bbox": [
+          39.4629051,
+          -104.7919493,
+          39.810512,
+          -104.4331944
+        ]
+      },
+      {
+        "id": "colorado-cell-64-37-3-2-2",
+        "parentRegion": "colorado",
+        "country": "US",
+        "ways": 33141,
+        "edges": 54672,
+        "addressNodes": 0,
+        "bytes": 1119842,
+        "peakEstimate": 10436664,
+        "bbox": [
+          39.7162314,
+          -105.0388863,
+          40.0728977,
+          -104.67805
+        ]
+      },
+      {
+        "id": "colorado-cell-64-37-3-2-3",
+        "parentRegion": "colorado",
+        "country": "US",
+        "ways": 5512,
+        "edges": 9428,
+        "addressNodes": 0,
+        "bytes": 207180,
+        "peakEstimate": 1841910,
+        "bbox": [
+          39.715268,
+          -104.7970553,
+          40.0993339,
+          -104.338422
+        ]
+      },
+      {
+        "id": "colorado-cell-64-37-3-3",
+        "parentRegion": "colorado",
+        "country": "US",
+        "ways": 1669,
+        "edges": 2985,
+        "addressNodes": 0,
+        "bytes": 90226,
+        "peakEstimate": 648572,
+        "bbox": [
+          39.4043802,
+          -104.602708,
+          40.116811,
+          -103.8445844
+        ]
+      },
+      {
+        "id": "colorado-cell-64-38",
+        "parentRegion": "colorado",
+        "country": "US",
+        "ways": 10877,
+        "edges": 22770,
+        "addressNodes": 0,
+        "bytes": 585919,
+        "peakEstimate": 4630430,
+        "bbox": [
+          37.8239983,
+          -104.0760035,
+          40.351208,
+          -101.696897
+        ]
+      },
+      {
+        "id": "colorado-cell-64-39",
+        "parentRegion": "colorado",
+        "country": "US",
+        "ways": 39,
+        "edges": 54,
+        "addressNodes": 0,
+        "bytes": 4951,
+        "peakEstimate": 20498,
+        "bbox": [
+          38.015301,
+          -102.0539784,
+          40.003095,
+          -101.696897
+        ]
+      },
+      {
+        "id": "colorado-cell-65-35",
+        "parentRegion": "colorado",
+        "country": "US",
+        "ways": 973,
+        "edges": 1728,
+        "addressNodes": 0,
+        "bytes": 189355,
+        "peakEstimate": 669484,
+        "bbox": [
+          39.837102,
+          -109.3304634,
+          41.4899309,
+          -107.8190971
+        ]
+      },
+      {
+        "id": "colorado-cell-65-36",
+        "parentRegion": "colorado",
+        "country": "US",
+        "ways": 4747,
+        "edges": 8177,
+        "addressNodes": 0,
+        "bytes": 588112,
+        "peakEstimate": 2509954,
+        "bbox": [
+          39.8740467,
+          -108.1151941,
+          41.1792684,
+          -105.875464
+        ]
+      },
+      {
+        "id": "colorado-cell-65-37",
+        "parentRegion": "colorado",
+        "country": "US",
+        "ways": 51225,
+        "edges": 90590,
+        "addressNodes": 0,
+        "bytes": 2575025,
+        "peakEstimate": 19127298,
+        "bbox": [
+          39.7389043,
+          -106.1057568,
+          41.1647085,
+          -103.8397158
+        ]
+      },
+      {
+        "id": "colorado-cell-65-38",
+        "parentRegion": "colorado",
+        "country": "US",
+        "ways": 6665,
+        "edges": 16555,
+        "addressNodes": 0,
+        "bytes": 427995,
+        "peakEstimate": 3374560,
+        "bbox": [
+          39.7060149,
+          -104.2008677,
+          41.1850346,
+          -101.725828
+        ]
+      },
+      {
+        "id": "colorado-cell-65-39",
+        "parentRegion": "colorado",
+        "country": "US",
+        "ways": 18,
+        "edges": 20,
+        "addressNodes": 0,
+        "bytes": 6336,
+        "peakEstimate": 17716,
+        "bbox": [
+          39.9846992,
+          -102.0518257,
+          40.9887614,
+          -101.725828
+        ]
+      },
+      {
+        "id": "connecticut-cell-65-53-0",
+        "parentRegion": "connecticut",
+        "country": "US",
+        "ways": 628,
+        "edges": 1089,
+        "addressNodes": 0,
+        "bytes": 33378,
+        "peakEstimate": 238612,
+        "bbox": [
+          40.9908224,
+          -73.6715105,
+          41.0376933,
+          -73.5204193
+        ]
+      },
+      {
+        "id": "connecticut-cell-65-53-2",
+        "parentRegion": "connecticut",
+        "country": "US",
+        "ways": 44188,
+        "edges": 79544,
+        "addressNodes": 0,
+        "bytes": 2833184,
+        "peakEstimate": 18099302,
+        "bbox": [
+          40.9908224,
+          -73.7289765,
+          42.0499264,
+          -72.9497363
+        ]
+      },
+      {
+        "id": "connecticut-cell-65-53-3-0",
+        "parentRegion": "connecticut",
+        "country": "US",
+        "ways": 14485,
+        "edges": 26158,
+        "addressNodes": 0,
+        "bytes": 858993,
+        "peakEstimate": 5809956,
+        "bbox": [
+          41.2047682,
+          -73.047832,
+          41.5542154,
+          -72.4548303
+        ]
+      },
+      {
+        "id": "connecticut-cell-65-53-3-1",
+        "parentRegion": "connecticut",
+        "country": "US",
+        "ways": 8075,
+        "edges": 14615,
+        "addressNodes": 0,
+        "bytes": 537025,
+        "peakEstimate": 3396560,
+        "bbox": [
+          41.2567444,
+          -72.5643513,
+          41.5800605,
+          -71.9541312
+        ]
+      },
+      {
+        "id": "connecticut-cell-65-53-3-2",
+        "parentRegion": "connecticut",
+        "country": "US",
+        "ways": 33362,
+        "edges": 58405,
+        "addressNodes": 0,
+        "bytes": 1870701,
+        "peakEstimate": 12752442,
+        "bbox": [
+          41.4550318,
+          -73.0661656,
+          42.0577017,
+          -72.4411751
+        ]
+      },
+      {
+        "id": "connecticut-cell-65-53-3-3",
+        "parentRegion": "connecticut",
+        "country": "US",
+        "ways": 11149,
+        "edges": 20039,
+        "addressNodes": 0,
+        "bytes": 885422,
+        "peakEstimate": 4943222,
+        "bbox": [
+          41.4378539,
+          -72.5568387,
+          42.0344465,
+          -71.9395561
+        ]
+      },
+      {
+        "id": "connecticut-cell-65-54",
+        "parentRegion": "connecticut",
+        "country": "US",
+        "ways": 5727,
+        "edges": 9985,
+        "addressNodes": 0,
+        "bytes": 449746,
+        "peakEstimate": 2493280,
+        "bbox": [
+          41.3070086,
+          -72.0692224,
+          42.0395353,
+          -71.626869
+        ]
+      },
+      {
+        "id": "connecticut-cell-66-53",
+        "parentRegion": "connecticut",
+        "country": "US",
+        "ways": 2806,
+        "edges": 4851,
+        "addressNodes": 0,
+        "bytes": 234263,
+        "peakEstimate": 1245588,
+        "bbox": [
+          41.9376033,
+          -73.488892,
+          42.090669,
+          -71.9541849
+        ]
+      },
+      {
+        "id": "connecticut-cell-66-54",
+        "parentRegion": "connecticut",
+        "country": "US",
+        "ways": 362,
+        "edges": 665,
+        "addressNodes": 0,
+        "bytes": 36614,
+        "peakEstimate": 180664,
+        "bbox": [
+          41.9389892,
+          -72.0589301,
+          42.070362,
+          -71.783165
+        ]
+      },
+      {
+        "id": "golden-front-range-local",
+        "parentRegion": "colorado",
+        "country": "US",
+        "ways": 5661,
+        "edges": 9088,
+        "addressNodes": 780,
+        "bytes": 241754,
+        "bbox": [
+          39.6631358,
+          -105.3953318,
+          39.8404343,
+          -105.1096735
+        ]
+      },
+      {
+        "id": "maine-cell-66-54",
+        "parentRegion": "maine",
+        "country": "US",
+        "ways": 24132,
+        "edges": 45234,
+        "addressNodes": 0,
+        "bytes": 1857342,
+        "peakEstimate": 10884848,
+        "bbox": [
+          43.0706833,
+          -71.0740784,
+          44.107805,
+          -69.965451
+        ]
+      },
+      {
+        "id": "maine-cell-66-55",
+        "parentRegion": "maine",
+        "country": "US",
+        "ways": 6162,
+        "edges": 11076,
+        "addressNodes": 0,
+        "bytes": 390776,
+        "peakEstimate": 2577102,
+        "bbox": [
+          43.70137,
+          -70.064568,
+          44.1086641,
+          -68.6019068
+        ]
+      },
+      {
+        "id": "maine-cell-67-54",
+        "parentRegion": "maine",
+        "country": "US",
+        "ways": 15342,
+        "edges": 27390,
+        "addressNodes": 0,
+        "bytes": 1096268,
+        "peakEstimate": 6597404,
+        "bbox": [
+          43.8664095,
+          -71.1286452,
+          46.0928655,
+          -69.8380959
+        ]
+      },
+      {
+        "id": "maine-cell-67-55",
+        "parentRegion": "maine",
+        "country": "US",
+        "ways": 34430,
+        "edges": 61139,
+        "addressNodes": 0,
+        "bytes": 2367971,
+        "peakEstimate": 14420018,
+        "bbox": [
+          43.8620881,
+          -70.1672165,
+          46.1094288,
+          -67.8592657
+        ]
+      },
+      {
+        "id": "maine-cell-67-56",
+        "parentRegion": "maine",
+        "country": "US",
+        "ways": 4806,
+        "edges": 8220,
+        "addressNodes": 0,
+        "bytes": 378307,
+        "peakEstimate": 2092444,
+        "bbox": [
+          44.3800403,
+          -68.2529114,
+          46.1019038,
+          -66.876676
+        ]
+      },
+      {
+        "id": "maine-cell-68-54",
+        "parentRegion": "maine",
+        "country": "US",
+        "ways": 95,
+        "edges": 109,
+        "addressNodes": 0,
+        "bytes": 19914,
+        "peakEstimate": 59774,
+        "bbox": [
+          45.8804857,
+          -70.3488535,
+          46.6020761,
+          -69.8659035
+        ]
+      },
+      {
+        "id": "maine-cell-68-55",
+        "parentRegion": "maine",
+        "country": "US",
+        "ways": 4752,
+        "edges": 8022,
+        "addressNodes": 0,
+        "bytes": 540509,
+        "peakEstimate": 2412044,
+        "bbox": [
+          45.864281,
+          -70.1146115,
+          47.4879931,
+          -67.8509071
+        ]
+      },
+      {
+        "id": "maine-cell-68-56",
+        "parentRegion": "maine",
+        "country": "US",
+        "ways": 3033,
+        "edges": 5622,
+        "addressNodes": 0,
+        "bytes": 212501,
+        "peakEstimate": 1330262,
+        "bbox": [
+          45.864281,
+          -68.1654937,
+          47.2767682,
+          -67.6663802
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-52-41",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 488,
+        "edges": 658,
+        "addressNodes": 0,
+        "bytes": 71344,
+        "peakEstimate": 252924,
+        "bbox": [
+          15.6616856,
+          -97.5837783,
+          16.1303103,
+          -95.9617513
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-52-42",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 44,
+        "edges": 44,
+        "addressNodes": 0,
+        "bytes": 6559,
+        "peakEstimate": 20962,
+        "bbox": [
+          15.8131958,
+          -96.0650058,
+          16.0472614,
+          -95.3992777
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-52-43",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 1252,
+        "edges": 1697,
+        "addressNodes": 0,
+        "bytes": 121092,
+        "peakEstimate": 514534,
+        "bbox": [
+          14.5626182,
+          -93.8094583,
+          16.1056661,
+          -91.9648809
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-52-44",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 24,
+        "edges": 26,
+        "addressNodes": 0,
+        "bytes": 4634,
+        "peakEstimate": 14224,
+        "bbox": [
+          15.6398964,
+          -92.048606,
+          16.1056661,
+          -91.7110783
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-53-38",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 355,
+        "edges": 512,
+        "addressNodes": 0,
+        "bytes": 14004,
+        "peakEstimate": 104528,
+        "bbox": [
+          17.9326832,
+          -102.494559,
+          18.0281118,
+          -101.964728
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-53-39",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 830,
+        "edges": 1175,
+        "addressNodes": 0,
+        "bytes": 81494,
+        "peakEstimate": 350082,
+        "bbox": [
+          16.8988573,
+          -102.0555856,
+          18.1160587,
+          -99.9195378
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-53-40",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 2882,
+        "edges": 3869,
+        "addressNodes": 0,
+        "bytes": 351463,
+        "peakEstimate": 1340944,
+        "bbox": [
+          16.1905096,
+          -100.0535136,
+          18.1077892,
+          -97.7819923
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-53-41",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 3386,
+        "edges": 3970,
+        "addressNodes": 0,
+        "bytes": 482582,
+        "peakEstimate": 1643052,
+        "bbox": [
+          15.9434082,
+          -98.0459095,
+          18.077543,
+          -95.9214592
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-53-42",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 2318,
+        "edges": 3002,
+        "addressNodes": 0,
+        "bytes": 229567,
+        "peakEstimate": 946048,
+        "bbox": [
+          15.9593666,
+          -96.0644598,
+          18.0966349,
+          -93.9362356
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-53-43",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 4334,
+        "edges": 6355,
+        "addressNodes": 0,
+        "bytes": 414360,
+        "peakEstimate": 1828828,
+        "bbox": [
+          15.8583325,
+          -94.0735169,
+          18.1168203,
+          -91.7341138
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-53-44",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 641,
+        "edges": 792,
+        "addressNodes": 0,
+        "bytes": 109672,
+        "peakEstimate": 354440,
+        "bbox": [
+          15.8583325,
+          -92.2537127,
+          18.2486203,
+          -90.4052698
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-53-45",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 16,
+        "edges": 16,
+        "addressNodes": 0,
+        "bytes": 6268,
+        "peakEstimate": 16380,
+        "bbox": [
+          17.8594064,
+          -89.4594236,
+          18.4949724,
+          -88.8018331
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-54-37",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 1213,
+        "edges": 1611,
+        "addressNodes": 0,
+        "bytes": 83212,
+        "peakEstimate": 415378,
+        "bbox": [
+          18.8759793,
+          -105.3471139,
+          20.0432411,
+          -103.9051236
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-54-38",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 4665,
+        "edges": 6181,
+        "addressNodes": 0,
+        "bytes": 355906,
+        "peakEstimate": 1686364,
+        "bbox": [
+          17.9663004,
+          -104.0627989,
+          20.2902773,
+          -101.9049351
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-54-39",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 5821,
+        "edges": 7403,
+        "addressNodes": 0,
+        "bytes": 553526,
+        "peakEstimate": 2312898,
+        "bbox": [
+          17.9369535,
+          -102.067536,
+          20.1309979,
+          -99.8179317
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-54-40",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 48971,
+        "edges": 63883,
+        "addressNodes": 0,
+        "bytes": 2164004,
+        "peakEstimate": 14053878,
+        "bbox": [
+          17.8546359,
+          -100.1507419,
+          20.038873,
+          -97.9243465
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-54-41",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 8932,
+        "edges": 11826,
+        "addressNodes": 0,
+        "bytes": 766579,
+        "peakEstimate": 3428832,
+        "bbox": [
+          17.9248261,
+          -98.1014595,
+          20.1441873,
+          -95.7804558
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-54-42",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 1978,
+        "edges": 2847,
+        "addressNodes": 0,
+        "bytes": 156343,
+        "peakEstimate": 761256,
+        "bbox": [
+          17.9348233,
+          -96.1018781,
+          19.0618587,
+          -93.8147089
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-54-43",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 1789,
+        "edges": 2811,
+        "addressNodes": 0,
+        "bytes": 129496,
+        "peakEstimate": 688898,
+        "bbox": [
+          17.8901437,
+          -94.0434681,
+          18.6650111,
+          -91.7341138
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-54-44",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 1520,
+        "edges": 2621,
+        "addressNodes": 0,
+        "bytes": 111205,
+        "peakEstimate": 621866,
+        "bbox": [
+          17.8902876,
+          -92.1033161,
+          20.0291119,
+          -89.882186
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-54-45",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 1013,
+        "edges": 1688,
+        "addressNodes": 0,
+        "bytes": 88108,
+        "peakEstimate": 434462,
+        "bbox": [
+          17.8872411,
+          -90.2744132,
+          20.1425195,
+          -87.7590553
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-54-46",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 47,
+        "edges": 51,
+        "addressNodes": 0,
+        "bytes": 9266,
+        "peakEstimate": 27732,
+        "bbox": [
+          18.2686907,
+          -88.1109461,
+          20.1279514,
+          -87.4305068
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-55-37",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 3799,
+        "edges": 4960,
+        "addressNodes": 0,
+        "bytes": 229495,
+        "peakEstimate": 1229514,
+        "bbox": [
+          19.9303026,
+          -105.5497691,
+          22.0768612,
+          -103.940348
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-55-38",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 14984,
+        "edges": 20791,
+        "addressNodes": 0,
+        "bytes": 689787,
+        "peakEstimate": 4543688,
+        "bbox": [
+          19.913331,
+          -104.0726669,
+          22.3592896,
+          -101.6532581
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-55-39",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 18460,
+        "edges": 24918,
+        "addressNodes": 0,
+        "bytes": 746791,
+        "peakEstimate": 5285930,
+        "bbox": [
+          19.9123144,
+          -102.1613003,
+          22.2816061,
+          -99.9167241
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-55-40",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 7266,
+        "edges": 9542,
+        "addressNodes": 0,
+        "bytes": 611066,
+        "peakEstimate": 2743626,
+        "bbox": [
+          19.8399048,
+          -100.1632683,
+          22.3810706,
+          -97.8838464
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-55-41",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 2736,
+        "edges": 3318,
+        "addressNodes": 0,
+        "bytes": 277957,
+        "peakEstimate": 1101378,
+        "bbox": [
+          19.928675,
+          -98.1714443,
+          22.1701352,
+          -96.5866746
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-55-44",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 451,
+        "edges": 662,
+        "addressNodes": 0,
+        "bytes": 26116,
+        "peakEstimate": 152430,
+        "bbox": [
+          19.8047811,
+          -90.4533849,
+          21.1667781,
+          -89.7323209
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-55-45",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 6874,
+        "edges": 9973,
+        "addressNodes": 0,
+        "bytes": 306177,
+        "peakEstimate": 2106222,
+        "bbox": [
+          19.7591682,
+          -90.3808934,
+          21.5951331,
+          -87.450031
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-55-46",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 4868,
+        "edges": 7642,
+        "addressNodes": 0,
+        "bytes": 189243,
+        "peakEstimate": 1509788,
+        "bbox": [
+          19.8028528,
+          -88.3341381,
+          21.4424337,
+          -86.7460177
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-56-34",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 291,
+        "edges": 327,
+        "addressNodes": 0,
+        "bytes": 24548,
+        "peakEstimate": 101684,
+        "bbox": [
+          22.9136517,
+          -110.3008072,
+          24.0459523,
+          -109.8940945
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-56-35",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 931,
+        "edges": 1376,
+        "addressNodes": 0,
+        "bytes": 57236,
+        "peakEstimate": 323910,
+        "bbox": [
+          22.8781182,
+          -110.1196307,
+          24.0277073,
+          -109.4278544
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-56-36",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 1388,
+        "edges": 2000,
+        "addressNodes": 0,
+        "bytes": 92832,
+        "peakEstimate": 494652,
+        "bbox": [
+          22.8674082,
+          -107.0283215,
+          24.0944683,
+          -105.9585332
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-56-37",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 1914,
+        "edges": 2480,
+        "addressNodes": 0,
+        "bytes": 201824,
+        "peakEstimate": 810832,
+        "bbox": [
+          21.9596908,
+          -106.059005,
+          24.0512189,
+          -103.8699058
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-56-38",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 4560,
+        "edges": 6567,
+        "addressNodes": 0,
+        "bytes": 290916,
+        "peakEstimate": 1609682,
+        "bbox": [
+          21.8132282,
+          -104.0501516,
+          24.1300796,
+          -101.6875841
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-56-39",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 4120,
+        "edges": 6020,
+        "addressNodes": 0,
+        "bytes": 215212,
+        "peakEstimate": 1347132,
+        "bbox": [
+          21.8763692,
+          -102.2482402,
+          24.3597249,
+          -99.8663855
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-56-40",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 2376,
+        "edges": 3357,
+        "addressNodes": 0,
+        "bytes": 213874,
+        "peakEstimate": 964004,
+        "bbox": [
+          21.804513,
+          -100.1632683,
+          24.2243591,
+          -97.7731711
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-56-41",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 957,
+        "edges": 1569,
+        "addressNodes": 0,
+        "bytes": 58076,
+        "peakEstimate": 354518,
+        "bbox": [
+          21.855513,
+          -98.0922491,
+          23.8234608,
+          -97.7322292
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-57-33",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 12,
+        "edges": 13,
+        "addressNodes": 0,
+        "bytes": 6002,
+        "peakEstimate": 15120,
+        "bbox": [
+          24.7899793,
+          -112.2347805,
+          26.1814656,
+          -111.6771466
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-57-34",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 732,
+        "edges": 1162,
+        "addressNodes": 0,
+        "bytes": 58484,
+        "peakEstimate": 295760,
+        "bbox": [
+          23.8480688,
+          -112.1234286,
+          26.1814656,
+          -109.9493498
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-57-35",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 1753,
+        "edges": 2275,
+        "addressNodes": 0,
+        "bytes": 92906,
+        "peakEstimate": 540048,
+        "bbox": [
+          23.9592811,
+          -110.1196307,
+          26.0804741,
+          -107.9335056
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-57-36",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 2840,
+        "edges": 3956,
+        "addressNodes": 0,
+        "bytes": 241679,
+        "peakEstimate": 1115862,
+        "bbox": [
+          23.9363164,
+          -108.1023668,
+          26.0391615,
+          -105.965769
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-57-37",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 2208,
+        "edges": 3098,
+        "addressNodes": 0,
+        "bytes": 197098,
+        "peakEstimate": 887860,
+        "bbox": [
+          23.8514345,
+          -106.2217896,
+          26.0512973,
+          -103.8577382
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-57-38",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 4494,
+        "edges": 6303,
+        "addressNodes": 0,
+        "bytes": 221212,
+        "peakEstimate": 1400966,
+        "bbox": [
+          23.8675008,
+          -104.1649805,
+          26.2086761,
+          -101.6419114
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-57-39",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 13179,
+        "edges": 18400,
+        "addressNodes": 0,
+        "bytes": 595169,
+        "peakEstimate": 3981972,
+        "bbox": [
+          23.7432317,
+          -102.2454697,
+          26.1972329,
+          -99.8900235
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-57-40",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 2195,
+        "edges": 3106,
+        "addressNodes": 0,
+        "bytes": 231036,
+        "peakEstimate": 965404,
+        "bbox": [
+          23.7432317,
+          -100.1126827,
+          26.1442748,
+          -97.72119
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-57-41",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 1072,
+        "edges": 1624,
+        "addressNodes": 0,
+        "bytes": 59272,
+        "peakEstimate": 366144,
+        "bbox": [
+          24.4916175,
+          -98.2183206,
+          26.049472,
+          -97.1535265
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-58-32",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 49,
+        "edges": 61,
+        "addressNodes": 0,
+        "bytes": 8636,
+        "peakEstimate": 27500,
+        "bbox": [
+          27.1385976,
+          -114.8978489,
+          28.0588765,
+          -113.5302579
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-58-33",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 209,
+        "edges": 263,
+        "addressNodes": 0,
+        "bytes": 31977,
+        "peakEstimate": 108006,
+        "bbox": [
+          25.7499049,
+          -114.0689354,
+          28.0588765,
+          -111.9466319
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-58-34",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 931,
+        "edges": 1244,
+        "addressNodes": 0,
+        "bytes": 69014,
+        "peakEstimate": 333642,
+        "bbox": [
+          25.7499049,
+          -112.1234286,
+          28.2203075,
+          -109.8952076
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-58-35",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 2041,
+        "edges": 2566,
+        "addressNodes": 0,
+        "bytes": 116346,
+        "peakEstimate": 635304,
+        "bbox": [
+          25.9366982,
+          -110.1577997,
+          28.121657,
+          -107.8881669
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-58-36",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 601,
+        "edges": 713,
+        "addressNodes": 0,
+        "bytes": 133853,
+        "peakEstimate": 405694,
+        "bbox": [
+          25.9154329,
+          -108.0713752,
+          28.083148,
+          -105.7947022
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-58-37",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 1341,
+        "edges": 1801,
+        "addressNodes": 0,
+        "bytes": 117095,
+        "peakEstimate": 521756,
+        "bbox": [
+          25.9591649,
+          -106.1999202,
+          28.2068225,
+          -103.8169545
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-58-38",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 108,
+        "edges": 141,
+        "addressNodes": 0,
+        "bytes": 24393,
+        "peakEstimate": 73190,
+        "bbox": [
+          25.833344,
+          -104.0764877,
+          27.9931658,
+          -101.7326407
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-58-39",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 1437,
+        "edges": 2047,
+        "addressNodes": 0,
+        "bytes": 104308,
+        "peakEstimate": 527112,
+        "bbox": [
+          25.9018998,
+          -102.0507735,
+          28.123398,
+          -99.7798364
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-58-40",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 2795,
+        "edges": 4387,
+        "addressNodes": 0,
+        "bytes": 146822,
+        "peakEstimate": 963788,
+        "bbox": [
+          25.9026254,
+          -100.1205942,
+          28.0065428,
+          -97.9558289
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-58-41",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 132,
+        "edges": 171,
+        "addressNodes": 0,
+        "bytes": 9857,
+        "peakEstimate": 46046,
+        "bbox": [
+          25.9335281,
+          -98.028091,
+          26.0871542,
+          -97.1832784
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-59-32",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 76,
+        "edges": 83,
+        "addressNodes": 0,
+        "bytes": 11790,
+        "peakEstimate": 37880,
+        "bbox": [
+          27.9738016,
+          -115.3051908,
+          30.0629622,
+          -113.9153942
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-59-33",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 92,
+        "edges": 111,
+        "addressNodes": 0,
+        "bytes": 19308,
+        "peakEstimate": 58356,
+        "bbox": [
+          27.8553998,
+          -114.1511629,
+          30.0899087,
+          -111.9287692
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-59-34",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 2045,
+        "edges": 3202,
+        "addressNodes": 0,
+        "bytes": 146154,
+        "peakEstimate": 783622,
+        "bbox": [
+          27.8175845,
+          -112.4654518,
+          30.107238,
+          -109.6404567
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-59-35",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 442,
+        "edges": 498,
+        "addressNodes": 0,
+        "bytes": 138873,
+        "peakEstimate": 385194,
+        "bbox": [
+          27.8175845,
+          -110.144079,
+          30.1178655,
+          -107.8066599
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-59-36",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 4434,
+        "edges": 6902,
+        "addressNodes": 0,
+        "bytes": 295613,
+        "peakEstimate": 1659170,
+        "bbox": [
+          27.9263935,
+          -108.0506095,
+          30.0750837,
+          -105.8381347
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-59-37",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 1757,
+        "edges": 2626,
+        "addressNodes": 0,
+        "bytes": 125901,
+        "peakEstimate": 661784,
+        "bbox": [
+          27.9119636,
+          -106.0908629,
+          30.0501712,
+          -103.7960402
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-59-38",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 59,
+        "edges": 59,
+        "addressNodes": 0,
+        "bytes": 10858,
+        "peakEstimate": 32470,
+        "bbox": [
+          27.4531629,
+          -104.0990853,
+          29.5052826,
+          -101.9067402
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-59-39",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 986,
+        "edges": 1532,
+        "addressNodes": 0,
+        "bytes": 66881,
+        "peakEstimate": 368540,
+        "bbox": [
+          27.9336834,
+          -102.0250726,
+          29.8172284,
+          -100.0016476
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-59-40",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 1,
+        "edges": 1,
+        "addressNodes": 0,
+        "bytes": 432,
+        "peakEstimate": 1388,
+        "bbox": [
+          27.9698102,
+          -100.0282194,
+          28.0065428,
+          -100.0016476
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-60-31",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 1109,
+        "edges": 1641,
+        "addressNodes": 0,
+        "bytes": 57562,
+        "peakEstimate": 363230,
+        "bbox": [
+          30.6597679,
+          -116.8773022,
+          32.0931335,
+          -115.7658413
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-60-32",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 300,
+        "edges": 363,
+        "addressNodes": 0,
+        "bytes": 32608,
+        "peakEstimate": 123878,
+        "bbox": [
+          29.8910796,
+          -116.1372552,
+          32.3677888,
+          -113.8522625
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-60-33",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 453,
+        "edges": 605,
+        "addressNodes": 0,
+        "bytes": 37063,
+        "peakEstimate": 168568,
+        "bbox": [
+          29.9268542,
+          -114.5180807,
+          32.0372785,
+          -111.8756813
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-60-34",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 1459,
+        "edges": 1819,
+        "addressNodes": 0,
+        "bytes": 102049,
+        "peakEstimate": 490324,
+        "bbox": [
+          29.9326001,
+          -112.0947741,
+          31.6859747,
+          -109.9306342
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-60-35",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 636,
+        "edges": 802,
+        "addressNodes": 0,
+        "bytes": 71662,
+        "peakEstimate": 275132,
+        "bbox": [
+          29.8869345,
+          -110.0751047,
+          31.5682947,
+          -107.9078047
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-60-36",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 3811,
+        "edges": 6176,
+        "addressNodes": 0,
+        "bytes": 188796,
+        "peakEstimate": 1308248,
+        "bbox": [
+          29.9048238,
+          -108.1874885,
+          31.7890993,
+          -105.9670213
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-60-37",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 61,
+        "edges": 66,
+        "addressNodes": 0,
+        "bytes": 8112,
+        "peakEstimate": 27912,
+        "bbox": [
+          29.577257,
+          -106.0945858,
+          31.4454097,
+          -104.3769968
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-61-31",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 6456,
+        "edges": 8889,
+        "addressNodes": 0,
+        "bytes": 265976,
+        "peakEstimate": 1880770,
+        "bbox": [
+          31.9519629,
+          -117.1227618,
+          32.6391224,
+          -115.9606411
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-61-32",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 3758,
+        "edges": 5457,
+        "addressNodes": 0,
+        "bytes": 145303,
+        "peakEstimate": 1114438,
+        "bbox": [
+          31.7052499,
+          -116.039712,
+          32.7332624,
+          -113.9505687
+        ]
+      },
+      {
+        "id": "mexico-hwy-cell-61-33",
+        "parentRegion": "mexico",
+        "country": "MX",
+        "ways": 25,
+        "edges": 25,
+        "addressNodes": 0,
+        "bytes": 2676,
+        "peakEstimate": 9694,
+        "bbox": [
+          31.9738752,
+          -114.0256834,
+          32.2260917,
+          -113.1315896
+        ]
+      },
+      {
+        "id": "new-hampshire-cell-66-53",
+        "parentRegion": "new-hampshire",
+        "country": "US",
+        "ways": 10991,
+        "edges": 18850,
+        "addressNodes": 0,
+        "bytes": 869516,
+        "peakEstimate": 4788228,
+        "bbox": [
+          42.69541,
+          -72.5666923,
+          44.034604,
+          -71.9052271
+        ]
+      },
+      {
+        "id": "new-hampshire-cell-66-54",
+        "parentRegion": "new-hampshire",
+        "country": "US",
+        "ways": 49982,
+        "edges": 89714,
+        "addressNodes": 0,
+        "bytes": 3860934,
+        "peakEstimate": 21775688,
+        "bbox": [
+          42.6737377,
+          -72.0832614,
+          44.0415128,
+          -70.7114083
+        ]
+      },
+      {
+        "id": "new-hampshire-cell-67-53",
+        "parentRegion": "new-hampshire",
+        "country": "US",
+        "ways": 444,
+        "edges": 820,
+        "addressNodes": 0,
+        "bytes": 42358,
+        "peakEstimate": 218668,
+        "bbox": [
+          43.9066584,
+          -72.1503217,
+          44.327532,
+          -71.9135673
+        ]
+      },
+      {
+        "id": "new-hampshire-cell-67-54",
+        "parentRegion": "new-hampshire",
+        "country": "US",
+        "ways": 7344,
+        "edges": 12329,
+        "addressNodes": 0,
+        "bytes": 633191,
+        "peakEstimate": 3276030,
+        "bbox": [
+          43.945593,
+          -72.0794914,
+          45.2932011,
+          -70.9706884
+        ]
+      },
+      {
+        "id": "new-mexico-cell-60-35",
+        "parentRegion": "new-mexico",
+        "country": "US",
+        "ways": 612,
+        "edges": 1214,
+        "addressNodes": 0,
+        "bytes": 90230,
+        "peakEstimate": 382342,
+        "bbox": [
+          31.2613417,
+          -109.1286547,
+          32.1834,
+          -107.8629079
+        ]
+      },
+      {
+        "id": "new-mexico-cell-60-36",
+        "parentRegion": "new-mexico",
+        "country": "US",
+        "ways": 2278,
+        "edges": 5549,
+        "addressNodes": 0,
+        "bytes": 122995,
+        "peakEstimate": 1098302,
+        "bbox": [
+          31.7664074,
+          -108.1358451,
+          32.1220094,
+          -105.9703419
+        ]
+      },
+      {
+        "id": "new-mexico-cell-60-37",
+        "parentRegion": "new-mexico",
+        "country": "US",
+        "ways": 162,
+        "edges": 372,
+        "addressNodes": 0,
+        "bytes": 35096,
+        "peakEstimate": 135440,
+        "bbox": [
+          31.7453706,
+          -105.9890788,
+          32.1739883,
+          -103.98111
+        ]
+      },
+      {
+        "id": "new-mexico-cell-60-38",
+        "parentRegion": "new-mexico",
+        "country": "US",
+        "ways": 19,
+        "edges": 37,
+        "addressNodes": 0,
+        "bytes": 7533,
+        "peakEstimate": 22262,
+        "bbox": [
+          31.8726411,
+          -104.030208,
+          32.215697,
+          -103.0449839
+        ]
+      },
+      {
+        "id": "new-mexico-cell-61-35",
+        "parentRegion": "new-mexico",
+        "country": "US",
+        "ways": 4667,
+        "edges": 9239,
+        "addressNodes": 0,
+        "bytes": 630678,
+        "peakEstimate": 2850988,
+        "bbox": [
+          31.8663932,
+          -109.1813644,
+          34.344007,
+          -107.7943624
+        ]
+      },
+      {
+        "id": "new-mexico-cell-61-36",
+        "parentRegion": "new-mexico",
+        "country": "US",
+        "ways": 16615,
+        "edges": 37262,
+        "addressNodes": 0,
+        "bytes": 1160647,
+        "peakEstimate": 8097482,
+        "bbox": [
+          31.9275754,
+          -108.329078,
+          34.178647,
+          -105.8571372
+        ]
+      },
+      {
+        "id": "new-mexico-cell-61-37",
+        "parentRegion": "new-mexico",
+        "country": "US",
+        "ways": 16956,
+        "edges": 38333,
+        "addressNodes": 0,
+        "bytes": 1499493,
+        "peakEstimate": 9071140,
+        "bbox": [
+          31.7453706,
+          -106.1106068,
+          34.2771503,
+          -103.7692319
+        ]
+      },
+      {
+        "id": "new-mexico-cell-61-38",
+        "parentRegion": "new-mexico",
+        "country": "US",
+        "ways": 3834,
+        "edges": 10185,
+        "addressNodes": 0,
+        "bytes": 331094,
+        "peakEstimate": 2254698,
+        "bbox": [
+          31.8726411,
+          -104.364463,
+          34.1703805,
+          -102.6721849
+        ]
+      },
+      {
+        "id": "new-mexico-cell-62-35",
+        "parentRegion": "new-mexico",
+        "country": "US",
+        "ways": 8311,
+        "edges": 15545,
+        "addressNodes": 0,
+        "bytes": 723984,
+        "peakEstimate": 3931348,
+        "bbox": [
+          33.8188679,
+          -109.3533059,
+          36.1136554,
+          -107.8481035
+        ]
+      },
+      {
+        "id": "new-mexico-cell-62-36",
+        "parentRegion": "new-mexico",
+        "country": "US",
+        "ways": 52602,
+        "edges": 103075,
+        "addressNodes": 0,
+        "bytes": 2891936,
+        "peakEstimate": 21887142,
+        "bbox": [
+          33.7237764,
+          -108.329078,
+          36.1072748,
+          -105.4755645
+        ]
+      },
+      {
+        "id": "new-mexico-cell-62-37",
+        "parentRegion": "new-mexico",
+        "country": "US",
+        "ways": 15608,
+        "edges": 30780,
+        "addressNodes": 0,
+        "bytes": 1140614,
+        "peakEstimate": 7127830,
+        "bbox": [
+          33.8366775,
+          -106.2356859,
+          36.3054375,
+          -103.740125
+        ]
+      },
+      {
+        "id": "new-mexico-cell-62-38",
+        "parentRegion": "new-mexico",
+        "country": "US",
+        "ways": 7784,
+        "edges": 18806,
+        "addressNodes": 0,
+        "bytes": 457382,
+        "peakEstimate": 3788972,
+        "bbox": [
+          33.8786447,
+          -104.408635,
+          36.086224,
+          -102.7592896
+        ]
+      },
+      {
+        "id": "new-mexico-cell-63-35",
+        "parentRegion": "new-mexico",
+        "country": "US",
+        "ways": 7555,
+        "edges": 14690,
+        "addressNodes": 0,
+        "bytes": 482425,
+        "peakEstimate": 3242370,
+        "bbox": [
+          35.7414076,
+          -109.1927971,
+          37.0534017,
+          -107.7065486
+        ]
+      },
+      {
+        "id": "new-mexico-cell-63-36",
+        "parentRegion": "new-mexico",
+        "country": "US",
+        "ways": 12404,
+        "edges": 25006,
+        "addressNodes": 0,
+        "bytes": 1104849,
+        "peakEstimate": 6127640,
+        "bbox": [
+          35.786687,
+          -108.1849849,
+          37.0999213,
+          -105.8945002
+        ]
+      },
+      {
+        "id": "new-mexico-cell-63-37",
+        "parentRegion": "new-mexico",
+        "country": "US",
+        "ways": 7054,
+        "edges": 13594,
+        "addressNodes": 0,
+        "bytes": 543426,
+        "peakEstimate": 3237096,
+        "bbox": [
+          35.8336175,
+          -106.0732321,
+          37.1851897,
+          -103.828721
+        ]
+      },
+      {
+        "id": "new-mexico-cell-63-38",
+        "parentRegion": "new-mexico",
+        "country": "US",
+        "ways": 1498,
+        "edges": 3158,
+        "addressNodes": 0,
+        "bytes": 156278,
+        "peakEstimate": 827790,
+        "bbox": [
+          35.7328289,
+          -104.4977227,
+          37.0275534,
+          -102.786919
+        ]
+      },
+      {
+        "id": "west-virginia-cell-63-48",
+        "parentRegion": "west-virginia",
+        "country": "US",
+        "ways": 3297,
+        "edges": 5672,
+        "addressNodes": 0,
+        "bytes": 271305,
+        "peakEstimate": 1465612,
+        "bbox": [
+          37.305651,
+          -82.599652,
+          38.1348116,
+          -81.8398989
+        ]
+      },
+      {
+        "id": "west-virginia-cell-63-49",
+        "parentRegion": "west-virginia",
+        "country": "US",
+        "ways": 24118,
+        "edges": 41805,
+        "addressNodes": 0,
+        "bytes": 1921545,
+        "peakEstimate": 10565016,
+        "bbox": [
+          37.143007,
+          -82.1578842,
+          38.1081949,
+          -79.9636203
+        ]
+      },
+      {
+        "id": "west-virginia-cell-63-50",
+        "parentRegion": "west-virginia",
+        "country": "US",
+        "ways": 4,
+        "edges": 14,
+        "addressNodes": 0,
+        "bytes": 2158,
+        "peakEstimate": 6900,
+        "bbox": [
+          37.9544194,
+          -80.1069352,
+          38.1052692,
+          -79.9636203
+        ]
+      },
+      {
+        "id": "west-virginia-cell-64-48",
+        "parentRegion": "west-virginia",
+        "country": "US",
+        "ways": 11461,
+        "edges": 19630,
+        "addressNodes": 0,
+        "bytes": 820727,
+        "peakEstimate": 4796344,
+        "bbox": [
+          37.867957,
+          -82.688987,
+          39.0393697,
+          -81.8398989
+        ]
+      },
+      {
+        "id": "west-virginia-cell-64-49-0",
+        "parentRegion": "west-virginia",
+        "country": "US",
+        "ways": 21953,
+        "edges": 38724,
+        "addressNodes": 0,
+        "bytes": 1677258,
+        "peakEstimate": 9490060,
+        "bbox": [
+          37.947762,
+          -82.1074967,
+          39.0730602,
+          -80.8018172
+        ]
+      },
+      {
+        "id": "west-virginia-cell-64-49-1",
+        "parentRegion": "west-virginia",
+        "country": "US",
+        "ways": 10111,
+        "edges": 16817,
+        "addressNodes": 0,
+        "bytes": 1134466,
+        "peakEstimate": 5048008,
+        "bbox": [
+          37.8738021,
+          -81.0964647,
+          39.0594968,
+          -79.9348551
+        ]
+      },
+      {
+        "id": "west-virginia-cell-64-49-2",
+        "parentRegion": "west-virginia",
+        "country": "US",
+        "ways": 6920,
+        "edges": 12648,
+        "addressNodes": 0,
+        "bytes": 549377,
+        "peakEstimate": 3097440,
+        "bbox": [
+          38.8810284,
+          -82.0333332,
+          39.6390975,
+          -80.9145488
+        ]
+      },
+      {
+        "id": "west-virginia-cell-64-49-3",
+        "parentRegion": "west-virginia",
+        "country": "US",
+        "ways": 18741,
+        "edges": 33238,
+        "addressNodes": 0,
+        "bytes": 1511479,
+        "peakEstimate": 8329014,
+        "bbox": [
+          38.9476574,
+          -81.1083191,
+          40.0425222,
+          -79.9375947
+        ]
+      },
+      {
+        "id": "west-virginia-cell-64-50",
+        "parentRegion": "west-virginia",
+        "country": "US",
+        "ways": 23506,
+        "edges": 40575,
+        "addressNodes": 0,
+        "bytes": 2091955,
+        "peakEstimate": 10700356,
+        "bbox": [
+          37.9544194,
+          -80.1069352,
+          39.7647037,
+          -77.8715004
+        ]
+      },
+      {
+        "id": "west-virginia-cell-64-51",
+        "parentRegion": "west-virginia",
+        "country": "US",
+        "ways": 6955,
+        "edges": 13491,
+        "addressNodes": 0,
+        "bytes": 413222,
+        "peakEstimate": 2970460,
+        "bbox": [
+          39.1160798,
+          -78.0763923,
+          39.6455299,
+          -77.6979248
+        ]
+      },
+      {
+        "id": "west-virginia-cell-65-49",
+        "parentRegion": "west-virginia",
+        "country": "US",
+        "ways": 6294,
+        "edges": 11803,
+        "addressNodes": 0,
+        "bytes": 419085,
+        "peakEstimate": 2736054,
+        "bbox": [
+          39.9478391,
+          -80.774023,
+          40.6448591,
+          -80.4116459
+        ]
+      },
+      {
+        "id": "maryland-cell-64-51-0",
+        "parentRegion": "maryland",
+        "country": "US",
+        "ways": 14150,
+        "edges": 25073,
+        "addressNodes": 0,
+        "bytes": 732876,
+        "peakEstimate": 5357054,
+        "bbox": [
+          38.255036,
+          -77.324819,
+          39.040038,
+          -76.937968
+        ]
+      },
+      {
+        "id": "maryland-cell-64-51-1",
+        "parentRegion": "maryland",
+        "country": "US",
+        "ways": 56055,
+        "edges": 99938,
+        "addressNodes": 0,
+        "bytes": 3102751,
+        "peakEstimate": 22010222,
+        "bbox": [
+          37.954149,
+          -77.1276584,
+          39.0549834,
+          -75.879564
+        ]
+      },
+      {
+        "id": "maryland-cell-64-51-2",
+        "parentRegion": "maryland",
+        "country": "US",
+        "ways": 45231,
+        "edges": 78642,
+        "addressNodes": 0,
+        "bytes": 2430766,
+        "peakEstimate": 17035276,
+        "bbox": [
+          38.9673394,
+          -78.0458202,
+          39.7807737,
+          -76.9125039
+        ]
+      },
+      {
+        "id": "maryland-cell-64-51-3-0-0",
+        "parentRegion": "maryland",
+        "country": "US",
+        "ways": 20595,
+        "edges": 34533,
+        "addressNodes": 0,
+        "bytes": 999529,
+        "peakEstimate": 7348606,
+        "bbox": [
+          38.961084,
+          -77.05986,
+          39.2842357,
+          -76.7084371
+        ]
+      },
+      {
+        "id": "maryland-cell-64-51-3-0-1",
+        "parentRegion": "maryland",
+        "country": "US",
+        "ways": 20928,
+        "edges": 35253,
+        "addressNodes": 0,
+        "bytes": 913305,
+        "peakEstimate": 7282706,
+        "bbox": [
+          38.9638709,
+          -76.800051,
+          39.2835614,
+          -76.4458168
+        ]
+      },
+      {
+        "id": "maryland-cell-64-51-3-0-2",
+        "parentRegion": "maryland",
+        "country": "US",
+        "ways": 11307,
+        "edges": 19448,
+        "addressNodes": 0,
+        "bytes": 646576,
+        "peakEstimate": 4359748,
+        "bbox": [
+          39.2111196,
+          -77.0689531,
+          39.5587392,
+          -76.6959321
+        ]
+      },
+      {
+        "id": "maryland-cell-64-51-3-0-3",
+        "parentRegion": "maryland",
+        "country": "US",
+        "ways": 31575,
+        "edges": 51253,
+        "addressNodes": 0,
+        "bytes": 1287249,
+        "peakEstimate": 10323628,
+        "bbox": [
+          39.2113897,
+          -76.8378323,
+          39.5587392,
+          -76.4540175
+        ]
+      },
+      {
+        "id": "maryland-cell-64-51-3-1",
+        "parentRegion": "maryland",
+        "country": "US",
+        "ways": 18791,
+        "edges": 31579,
+        "addressNodes": 0,
+        "bytes": 938532,
+        "peakEstimate": 6777030,
+        "bbox": [
+          38.9256984,
+          -76.5526609,
+          39.5405607,
+          -75.8812506
+        ]
+      },
+      {
+        "id": "maryland-cell-64-51-3-2",
+        "parentRegion": "maryland",
+        "country": "US",
+        "ways": 5685,
+        "edges": 8981,
+        "addressNodes": 0,
+        "bytes": 459023,
+        "peakEstimate": 2360826,
+        "bbox": [
+          39.4324698,
+          -77.0979328,
+          39.7599904,
+          -76.3876573
+        ]
+      },
+      {
+        "id": "maryland-cell-64-51-3-3",
+        "parentRegion": "maryland",
+        "country": "US",
+        "ways": 9325,
+        "edges": 14775,
+        "addressNodes": 0,
+        "bytes": 581382,
+        "peakEstimate": 3484308,
+        "bbox": [
+          39.4605977,
+          -76.5439903,
+          39.7670398,
+          -75.933004
+        ]
+      },
+      {
+        "id": "maryland-cell-64-50",
+        "parentRegion": "maryland",
+        "country": "US",
+        "ways": 7395,
+        "edges": 13486,
+        "addressNodes": 0,
+        "bytes": 696491,
+        "peakEstimate": 3593482,
+        "bbox": [
+          39.1699658,
+          -79.5145164,
+          39.9031226,
+          -77.9294454
+        ]
+      },
+      {
+        "id": "maryland-cell-64-52",
+        "parentRegion": "maryland",
+        "country": "US",
+        "ways": 15965,
+        "edges": 30052,
+        "addressNodes": 0,
+        "bytes": 1153678,
+        "peakEstimate": 7010690,
+        "bbox": [
+          37.9646267,
+          -76.090461,
+          39.749182,
+          -75.049959
+        ]
+      },
+      {
+        "id": "maryland-cell-63-52",
+        "parentRegion": "maryland",
+        "country": "US",
+        "ways": 421,
+        "edges": 789,
+        "addressNodes": 0,
+        "bytes": 40019,
+        "peakEstimate": 205544,
+        "bbox": [
+          37.957222,
+          -76.0250977,
+          38.1724824,
+          -75.3729885
+        ]
+      },
+      {
+        "id": "maryland-cell-63-51",
+        "parentRegion": "maryland",
+        "country": "US",
+        "ways": 88,
+        "edges": 130,
+        "addressNodes": 0,
+        "bytes": 7372,
+        "peakEstimate": 36700,
+        "bbox": [
+          37.8944807,
+          -76.516463,
+          38.024643,
+          -76.0212424
+        ]
+      },
+      {
+        "id": "massachusetts-cell-66-54-0-0",
+        "parentRegion": "massachusetts",
+        "country": "US",
+        "ways": 24396,
+        "edges": 43596,
+        "addressNodes": 0,
+        "bytes": 1741290,
+        "peakEstimate": 10351302,
+        "bbox": [
+          41.9646484,
+          -72.050461,
+          42.5493791,
+          -71.447571
+        ]
+      },
+      {
+        "id": "massachusetts-cell-66-54-0-1-0",
+        "parentRegion": "massachusetts",
+        "country": "US",
+        "ways": 9504,
+        "edges": 17575,
+        "addressNodes": 0,
+        "bytes": 622771,
+        "peakEstimate": 4003990,
+        "bbox": [
+          41.9495698,
+          -71.544688,
+          42.3078491,
+          -71.199001
+        ]
+      },
+      {
+        "id": "massachusetts-cell-66-54-0-1-1",
+        "parentRegion": "massachusetts",
+        "country": "US",
+        "ways": 18213,
+        "edges": 33119,
+        "addressNodes": 0,
+        "bytes": 991702,
+        "peakEstimate": 7061500,
+        "bbox": [
+          41.9363126,
+          -71.2995665,
+          42.3078491,
+          -70.947137
+        ]
+      },
+      {
+        "id": "massachusetts-cell-66-54-0-1-2",
+        "parentRegion": "massachusetts",
+        "country": "US",
+        "ways": 14958,
+        "edges": 26138,
+        "addressNodes": 0,
+        "bytes": 957725,
+        "peakEstimate": 5963796,
+        "bbox": [
+          42.179386,
+          -71.556697,
+          42.542133,
+          -71.199001
+        ]
+      },
+      {
+        "id": "massachusetts-cell-66-54-0-1-3",
+        "parentRegion": "massachusetts",
+        "country": "US",
+        "ways": 45587,
+        "edges": 76838,
+        "addressNodes": 0,
+        "bytes": 2087504,
+        "peakEstimate": 15763326,
+        "bbox": [
+          42.2132131,
+          -71.3049054,
+          42.5422273,
+          -70.9662881
+        ]
+      },
+      {
+        "id": "massachusetts-cell-66-54-0-2",
+        "parentRegion": "massachusetts",
+        "country": "US",
+        "ways": 8164,
+        "edges": 14278,
+        "addressNodes": 0,
+        "bytes": 610254,
+        "peakEstimate": 3464396,
+        "bbox": [
+          42.448352,
+          -72.1016502,
+          42.7534662,
+          -71.44795
+        ]
+      },
+      {
+        "id": "massachusetts-cell-66-54-0-3",
+        "parentRegion": "massachusetts",
+        "country": "US",
+        "ways": 26788,
+        "edges": 48963,
+        "addressNodes": 0,
+        "bytes": 1613366,
+        "peakEstimate": 10818392,
+        "bbox": [
+          42.464528,
+          -71.5672768,
+          42.896109,
+          -70.9394851
+        ]
+      },
+      {
+        "id": "massachusetts-cell-66-54-1",
+        "parentRegion": "massachusetts",
+        "country": "US",
+        "ways": 34772,
+        "edges": 63085,
+        "addressNodes": 0,
+        "bytes": 1990037,
+        "peakEstimate": 13778118,
+        "bbox": [
+          41.9363126,
+          -71.0504929,
+          42.899122,
+          -70.021019
+        ]
+      },
+      {
+        "id": "massachusetts-cell-66-53",
+        "parentRegion": "massachusetts",
+        "country": "US",
+        "ways": 38127,
+        "edges": 66174,
+        "addressNodes": 0,
+        "bytes": 2787627,
+        "peakEstimate": 16074066,
+        "bbox": [
+          41.9823106,
+          -73.508404,
+          42.8046084,
+          -71.924599
+        ]
+      },
+      {
+        "id": "massachusetts-cell-65-54",
+        "parentRegion": "massachusetts",
+        "country": "US",
+        "ways": 48733,
+        "edges": 93780,
+        "addressNodes": 0,
+        "bytes": 3099389,
+        "peakEstimate": 20920318,
+        "bbox": [
+          41.2402198,
+          -72.0100215,
+          42.0727725,
+          -69.9549387
+        ]
+      },
+      {
+        "id": "massachusetts-cell-65-55",
+        "parentRegion": "massachusetts",
+        "country": "US",
+        "ways": 3222,
+        "edges": 6081,
+        "addressNodes": 0,
+        "bytes": 183709,
+        "peakEstimate": 1324814,
+        "bbox": [
+          41.2402198,
+          -70.0903591,
+          42.002714,
+          -69.9372182
+        ]
+      },
+      {
+        "id": "massachusetts-cell-65-53",
+        "parentRegion": "massachusetts",
+        "country": "US",
+        "ways": 161,
+        "edges": 300,
+        "addressNodes": 0,
+        "bytes": 26643,
+        "peakEstimate": 103316,
+        "bbox": [
+          41.9823106,
+          -73.4724277,
+          42.0577017,
+          -71.9806741
+        ]
+      },
+      {
+        "id": "massachusetts-cell-66-55",
+        "parentRegion": "massachusetts",
+        "country": "US",
+        "ways": 6,
+        "edges": 9,
+        "addressNodes": 0,
+        "bytes": 1082,
+        "peakEstimate": 3798,
+        "bbox": [
+          41.970327,
+          -70.033489,
+          42.002714,
+          -70.021019
+        ]
+      },
+      {
+        "id": "new-jersey-cell-65-52-0",
+        "parentRegion": "new-jersey",
+        "country": "US",
+        "ways": 4969,
+        "edges": 9105,
+        "addressNodes": 0,
+        "bytes": 345279,
+        "peakEstimate": 2111618,
+        "bbox": [
+          39.9675779,
+          -75.2050369,
+          41.039092,
+          -74.9286378
+        ]
+      },
+      {
+        "id": "new-jersey-cell-65-52-1-0",
+        "parentRegion": "new-jersey",
+        "country": "US",
+        "ways": 29573,
+        "edges": 53067,
+        "addressNodes": 0,
+        "bytes": 1560372,
+        "peakEstimate": 11281016,
+        "bbox": [
+          39.9542214,
+          -75.0558317,
+          40.578293,
+          -74.4495447
+        ]
+      },
+      {
+        "id": "new-jersey-cell-65-52-1-1",
+        "parentRegion": "new-jersey",
+        "country": "US",
+        "ways": 45498,
+        "edges": 89159,
+        "addressNodes": 0,
+        "bytes": 2240712,
+        "peakEstimate": 18113352,
+        "bbox": [
+          39.9488333,
+          -74.5628553,
+          40.5370251,
+          -73.9737646
+        ]
+      },
+      {
+        "id": "new-jersey-cell-65-52-1-2",
+        "parentRegion": "new-jersey",
+        "country": "US",
+        "ways": 27173,
+        "edges": 47993,
+        "addressNodes": 0,
+        "bytes": 1674204,
+        "peakEstimate": 10849716,
+        "bbox": [
+          40.4525227,
+          -75.0785095,
+          41.0500163,
+          -74.4399628
+        ]
+      },
+      {
+        "id": "new-jersey-cell-65-52-1-3-0",
+        "parentRegion": "new-jersey",
+        "country": "US",
+        "ways": 28426,
+        "edges": 54353,
+        "addressNodes": 0,
+        "bytes": 1189598,
+        "peakEstimate": 10582010,
+        "bbox": [
+          40.4651211,
+          -74.562651,
+          40.7876402,
+          -74.2118008
+        ]
+      },
+      {
+        "id": "new-jersey-cell-65-52-1-3-1",
+        "parentRegion": "new-jersey",
+        "country": "US",
+        "ways": 18505,
+        "edges": 32086,
+        "addressNodes": 0,
+        "bytes": 664085,
+        "peakEstimate": 6082912,
+        "bbox": [
+          40.4756017,
+          -74.2985736,
+          40.786485,
+          -73.9967634
+        ]
+      },
+      {
+        "id": "new-jersey-cell-65-52-1-3-2",
+        "parentRegion": "new-jersey",
+        "country": "US",
+        "ways": 19149,
+        "edges": 33731,
+        "addressNodes": 0,
+        "bytes": 933510,
+        "peakEstimate": 7068426,
+        "bbox": [
+          40.716731,
+          -74.5708112,
+          41.0500163,
+          -74.2083125
+        ]
+      },
+      {
+        "id": "new-jersey-cell-65-52-1-3-3",
+        "parentRegion": "new-jersey",
+        "country": "US",
+        "ways": 40889,
+        "edges": 75020,
+        "addressNodes": 0,
+        "bytes": 1576259,
+        "peakEstimate": 14427336,
+        "bbox": [
+          40.7147406,
+          -74.3274221,
+          41.04038,
+          -73.963633
+        ]
+      },
+      {
+        "id": "new-jersey-cell-65-52-2",
+        "parentRegion": "new-jersey",
+        "country": "US",
+        "ways": 126,
+        "edges": 225,
+        "addressNodes": 0,
+        "bytes": 17987,
+        "peakEstimate": 72298,
+        "bbox": [
+          40.960245,
+          -75.1373331,
+          41.1409659,
+          -74.9154607
+        ]
+      },
+      {
+        "id": "new-jersey-cell-65-52-3",
+        "parentRegion": "new-jersey",
+        "country": "US",
+        "ways": 16371,
+        "edges": 30636,
+        "addressNodes": 0,
+        "bytes": 970374,
+        "peakEstimate": 6736952,
+        "bbox": [
+          40.942823,
+          -75.046182,
+          41.3699566,
+          -73.967636
+        ]
+      },
+      {
+        "id": "new-jersey-cell-65-53",
+        "parentRegion": "new-jersey",
+        "country": "US",
+        "ways": 12330,
+        "edges": 25037,
+        "addressNodes": 0,
+        "bytes": 528744,
+        "peakEstimate": 4831244,
+        "bbox": [
+          40.1392459,
+          -74.060062,
+          41.0536971,
+          -73.9066311
+        ]
+      },
+      {
+        "id": "new-jersey-cell-64-52-1",
+        "parentRegion": "new-jersey",
+        "country": "US",
+        "ways": 2148,
+        "edges": 5041,
+        "addressNodes": 0,
+        "bytes": 97728,
+        "peakEstimate": 951664,
+        "bbox": [
+          38.9299908,
+          -74.9706493,
+          39.043085,
+          -74.7868967
+        ]
+      },
+      {
+        "id": "new-jersey-cell-64-52-2",
+        "parentRegion": "new-jersey",
+        "country": "US",
+        "ways": 27935,
+        "edges": 56030,
+        "addressNodes": 0,
+        "bytes": 1391691,
+        "peakEstimate": 11282048,
+        "bbox": [
+          39.1936873,
+          -75.5555044,
+          40.0307745,
+          -74.882677
+        ]
+      },
+      {
+        "id": "new-jersey-cell-64-52-3",
+        "parentRegion": "new-jersey",
+        "country": "US",
+        "ways": 46677,
+        "edges": 96323,
+        "addressNodes": 0,
+        "bytes": 2412655,
+        "peakEstimate": 19603100,
+        "bbox": [
+          38.9624647,
+          -75.085094,
+          40.05712,
+          -74.0538267
+        ]
+      },
+      {
+        "id": "pennsylvania-hwy-cell-64-52",
+        "parentRegion": "pennsylvania",
+        "country": "US",
+        "ways": 12460,
+        "edges": 13074,
+        "addressNodes": 0,
+        "bytes": 376151,
+        "peakEstimate": 2734364,
+        "bbox": [
+          39.685092,
+          -76.075885,
+          40.0762045,
+          -75.02718
+        ]
+      },
+      {
+        "id": "pennsylvania-hwy-cell-65-52",
+        "parentRegion": "pennsylvania",
+        "country": "US",
+        "ways": 34761,
+        "edges": 37217,
+        "addressNodes": 0,
+        "bytes": 1397754,
+        "peakEstimate": 8520722,
+        "bbox": [
+          39.9656854,
+          -76.0891655,
+          42.0868991,
+          -74.6930603
+        ]
+      },
+      {
+        "id": "pennsylvania-hwy-cell-65-51",
+        "parentRegion": "pennsylvania",
+        "country": "US",
+        "ways": 25824,
+        "edges": 28022,
+        "addressNodes": 0,
+        "bytes": 1379544,
+        "peakEstimate": 7132412,
+        "bbox": [
+          39.9136206,
+          -78.110225,
+          42.0809796,
+          -75.8800206
+        ]
+      },
+      {
+        "id": "pennsylvania-hwy-cell-64-51",
+        "parentRegion": "pennsylvania",
+        "country": "US",
+        "ways": 4866,
+        "edges": 5193,
+        "addressNodes": 0,
+        "bytes": 240716,
+        "peakEstimate": 1282458,
+        "bbox": [
+          39.6399343,
+          -78.0591867,
+          40.0526713,
+          -75.9447077
+        ]
+      },
+      {
+        "id": "pennsylvania-hwy-cell-65-49",
+        "parentRegion": "pennsylvania",
+        "country": "US",
+        "ways": 14464,
+        "edges": 15531,
+        "addressNodes": 0,
+        "bytes": 615792,
+        "peakEstimate": 3621240,
+        "bbox": [
+          39.939634,
+          -80.574952,
+          42.0654926,
+          -79.8442943
+        ]
+      },
+      {
+        "id": "pennsylvania-hwy-cell-65-50",
+        "parentRegion": "pennsylvania",
+        "country": "US",
+        "ways": 23146,
+        "edges": 25712,
+        "addressNodes": 0,
+        "bytes": 1367528,
+        "peakEstimate": 6756202,
+        "bbox": [
+          39.939634,
+          -80.1343185,
+          42.0654926,
+          -77.8186478
+        ]
+      },
+      {
+        "id": "pennsylvania-hwy-cell-66-51",
+        "parentRegion": "pennsylvania",
+        "country": "US",
+        "ways": 240,
+        "edges": 258,
+        "addressNodes": 0,
+        "bytes": 18064,
+        "peakEstimate": 77134,
+        "bbox": [
+          41.9274129,
+          -77.8946146,
+          42.0809796,
+          -75.9597382
+        ]
+      },
+      {
+        "id": "pennsylvania-hwy-cell-66-52",
+        "parentRegion": "pennsylvania",
+        "country": "US",
+        "ways": 53,
+        "edges": 56,
+        "addressNodes": 0,
+        "bytes": 12213,
+        "peakEstimate": 35186,
+        "bbox": [
+          41.9156891,
+          -76.0147101,
+          42.0868991,
+          -75.2958465
+        ]
+      },
+      {
+        "id": "pennsylvania-hwy-cell-64-50",
+        "parentRegion": "pennsylvania",
+        "country": "US",
+        "ways": 2310,
+        "edges": 2619,
+        "addressNodes": 0,
+        "bytes": 164574,
+        "peakEstimate": 738880,
+        "bbox": [
+          39.6635362,
+          -80.096123,
+          40.0767579,
+          -77.9656906
+        ]
+      },
+      {
+        "id": "pennsylvania-hwy-cell-64-49",
+        "parentRegion": "pennsylvania",
+        "country": "US",
+        "ways": 706,
+        "edges": 764,
+        "addressNodes": 0,
+        "bytes": 49016,
+        "peakEstimate": 219420,
+        "bbox": [
+          39.6644925,
+          -80.5511953,
+          40.0636021,
+          -79.9507946
+        ]
+      },
+      {
+        "id": "pennsylvania-hwy-cell-66-50",
+        "parentRegion": "pennsylvania",
+        "country": "US",
+        "ways": 818,
+        "edges": 879,
+        "addressNodes": 0,
+        "bytes": 43646,
+        "peakEstimate": 222016,
+        "bbox": [
+          41.8929582,
+          -80.042768,
+          42.281185,
+          -78.115314
+        ]
+      },
+      {
+        "id": "pennsylvania-hwy-cell-66-49",
+        "parentRegion": "pennsylvania",
+        "country": "US",
+        "ways": 1680,
+        "edges": 1776,
+        "addressNodes": 0,
+        "bytes": 64455,
+        "peakEstimate": 397882,
+        "bbox": [
+          41.9302981,
+          -80.4424693,
+          42.179678,
+          -79.950716
+        ]
+      },
+      {
+        "id": "virginia-hwy-cell-63-51",
+        "parentRegion": "virginia",
+        "country": "US",
+        "ways": 39005,
+        "edges": 44381,
+        "addressNodes": 0,
+        "bytes": 2104597,
+        "peakEstimate": 11153688,
+        "bbox": [
+          36.4490654,
+          -78.208522,
+          38.1336615,
+          -75.948856
+        ]
+      },
+      {
+        "id": "virginia-hwy-cell-64-51",
+        "parentRegion": "virginia",
+        "country": "US",
+        "ways": 33673,
+        "edges": 37476,
+        "addressNodes": 0,
+        "bytes": 1504082,
+        "peakEstimate": 8752282,
+        "bbox": [
+          37.778228,
+          -78.208522,
+          39.3263766,
+          -76.463154
+        ]
+      },
+      {
+        "id": "virginia-hwy-cell-63-50",
+        "parentRegion": "virginia",
+        "country": "US",
+        "ways": 12728,
+        "edges": 16282,
+        "addressNodes": 0,
+        "bytes": 1614268,
+        "peakEstimate": 6087896,
+        "bbox": [
+          36.449739,
+          -80.091259,
+          38.0822796,
+          -77.870124
+        ]
+      },
+      {
+        "id": "virginia-hwy-cell-63-49",
+        "parentRegion": "virginia",
+        "country": "US",
+        "ways": 7428,
+        "edges": 9208,
+        "addressNodes": 0,
+        "bytes": 1035337,
+        "peakEstimate": 3779024,
+        "bbox": [
+          36.5027557,
+          -82.1135891,
+          37.9474838,
+          -79.911158
+        ]
+      },
+      {
+        "id": "virginia-hwy-cell-63-48",
+        "parentRegion": "virginia",
+        "country": "US",
+        "ways": 2974,
+        "edges": 3787,
+        "addressNodes": 0,
+        "bytes": 529798,
+        "peakEstimate": 1828416,
+        "bbox": [
+          36.5673363,
+          -83.661994,
+          37.5651874,
+          -81.8913668
+        ]
+      },
+      {
+        "id": "virginia-hwy-cell-64-50",
+        "parentRegion": "virginia",
+        "country": "US",
+        "ways": 8742,
+        "edges": 10957,
+        "addressNodes": 0,
+        "bytes": 931060,
+        "peakEstimate": 3668230,
+        "bbox": [
+          37.778228,
+          -79.9500228,
+          39.4451725,
+          -77.88444
+        ]
+      },
+      {
+        "id": "virginia-hwy-cell-63-52",
+        "parentRegion": "virginia",
+        "country": "US",
+        "ways": 1927,
+        "edges": 2503,
+        "addressNodes": 0,
+        "bytes": 113456,
+        "peakEstimate": 617266,
+        "bbox": [
+          36.5392987,
+          -76.051977,
+          38.1573112,
+          -75.343806
+        ]
+      },
+      {
+        "id": "virginia-hwy-cell-64-52",
+        "parentRegion": "virginia",
+        "country": "US",
+        "ways": 50,
+        "edges": 102,
+        "addressNodes": 0,
+        "bytes": 8745,
+        "peakEstimate": 33920,
+        "bbox": [
+          37.934034,
+          -75.613954,
+          38.1573112,
+          -75.377517
+        ]
+      }
+    ],
+    "installedWayRecords": 1705861,
+    "installedAddressNodes": 2480958,
+    "installedBytes": 127613302,
+    "catalogedWays": 7409231,
+    "catalogedEdges": 13991399,
+    "catalogedNodes": 10989647,
+    "catalogedAddresses": 4908654,
+    "catalogedRestrictions": 132311,
+    "catalogedBytes": 472260990,
+    "seededMilestones": 19413,
+    "seededOpenings": 213,
+    "note": "Geofabrik catalog totals include archived receipts. See separately measured verified regional packs for available files."
+  },
+  "geofabrikStates": [
+    {
+      "id": "alabama",
+      "abbr": "AL",
+      "name": "Alabama",
+      "ways": 300396,
+      "edges": 601447,
+      "nodes": 482507,
+      "shapePoints": 4049670,
+      "addrCount": 11568,
+      "restrictions": 2612,
+      "milestones": 31,
+      "openings": 0,
+      "bytes": 20806112,
+      "rawBytes": 28630987,
+      "addrBytes": 154824,
+      "sha256": "13d0e887a1f37c0c68b60188562161f765c5420742e27c641106d8572269d1c6",
+      "sourceSha256": "39fcb7b90bc37a2bb6f47e2cfe367b1be98266d91e34f2a0aa1b5e4052a4e7a1",
+      "generated": "2026-12-01T08:42:30.806Z",
+      "installed": false,
+      "addressesVerified": false,
+      "hasStatsJson": true,
+      "dbMilestones": 31,
+      "dbOpenings": 0
+    },
+    {
+      "id": "arkansas",
+      "abbr": "AR",
+      "name": "Arkansas",
+      "ways": 205810,
+      "edges": 407795,
+      "nodes": 326143,
+      "shapePoints": 2367108,
+      "addrCount": 201353,
+      "restrictions": 2043,
+      "milestones": 90,
+      "openings": 0,
+      "bytes": 13743236,
+      "rawBytes": 18657732,
+      "addrBytes": 1646704,
+      "sha256": "f903f53b43d71cae72bbdc4ae7c7bc133f35016ed3e51a56861681db5daec2d1",
+      "sourceSha256": "9a771a9a4e91157a8c3bfbc86cb67ecb97ec74b156961ae16464439a93219aa5",
+      "generated": "2026-12-01T16:27:48.066Z",
+      "installed": false,
+      "addressesVerified": false,
+      "hasStatsJson": true,
+      "dbMilestones": 90,
+      "dbOpenings": 0
+    },
+    {
+      "id": "colorado",
+      "abbr": "CO",
+      "name": "Colorado",
+      "ways": 297049,
+      "edges": 519773,
+      "nodes": 403973,
+      "shapePoints": 2940748,
+      "addrCount": 245787,
+      "restrictions": 6383,
+      "milestones": 726,
+      "openings": 1,
+      "bytes": 16695608,
+      "rawBytes": 22526347,
+      "addrBytes": 1872145,
+      "sha256": "329136f0cd66077ad71a7ffae1b87cfe2a26b1864c810ce7c4f1d734bdecccfe",
+      "sourceSha256": "85adbd06fef52c565f0e36e4a7c66cd54b0b10ee5aee9eb05210680b6081b785",
+      "generated": "2026-12-18T07:35:37.002Z",
+      "installed": true,
+      "addressesVerified": true,
+      "hasStatsJson": true,
+      "dbMilestones": 726,
+      "dbOpenings": 1
+    },
+    {
+      "id": "connecticut",
+      "abbr": "CT",
+      "name": "Connecticut",
+      "ways": 107034,
+      "edges": 189293,
+      "nodes": 148978,
+      "shapePoints": 1245237,
+      "addrCount": 1053614,
+      "restrictions": 1982,
+      "milestones": 1,
+      "openings": 0,
+      "bytes": 6756887,
+      "rawBytes": 8943722,
+      "addrBytes": 8829794,
+      "sha256": "ce331d3d86cd3e0f1958f89289766dd4dac2d6073ada3e3d454c173fe7c7ac6f",
+      "sourceSha256": "443398b2dcbe29b6a5d5f9ed23036dd1c663cb0ccdc2c4234b3b1bba1fbc78dd",
+      "generated": "2026-12-18T11:59:34.114Z",
+      "installed": true,
+      "addressesVerified": true,
+      "hasStatsJson": true,
+      "dbMilestones": 1,
+      "dbOpenings": 0
+    },
+    {
+      "id": "delaware",
+      "abbr": "DE",
+      "name": "Delaware",
+      "ways": 44031,
+      "edges": 80303,
+      "nodes": 61050,
+      "shapePoints": 336500,
+      "addrCount": 8116,
+      "restrictions": 1348,
+      "milestones": 3,
+      "openings": 0,
+      "bytes": 2179219,
+      "rawBytes": 3074772,
+      "addrBytes": 74979,
+      "sha256": "068e7fe883cdc846460b905407a001c47cf2ce1d7f2f20fdb36d63139f8a99ee",
+      "sourceSha256": "787813485c32cbd92684e50615ac66b37d50d30fa33f416cc5ccc56122159ec2",
+      "generated": "2026-12-18T07:38:37.203Z",
+      "installed": true,
+      "addressesVerified": true,
+      "hasStatsJson": true,
+      "dbMilestones": 3,
+      "dbOpenings": 0
+    },
+    {
+      "id": "district-of-columbia",
+      "abbr": "DC",
+      "name": "District of Columbia",
+      "ways": 15088,
+      "edges": 21621,
+      "nodes": 15095,
+      "shapePoints": 87565,
+      "addrCount": 21773,
+      "restrictions": 1302,
+      "milestones": 5,
+      "openings": 0,
+      "bytes": 530877,
+      "rawBytes": 737708,
+      "addrBytes": 182619,
+      "sha256": "c0da4ec21250ebcfb1ba66052c0955cd64548f53a32cdfc0ad12a51f9f4e48c7",
+      "sourceSha256": "42a1aa8af8270621864de98660d597da83d745ee10e26c7afcab6750dd2e9d2d",
+      "generated": "2026-12-18T07:38:04.508Z",
+      "installed": true,
+      "addressesVerified": true,
+      "hasStatsJson": true,
+      "dbMilestones": 5,
+      "dbOpenings": 0
+    },
+    {
+      "id": "georgia",
+      "abbr": "GA",
+      "name": "Georgia",
+      "ways": 473695,
+      "edges": 856784,
+      "nodes": 688735,
+      "shapePoints": 4629717,
+      "addrCount": 156242,
+      "restrictions": 9591,
+      "milestones": 354,
+      "openings": 8,
+      "bytes": 27517097,
+      "rawBytes": 37626236,
+      "addrBytes": 1355720,
+      "sha256": "c2ca2603c4c6d0b09ef95ff82b7a717fcc9ed3330817208a1c82d496e61266cf",
+      "sourceSha256": "d2e658ef136a4c13ce1a04d2284a63e2de818d71f29b90647448298c4adfe644",
+      "generated": "2026-12-11T17:46:42.321Z",
+      "installed": false,
+      "addressesVerified": false,
+      "hasStatsJson": true,
+      "dbMilestones": 354,
+      "dbOpenings": 8
+    },
+    {
+      "id": "hawaii",
+      "abbr": "HI",
+      "name": "Hawaii",
+      "ways": 33151,
+      "edges": 54020,
+      "nodes": 44193,
+      "shapePoints": 244291,
+      "addrCount": 4678,
+      "restrictions": 1444,
+      "milestones": 3,
+      "openings": 0,
+      "bytes": 1492860,
+      "rawBytes": 2107416,
+      "addrBytes": 50489,
+      "sha256": "f75a882538254b3d8d41bce6e24f40a5a4580462ef8cdf89596a1a98264a16da",
+      "sourceSha256": "194826f36767a5b0b3b34c4245a22f1a75d0447d88a460bc239f1b4e6e344401",
+      "generated": "2026-12-18T03:08:25.181Z",
+      "installed": false,
+      "addressesVerified": false,
+      "hasStatsJson": true,
+      "dbMilestones": 3,
+      "dbOpenings": 0
+    },
+    {
+      "id": "indiana",
+      "abbr": "IN",
+      "name": "Indiana",
+      "ways": 307415,
+      "edges": 610493,
+      "nodes": 462762,
+      "shapePoints": 2669094,
+      "addrCount": 218813,
+      "restrictions": 4505,
+      "milestones": 54,
+      "openings": 2,
+      "bytes": 16653383,
+      "rawBytes": 23362118,
+      "addrBytes": 1767631,
+      "sha256": "544912cdbdc034ae1b199d744e0f16bf1a8dfbee013d771ae2ee1d455186cd69",
+      "sourceSha256": "3f3b80163fc13f06f7d5e4c5746488313b5a97243cbb632e0914b5d8c7785e79",
+      "generated": "2026-12-11T17:31:29.216Z",
+      "installed": false,
+      "addressesVerified": false,
+      "hasStatsJson": true,
+      "dbMilestones": 54,
+      "dbOpenings": 2
+    },
+    {
+      "id": "iowa",
+      "abbr": "IA",
+      "name": "Iowa",
+      "ways": 189150,
+      "edges": 411738,
+      "nodes": 298540,
+      "shapePoints": 1617474,
+      "addrCount": 28588,
+      "restrictions": 591,
+      "milestones": 6,
+      "openings": 0,
+      "bytes": 10553181,
+      "rawBytes": 14778739,
+      "addrBytes": 263764,
+      "sha256": "dd58c186e2f9cc8abf8a28fcca238c714572e0f780389b2f2f6371cc147f9e0c",
+      "sourceSha256": "f27df97b596a08e7a95596f89b38f54757c4df5b0d170d14d472d6df0db67619",
+      "generated": "2026-12-01T16:29:47.349Z",
+      "installed": false,
+      "addressesVerified": false,
+      "hasStatsJson": true,
+      "dbMilestones": 6,
+      "dbOpenings": 0
+    },
+    {
+      "id": "kansas",
+      "abbr": "KS",
+      "name": "Kansas",
+      "ways": 204766,
+      "edges": 467472,
+      "nodes": 338294,
+      "shapePoints": 1748716,
+      "addrCount": 113903,
+      "restrictions": 2011,
+      "milestones": 56,
+      "openings": 1,
+      "bytes": 11422843,
+      "rawBytes": 16259239,
+      "addrBytes": 931532,
+      "sha256": "527e7489cfa5234a0e3a692e35199815d396b97fd6ca09ddeec2aeb6ac76228b",
+      "sourceSha256": "05ad8808a9025346b6b854de5ad09b16c6c2f45f32607ea6c64482a81e71668b",
+      "generated": "2026-12-11T17:59:14.814Z",
+      "installed": false,
+      "addressesVerified": false,
+      "hasStatsJson": true,
+      "dbMilestones": 56,
+      "dbOpenings": 1
+    },
+    {
+      "id": "kentucky",
+      "abbr": "KY",
+      "name": "Kentucky",
+      "ways": 232101,
+      "edges": 435368,
+      "nodes": 362472,
+      "shapePoints": 5003560,
+      "addrCount": 253184,
+      "restrictions": 1928,
+      "milestones": 6,
+      "openings": 0,
+      "bytes": 21483858,
+      "rawBytes": 28668445,
+      "addrBytes": 1582333,
+      "sha256": "d313f3cea6985be5ea0ab38fa83b7056e4fa8c010d5ffe57fa832995f42bb192",
+      "sourceSha256": "20ac5101911fdf62da14bb71ade4558df619e778336b2adbe5028750ab791e7f",
+      "generated": "2026-12-03T05:09:19.000Z",
+      "installed": false,
+      "addressesVerified": false,
+      "hasStatsJson": true,
+      "dbMilestones": 6,
+      "dbOpenings": 0
+    },
+    {
+      "id": "louisiana",
+      "abbr": "LA",
+      "name": "Louisiana",
+      "ways": 221620,
+      "edges": 471060,
+      "nodes": 366893,
+      "shapePoints": 1919047,
+      "addrCount": 97136,
+      "restrictions": 2301,
+      "milestones": 12,
+      "openings": 0,
+      "bytes": 12625195,
+      "rawBytes": 17921054,
+      "addrBytes": 757601,
+      "sha256": "33ebb33b502bb7de6b8d5da26ffe13327ca083b75f578b3808c1b2ddff57ac70",
+      "sourceSha256": "8ca841d53e0f3afc8f90782e980952ed45ec11267542fc1333b7dc2551b24ddc",
+      "generated": "2026-12-11T17:58:20.001Z",
+      "installed": false,
+      "addressesVerified": false,
+      "hasStatsJson": true,
+      "dbMilestones": 12,
+      "dbOpenings": 0
+    },
+    {
+      "id": "maine",
+      "abbr": "ME",
+      "name": "Maine",
+      "ways": 87207,
+      "edges": 155836,
+      "nodes": 134090,
+      "shapePoints": 1190936,
+      "addrCount": 525960,
+      "restrictions": 723,
+      "milestones": 1,
+      "openings": 0,
+      "bytes": 6416777,
+      "rawBytes": 8302641,
+      "addrBytes": 4269485,
+      "sha256": "e17484096d89a522c6b11929bf7c06215893d9d263f5abeb8a98546dd517f2a2",
+      "sourceSha256": "728894ecf133c88017e0c9e3c287f22ed34808dbb5f90f0041b2b7e03719a895",
+      "generated": "2026-12-18T07:48:22.599Z",
+      "installed": true,
+      "addressesVerified": true,
+      "hasStatsJson": true,
+      "dbMilestones": 1,
+      "dbOpenings": 0
+    },
+    {
+      "id": "maryland",
+      "abbr": "MD",
+      "name": "Maryland",
+      "ways": 208022,
+      "edges": 358541,
+      "nodes": 285415,
+      "shapePoints": 1938210,
+      "addrCount": 195641,
+      "restrictions": 5516,
+      "milestones": 118,
+      "openings": 1,
+      "bytes": 11456617,
+      "rawBytes": 15752109,
+      "addrBytes": 1600582,
+      "sha256": "ec82754d3897b96326671002344b1dd86b3703c15f9ce6905299e4721e3849f7",
+      "sourceSha256": "192fb8097f3b4079b66e9551179a7522ff63697ede0fa0e44d6fb19c76a67ad5",
+      "generated": "2026-12-18T12:05:28.948Z",
+      "installed": true,
+      "addressesVerified": true,
+      "hasStatsJson": true,
+      "dbMilestones": 118,
+      "dbOpenings": 1
+    },
+    {
+      "id": "massachusetts",
+      "abbr": "MA",
+      "name": "Massachusetts",
+      "ways": 228226,
+      "edges": 410406,
+      "nodes": 318467,
+      "shapePoints": 2854551,
+      "addrCount": 36386,
+      "restrictions": 5653,
+      "milestones": 39,
+      "openings": 1,
+      "bytes": 13967735,
+      "rawBytes": 18629425,
+      "addrBytes": 370622,
+      "sha256": "863c84a584f15a2a2f8468b11cf0d86589111f5acd87fe12d6f4bdcc8b1e9ec9",
+      "sourceSha256": "3bdb53c4af84cc53fdd58527da5654dcfde5682425278915c7b3fc9b23c1c081",
+      "generated": "2026-12-18T12:01:19.282Z",
+      "installed": true,
+      "addressesVerified": true,
+      "hasStatsJson": true,
+      "dbMilestones": 39,
+      "dbOpenings": 1
+    },
+    {
+      "id": "michigan",
+      "abbr": "MI",
+      "name": "Michigan",
+      "ways": 377457,
+      "edges": 743796,
+      "nodes": 562515,
+      "shapePoints": 3208122,
+      "addrCount": 48025,
+      "restrictions": 10807,
+      "milestones": 268,
+      "openings": 0,
+      "bytes": 20656449,
+      "rawBytes": 28862969,
+      "addrBytes": 536587,
+      "sha256": "921748622b3ed284823cd3a2ac6e032683c789d13cf5a202424b3ae2c602e2f4",
+      "sourceSha256": "8b837f4b691321235114ca4dc868ff5cb842c0e32f03f91ff1d5fda470f04f75",
+      "generated": "2026-12-01T16:34:37.428Z",
+      "installed": false,
+      "addressesVerified": false,
+      "hasStatsJson": true,
+      "dbMilestones": 268,
+      "dbOpenings": 0
+    },
+    {
+      "id": "mississippi",
+      "abbr": "MS",
+      "name": "Mississippi",
+      "ways": 186422,
+      "edges": 378363,
+      "nodes": 302008,
+      "shapePoints": 2040931,
+      "addrCount": 7545,
+      "restrictions": 1097,
+      "milestones": 1,
+      "openings": 0,
+      "bytes": 12127324,
+      "rawBytes": 16397558,
+      "addrBytes": 87746,
+      "sha256": "a85301cf40f101afa65de69efb5178820a1235da49e2fd7d6db031f464037fcd",
+      "sourceSha256": "8abec7815500449b77d16e3bbb16d1550e8eb90df2e60ead96d297ada80d7616",
+      "generated": "2026-12-18T05:20:15.463Z",
+      "installed": false,
+      "addressesVerified": false,
+      "hasStatsJson": true,
+      "dbMilestones": 1,
+      "dbOpenings": 0
+    },
+    {
+      "id": "nebraska",
+      "abbr": "NE",
+      "name": "Nebraska",
+      "ways": 128183,
+      "edges": 287504,
+      "nodes": 201894,
+      "shapePoints": 1497937,
+      "addrCount": 0,
+      "restrictions": 0,
+      "milestones": 5,
+      "openings": 9,
+      "bytes": 10276882,
+      "rawBytes": 23362356,
+      "addrBytes": 0,
+      "sha256": "158c3d7244818fe6fd11dcbfe9e230d049c43e4287cbeff5377c5322f7318fdf",
+      "sourceSha256": "d0db7c73bc181eb0cca1cf10940b2b5a35266d8ee3deb512229bf9f1b25d11d4",
+      "generated": "2026-11-30T23:26:15.005Z",
+      "installed": false,
+      "addressesVerified": false,
+      "hasStatsJson": true,
+      "dbMilestones": 5,
+      "dbOpenings": 9
+    },
+    {
+      "id": "new-hampshire",
+      "abbr": "NH",
+      "name": "New Hampshire",
+      "ways": 66753,
+      "edges": 117948,
+      "nodes": 95379,
+      "shapePoints": 1067131,
+      "addrCount": 16396,
+      "restrictions": 1338,
+      "milestones": 74,
+      "openings": 0,
+      "bytes": 5244398,
+      "rawBytes": 6668740,
+      "addrBytes": 147072,
+      "sha256": "c0678cbffdc450ea69f0fc88742c156e40f68c1f8c6079fe2f6b7f90fa5905b7",
+      "sourceSha256": "2d15f0eaeeb57eb0e688099e4e8f0ba910f18ed420d4da9445b771c5e129026b",
+      "generated": "2026-12-18T07:41:59.384Z",
+      "installed": true,
+      "addressesVerified": true,
+      "hasStatsJson": true,
+      "dbMilestones": 74,
+      "dbOpenings": 0
+    },
+    {
+      "id": "new-jersey",
+      "abbr": "NJ",
+      "name": "New Jersey",
+      "ways": 249542,
+      "edges": 470665,
+      "nodes": 354641,
+      "shapePoints": 1846502,
+      "addrCount": 93066,
+      "restrictions": 15187,
+      "milestones": 106,
+      "openings": 0,
+      "bytes": 12304907,
+      "rawBytes": 17254925,
+      "addrBytes": 813910,
+      "sha256": "7f7c740181fa41fd06cb5fa753f891cf301e71552b76c6e0fa4bba0a7ac3f8bf",
+      "sourceSha256": "020c0b2ac6da740cb351522afe2ba16bfdf61a7e6b6fde994ef429302d715c49",
+      "generated": "2026-12-18T12:07:02.435Z",
+      "installed": true,
+      "addressesVerified": true,
+      "hasStatsJson": true,
+      "dbMilestones": 106,
+      "dbOpenings": 0
+    },
+    {
+      "id": "new-mexico",
+      "abbr": "NM",
+      "name": "New Mexico",
+      "ways": 149099,
+      "edges": 306884,
+      "nodes": 240582,
+      "shapePoints": 1913584,
+      "addrCount": 20870,
+      "restrictions": 1183,
+      "milestones": 1790,
+      "openings": 0,
+      "bytes": 10843483,
+      "rawBytes": 14490178,
+      "addrBytes": 194633,
+      "sha256": "1aad5a325a44c429de43dd74efb7ed40498902d658675e06a2abeb0d8ce03a31",
+      "sourceSha256": "6e0de7d47ce3e2efb1000787f30ac80c7cc2dc989971a7d3fbce1bd1a01f2a86",
+      "generated": "2026-12-18T11:42:16.599Z",
+      "installed": true,
+      "addressesVerified": true,
+      "hasStatsJson": true,
+      "dbMilestones": 1790,
+      "dbOpenings": 0
+    },
+    {
+      "id": "new-york",
+      "abbr": "NY",
+      "name": "New York",
+      "ways": 153064,
+      "edges": 173183,
+      "nodes": 145030,
+      "shapePoints": 1508133,
+      "addrCount": 0,
+      "restrictions": 0,
+      "milestones": 95,
+      "openings": 0,
+      "bytes": 9679195,
+      "rawBytes": 19693938,
+      "addrBytes": 0,
+      "sha256": "457567d5c468fc4b1694e375d671b30c02f46e70355cedcaad703d9f3d3908a2",
+      "sourceSha256": "7392a58d8ceb0cb13a3d1dd6378d3e8a3aaeff953185d17e6d379e64390f2730",
+      "generated": "2026-11-30T17:31:59.973Z",
+      "installed": false,
+      "addressesVerified": false,
+      "hasStatsJson": true,
+      "dbMilestones": 95,
+      "dbOpenings": 0
+    },
+    {
+      "id": "north-carolina",
+      "abbr": "NC",
+      "name": "North Carolina",
+      "ways": 506672,
+      "edges": 924273,
+      "nodes": 764479,
+      "shapePoints": 6309471,
+      "addrCount": 349843,
+      "restrictions": 7084,
+      "milestones": 157,
+      "openings": 0,
+      "bytes": 34381135,
+      "rawBytes": 45997315,
+      "addrBytes": 3081806,
+      "sha256": "e2cc7a4086adcf3fe9c206bfe532168b17741771ab931e9903c0ad6bc1641cd9",
+      "sourceSha256": "b8e27ff8c0769f08e1c40ecddf82d98eb35f891a737806d159962da6997fafec",
+      "generated": "2026-12-11T17:41:05.796Z",
+      "installed": false,
+      "addressesVerified": false,
+      "hasStatsJson": true,
+      "dbMilestones": 157,
+      "dbOpenings": 0
+    },
+    {
+      "id": "north-dakota",
+      "abbr": "ND",
+      "name": "North Dakota",
+      "ways": 60255,
+      "edges": 130063,
+      "nodes": 92302,
+      "shapePoints": 847320,
+      "addrCount": 3470,
+      "restrictions": 495,
+      "milestones": 0,
+      "openings": 1,
+      "bytes": 4425402,
+      "rawBytes": 5993647,
+      "addrBytes": 38724,
+      "sha256": "c3be1139a759bf17e6c23158b0282f9298cef68ace12aebd8b5de31e3b568c20",
+      "sourceSha256": "56ac73ab1e18b5909ee18ac3558914457191b70f8a2b289814447790109f0c0f",
+      "generated": "2026-12-01T16:18:31.606Z",
+      "installed": false,
+      "addressesVerified": false,
+      "hasStatsJson": true,
+      "dbMilestones": 0,
+      "dbOpenings": 1
+    },
+    {
+      "id": "ohio",
+      "abbr": "OH",
+      "name": "Ohio",
+      "ways": 426624,
+      "edges": 799303,
+      "nodes": 616386,
+      "shapePoints": 4499231,
+      "addrCount": 109973,
+      "restrictions": 11327,
+      "milestones": 354,
+      "openings": 4,
+      "bytes": 25753047,
+      "rawBytes": 35135139,
+      "addrBytes": 985528,
+      "sha256": "0689ae618bd34433e10ed334e9a7cf0f869213f6b303e6a3af6630148de736c5",
+      "sourceSha256": "d0fdc0036b5caef78bba7b8ea67057efd30885c6f62bca8b108bde820cd90508",
+      "generated": "2026-12-11T17:35:20.129Z",
+      "installed": false,
+      "addressesVerified": false,
+      "hasStatsJson": true,
+      "dbMilestones": 354,
+      "dbOpenings": 4
+    },
+    {
+      "id": "pennsylvania",
+      "abbr": "PA",
+      "name": "Pennsylvania",
+      "ways": 494933,
+      "edges": 907576,
+      "nodes": 700254,
+      "shapePoints": 5409636,
+      "addrCount": 182039,
+      "restrictions": 13141,
+      "milestones": 224,
+      "openings": 14,
+      "bytes": 30817859,
+      "rawBytes": 40772657,
+      "addrBytes": 1593395,
+      "sha256": "e8b2ee01580ab7af1f847b8fd44910da25d62087e621adc56e6a14675b60236e",
+      "sourceSha256": "431f00009a8d19cdb6f71367d237525bf5fab5a87edcad88bc588e57bb917a21",
+      "generated": "2026-12-11T17:38:41.226Z",
+      "installed": false,
+      "addressesVerified": false,
+      "hasStatsJson": true,
+      "dbMilestones": 224,
+      "dbOpenings": 14
+    },
+    {
+      "id": "rhode-island",
+      "abbr": "RI",
+      "name": "Rhode Island",
+      "ways": 36068,
+      "edges": 71482,
+      "nodes": 54477,
+      "shapePoints": 343348,
+      "addrCount": 3712,
+      "restrictions": 735,
+      "milestones": 1,
+      "openings": 0,
+      "bytes": 2051151,
+      "rawBytes": 2876543,
+      "addrBytes": 41491,
+      "sha256": "9f9df898807252bc6f50209bac7c38a88e01888862b7418e2df296076df13068",
+      "sourceSha256": "9d178f09d4ee6d6b7cd03bcf5bf5f84415a3e5947728058737f6609586cfb412",
+      "generated": "2026-12-18T07:39:25.736Z",
+      "installed": true,
+      "addressesVerified": true,
+      "hasStatsJson": true,
+      "dbMilestones": 1,
+      "dbOpenings": 0
+    },
+    {
+      "id": "south-carolina",
+      "abbr": "SC",
+      "name": "South Carolina",
+      "ways": 259616,
+      "edges": 516790,
+      "nodes": 408895,
+      "shapePoints": 2929384,
+      "addrCount": 103762,
+      "restrictions": 3678,
+      "milestones": 8,
+      "openings": 1,
+      "bytes": 17098244,
+      "rawBytes": 23437284,
+      "addrBytes": 822847,
+      "sha256": "de161e229cb0dfa470cee7357f7254b852b0f2d0e2a135e675bac24ae7487e96",
+      "sourceSha256": "87771423337d6fc57751ed0fe180be1f1dfacb8849f8d392501c729a9cfa39c0",
+      "generated": "2026-12-18T05:19:46.169Z",
+      "installed": false,
+      "addressesVerified": false,
+      "hasStatsJson": true,
+      "dbMilestones": 8,
+      "dbOpenings": 1
+    },
+    {
+      "id": "south-dakota",
+      "abbr": "SD",
+      "name": "South Dakota",
+      "ways": 76416,
+      "edges": 168116,
+      "nodes": 124286,
+      "shapePoints": 988832,
+      "addrCount": 8830,
+      "restrictions": 849,
+      "milestones": 6,
+      "openings": 0,
+      "bytes": 5237867,
+      "rawBytes": 7194870,
+      "addrBytes": 78789,
+      "sha256": "761e8379899177a72b4f550862fb83396ff280b12081fa1de33c8e9491cfc987",
+      "sourceSha256": "4c63e6b119987b536bf879d61099f4c948cf8e7a8089650c81304c459c0e87b3",
+      "generated": "2026-12-02T07:33:42.744Z",
+      "installed": false,
+      "addressesVerified": false,
+      "hasStatsJson": true,
+      "dbMilestones": 6,
+      "dbOpenings": 0
+    },
+    {
+      "id": "tennessee",
+      "abbr": "TN",
+      "name": "Tennessee",
+      "ways": 307834,
+      "edges": 588152,
+      "nodes": 474411,
+      "shapePoints": 3375994,
+      "addrCount": 24026,
+      "restrictions": 3295,
+      "milestones": 121,
+      "openings": 1,
+      "bytes": 20066631,
+      "rawBytes": 26879227,
+      "addrBytes": 268171,
+      "sha256": "1f1dd16cbb8a12af9ac9b49d1ce90d79677a759d84669d02b8ee24b3ac0eec32",
+      "sourceSha256": "dda4fc98885e6b2f3e4b019367c577074e2b64e083b31eada40c7df5f999399a",
+      "generated": "2026-12-11T17:48:12.346Z",
+      "installed": false,
+      "addressesVerified": false,
+      "hasStatsJson": true,
+      "dbMilestones": 121,
+      "dbOpenings": 1
+    },
+    {
+      "id": "utah",
+      "abbr": "UT",
+      "name": "Utah",
+      "ways": 140245,
+      "edges": 245059,
+      "nodes": 193860,
+      "shapePoints": 1323024,
+      "addrCount": 31625,
+      "restrictions": 2221,
+      "milestones": 291,
+      "openings": 0,
+      "bytes": 7782051,
+      "rawBytes": 10465593,
+      "addrBytes": 304007,
+      "sha256": "d46f6fab2357283a5026c570f41878a53be247bdaaf8f7365829395097ceba17",
+      "sourceSha256": "805b38e0836af5f2576c175586404bc942d13c7819ea9ae46cc1f0739da9254a",
+      "generated": "2026-12-01T16:27:04.678Z",
+      "installed": false,
+      "addressesVerified": false,
+      "hasStatsJson": true,
+      "dbMilestones": 291,
+      "dbOpenings": 0
+    },
+    {
+      "id": "vermont",
+      "abbr": "VT",
+      "name": "Vermont",
+      "ways": 44371,
+      "edges": 73819,
+      "nodes": 63765,
+      "shapePoints": 905920,
+      "addrCount": 243969,
+      "restrictions": 834,
+      "milestones": 6,
+      "openings": 1,
+      "bytes": 4061559,
+      "rawBytes": 5167025,
+      "addrBytes": 2068769,
+      "sha256": "199505d9d2f0f7762df5986bf3caaebccf100a76ca4140bf979d6477b176df42",
+      "sourceSha256": "fceaa5ee04739504cb4a520d1a28d69e1d8c6771269ef9c905a9f4fbc14d94d7",
+      "generated": "2026-12-18T07:40:34.686Z",
+      "installed": true,
+      "addressesVerified": true,
+      "hasStatsJson": true,
+      "dbMilestones": 6,
+      "dbOpenings": 1
+    },
+    {
+      "id": "virginia",
+      "abbr": "VA",
+      "name": "Virginia",
+      "ways": 359359,
+      "edges": 638951,
+      "nodes": 522453,
+      "shapePoints": 5786932,
+      "addrCount": 400909,
+      "restrictions": 5981,
+      "milestones": 1915,
+      "openings": 2,
+      "bytes": 27559908,
+      "rawBytes": 37129826,
+      "addrBytes": 3426925,
+      "sha256": "4a4af021c528786540ab807778c984f539410ac5a9cc6b2476e6827b73689915",
+      "sourceSha256": "3ece5b9865d40cea6a379709d9fba3efcce999d32158509bfe1e1b7ac53870d4",
+      "generated": "2026-12-11T18:11:50.444Z",
+      "installed": false,
+      "addressesVerified": false,
+      "hasStatsJson": true,
+      "dbMilestones": 1915,
+      "dbOpenings": 2
+    },
+    {
+      "id": "west-virginia",
+      "abbr": "WV",
+      "name": "West Virginia",
+      "ways": 122999,
+      "edges": 214526,
+      "nodes": 184713,
+      "shapePoints": 1948737,
+      "addrCount": 7674,
+      "restrictions": 623,
+      "milestones": 65,
+      "openings": 0,
+      "bytes": 9954262,
+      "rawBytes": 12606713,
+      "addrBytes": 76100,
+      "sha256": "62f39e616229ed0fd25886705059874e5d523184e3b1cfa00e88b85fc345896e",
+      "sourceSha256": "85b0aae5473a8ca7ec586473f6ca4e78dfc060011155c45733548bda40e6477d",
+      "generated": "2026-12-18T07:45:45.115Z",
+      "installed": true,
+      "addressesVerified": true,
+      "hasStatsJson": true,
+      "dbMilestones": 65,
+      "dbOpenings": 0
+    },
+    {
+      "id": "wyoming",
+      "abbr": "WY",
+      "name": "Wyoming",
+      "ways": 50372,
+      "edges": 96718,
+      "nodes": 77979,
+      "shapePoints": 887354,
+      "addrCount": 7994,
+      "restrictions": 184,
+      "milestones": 120,
+      "openings": 0,
+      "bytes": 4532803,
+      "rawBytes": 5672552,
+      "addrBytes": 74818,
+      "sha256": "423ba4dda2426f1bfe26b74ce3b70b38c6c3a476b4b436116f98b8322e6b5f86",
+      "sourceSha256": "b6ffeacd3b9f21e2b8239dd6054369358d73a6b1caf7dc8f7e324209ba766595",
+      "generated": "2026-12-18T07:44:12.207Z",
+      "installed": true,
+      "addressesVerified": true,
+      "hasStatsJson": true,
+      "dbMilestones": 120,
+      "dbOpenings": 0
+    }
+  ],
+  "stateCoverage": [
+    {
+      "abbr": "AB",
+      "name": "Alberta",
+      "country": "CA",
+      "shards": 1,
+      "shardCities": [
+        "Calgary"
+      ],
+      "dbWays": 171,
+      "dbRoadKm": 16.490299999999998,
+      "dbAddresses": 333,
+      "dbBuildings": 612,
+      "dbMilestones": 0,
+      "dbOpenings": 0,
+      "tigerCounties": 0,
+      "tigerInstalled": 0,
+      "geofabrikStatus": "OUTSIDE_US_GEOFABRIK",
+      "geofabrikWays": 0,
+      "geofabrikEdges": 0,
+      "geofabrikAddresses": 0
+    },
+    {
+      "abbr": "AK",
+      "name": "Alaska",
+      "country": "US",
+      "shards": 0,
+      "shardCities": [],
+      "dbWays": 0,
+      "dbAddresses": 0,
+      "dbRoadKm": 0,
+      "dbBuildings": 0,
+      "dbMilestones": 0,
+      "dbOpenings": 0,
+      "tigerCounties": 30,
+      "tigerInstalled": 30,
+      "geofabrikStatus": "PENDING_EXTERNAL_PBF",
+      "geofabrikWays": 0,
+      "geofabrikEdges": 0,
+      "geofabrikAddresses": 0
+    },
+    {
+      "abbr": "AL",
+      "name": "Alabama",
+      "country": "US",
+      "shards": 0,
+      "shardCities": [],
+      "dbWays": 0,
+      "dbAddresses": 0,
+      "dbRoadKm": 0,
+      "dbBuildings": 0,
+      "dbMilestones": 31,
+      "dbOpenings": 0,
+      "tigerCounties": 67,
+      "tigerInstalled": 67,
+      "geofabrikStatus": "RECEIPT_CATALOGED",
+      "geofabrikWays": 300396,
+      "geofabrikEdges": 601447,
+      "geofabrikAddresses": 11568
+    },
+    {
+      "abbr": "AR",
+      "name": "Arkansas",
+      "country": "US",
+      "shards": 0,
+      "shardCities": [],
+      "dbWays": 0,
+      "dbAddresses": 0,
+      "dbRoadKm": 0,
+      "dbBuildings": 0,
+      "dbMilestones": 90,
+      "dbOpenings": 0,
+      "tigerCounties": 75,
+      "tigerInstalled": 75,
+      "geofabrikStatus": "RECEIPT_CATALOGED",
+      "geofabrikWays": 205810,
+      "geofabrikEdges": 407795,
+      "geofabrikAddresses": 201353
+    },
+    {
+      "abbr": "AZ",
+      "name": "Arizona",
+      "country": "US",
+      "shards": 1,
+      "shardCities": [
+        "Phoenix"
+      ],
+      "dbWays": 190,
+      "dbAddresses": 85,
+      "dbRoadKm": 20.575799999999994,
+      "dbBuildings": 307,
+      "dbMilestones": 0,
+      "dbOpenings": 0,
+      "tigerCounties": 15,
+      "tigerInstalled": 15,
+      "geofabrikStatus": "PENDING_EXTERNAL_PBF",
+      "geofabrikWays": 0,
+      "geofabrikEdges": 0,
+      "geofabrikAddresses": 0
+    },
+    {
+      "abbr": "BC",
+      "name": "British Columbia",
+      "country": "CA",
+      "shards": 1,
+      "shardCities": [
+        "Vancouver"
+      ],
+      "dbWays": 188,
+      "dbRoadKm": 16.045700000000004,
+      "dbAddresses": 1132,
+      "dbBuildings": 879,
+      "dbMilestones": 0,
+      "dbOpenings": 0,
+      "tigerCounties": 0,
+      "tigerInstalled": 0,
+      "geofabrikStatus": "OUTSIDE_US_GEOFABRIK",
+      "geofabrikWays": 0,
+      "geofabrikEdges": 0,
+      "geofabrikAddresses": 0
+    },
+    {
+      "abbr": "CA",
+      "name": "California",
+      "country": "US",
+      "shards": 2,
+      "shardCities": [
+        "Los Angeles",
+        "San Francisco"
+      ],
+      "dbWays": 498,
+      "dbAddresses": 931,
+      "dbRoadKm": 36.30330000000001,
+      "dbBuildings": 1135,
+      "dbMilestones": 0,
+      "dbOpenings": 0,
+      "tigerCounties": 58,
+      "tigerInstalled": 58,
+      "geofabrikStatus": "PENDING_EXTERNAL_PBF",
+      "geofabrikWays": 0,
+      "geofabrikEdges": 0,
+      "geofabrikAddresses": 0
+    },
+    {
+      "abbr": "CMX",
+      "name": "Ciudad de Mexico",
+      "country": "MX",
+      "shards": 1,
+      "shardCities": [
+        "Mexico City"
+      ],
+      "dbWays": 56,
+      "dbRoadKm": 19.717899999999997,
+      "dbAddresses": 233,
+      "dbBuildings": 1100,
+      "dbMilestones": 0,
+      "dbOpenings": 0,
+      "tigerCounties": 0,
+      "tigerInstalled": 0,
+      "geofabrikStatus": "OUTSIDE_US_GEOFABRIK",
+      "geofabrikWays": 0,
+      "geofabrikEdges": 0,
+      "geofabrikAddresses": 0
+    },
+    {
+      "abbr": "CO",
+      "name": "Colorado",
+      "country": "US",
+      "shards": 5,
+      "shardCities": [
+        "Denver",
+        "Golden US-6 approach",
+        "Golden",
+        "Golden Sixth Avenue corridor",
+        "Golden South Table streets"
+      ],
+      "dbWays": 296810,
+      "dbAddresses": 245782,
+      "dbRoadKm": 171518.36059999806,
+      "dbBuildings": 4979,
+      "dbMilestones": 726,
+      "dbOpenings": 1,
+      "tigerCounties": 64,
+      "tigerInstalled": 64,
+      "geofabrikStatus": "INSTALLED_VERIFIED",
+      "geofabrikWays": 297049,
+      "geofabrikEdges": 519773,
+      "geofabrikAddresses": 245787
+    },
+    {
+      "abbr": "CT",
+      "name": "Connecticut",
+      "country": "US",
+      "shards": 0,
+      "shardCities": [],
+      "dbWays": 106507,
+      "dbAddresses": 1051767,
+      "dbRoadKm": 39211.83480000007,
+      "dbBuildings": 0,
+      "dbMilestones": 1,
+      "dbOpenings": 0,
+      "tigerCounties": 9,
+      "tigerInstalled": 9,
+      "geofabrikStatus": "INSTALLED_VERIFIED",
+      "geofabrikWays": 107034,
+      "geofabrikEdges": 189293,
+      "geofabrikAddresses": 1053614
+    },
+    {
+      "abbr": "DC",
+      "name": "District of Columbia",
+      "country": "US",
+      "shards": 0,
+      "shardCities": [],
+      "dbWays": 14198,
+      "dbAddresses": 21741,
+      "dbRoadKm": 1919.1895000000065,
+      "dbBuildings": 0,
+      "dbMilestones": 5,
+      "dbOpenings": 0,
+      "tigerCounties": 1,
+      "tigerInstalled": 1,
+      "geofabrikStatus": "INSTALLED_VERIFIED",
+      "geofabrikWays": 15088,
+      "geofabrikEdges": 21621,
+      "geofabrikAddresses": 21773
+    },
+    {
+      "abbr": "DE",
+      "name": "Delaware",
+      "country": "US",
+      "shards": 0,
+      "shardCities": [],
+      "dbWays": 43173,
+      "dbAddresses": 7840,
+      "dbRoadKm": 13892.869000000013,
+      "dbBuildings": 0,
+      "dbMilestones": 3,
+      "dbOpenings": 0,
+      "tigerCounties": 3,
+      "tigerInstalled": 3,
+      "geofabrikStatus": "INSTALLED_VERIFIED",
+      "geofabrikWays": 44031,
+      "geofabrikEdges": 80303,
+      "geofabrikAddresses": 8116
+    },
+    {
+      "abbr": "FL",
+      "name": "Florida",
+      "country": "US",
+      "shards": 2,
+      "shardCities": [
+        "Jacksonville",
+        "Miami"
+      ],
+      "dbWays": 361,
+      "dbAddresses": 1163,
+      "dbRoadKm": 48.42090000000002,
+      "dbBuildings": 959,
+      "dbMilestones": 0,
+      "dbOpenings": 0,
+      "tigerCounties": 67,
+      "tigerInstalled": 67,
+      "geofabrikStatus": "PENDING_EXTERNAL_PBF",
+      "geofabrikWays": 0,
+      "geofabrikEdges": 0,
+      "geofabrikAddresses": 0
+    },
+    {
+      "abbr": "GA",
+      "name": "Georgia",
+      "country": "US",
+      "shards": 1,
+      "shardCities": [
+        "Savannah"
+      ],
+      "dbWays": 255,
+      "dbAddresses": 99,
+      "dbRoadKm": 32.9744,
+      "dbBuildings": 863,
+      "dbMilestones": 354,
+      "dbOpenings": 8,
+      "tigerCounties": 159,
+      "tigerInstalled": 159,
+      "geofabrikStatus": "RECEIPT_CATALOGED",
+      "geofabrikWays": 473695,
+      "geofabrikEdges": 856784,
+      "geofabrikAddresses": 156242
+    },
+    {
+      "abbr": "HI",
+      "name": "Hawaii",
+      "country": "US",
+      "shards": 0,
+      "shardCities": [],
+      "dbWays": 0,
+      "dbAddresses": 0,
+      "dbRoadKm": 0,
+      "dbBuildings": 0,
+      "dbMilestones": 3,
+      "dbOpenings": 0,
+      "tigerCounties": 5,
+      "tigerInstalled": 5,
+      "geofabrikStatus": "RECEIPT_CATALOGED",
+      "geofabrikWays": 33151,
+      "geofabrikEdges": 54020,
+      "geofabrikAddresses": 4678
+    },
+    {
+      "abbr": "IA",
+      "name": "Iowa",
+      "country": "US",
+      "shards": 0,
+      "shardCities": [],
+      "dbWays": 0,
+      "dbAddresses": 0,
+      "dbRoadKm": 0,
+      "dbBuildings": 0,
+      "dbMilestones": 6,
+      "dbOpenings": 0,
+      "tigerCounties": 99,
+      "tigerInstalled": 99,
+      "geofabrikStatus": "RECEIPT_CATALOGED",
+      "geofabrikWays": 189150,
+      "geofabrikEdges": 411738,
+      "geofabrikAddresses": 28588
+    },
+    {
+      "abbr": "ID",
+      "name": "Idaho",
+      "country": "US",
+      "shards": 1,
+      "shardCities": [
+        "Boise"
+      ],
+      "dbWays": 112,
+      "dbAddresses": 2575,
+      "dbRoadKm": 24.780899999999985,
+      "dbBuildings": 387,
+      "dbMilestones": 0,
+      "dbOpenings": 0,
+      "tigerCounties": 44,
+      "tigerInstalled": 44,
+      "geofabrikStatus": "PENDING_EXTERNAL_PBF",
+      "geofabrikWays": 0,
+      "geofabrikEdges": 0,
+      "geofabrikAddresses": 0
+    },
+    {
+      "abbr": "IL",
+      "name": "Illinois",
+      "country": "US",
+      "shards": 2,
+      "shardCities": [
+        "Chicago",
+        "Springfield"
+      ],
+      "dbWays": 517,
+      "dbAddresses": 580,
+      "dbRoadKm": 35.30810000000002,
+      "dbBuildings": 1392,
+      "dbMilestones": 511,
+      "dbOpenings": 0,
+      "tigerCounties": 102,
+      "tigerInstalled": 102,
+      "geofabrikStatus": "PENDING_EXTERNAL_PBF",
+      "geofabrikWays": 0,
+      "geofabrikEdges": 0,
+      "geofabrikAddresses": 0
+    },
+    {
+      "abbr": "IN",
+      "name": "Indiana",
+      "country": "US",
+      "shards": 1,
+      "shardCities": [
+        "Indianapolis"
+      ],
+      "dbWays": 222,
+      "dbAddresses": 60,
+      "dbRoadKm": 19.9501,
+      "dbBuildings": 280,
+      "dbMilestones": 54,
+      "dbOpenings": 2,
+      "tigerCounties": 92,
+      "tigerInstalled": 92,
+      "geofabrikStatus": "RECEIPT_CATALOGED",
+      "geofabrikWays": 307415,
+      "geofabrikEdges": 610493,
+      "geofabrikAddresses": 218813
+    },
+    {
+      "abbr": "JAL",
+      "name": "Jalisco",
+      "country": "MX",
+      "shards": 1,
+      "shardCities": [
+        "Guadalajara"
+      ],
+      "dbWays": 71,
+      "dbRoadKm": 16.635500000000004,
+      "dbAddresses": 108,
+      "dbBuildings": 554,
+      "dbMilestones": 0,
+      "dbOpenings": 0,
+      "tigerCounties": 0,
+      "tigerInstalled": 0,
+      "geofabrikStatus": "OUTSIDE_US_GEOFABRIK",
+      "geofabrikWays": 0,
+      "geofabrikEdges": 0,
+      "geofabrikAddresses": 0
+    },
+    {
+      "abbr": "KS",
+      "name": "Kansas",
+      "country": "US",
+      "shards": 1,
+      "shardCities": [
+        "Wichita"
+      ],
+      "dbWays": 79,
+      "dbAddresses": 37,
+      "dbRoadKm": 19.661599999999996,
+      "dbBuildings": 244,
+      "dbMilestones": 56,
+      "dbOpenings": 1,
+      "tigerCounties": 105,
+      "tigerInstalled": 105,
+      "geofabrikStatus": "RECEIPT_CATALOGED",
+      "geofabrikWays": 204766,
+      "geofabrikEdges": 467472,
+      "geofabrikAddresses": 113903
+    },
+    {
+      "abbr": "KY",
+      "name": "Kentucky",
+      "country": "US",
+      "shards": 0,
+      "shardCities": [],
+      "dbWays": 0,
+      "dbAddresses": 0,
+      "dbRoadKm": 0,
+      "dbBuildings": 0,
+      "dbMilestones": 6,
+      "dbOpenings": 0,
+      "tigerCounties": 120,
+      "tigerInstalled": 120,
+      "geofabrikStatus": "RECEIPT_CATALOGED",
+      "geofabrikWays": 232101,
+      "geofabrikEdges": 435368,
+      "geofabrikAddresses": 253184
+    },
+    {
+      "abbr": "LA",
+      "name": "Louisiana",
+      "country": "US",
+      "shards": 1,
+      "shardCities": [
+        "New Orleans"
+      ],
+      "dbWays": 184,
+      "dbAddresses": 1308,
+      "dbRoadKm": 25.513400000000004,
+      "dbBuildings": 1094,
+      "dbMilestones": 12,
+      "dbOpenings": 0,
+      "tigerCounties": 64,
+      "tigerInstalled": 64,
+      "geofabrikStatus": "RECEIPT_CATALOGED",
+      "geofabrikWays": 221620,
+      "geofabrikEdges": 471060,
+      "geofabrikAddresses": 97136
+    },
+    {
+      "abbr": "MA",
+      "name": "Massachusetts",
+      "country": "US",
+      "shards": 1,
+      "shardCities": [
+        "Boston"
+      ],
+      "dbWays": 228132,
+      "dbAddresses": 36314,
+      "dbRoadKm": 67437.69589999966,
+      "dbBuildings": 2058,
+      "dbMilestones": 39,
+      "dbOpenings": 1,
+      "tigerCounties": 14,
+      "tigerInstalled": 14,
+      "geofabrikStatus": "INSTALLED_VERIFIED",
+      "geofabrikWays": 228226,
+      "geofabrikEdges": 410406,
+      "geofabrikAddresses": 36386
+    },
+    {
+      "abbr": "MD",
+      "name": "Maryland",
+      "country": "US",
+      "shards": 0,
+      "shardCities": [],
+      "dbWays": 207754,
+      "dbAddresses": 195641,
+      "dbRoadKm": 66963.5248000001,
+      "dbBuildings": 0,
+      "dbMilestones": 118,
+      "dbOpenings": 1,
+      "tigerCounties": 24,
+      "tigerInstalled": 24,
+      "geofabrikStatus": "INSTALLED_VERIFIED",
+      "geofabrikWays": 208022,
+      "geofabrikEdges": 358541,
+      "geofabrikAddresses": 195641
+    },
+    {
+      "abbr": "ME",
+      "name": "Maine",
+      "country": "US",
+      "shards": 0,
+      "shardCities": [],
+      "dbWays": 87207,
+      "dbAddresses": 525960,
+      "dbRoadKm": 59953.37200000016,
+      "dbBuildings": 0,
+      "dbMilestones": 1,
+      "dbOpenings": 0,
+      "tigerCounties": 16,
+      "tigerInstalled": 16,
+      "geofabrikStatus": "INSTALLED_VERIFIED",
+      "geofabrikWays": 87207,
+      "geofabrikEdges": 155836,
+      "geofabrikAddresses": 525960
+    },
+    {
+      "abbr": "MI",
+      "name": "Michigan",
+      "country": "US",
+      "shards": 1,
+      "shardCities": [
+        "Detroit"
+      ],
+      "dbWays": 363,
+      "dbAddresses": 157,
+      "dbRoadKm": 25.690099999999994,
+      "dbBuildings": 385,
+      "dbMilestones": 268,
+      "dbOpenings": 0,
+      "tigerCounties": 83,
+      "tigerInstalled": 83,
+      "geofabrikStatus": "RECEIPT_CATALOGED",
+      "geofabrikWays": 377457,
+      "geofabrikEdges": 743796,
+      "geofabrikAddresses": 48025
+    },
+    {
+      "abbr": "MN",
+      "name": "Minnesota",
+      "country": "US",
+      "shards": 1,
+      "shardCities": [
+        "Minneapolis"
+      ],
+      "dbWays": 155,
+      "dbAddresses": 222,
+      "dbRoadKm": 16.88960000000001,
+      "dbBuildings": 355,
+      "dbMilestones": 0,
+      "dbOpenings": 0,
+      "tigerCounties": 87,
+      "tigerInstalled": 87,
+      "geofabrikStatus": "PENDING_EXTERNAL_PBF",
+      "geofabrikWays": 0,
+      "geofabrikEdges": 0,
+      "geofabrikAddresses": 0
+    },
+    {
+      "abbr": "MO",
+      "name": "Missouri",
+      "country": "US",
+      "shards": 2,
+      "shardCities": [
+        "Kansas City",
+        "St. Louis"
+      ],
+      "dbWays": 337,
+      "dbAddresses": 278,
+      "dbRoadKm": 42.93799999999998,
+      "dbBuildings": 626,
+      "dbMilestones": 0,
+      "dbOpenings": 0,
+      "tigerCounties": 115,
+      "tigerInstalled": 115,
+      "geofabrikStatus": "PENDING_EXTERNAL_PBF",
+      "geofabrikWays": 0,
+      "geofabrikEdges": 0,
+      "geofabrikAddresses": 0
+    },
+    {
+      "abbr": "MS",
+      "name": "Mississippi",
+      "country": "US",
+      "shards": 0,
+      "shardCities": [],
+      "dbWays": 0,
+      "dbAddresses": 0,
+      "dbRoadKm": 0,
+      "dbBuildings": 0,
+      "dbMilestones": 1,
+      "dbOpenings": 0,
+      "tigerCounties": 82,
+      "tigerInstalled": 82,
+      "geofabrikStatus": "RECEIPT_CATALOGED",
+      "geofabrikWays": 186422,
+      "geofabrikEdges": 378363,
+      "geofabrikAddresses": 7545
+    },
+    {
+      "abbr": "MT",
+      "name": "Montana",
+      "country": "US",
+      "shards": 0,
+      "shardCities": [],
+      "dbWays": 0,
+      "dbAddresses": 0,
+      "dbRoadKm": 0,
+      "dbBuildings": 0,
+      "dbMilestones": 0,
+      "dbOpenings": 0,
+      "tigerCounties": 56,
+      "tigerInstalled": 56,
+      "geofabrikStatus": "PENDING_EXTERNAL_PBF",
+      "geofabrikWays": 0,
+      "geofabrikEdges": 0,
+      "geofabrikAddresses": 0
+    },
+    {
+      "abbr": "NC",
+      "name": "North Carolina",
+      "country": "US",
+      "shards": 1,
+      "shardCities": [
+        "Raleigh"
+      ],
+      "dbWays": 111,
+      "dbAddresses": 25,
+      "dbRoadKm": 17.946000000000005,
+      "dbBuildings": 698,
+      "dbMilestones": 157,
+      "dbOpenings": 0,
+      "tigerCounties": 100,
+      "tigerInstalled": 100,
+      "geofabrikStatus": "RECEIPT_CATALOGED",
+      "geofabrikWays": 506672,
+      "geofabrikEdges": 924273,
+      "geofabrikAddresses": 349843
+    },
+    {
+      "abbr": "ND",
+      "name": "North Dakota",
+      "country": "US",
+      "shards": 0,
+      "shardCities": [],
+      "dbWays": 0,
+      "dbAddresses": 0,
+      "dbRoadKm": 0,
+      "dbBuildings": 0,
+      "dbMilestones": 0,
+      "dbOpenings": 1,
+      "tigerCounties": 53,
+      "tigerInstalled": 53,
+      "geofabrikStatus": "RECEIPT_CATALOGED",
+      "geofabrikWays": 60255,
+      "geofabrikEdges": 130063,
+      "geofabrikAddresses": 3470
+    },
+    {
+      "abbr": "NE",
+      "name": "Nebraska",
+      "country": "US",
+      "shards": 1,
+      "shardCities": [
+        "Omaha"
+      ],
+      "dbWays": 190,
+      "dbAddresses": 81,
+      "dbRoadKm": 19.080900000000007,
+      "dbBuildings": 374,
+      "dbMilestones": 5,
+      "dbOpenings": 9,
+      "tigerCounties": 93,
+      "tigerInstalled": 93,
+      "geofabrikStatus": "RECEIPT_CATALOGED",
+      "geofabrikWays": 128183,
+      "geofabrikEdges": 287504,
+      "geofabrikAddresses": 0
+    },
+    {
+      "abbr": "NH",
+      "name": "New Hampshire",
+      "country": "US",
+      "shards": 0,
+      "shardCities": [],
+      "dbWays": 65031,
+      "dbAddresses": 15179,
+      "dbRoadKm": 30433.248099999928,
+      "dbBuildings": 0,
+      "dbMilestones": 74,
+      "dbOpenings": 0,
+      "tigerCounties": 10,
+      "tigerInstalled": 10,
+      "geofabrikStatus": "INSTALLED_VERIFIED",
+      "geofabrikWays": 66753,
+      "geofabrikEdges": 117948,
+      "geofabrikAddresses": 16396
+    },
+    {
+      "abbr": "NJ",
+      "name": "New Jersey",
+      "country": "US",
+      "shards": 0,
+      "shardCities": [],
+      "dbWays": 249404,
+      "dbAddresses": 93066,
+      "dbRoadKm": 73596.36749999977,
+      "dbBuildings": 0,
+      "dbMilestones": 106,
+      "dbOpenings": 0,
+      "tigerCounties": 21,
+      "tigerInstalled": 21,
+      "geofabrikStatus": "INSTALLED_VERIFIED",
+      "geofabrikWays": 249542,
+      "geofabrikEdges": 470665,
+      "geofabrikAddresses": 93066
+    },
+    {
+      "abbr": "NL",
+      "name": "Nuevo Leon",
+      "country": "MX",
+      "shards": 1,
+      "shardCities": [
+        "Monterrey"
+      ],
+      "dbWays": 69,
+      "dbRoadKm": 27.66030000000001,
+      "dbAddresses": 126,
+      "dbBuildings": 493,
+      "dbMilestones": 0,
+      "dbOpenings": 0,
+      "tigerCounties": 0,
+      "tigerInstalled": 0,
+      "geofabrikStatus": "OUTSIDE_US_GEOFABRIK",
+      "geofabrikWays": 0,
+      "geofabrikEdges": 0,
+      "geofabrikAddresses": 0
+    },
+    {
+      "abbr": "NM",
+      "name": "New Mexico",
+      "country": "US",
+      "shards": 1,
+      "shardCities": [
+        "Albuquerque"
+      ],
+      "dbWays": 149048,
+      "dbAddresses": 20870,
+      "dbRoadKm": 160604.33859999952,
+      "dbBuildings": 418,
+      "dbMilestones": 1790,
+      "dbOpenings": 0,
+      "tigerCounties": 33,
+      "tigerInstalled": 33,
+      "geofabrikStatus": "INSTALLED_VERIFIED",
+      "geofabrikWays": 149099,
+      "geofabrikEdges": 306884,
+      "geofabrikAddresses": 20870
+    },
+    {
+      "abbr": "NV",
+      "name": "Nevada",
+      "country": "US",
+      "shards": 0,
+      "shardCities": [],
+      "dbWays": 0,
+      "dbAddresses": 0,
+      "dbRoadKm": 0,
+      "dbBuildings": 0,
+      "dbMilestones": 0,
+      "dbOpenings": 0,
+      "tigerCounties": 17,
+      "tigerInstalled": 17,
+      "geofabrikStatus": "PENDING_EXTERNAL_PBF",
+      "geofabrikWays": 0,
+      "geofabrikEdges": 0,
+      "geofabrikAddresses": 0
+    },
+    {
+      "abbr": "NY",
+      "name": "New York",
+      "country": "US",
+      "shards": 1,
+      "shardCities": [
+        "New York"
+      ],
+      "dbWays": 202,
+      "dbAddresses": 1305,
+      "dbRoadKm": 25.0479,
+      "dbBuildings": 1683,
+      "dbMilestones": 95,
+      "dbOpenings": 0,
+      "tigerCounties": 62,
+      "tigerInstalled": 62,
+      "geofabrikStatus": "RECEIPT_CATALOGED",
+      "geofabrikWays": 153064,
+      "geofabrikEdges": 173183,
+      "geofabrikAddresses": 0
+    },
+    {
+      "abbr": "OH",
+      "name": "Ohio",
+      "country": "US",
+      "shards": 2,
+      "shardCities": [
+        "Cleveland",
+        "Columbus"
+      ],
+      "dbWays": 311,
+      "dbAddresses": 515,
+      "dbRoadKm": 43.546700000000016,
+      "dbBuildings": 2577,
+      "dbMilestones": 354,
+      "dbOpenings": 4,
+      "tigerCounties": 88,
+      "tigerInstalled": 88,
+      "geofabrikStatus": "RECEIPT_CATALOGED",
+      "geofabrikWays": 426624,
+      "geofabrikEdges": 799303,
+      "geofabrikAddresses": 109973
+    },
+    {
+      "abbr": "OK",
+      "name": "Oklahoma",
+      "country": "US",
+      "shards": 1,
+      "shardCities": [
+        "Tulsa"
+      ],
+      "dbWays": 278,
+      "dbAddresses": 57,
+      "dbRoadKm": 18.673700000000007,
+      "dbBuildings": 227,
+      "dbMilestones": 0,
+      "dbOpenings": 0,
+      "tigerCounties": 77,
+      "tigerInstalled": 77,
+      "geofabrikStatus": "PENDING_EXTERNAL_PBF",
+      "geofabrikWays": 0,
+      "geofabrikEdges": 0,
+      "geofabrikAddresses": 0
+    },
+    {
+      "abbr": "ON",
+      "name": "Ontario",
+      "country": "CA",
+      "shards": 1,
+      "shardCities": [
+        "Toronto"
+      ],
+      "dbWays": 181,
+      "dbRoadKm": 17.52350000000001,
+      "dbAddresses": 1319,
+      "dbBuildings": 1151,
+      "dbMilestones": 0,
+      "dbOpenings": 0,
+      "tigerCounties": 0,
+      "tigerInstalled": 0,
+      "geofabrikStatus": "OUTSIDE_US_GEOFABRIK",
+      "geofabrikWays": 0,
+      "geofabrikEdges": 0,
+      "geofabrikAddresses": 0
+    },
+    {
+      "abbr": "OR",
+      "name": "Oregon",
+      "country": "US",
+      "shards": 0,
+      "shardCities": [],
+      "dbWays": 0,
+      "dbAddresses": 0,
+      "dbRoadKm": 0,
+      "dbBuildings": 0,
+      "dbMilestones": 0,
+      "dbOpenings": 0,
+      "tigerCounties": 36,
+      "tigerInstalled": 36,
+      "geofabrikStatus": "PENDING_EXTERNAL_PBF",
+      "geofabrikWays": 0,
+      "geofabrikEdges": 0,
+      "geofabrikAddresses": 0
+    },
+    {
+      "abbr": "PA",
+      "name": "Pennsylvania",
+      "country": "US",
+      "shards": 2,
+      "shardCities": [
+        "Philadelphia",
+        "Pittsburgh"
+      ],
+      "dbWays": 183,
+      "dbAddresses": 322,
+      "dbRoadKm": 26.620399999999993,
+      "dbBuildings": 1659,
+      "dbMilestones": 224,
+      "dbOpenings": 14,
+      "tigerCounties": 67,
+      "tigerInstalled": 67,
+      "geofabrikStatus": "RECEIPT_CATALOGED",
+      "geofabrikWays": 494933,
+      "geofabrikEdges": 907576,
+      "geofabrikAddresses": 182039
+    },
+    {
+      "abbr": "QC",
+      "name": "Quebec",
+      "country": "CA",
+      "shards": 1,
+      "shardCities": [
+        "Montreal"
+      ],
+      "dbWays": 278,
+      "dbRoadKm": 22.442799999999988,
+      "dbAddresses": 823,
+      "dbBuildings": 769,
+      "dbMilestones": 0,
+      "dbOpenings": 0,
+      "tigerCounties": 0,
+      "tigerInstalled": 0,
+      "geofabrikStatus": "OUTSIDE_US_GEOFABRIK",
+      "geofabrikWays": 0,
+      "geofabrikEdges": 0,
+      "geofabrikAddresses": 0
+    },
+    {
+      "abbr": "RI",
+      "name": "Rhode Island",
+      "country": "US",
+      "shards": 0,
+      "shardCities": [],
+      "dbWays": 35129,
+      "dbAddresses": 3474,
+      "dbRoadKm": 10398.292299999976,
+      "dbBuildings": 0,
+      "dbMilestones": 1,
+      "dbOpenings": 0,
+      "tigerCounties": 5,
+      "tigerInstalled": 5,
+      "geofabrikStatus": "INSTALLED_VERIFIED",
+      "geofabrikWays": 36068,
+      "geofabrikEdges": 71482,
+      "geofabrikAddresses": 3712
+    },
+    {
+      "abbr": "SC",
+      "name": "South Carolina",
+      "country": "US",
+      "shards": 0,
+      "shardCities": [],
+      "dbWays": 0,
+      "dbAddresses": 0,
+      "dbRoadKm": 0,
+      "dbBuildings": 0,
+      "dbMilestones": 8,
+      "dbOpenings": 1,
+      "tigerCounties": 46,
+      "tigerInstalled": 46,
+      "geofabrikStatus": "RECEIPT_CATALOGED",
+      "geofabrikWays": 259616,
+      "geofabrikEdges": 516790,
+      "geofabrikAddresses": 103762
+    },
+    {
+      "abbr": "SD",
+      "name": "South Dakota",
+      "country": "US",
+      "shards": 0,
+      "shardCities": [],
+      "dbWays": 0,
+      "dbAddresses": 0,
+      "dbRoadKm": 0,
+      "dbBuildings": 0,
+      "dbMilestones": 6,
+      "dbOpenings": 0,
+      "tigerCounties": 66,
+      "tigerInstalled": 66,
+      "geofabrikStatus": "RECEIPT_CATALOGED",
+      "geofabrikWays": 76416,
+      "geofabrikEdges": 168116,
+      "geofabrikAddresses": 8830
+    },
+    {
+      "abbr": "TN",
+      "name": "Tennessee",
+      "country": "US",
+      "shards": 1,
+      "shardCities": [
+        "Nashville"
+      ],
+      "dbWays": 226,
+      "dbAddresses": 48,
+      "dbRoadKm": 18.914599999999997,
+      "dbBuildings": 237,
+      "dbMilestones": 121,
+      "dbOpenings": 1,
+      "tigerCounties": 95,
+      "tigerInstalled": 95,
+      "geofabrikStatus": "RECEIPT_CATALOGED",
+      "geofabrikWays": 307834,
+      "geofabrikEdges": 588152,
+      "geofabrikAddresses": 24026
+    },
+    {
+      "abbr": "TX",
+      "name": "Texas",
+      "country": "US",
+      "shards": 3,
+      "shardCities": [
+        "Austin",
+        "Dallas",
+        "Houston"
+      ],
+      "dbWays": 769,
+      "dbAddresses": 819,
+      "dbRoadKm": 74.17399999999999,
+      "dbBuildings": 849,
+      "dbMilestones": 0,
+      "dbOpenings": 0,
+      "tigerCounties": 254,
+      "tigerInstalled": 254,
+      "geofabrikStatus": "PENDING_EXTERNAL_PBF",
+      "geofabrikWays": 0,
+      "geofabrikEdges": 0,
+      "geofabrikAddresses": 0
+    },
+    {
+      "abbr": "UT",
+      "name": "Utah",
+      "country": "US",
+      "shards": 1,
+      "shardCities": [
+        "Moab"
+      ],
+      "dbWays": 76,
+      "dbAddresses": 46,
+      "dbRoadKm": 11.308099999999994,
+      "dbBuildings": 352,
+      "dbMilestones": 291,
+      "dbOpenings": 0,
+      "tigerCounties": 29,
+      "tigerInstalled": 29,
+      "geofabrikStatus": "RECEIPT_CATALOGED",
+      "geofabrikWays": 140245,
+      "geofabrikEdges": 245059,
+      "geofabrikAddresses": 31625
+    },
+    {
+      "abbr": "VA",
+      "name": "Virginia",
+      "country": "US",
+      "shards": 0,
+      "shardCities": [],
+      "dbWays": 0,
+      "dbAddresses": 0,
+      "dbRoadKm": 0,
+      "dbBuildings": 0,
+      "dbMilestones": 1915,
+      "dbOpenings": 2,
+      "tigerCounties": 133,
+      "tigerInstalled": 133,
+      "geofabrikStatus": "RECEIPT_CATALOGED",
+      "geofabrikWays": 359359,
+      "geofabrikEdges": 638951,
+      "geofabrikAddresses": 400909
+    },
+    {
+      "abbr": "VT",
+      "name": "Vermont",
+      "country": "US",
+      "shards": 0,
+      "shardCities": [],
+      "dbWays": 44371,
+      "dbAddresses": 243969,
+      "dbRoadKm": 28511.715899999926,
+      "dbBuildings": 0,
+      "dbMilestones": 6,
+      "dbOpenings": 1,
+      "tigerCounties": 14,
+      "tigerInstalled": 14,
+      "geofabrikStatus": "INSTALLED_VERIFIED",
+      "geofabrikWays": 44371,
+      "geofabrikEdges": 73819,
+      "geofabrikAddresses": 243969
+    },
+    {
+      "abbr": "WA",
+      "name": "Washington",
+      "country": "US",
+      "shards": 1,
+      "shardCities": [
+        "Seattle"
+      ],
+      "dbWays": 371,
+      "dbAddresses": 1031,
+      "dbRoadKm": 34.58739999999999,
+      "dbBuildings": 620,
+      "dbMilestones": 0,
+      "dbOpenings": 0,
+      "tigerCounties": 39,
+      "tigerInstalled": 39,
+      "geofabrikStatus": "PENDING_EXTERNAL_PBF",
+      "geofabrikWays": 0,
+      "geofabrikEdges": 0,
+      "geofabrikAddresses": 0
+    },
+    {
+      "abbr": "WI",
+      "name": "Wisconsin",
+      "country": "US",
+      "shards": 2,
+      "shardCities": [
+        "Madison",
+        "Milwaukee"
+      ],
+      "dbWays": 652,
+      "dbAddresses": 630,
+      "dbRoadKm": 44.95039999999999,
+      "dbBuildings": 2415,
+      "dbMilestones": 0,
+      "dbOpenings": 0,
+      "tigerCounties": 72,
+      "tigerInstalled": 72,
+      "geofabrikStatus": "PENDING_EXTERNAL_PBF",
+      "geofabrikWays": 0,
+      "geofabrikEdges": 0,
+      "geofabrikAddresses": 0
+    },
+    {
+      "abbr": "WV",
+      "name": "West Virginia",
+      "country": "US",
+      "shards": 0,
+      "shardCities": [],
+      "dbWays": 121730,
+      "dbAddresses": 7589,
+      "dbRoadKm": 80052.31320000034,
+      "dbBuildings": 0,
+      "dbMilestones": 65,
+      "dbOpenings": 0,
+      "tigerCounties": 55,
+      "tigerInstalled": 55,
+      "geofabrikStatus": "INSTALLED_VERIFIED",
+      "geofabrikWays": 122999,
+      "geofabrikEdges": 214526,
+      "geofabrikAddresses": 7674
+    },
+    {
+      "abbr": "WY",
+      "name": "Wyoming",
+      "country": "US",
+      "shards": 0,
+      "shardCities": [],
+      "dbWays": 50197,
+      "dbAddresses": 7994,
+      "dbRoadKm": 68941.26050000021,
+      "dbBuildings": 0,
+      "dbMilestones": 120,
+      "dbOpenings": 0,
+      "tigerCounties": 23,
+      "tigerInstalled": 23,
+      "geofabrikStatus": "INSTALLED_VERIFIED",
+      "geofabrikWays": 50372,
+      "geofabrikEdges": 96718,
+      "geofabrikAddresses": 7994
+    }
+  ],
+  "measurement": {
+    "schemaVersion": 1,
+    "databaseStatus": "ok",
+    "measuredAt": "2026-12-18T12:21:26.451Z",
+    "source": "PostgreSQL via Drizzle and local asset SHA-256 verification"
+  }
+}

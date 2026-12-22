@@ -1,0 +1,28 @@
+{
+  "source": "manitoba.osm.pbf",
+  "sourceSha256": "7bed221c439cb0e79e3d56161a8369d2ce859e7fb98c8fe27d845afc8ffeb6fa",
+  "mode": "backbone",
+  "extractSeconds": 12.5,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 1590350,
+    "ways_kept": 14840,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 2372,
+    "milestones": 0,
+    "openings": 0,
+    "address_nodes": 0,
+    "nodes_seen": 27103743,
+    "poi_nodes": 3345,
+    "poi_ways": 9549,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "940f153e5f1b3d572d61064e9ada149fecdeefeee4b62b4ea7c899b6c8fbfcf6",
+    "restrictions.jsonl.gz": "fdf94593bd819bc414e042149816d8c9fff0d891bfe08e3d4e3d709aecf47457",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "acf247a7590b206f7b11d2b4d55166921cf5f041947eb6d7aec62c90b58b9ada",
+    "milestones.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

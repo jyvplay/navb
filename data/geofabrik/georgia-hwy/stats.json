@@ -1,0 +1,28 @@
+{
+  "source": "georgia.osm.pbf",
+  "sourceSha256": "d440a3e6ec1fb513f406a74436a02328e7fc1fd71f18d4f24372b30c6d38caff",
+  "mode": "backbone",
+  "extractSeconds": 36.9,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 5436584,
+    "ways_kept": 116222,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 8287,
+    "milestones": 354,
+    "openings": 8,
+    "address_nodes": 0,
+    "nodes_seen": 45578090,
+    "poi_nodes": 21424,
+    "poi_ways": 49214,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "84ea8ab7d0058c7c6a0bd535ac426559a079a7aa0cec13b44e04f1f5b0acd153",
+    "restrictions.jsonl.gz": "61f3577502533cd3cd38affe689acb8924756ec0f8278fa3e39f4e2283474e5c",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "548317f3c69a2e1d7e35bba871ec4f15b8b04d35b1bea4c39abd92442a0414c0",
+    "milestones.json": "9bd35b73ba358dbcfdb709cddb56afac7aa87c4f9ed66ab8a8145e3b7309b4db",
+    "openings.json": "893460ba326f6d55ce30a834e36436840d4c59cbbf356cd643aa46bdbeca3d06"
+  }
+}

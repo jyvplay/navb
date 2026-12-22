@@ -1,0 +1,23 @@
+{
+  "source": "louisiana.osm.pbf",
+  "sourceSha256": "8ca841d53e0f3afc8f90782e980952ed45ec11267542fc1333b7dc2551b24ddc",
+  "extractSeconds": 28.5,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 1562397,
+    "ways_kept": 221620,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 4003,
+    "milestones": 12,
+    "openings": 0,
+    "address_nodes": 97136,
+    "nodes_seen": 20153209
+  },
+  "files": {
+    "ways.jsonl.gz": "e68b127b712e9dfcc25f3f2c24b553acc2b5c5a5ce628c84a0d25ea24a865f33",
+    "restrictions.jsonl.gz": "1c8dd7a53c13da310f821c22e1db7f7b10f44ba947644c42d69367c13fd6079d",
+    "addresses.jsonl.gz": "068a06b8c4cd2262531f74bd5beee8cda28a89485e89d56f05dc57ecc3adcbdb",
+    "milestones.json": "5ed909b7d7691987981940bfcd0ce434c17219ff881b62a0b68f57fb8797b8e5",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

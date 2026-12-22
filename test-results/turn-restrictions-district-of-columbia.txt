@@ -1,0 +1,4 @@
+PASS v4 decode — version 5, 1302 triples from 2027 relations (1302 enforced)
+PASS turn-aware routes are restriction-legal — 194/194 routed pairs with zero prohibited transitions
+PASS legacy node-based search is observably different — 86/194 legacy routes would have taken a prohibited turn
+PASS detour cost bounded — max time ratio 1.40, 1 routes > 1.25×

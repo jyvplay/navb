@@ -1,0 +1,37 @@
+services:
+  database:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: watchnav
+      POSTGRES_USER: watchnav
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run scripts/hardware-test.sh first}
+    volumes:
+      - watchnav-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U watchnav -d watchnav"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+  web:
+    build: .
+    environment:
+      DATABASE_URL: postgresql://watchnav:${POSTGRES_PASSWORD}@database:5432/watchnav
+      HOSTNAME: 0.0.0.0
+    depends_on:
+      database:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:3080:3000"
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+  tunnel:
+    image: cloudflare/cloudflared:2026.12.0
+    command: ["tunnel", "--no-autoupdate", "--protocol", "http2", "--http-host-header", "localhost:3000", "--url", "http://web:3000"]
+    depends_on:
+      web:
+        condition: service_healthy
+volumes:
+  watchnav-db:

@@ -1,0 +1,8 @@
+{
+  "parts": 926,
+  "decodedBytes": 9231679,
+  "zopfliDeflateBytes": 6807079,
+  "xzExtremeBytes": 6463884,
+  "xzVsCurrentPct": 5.04,
+  "note": "Both lossless (round-trip asserted). XZ would need a new LZMA decoder on the watch and more decode CPU; not adopted."
+}

@@ -1,0 +1,28 @@
+{
+  "source": "utah.osm.pbf",
+  "sourceSha256": "cdc78cf4f2fe486a721ac4da874b9db0d7923ed234bb487d495fdb95970a87a1",
+  "mode": "backbone",
+  "extractSeconds": 17.9,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 2192595,
+    "ways_kept": 29273,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 2130,
+    "milestones": 291,
+    "openings": 0,
+    "address_nodes": 0,
+    "nodes_seen": 26484000,
+    "poi_nodes": 9832,
+    "poi_ways": 31331,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "e4db81023cb9ac9b06405ebbadacc1a3b5898981b066b736077b00b76d4ea68b",
+    "restrictions.jsonl.gz": "574195e2056bd4daad13958250315af3a17c5c99319f8b569ee5edaf12f129f6",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "b069d3fe025b116e7eafd6df174a63c43dbae1e6dc92584785d26bb35dadb431",
+    "milestones.json": "246519be5f0313257129470ea76ce31c08653396123a483e2a9def672ba9d950",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

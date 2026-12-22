@@ -1,0 +1,229 @@
+{
+  "checkedAt": "2026-12-18T07:34:53.837Z",
+  "source": "Mapzen / Tilezen AWS Open Data Terrarium. USGS 3DEP, GMTED2010 and SRTM as covered by the provider.",
+  "bytes": 4710682,
+  "restored": [
+    {
+      "path": "/terrain/10/280/397.png",
+      "bytes": 70293,
+      "sha256": "14de6686f297549c857cd269ed88988781d68164e8acd06de8c19c607dd22f4a"
+    },
+    {
+      "path": "/terrain/10/281/397.png",
+      "bytes": 66655,
+      "sha256": "9f63be22af51b19c76c771b8179acefc974335d222c0899e247253f9c0ad333f"
+    },
+    {
+      "path": "/terrain/12/1124/1589.png",
+      "bytes": 133322,
+      "sha256": "934d74f38474d3eda5b896ad0ddb0172532b39249b0b7f428f521cd01b3ad81a"
+    },
+    {
+      "path": "/terrain/12/1124/1590.png",
+      "bytes": 135436,
+      "sha256": "f7f9758daae43be08c3be9a5eb2e14a9379af1bb5ae10295259b377ea425eaf5"
+    },
+    {
+      "path": "/terrain/12/1125/1589.png",
+      "bytes": 131317,
+      "sha256": "28c85515741b9509d46a690febc1a33931f8637d577536accde9df5a729a4f85"
+    },
+    {
+      "path": "/terrain/12/1125/1590.png",
+      "bytes": 134629,
+      "sha256": "be14f4b61ec75ffe4eeac2fa8de6c6ccd61a2d9821d6d83f5a17e11b33b5811a"
+    },
+    {
+      "path": "/terrain/4/4/6.png",
+      "bytes": 81797,
+      "sha256": "6e4dc026dfd5b96d7ded1c57b42bc17ce5fe3119636ec63964e7cb99a52e8346"
+    },
+    {
+      "path": "/terrain/5/8/12.png",
+      "bytes": 68110,
+      "sha256": "26375630d45b55aea1e9d8c3461910cc40e26c3085639691f67404921a5fbf5d"
+    },
+    {
+      "path": "/terrain/6/17/24.png",
+      "bytes": 75087,
+      "sha256": "72fad4910d288194eb86f198e2b4e02acd284fae42f78265ddc3f028634c44ac"
+    },
+    {
+      "path": "/terrain/6/17/25.png",
+      "bytes": 62170,
+      "sha256": "53aa49f113163690b74fe1f7390eac8caf63a64fd998c00777981a6f498ad219"
+    },
+    {
+      "path": "/terrain/7/34/49.png",
+      "bytes": 93424,
+      "sha256": "02a66374897cb0836d9b472ace4687d9aff95f393c397927d2e082a86ec8eedc"
+    },
+    {
+      "path": "/terrain/7/34/50.png",
+      "bytes": 91753,
+      "sha256": "9be1b8e4ab71a18490dbe6a9b13df457f1d2ecb81e22e6d05e32ff603707b0d0"
+    },
+    {
+      "path": "/terrain/7/35/49.png",
+      "bytes": 94012,
+      "sha256": "d9768a5f299abe149f357f1413fa8625af27ac2e94f886f6feefc6933cd0e291"
+    },
+    {
+      "path": "/terrain/7/35/50.png",
+      "bytes": 70996,
+      "sha256": "828ff474c06a2c925d83d5dc0d93e25384a256a3c458cf5c2524ca814d69c635"
+    },
+    {
+      "path": "/terrain/9/140/198.png",
+      "bytes": 84292,
+      "sha256": "5639168d7dc83cdd9531791f9af9f8802bb53a3cbc9ee343a773d1ab0f0a9a7f"
+    },
+    {
+      "path": "/terrain/9/140/199.png",
+      "bytes": 79854,
+      "sha256": "e5346a685d10d72cdb5028be48eacc3480c9d0fac6ca334a6bfffbace67f926c"
+    },
+    {
+      "path": "/terrain/9/141/198.png",
+      "bytes": 80611,
+      "sha256": "95e333b47570f00b0a97792ffb8137db8a22c32696b5dfdca6c3cce346e61140"
+    },
+    {
+      "path": "/terrain/9/141/199.png",
+      "bytes": 76890,
+      "sha256": "b06d747ad617e6dd1947e15fe4611df09f2c89899ca58dc44f360fb3c2574dfa"
+    },
+    {
+      "path": "/terrain/11/326/732.png",
+      "bytes": 113400,
+      "sha256": "ec393517304415dfd7d5e2f45e8e21b4b33ea2bb5794f73401e2fcb90034210e"
+    },
+    {
+      "path": "/terrain/11/327/791.png",
+      "bytes": 119640,
+      "sha256": "880d2e0df21d8989e16fe4c4691274c93bf2f744833e6b4eff1b41120f72ac71"
+    },
+    {
+      "path": "/terrain/11/387/769.png",
+      "bytes": 122842,
+      "sha256": "528d6e9d294863a77fb5535765a6817723de72678679e437ba72cbb32f76a369"
+    },
+    {
+      "path": "/terrain/11/400/785.png",
+      "bytes": 136380,
+      "sha256": "c2c7f1295ae8c6436a375105ec2ef69a84f6055196d3042091fadba7225167f6"
+    },
+    {
+      "path": "/terrain/11/425/777.png",
+      "bytes": 135881,
+      "sha256": "53c833b25d984f267b107294646ba5c1b0fc1e85e5038a7553fa8e6137e1448f"
+    },
+    {
+      "path": "/terrain/11/426/777.png",
+      "bytes": 112420,
+      "sha256": "f8cd7273b47961b69960086347f025965523cd16432eb2238427aec04120ea74"
+    },
+    {
+      "path": "/terrain/11/571/815.png",
+      "bytes": 94996,
+      "sha256": "2da536547d75bb759758610658efa25c6ad9f90f638e484439116a5ab9253625"
+    },
+    {
+      "path": "/terrain/11/575/805.png",
+      "bytes": 125750,
+      "sha256": "f3bf01a145854347bda8e65724024e4f50d9705343da380b1d4b96243c769fd2"
+    },
+    {
+      "path": "/terrain/11/576/805.png",
+      "bytes": 126908,
+      "sha256": "be9c852352eb9ce9193c48ccb329253e1326e50f206fd76e2bbc0fde3151cda1"
+    },
+    {
+      "path": "/terrain/11/585/783.png",
+      "bytes": 123328,
+      "sha256": "3bbfdb791cbb3bb4333305b310e7dbc778315c2bf90ea40d4426b6fdae3a503c"
+    },
+    {
+      "path": "/terrain/11/602/769.png",
+      "bytes": 112234,
+      "sha256": "4a2be57c9380edee42eac7e9548104d3e927322f91ad17f7c3fd4873ebfc2ce5"
+    },
+    {
+      "path": "/terrain/11/603/769.png",
+      "bytes": 108367,
+      "sha256": "6cf34ca962222c3013a024fb7e1b604e48b8a034dbd79459dbc8691d54463322"
+    },
+    {
+      "path": "/terrain/11/611/742.png",
+      "bytes": 130801,
+      "sha256": "d9e0a5573f0a02c95b5b2039c130cd30237b0b2c4fb6db831443db8618aa396a"
+    },
+    {
+      "path": "/terrain/11/617/750.png",
+      "bytes": 122900,
+      "sha256": "553b63f68df2b37d04880e4d136f35343e35bb770574ae89d386e4ef45db86a6"
+    },
+    {
+      "path": "/terrain/12/1153/1611.png",
+      "bytes": 113009,
+      "sha256": "012ebc5a5e6fc618d6f8d86098b49bef2ce8adb47df24af21d9f93df921eec88"
+    },
+    {
+      "path": "/terrain/12/1171/1567.png",
+      "bytes": 101836,
+      "sha256": "2b2650055e14dd92d31d730e30dcd536ed6d707b1972eb0d54c2412374becaf9"
+    },
+    {
+      "path": "/terrain/12/1222/1485.png",
+      "bytes": 121745,
+      "sha256": "b83d9e533873a835bbfd336e74caa858953023276c53fb36a89ae52765b35845"
+    },
+    {
+      "path": "/terrain/12/1234/1501.png",
+      "bytes": 106455,
+      "sha256": "3138653341b2a8d3e5899f0eaa4e8d537525b30e5cfa8e4c17a16225020bbe8b"
+    },
+    {
+      "path": "/terrain/12/655/1583.png",
+      "bytes": 103867,
+      "sha256": "95a0ebe809712f2c769b084633e4aaf6d9430bf144456917ce34a0fa16fc58a8"
+    },
+    {
+      "path": "/terrain/12/801/1571.png",
+      "bytes": 124028,
+      "sha256": "1c16b258decf5ada6faa437ec5d163cbe5094b33419255ae6dd7a4c0e07a7d1a"
+    },
+    {
+      "path": "/terrain/12/850/1554.png",
+      "bytes": 134099,
+      "sha256": "5f5aae1fae84a7fff605ecd8ef94c166d75fa2cbcd7029fc282ee2061892560a"
+    },
+    {
+      "path": "/terrain/12/850/1555.png",
+      "bytes": 135243,
+      "sha256": "3ac97f3e4c01b3024bbe8cc7b8d4bcb18943bbd113738b585e3ebb50673ee090"
+    },
+    {
+      "path": "/terrain/12/851/1554.png",
+      "bytes": 112796,
+      "sha256": "bf40c0855158f85af98e8601ea0c0ff485603f30b1ec4510fab77c3ee35f8dbd"
+    },
+    {
+      "path": "/terrain/12/851/1555.png",
+      "bytes": 121653,
+      "sha256": "57f8f32e563153755ec6d367e07497be02feca4d9a38b2ea1453ce48ec5ab744"
+    },
+    {
+      "path": "/terrain/12/851/1569.png",
+      "bytes": 133332,
+      "sha256": "1f18acbf1cea38dc3252035c38e8059d572e7874efab0fc24d529e6619b62eaf"
+    },
+    {
+      "path": "/terrain/12/964/1694.png",
+      "bytes": 86124,
+      "sha256": "b56add1eb0602a72f7996e8d468616f73d65294c9b9fa3ea61b61c7596dbd62f"
+    }
+  ],
+  "unavailable": [],
+  "note": "Bounded source DEM seeds, not a survey, full-resolution continent, or offline road graph."
+}

@@ -1,0 +1,28 @@
+{
+  "source": "washington.osm.pbf",
+  "sourceSha256": "2fc018975c3abbd371f79fcde38fbaf8cfb03a85c38442dc006cb81f0a9e0970",
+  "mode": "backbone",
+  "extractSeconds": 37.2,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 5313065,
+    "ways_kept": 62626,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 8413,
+    "milestones": 314,
+    "openings": 0,
+    "address_nodes": 0,
+    "nodes_seen": 50086730,
+    "poi_nodes": 23725,
+    "poi_ways": 64720,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "7d0963164ae7efd787b66cbcc36d1091e494c688ea3ebcbdc9bbd8cfab32966d",
+    "restrictions.jsonl.gz": "ec37b1c4a679d20e6a86565da690291c0322fb1aee011fcec3869c1d135d9019",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "3e276785710d8de72f4e567b3b1cdb5408bb2d937411c98bcd71384e6db468e0",
+    "milestones.json": "941c271c7b735b638b39125acb8e7a873029dff87a696215571ca597de35b053",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

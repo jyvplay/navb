@@ -1,0 +1,28 @@
+{
+  "source": "south-carolina.osm.pbf",
+  "sourceSha256": "87771423337d6fc57751ed0fe180be1f1dfacb8849f8d392501c729a9cfa39c0",
+  "mode": "backbone",
+  "extractSeconds": 18.6,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 2198847,
+    "ways_kept": 39455,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 3352,
+    "milestones": 8,
+    "openings": 1,
+    "address_nodes": 0,
+    "nodes_seen": 22075779,
+    "poi_nodes": 14506,
+    "poi_ways": 31472,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "ae465cb1f1f82aad5422ffc53fc94c30bee2acf82d56b6826746ed7aa36c3971",
+    "restrictions.jsonl.gz": "ea0b9ad534fc5e694cd84e685cfbc79605c348d6db83eb64285205f92e93a3dd",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "3e63c6f977ec6ae07be2ce9cd0b420024ef59fda0c72c4ba9feb4957f2ef6fb0",
+    "milestones.json": "1812dfd8437db259cde7000a3291ca3419deeea2070c5536f249a523ed38d0ab",
+    "openings.json": "f01f6be3cec2cf90a085db02cb8d47fd93c5d5f66b36f473c2697da824311b66"
+  }
+}

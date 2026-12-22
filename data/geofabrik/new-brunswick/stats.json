@@ -1,0 +1,28 @@
+{
+  "source": "new-brunswick.osm.pbf",
+  "sourceSha256": "54e0a5d6a83e40ea8f6abf8e01555cc0c2f38a917250a576a2f33537f6f129ff",
+  "mode": "full",
+  "extractSeconds": 7.8,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 582536,
+    "ways_kept": 46054,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 2328,
+    "milestones": 0,
+    "openings": 0,
+    "address_nodes": 18269,
+    "nodes_seen": 8563744,
+    "poi_nodes": 4129,
+    "poi_ways": 8067,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "7a3eeb5f6159e14986aa1ba570b710427d75c6ee9e7f2d0488f0d71b7b5f69c4",
+    "restrictions.jsonl.gz": "d78c6d8995e442509c44c23aef36d5543ed6fde55b3ebd5a0d7beb7e9b592592",
+    "addresses.jsonl.gz": "f9f6ed623b1b374037058b37e6b03d95ce0027f2f4e748caf25d60c20b658c8e",
+    "pois.jsonl.gz": "498b1ca3f8d95e1e7b684d7849ce7744317727441bf948c5cf8ce9982df1b59b",
+    "milestones.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

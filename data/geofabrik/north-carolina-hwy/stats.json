@@ -1,0 +1,28 @@
+{
+  "source": "north-carolina.osm.pbf",
+  "sourceSha256": "d48b66f9615d221ee6c3536eed5620e74529a3d49494d0cc14f1d9c82da96b43",
+  "mode": "backbone",
+  "extractSeconds": 42.5,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 6162198,
+    "ways_kept": 95824,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 5961,
+    "milestones": 157,
+    "openings": 0,
+    "address_nodes": 0,
+    "nodes_seen": 56963413,
+    "poi_nodes": 26136,
+    "poi_ways": 66179,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "4b6fab00e6fccf0c9a8cbf0c721a5bcf04a479e848f975048d6d5d0bd854abd6",
+    "restrictions.jsonl.gz": "27b2a4df2c29d07c007a447416197135baebeed57f84c93aea4ba5d75547114e",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "ca8189e1667fe0a60d9d62cbb5d28d23ceb615258154151482195feb4587af37",
+    "milestones.json": "000563ef6aac5ef169e230383aa471383225825e238ffd426e868526c3f63676",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

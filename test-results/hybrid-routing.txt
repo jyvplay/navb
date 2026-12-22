@@ -1,0 +1,15 @@
+FAIL Denver (16th & Larimer, in sector) → Salt Lake City (700 E & 200 S, in sector): expected ≥ 1 stitched legs, got 0 ({"origin":"NO_SECTOR","dest":"NO_SECTOR"})
+FAIL Denver → Salt Lake City Temple Square centre (150 m from any arterial — honest skip expected): expected ≥ 1 stitched legs, got 0 ({"origin":"NO_SECTOR","dest":"NO_SECTOR"})
+FAIL NYC Midtown (in sector) → Philadelphia City Hall (in sector): expected ≥ 2 stitched legs, got 0 ({"origin":"ENDPOINT_ON_ROAD","dest":"ENDPOINT_ON_ROAD"})
+FAIL Chicago Loop (in sector) → Moab UT (no sector): expected ≥ 1 stitched legs, got 0 ({"origin":"ENDPOINT_ON_ROAD","dest":"ENDPOINT_ON_ROAD"})
+FAIL Seattle Pioneer Sq (in sector) → Portland Pearl District (74 m from I-405: on-road): expected ≥ 1 stitched legs, got 0 ({"origin":"ENDPOINT_ON_ROAD","dest":"NO_SECTOR"})
+FAIL Toronto Queen St (in sector) → Mexico City Centro (in sector): expected ≥ 1 stitched legs, got 0 ({"origin":"ENDPOINT_ON_ROAD","dest":"ENDPOINT_ON_ROAD"})
+PASS Bozeman MT (no sector) → Whitehorse YT (no sector) — plain NA — 3093 km · 65 maneuvers · 0 street leg(s) · 10 ms
+FAIL Houston Montrose (in sector) → Atlanta Midtown (in sector): expected ≥ 1 stitched legs, got 0 ({"dest":"NO_SECTOR","origin":"ENDPOINT_FAR_FROM_STREET"})
+FAIL Residential A→B Denver: 16th & Lawrence → 17th & Grant (local streets only): no sector
+FAIL Residential A→B Denver: 16th & Lawrence → Speer & Federal (cross-town, arterial+local): no sector
+PASS JJ's Lab minimizeLeftTurns shapes the NA signed-road route — left 8 -> 7, right 17 -> 16, 1627 km
+PASS JJ's Lab Pareto guard over 6 long-haul pairs × 2 modes: never worse on the requested metric — 4/6 pairs improved, 0 regressions
+FAIL Same-sector trip Denver 16th & Larimer → Colfax & Broadway stays on city streets: no sector
+
+3/13 hybrid routing checks passed (Node v22.23.4; watch timings differ).

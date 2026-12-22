@@ -1,0 +1,27 @@
+{
+  "generatedAt": "2026-12-18T05:24:32.529Z",
+  "path": "/exports/watchnav-hardware.tar.gz",
+  "bytes": 348080923,
+  "sha256": "0884abd33bd9f7cb69e27e6fce26dd171320ab4619faee342d1598b2fb85ee7d",
+  "start": "bash scripts/hardware-test.sh",
+  "requires": "Docker Desktop / Docker Compose on your computer",
+  "includes": "Production source and verified public map payloads; no user database or secrets",
+  "excludes": [
+    "*/__pycache__",
+    "*.pyc",
+    "data/civic/*-tiles",
+    "public/exports",
+    "data/geofabrik/*.osm.pbf*",
+    "data/geofabrik/*/ways.jsonl.gz",
+    "data/geofabrik/*/addresses.jsonl.gz",
+    "data/geofabrik/*/restrictions.jsonl.gz",
+    ".env",
+    ".env.*",
+    ".runtime",
+    "node_modules",
+    ".next",
+    ".git",
+    "test-results"
+  ],
+  "note": "Docker orchestration is supplied but not executed in this sandbox; type checking and the Node production build are tested separately."
+}

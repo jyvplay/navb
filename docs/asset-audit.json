@@ -1,0 +1,218 @@
+{
+ "generatedAt": "2026-12-18T03:30:32.795Z",
+ "rule": "An index row is a catalogue entry. Only `present` payloads with a passing hash are locally available.",
+ "totals": {
+  "indexed": 4175,
+  "present": 355,
+  "absent": 3820,
+  "bytesOnDisk": 162974246,
+  "hashBad": 0
+ },
+ "groups": [
+  {
+   "name": "city sectors (public/city)",
+   "indexed": 181,
+   "present": 73,
+   "absent": 108,
+   "bytesOnDisk": 670284,
+   "hashOk": 73,
+   "hashBad": 0,
+   "hashUnchecked": 0,
+   "absentSample": [
+    "/city/city_sat.c512e28da715.bin",
+    "/city/city_san.7d7325dca713.bin",
+    "/city/city_clt.201147035d60.bin",
+    "/city/city_pdx.0ed1d76c60d8.bin",
+    "/city/city_las.7949b44ecc90.bin",
+    "/city/city_atl.1266756e7026.bin"
+   ],
+   "note": "Bounded metro main-street sectors (Overpass excerpts)."
+  },
+  {
+   "name": "building scenes (public/scenes)",
+   "indexed": 12,
+   "present": 0,
+   "absent": 12,
+   "bytesOnDisk": 0,
+   "hashOk": 0,
+   "hashBad": 0,
+   "hashUnchecked": 0,
+   "absentSample": [
+    "/scenes/cary-nc540.fa1273258f86.bin",
+    "/scenes/cary-east.a29f4a2ae8f3.bin",
+    "/scenes/morrisville-davis.8d635505d748.bin",
+    "/scenes/golden-west.7afaebeadfb9.bin",
+    "/scenes/golden-east.0248fa81b190.bin",
+    "/scenes/moab.54570bb6726c.bin"
+   ],
+   "note": "Footprint scenes for bundled demo areas."
+  },
+  {
+   "name": "residential scenes (catalogue → public/scenes)",
+   "indexed": 407,
+   "present": 11,
+   "absent": 396,
+   "bytesOnDisk": 2314232,
+   "hashOk": 11,
+   "hashBad": 0,
+   "hashUnchecked": 0,
+   "absentSample": [
+    "/scenes/massachusetts-boston-osm.c2fc64331b6f.deflate",
+    "/scenes/massachusetts-worcester-osm.b8d52c5fbd86.deflate",
+    "/scenes/massachusetts-springfield-osm.3611879ee421.deflate",
+    "/scenes/massachusetts-lowell-osm.24e70b94f602.deflate",
+    "/scenes/massachusetts-cambridge-osm.5816d0f20743.deflate",
+    "/scenes/massachusetts-new-bedford-osm.1bfe5d12100c.deflate"
+   ],
+   "note": "Catalogued in residentialScenes.generated.json; built from statewide Geofabrik PBFs on an external worker. The client requests them near a route and gets 404 unless MAP_ASSET_UPSTREAM_BASE serves them."
+  },
+  {
+   "name": "detailed road/address packs (public/packs)",
+   "indexed": 30,
+   "present": 0,
+   "absent": 30,
+   "bytesOnDisk": 0,
+   "hashOk": 0,
+   "hashBad": 0,
+   "hashUnchecked": 0,
+   "absentSample": [
+    "/packs/golden-west.roads.81330a255c74.bin",
+    "/packs/golden-west.addresses.d6209baa43ae.bin",
+    "/packs/golden-east.roads.822634b87495.bin",
+    "/packs/golden-east.addresses.569998b8d0bc.bin",
+    "/packs/moab.roads.bdd730c9315d.bin",
+    "/packs/moab.addresses.3816c319b43e.bin"
+   ],
+   "note": "Bundled demo-area road + address packs."
+  },
+  {
+   "name": "terrain DEM tiles (public/terrain)",
+   "indexed": 44,
+   "present": 44,
+   "absent": 0,
+   "bytesOnDisk": 4710682,
+   "hashOk": 0,
+   "hashBad": 0,
+   "hashUnchecked": 44,
+   "absentSample": [],
+   "note": "Terrarium z11 PNG tiles for bundled demo corridors."
+  },
+  {
+   "name": "demo imagery (public/demo-tiles)",
+   "indexed": 4,
+   "present": 4,
+   "absent": 0,
+   "bytesOnDisk": 1137976,
+   "hashOk": 4,
+   "hashBad": 0,
+   "hashUnchecked": 0,
+   "absentSample": [],
+   "note": "Golden CO preview imagery bundles; never present in Drive."
+  },
+  {
+   "name": "statewide routing graphs (public/routing)",
+   "indexed": 148,
+   "present": 12,
+   "absent": 136,
+   "bytesOnDisk": 34023962,
+   "hashOk": 12,
+   "hashBad": 0,
+   "hashUnchecked": 0,
+   "absentSample": [
+    "alabama.graph.deflate",
+    "alabama-hwy.graph.bin",
+    "alaska-hwy.graph.bin",
+    "alberta-hwy.graph.bin",
+    "albuquerque-metro.graph.bin",
+    "arizona-hwy.graph.bin"
+   ],
+   "note": "Regional Geofabrik routing graphs. Only checksummed local files are reported present."
+  },
+  {
+   "name": "TIGER county chunks (public/tiger)",
+   "indexed": 3236,
+   "present": 109,
+   "absent": 3127,
+   "bytesOnDisk": 105013277,
+   "hashOk": 109,
+   "hashBad": 0,
+   "hashUnchecked": 0,
+   "absentSample": [
+    "/tiger/42069.9feb63a73ebe.tgr.bin",
+    "/tiger/47065.07cc86536a91.tgr.bin",
+    "/tiger/36027.bcaa7e6d5288.tgr.bin",
+    "/tiger/48439.6f84aa169e14.tgr.bin",
+    "/tiger/06001.a379de0fee5b.tgr.bin",
+    "/tiger/06059.f4efee8d3d78.tgr.bin"
+   ],
+   "note": "Census TIGER/Line display/search chunks. Only locally verified county files are counted."
+  },
+  {
+   "name": "routing excerpts (data/neighborhoods)",
+   "indexed": 46,
+   "present": 46,
+   "absent": 0,
+   "bytesOnDisk": 3357439,
+   "hashOk": 0,
+   "hashBad": 0,
+   "hashUnchecked": 46,
+   "absentSample": [],
+   "note": "Bounded OSM excerpts (graph, mapped addresses and footprints). Component checks are also run by the live coverage endpoint."
+  },
+  {
+   "name": "bounded 3D starter cells",
+   "indexed": 11,
+   "present": 0,
+   "absent": 11,
+   "bytesOnDisk": 0,
+   "hashOk": 0,
+   "hashBad": 0,
+   "hashUnchecked": 0,
+   "absentSample": [
+    "/structure-cells/9980-11576.9599c94f18f4.bin",
+    "/structure-cells/10599-13071.f7861548cadc.bin",
+    "/structure-cells/9237-13187.4d642993a85b.bin",
+    "/structure-cells/6175-12405.0756a75a8c7b.bin",
+    "/structure-cells/7500-12973.b3aff4474bf0.bin",
+    "/structure-cells/5766-13760.a3943d95ccfb.bin"
+   ],
+   "note": "Small metro-center snapshots only; source geometry may be partial/outdated."
+  },
+  {
+   "name": "Census PRISECROADS state routing chunks (public/prisec)",
+   "indexed": 52,
+   "present": 52,
+   "absent": 0,
+   "bytesOnDisk": 11545445,
+   "hashOk": 52,
+   "hashBad": 0,
+   "hashUnchecked": 0,
+   "absentSample": [],
+   "note": "US Census TIGER/Line 2024 primary+secondary centreline routing graphs per state/DC/PR; SHA-256 verified; planning-only topology, not legal turns."
+  },
+  {
+   "name": "fonts",
+   "indexed": 1,
+   "present": 1,
+   "absent": 0,
+   "bytesOnDisk": 164700,
+   "hashOk": 0,
+   "hashBad": 0,
+   "hashUnchecked": 1,
+   "absentSample": [],
+   "note": "Manrope (OFL)."
+  },
+  {
+   "name": "PWA shell icons (required by sw.js install)",
+   "indexed": 3,
+   "present": 3,
+   "absent": 0,
+   "bytesOnDisk": 36249,
+   "hashOk": 0,
+   "hashBad": 0,
+   "hashUnchecked": 3,
+   "absentSample": [],
+   "note": "Required during Service Worker install; if absent, sw.js aborts install and offline persistence fails."
+  }
+ ]
+}

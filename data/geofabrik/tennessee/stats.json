@@ -1,0 +1,23 @@
+{
+  "source": "tennessee.osm.pbf",
+  "sourceSha256": "dda4fc98885e6b2f3e4b019367c577074e2b64e083b31eada40c7df5f999399a",
+  "extractSeconds": 38,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 2684828,
+    "ways_kept": 307834,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 5229,
+    "milestones": 121,
+    "openings": 1,
+    "address_nodes": 24026,
+    "nodes_seen": 26816902
+  },
+  "files": {
+    "ways.jsonl.gz": "b87041d577f552533a66dafca7823ac0f7e1b0c3e0a268551448d20f591086eb",
+    "restrictions.jsonl.gz": "ae8837fc5a7c65258d35e7425d4e7d9f10a8a8babb626efba547ac210fffdad7",
+    "addresses.jsonl.gz": "a96c9fa9314ea85f2f15f9738a4bf83ebb6dcd537cb27931ac0123c736b676da",
+    "milestones.json": "85c8e09fc5ea659c0525ebadb3506d963d773ea2cb711dfae313bf2f5809b416",
+    "openings.json": "b689af7395a13de310cc84ccd331a0672fe9b3cde911495745efb3f415e7e2d9"
+  }
+}

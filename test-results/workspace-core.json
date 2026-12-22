@@ -1,0 +1,15 @@
+{
+  "testedAt": "2026-12-18T03:29:44.213Z",
+  "passed": true,
+  "checks": 17,
+  "golden": {
+    "km": 5.209804798024703,
+    "snapFromM": 0,
+    "snapToM": 23,
+    "regions": [
+      "golden-approach-center",
+      "golden-sixth-center",
+      "golden-south-table-center"
+    ]
+  }
+}

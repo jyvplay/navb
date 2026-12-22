@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "testedAt": "2026-12-18T03:29:42.790Z",
+  "lines": [
+    "PASS 1. SAVED + RECEIPTS caches survive SW upgrades (only shell-* rotated) — shell upgrades preserve maps by construction",
+    "PASS 2. saveMap verifies SHA-256 per part + readback after put before receipt — no phantom Saved entries",
+    "PASS 3. all 46 shard files inflate; 138 parts re-hash to manifest — 2.36 MiB verified payload",
+    "PASS 4. probe present; coverage + manifest agree on 46 verified payloads — map download UI reads the same receipts"
+  ]
+}

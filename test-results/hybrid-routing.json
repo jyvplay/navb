@@ -1,0 +1,16 @@
+[
+  {
+    "case": "Bozeman MT (no sector) → Whitehorse YT (no sector) — plain NA",
+    "skipped": {
+      "origin": "NO_SECTOR",
+      "dest": "ENDPOINT_ON_ROAD"
+    },
+    "km": 3093,
+    "min": 2146,
+    "maneuvers": 65,
+    "handoffs": 0,
+    "maxGapKm": 42.01,
+    "ms": 10,
+    "algorithm": "NA_ROADNET_ASTAR"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "testedAt": "2026-12-18T12:30:57.253Z",
+  "passed": true,
+  "environment": "Chromium persistent context; real disk-backed browser cache, not physical Apple Watch",
+  "file": "district-of-columbia.graph.bin",
+  "bytes": 530877,
+  "sha256": "c0da4ec21250ebcfb1ba66052c0955cd64548f53a32cdfc0ad12a51f9f4e48c7",
+  "saved": {
+    "files": 1,
+    "bytes": 530877,
+    "failed": []
+  },
+  "afterBrowserRestart": {
+    "audit": {
+      "files": 1,
+      "bytes": 530877,
+      "failed": []
+    },
+    "receipts": 1,
+    "controller": true,
+    "online": false
+  },
+  "offlineGraphRead": {
+    "status": 200,
+    "bytes": 530877,
+    "sha256": "c0da4ec21250ebcfb1ba66052c0955cd64548f53a32cdfc0ad12a51f9f4e48c7"
+  },
+  "corruptionDetected": true
+}

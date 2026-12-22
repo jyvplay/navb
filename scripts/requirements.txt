@@ -1,0 +1,3 @@
+# Optional build-time only; clients continue to decode ordinary raw DEFLATE.
+# Without this module compact-zopfli.py falls back to zlib level 9.
+zopfli>=0.2.3,<1

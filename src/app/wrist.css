@@ -1,0 +1,92 @@
+/* The instrument uses container units: identical layout inside the desktop bezel and on a real watch. */
+.watch-ui[data-hud="glance"] {container-type:inline-size; font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif!important;}
+.wrist-hud {position:absolute;inset:0;z-index:22;pointer-events:none;--wr-accent:#c6f287;color:#fff;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-size:12px; font-size:clamp(10px,3.7cqw,14px);font-variant-numeric:tabular-nums;line-height:1.2;}
+.wrist-hud button {pointer-events:auto;touch-action:manipulation;cursor:pointer;-webkit-tap-highlight-color:transparent;font:inherit;color:inherit;border:0;}
+.wrist-hud button:focus-visible,.wrist-hud summary:focus-visible {outline:2px solid var(--wr-accent);outline-offset:2px;}
+.wrist-hud svg {flex-shrink:0;}
+.wrist-status {position:absolute;top:8px;left:9%;right:9%;height:18px;display:flex;align-items:center;gap:5px;font-size:.75em;font-weight:650;text-shadow:0 1px 4px #000;}
+.wrist-status>span:first-child {display:flex;gap:5px;align-items:center;}
+.wrist-status i {width:5px;height:5px;border-radius:50%;background:#d4a4fa;box-shadow:0 0 0 2px #090c0b70;}
+.wrist-status i.live {background:var(--wr-accent);}
+.wrist-status button {height:23px;width:28px;background:#101614c9;border-radius:12px;display:grid;place-items:center;}
+.wrist-mode {margin-left:auto;color:#c9d6cd;}
+.wrist-turn {position:absolute;top:32px;left:5%;right:5%;width:90%;min-height:54px;display:flex;align-items:center;gap:10px;padding:8px 11px!important;background:#0c302aeF;border:1px solid #7baf8940!important;border-radius:16px;text-align:left;box-shadow:0 4px 12px #0003;}
+.wrist-turn-arrow {display:grid;place-items:center;color:var(--wr-accent);width:28px;flex-shrink:0;}
+.wrist-turn-copy {min-width:0;display:flex;flex:1;flex-direction:column;gap:3px;}
+.wrist-turn-copy b {font-size:1.55em;letter-spacing:-.04em;line-height:1;}
+.wrist-turn-copy>span {font-size:.84em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#deede3;}
+.wrist-turn-more {color:#b8d8be;font-size:24px;font-weight:300;}
+.wrist-bottom {position:absolute;bottom:0;left:0;right:0;padding:16px 8% max(9px,env(safe-area-inset-bottom));background:linear-gradient(transparent,#070c09cc 28%,#070c09f7 70%);}
+.wrist-summary {display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px;}
+.wrist-speed {display:flex;align-items:baseline;gap:4px;background:none;padding:0!important;text-shadow:0 1px 4px #000;}
+.wrist-speed b {font-size:1.9em;letter-spacing:-.05em;font-weight:750;}
+.wrist-speed>span {font-size:.69em;color:#c2cdc4;}
+.wrist-speed svg {align-self:center;color:var(--wr-accent);margin-left:5px;}
+.wrist-trip {display:flex;flex-direction:column;gap:3px;text-align:right;font-size:.85em;text-shadow:0 1px 3px #000;}
+.wrist-trip>span {color:#afbbb3;font-size:.9em;}
+.wrist-dock {display:flex;align-items:center;justify-content:space-between;gap:15px;}
+.wrist-dock button {border-radius:50%;height:38px;width:38px;display:grid;place-items:center;background:#202a24;}
+.wrist-dock button:first-child {background:var(--wr-accent);color:#172716;}
+.wrist-dock svg {width:18px;height:18px;}
+.wrist-full-controls {pointer-events:auto;display:flex;align-items:center;justify-content:center;gap:6px;width:100%;min-height:29px;margin:0 0 7px;padding:5px 10px!important;border:1px solid #a7d77866!important;border-radius:999px;background:#17231bcf!important;color:#d4f6a5!important;font-size:.77em!important;font-weight:700!important;box-shadow:0 1px 6px #0004;}
+.wrist-full-controls-hint {margin-left:auto;color:#aebea9;font-size:.82em;font-weight:500;}
+@container (max-width:240px) {.wrist-full-controls {min-height:26px;margin-bottom:5px;font-size:.73em!important;}}
+.wrist-sheet {position:absolute;inset:0;background:#0c110e;pointer-events:auto;display:flex;flex-direction:column;overflow:hidden;padding:9px 7% 12px;border-radius:inherit;}
+.wrist-sheet header {display:flex;align-items:center;justify-content:space-between;min-height:38px;flex-shrink:0;border-bottom:1px solid #ffffff12;margin-bottom:10px;font-size:1.15em;font-weight:650;}
+.wrist-sheet header button {width:36px;height:36px;background:#1b251e;border-radius:50%;display:grid;place-items:center;}
+.wrist-sheet-body {overflow:auto;min-height:0;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#314437 transparent;padding-bottom:12px;}
+.wrist-eyebrow {color:#a3b3a7;font-size:.84em;margin:4px 0 15px;}
+.wrist-metric-pair {display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:17px;}
+.wrist-metric-pair>div {display:flex;flex-direction:column;gap:5px;}
+.wrist-metric-pair span {font-size:.83em;color:#a8b9ab;}
+.wrist-metric-pair b {font-size:2.5em;line-height:1.05;letter-spacing:-.055em;font-weight:700;}
+.wrist-metric-pair small {font-size:.72em;color:#abb8ae;}
+.wrist-metric-pair>div:last-child b {color:var(--wr-accent);}
+.wrist-corner-model {display:flex;align-items:center;justify-content:space-between;gap:10px;background:#24301e;border-radius:12px;padding:12px;font-size:.85em;}
+.wrist-corner-model b {color:var(--wr-accent);font-size:1.25em;white-space:nowrap;}
+.wrist-note {color:#9baa9e;font-size:.77em;line-height:1.5;margin:10px 0 14px;}
+.wrist-hud details {border-top:1px solid #ffffff16;font-size:.86em;margin-top:10px;}
+.wrist-hud summary {cursor:pointer;padding:12px 0;color:#b7c5b8;}
+.wrist-hud details p {font-size:.92em;color:#a8b4a9;line-height:1.55;padding-bottom:8px;}
+.wrist-text-action {display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 0!important;background:none;text-align:left;color:#c6f287!important;font-size:.85em!important;min-height:36px;}
+.wrist-action-grid {display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+.wrist-action-grid button {display:flex;align-items:center;gap:9px;border-radius:13px;background:#1b251e;padding:13px 9px!important;min-height:50px;text-align:left;font-size:.86em;}
+.wrist-action-grid svg {color:var(--wr-accent);width:18px;}
+.wrist-zoom {display:flex;align-items:center;justify-content:space-between;margin-top:12px;}
+.wrist-zoom button {display:grid;place-items:center;background:#1b251e;border-radius:50%;width:36px;height:36px;}
+.wrist-zoom>span {color:#9baa9e;font-size:.84em;}
+.wrist-fps-options {display:flex;flex-direction:column;gap:6px;}
+.wrist-fps-options button {display:flex;justify-content:space-between;align-items:center;background:#1b251e;min-height:36px;border-radius:10px;padding:9px 12px!important;}
+.wrist-fps-options button[aria-pressed="true"] {background:#c6f287;color:#172716;}
+.wrist-fps-options small {opacity:.65;}
+.wrist-junction-title {display:flex;align-items:center;gap:12px;color:var(--wr-accent);}
+.wrist-junction-title>div {display:flex;flex-direction:column;gap:4px;min-width:0;}
+.wrist-junction-title b {font-size:1.5em;}
+.wrist-junction-title span {font-size:.85em;color:#dae5dc;}
+.wrist-junction-path {width:100%;height:clamp(70px,37cqw,130px);margin:12px 0 0;background:#112019;border-radius:15px;}
+.wrist-lanes {display:flex;gap:5px;margin-top:12px;}
+.wrist-lanes span {flex:1;text-align:center;font-size:1.8em;border-radius:7px;background:#1d2a21;padding:8px 2px;}
+.wrist-lanes .active {background:#c6f287;color:#172716;}
+.wrist-start-actions {display:flex;gap:7px;}
+.wrist-start-actions button {background:#24301e;flex:1;padding:12px!important;display:flex;align-items:center;justify-content:center;gap:6px;border-radius:10px;}
+.wrist-aod {--wr-accent:#73edaa;}
+.wrist-aod .wrist-turn {background:#000;border-color:#23422d!important;}
+@container (max-width:240px) {
+ .wrist-turn {min-height:45px;top:29px;padding:7px 9px!important;gap:7px;border-radius:13px;}
+ .wrist-turn-arrow {width:23px;}.wrist-turn-arrow svg {width:21px;}
+ .wrist-status {top:6px;}.wrist-dock button {width:34px;height:34px;}
+ .wrist-summary {margin-bottom:5px;}.wrist-bottom {padding-top:10px;}
+ .wrist-sheet {padding-top:6px;}.wrist-sheet header {min-height:33px;margin-bottom:7px;}
+ .wrist-sheet header button {width:30px;height:30px;}
+ .wrist-action-grid {gap:6px;}.wrist-action-grid button {min-height:42px;padding:10px 8px!important;}
+ .wrist-metric-pair {gap:9px;margin-bottom:12px;}.wrist-eyebrow {margin-bottom:10px;}
+ .wrist-corner-model {padding:9px;}.wrist-fps-options button {min-height:31px;padding:6px 10px!important;}
+}
+
+.wrist-credit {pointer-events:auto;display:block;margin-top:5px;text-align:center;color:#8f9f93;font-size:6px;line-height:1.2;text-decoration:none;}
+
+.wrist-boot {width:100%;height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:#080d09;color:#c6f287;font:650 15px/1.4 system-ui,sans-serif;letter-spacing:-.03em;}
+.wrist-boot small {font-size:9px;letter-spacing:.025em;color:#869581;font-weight:400;}
+@media (prefers-reduced-motion:reduce) {.wrist-boot * {animation:none!important;}}
+
+.wrist-status .wrist-instrument-switch{width:22px;height:21px;color:#c9d4c7;background:transparent;border-radius:5px}.wrist-status{pointer-events:auto}

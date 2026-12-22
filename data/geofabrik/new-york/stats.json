@@ -1,0 +1,20 @@
+{
+  "source": "new-york.osm.pbf",
+  "sourceSha256": "7392a58d8ceb0cb13a3d1dd6378d3e8a3aaeff953185d17e6d379e64390f2730",
+  "extractSeconds": 168.1,
+  "counts": {
+    "ways_seen": 7332940,
+    "ways_kept": 153064,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 24979,
+    "milestones": 95,
+    "openings": 0,
+    "nodes_seen": 57076261
+  },
+  "files": {
+    "ways.jsonl.gz": "415c914726f5d81e07411333e1f69bebaf1221cf174b7c316aa87f815e4cb247",
+    "restrictions.jsonl.gz": "4a815b50a8ee13bfc4287b22ea6b5a0c2836f9ec196bde289335d67b3f485d17",
+    "milestones.json": "b2d84406722cdcd998e6d05fa1ae057b74ffa2af6c8adf55145cc2bee14aaaa5",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

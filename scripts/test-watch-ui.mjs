@@ -1,0 +1,35 @@
+#!/usr/bin/env node
+/**
+ * test-watch-ui.mjs — Chromium regression for the Apple Watch Ultra frame (NOT watchOS hardware).
+ * Needs `npm run build` first (serves dist/ with vite preview) and Playwright Chromium.
+ * Network is blocked except synthetic satellite/topo tiles, so results are deterministic.
+ */
+import { chromium } from '@playwright/test'; import { preview } from 'vite'; import zlib from 'node:zlib'; import fs from 'node:fs'; import assert from 'node:assert/strict';
+function crc32(b){let c,crc=~0;for(let n=0;n<b.length;n++){c=(crc^b[n])&0xff;for(let k=0;k<8;k++)c=c&1?(c>>>1)^0xEDB88320:c>>>1;crc=(crc>>>8)^c;}return ~crc>>>0;}
+const chunk=(t,d)=>{const l=Buffer.alloc(4);l.writeUInt32BE(d.length);const td=Buffer.concat([Buffer.from(t),d]);const c=Buffer.alloc(4);c.writeUInt32BE(crc32(td));return Buffer.concat([l,td,c]);};
+const png=(w,h,fn)=>{const raw=Buffer.alloc((w*3+1)*h);for(let y=0;y<h;y++){for(let x=0;x<w;x++){const [r,g,b]=fn(x,y);const i=y*(w*3+1)+1+x*3;raw[i]=r;raw[i+1]=g;raw[i+2]=b;}}const ih=Buffer.alloc(13);ih.writeUInt32BE(w,0);ih.writeUInt32BE(h,4);ih[8]=8;ih[9]=2;return Buffer.concat([Buffer.from([137,80,78,71,13,10,26,10]),chunk('IHDR',ih),chunk('IDAT',zlib.deflateSync(raw)),chunk('IEND',Buffer.alloc(0))]);};
+const sat=png(256,256,(x,y)=>(((x>>5)+(y>>5))&1)?[60,110,50]:[90,140,70]);
+const topo=png(256,256,(x,y)=>(x%32===0||y%32===0)?[160,100,60]:[225,215,190]);
+const server=await preview({preview:{host:'127.0.0.1',port:4302,strictPort:true}});
+const browser=await chromium.launch({headless:true}); const out=[]; const errs=[];
+const step=async(name,fn)=>{try{await fn();out.push(`PASS ${name}`);}catch(e){out.push(`FAIL ${name}: ${e.message.split('\n')[0]}`);}};
+try{
+  const ctx=await browser.newContext({viewport:{width:1100,height:1250}});
+  await ctx.route('**/*',r=>{const u=r.request().url();if(u.startsWith('http://127.0.0.1:4302'))return r.continue();if(u.includes('arcgisonline.com'))return r.fulfill({status:200,contentType:'image/png',body:sat});if(u.includes('nationalmap.gov'))return r.fulfill({status:200,contentType:'image/png',body:topo});return r.abort();});
+  const page=await ctx.newPage(); page.on('pageerror',e=>errs.push(e.message));
+  await page.goto('http://127.0.0.1:4302'); await page.waitForTimeout(1500);
+  const W=page.locator('.watch-ui').first();
+  await page.getByRole('button',{name:'DEMO',exact:true}).first().click(); await page.waitForTimeout(3000);
+  const frame=await W.boundingBox();
+  await step('Navigation metrics are a vertical banner on the LEFT',async()=>{const b=await page.locator('[aria-label="Navigation metrics"]').first().boundingBox();assert.ok(b&&b.x<frame.x+frame.width*0.35&&b.height>b.width,JSON.stringify(b));});
+  await step('Terrain notice is a collapsed "i" below the metrics (default minimized)',async()=>{const tip=page.getByRole('button',{name:'Terrain and Eco Cruise info'});assert.equal(await tip.getAttribute('aria-expanded'),'false');const t=await tip.boundingBox(),m=await page.locator('[aria-label="Navigation metrics"]').first().boundingBox();assert.ok(t.y>=m.y+m.height-1,'tip not below metrics');assert.equal(await page.getByText('REAL TERRAIN',{exact:false}).count(),0);});
+  await step('"i" expands to the cruise card inside the screen and collapses again',async()=>{const tip=page.getByRole('button',{name:'Terrain and Eco Cruise info'});await tip.click();await page.waitForTimeout(300);const fr=await W.boundingBox();const card=await page.locator('.watch-ui .relative.z-20').first().boundingBox();assert.ok(card&&card.y+card.height<=fr.y+fr.height+1,'card leaves screen');await tip.click();await page.waitForTimeout(200);assert.equal(await tip.getAttribute('aria-expanded'),'false');});
+  await step('Compass sits under the expand button',async()=>{const c=await page.locator('[aria-label^="Compass heading"]').first().boundingBox();const e=await page.locator('[aria-label="Full Screen Map"]').first().boundingBox();assert.ok(c&&e&&c.y>e.y+e.height-2&&Math.abs(c.x-e.x)<4,JSON.stringify({c,e}));});
+  await step('Maneuver banner no longer carries the lane strip',async()=>{const n=await page.locator('[data-jcv-lanes]').count();const inBanner=await page.evaluate(()=>[...document.querySelectorAll('[data-jcv-lanes]')].some(el=>!el.closest('.border-emerald-400\\/75, .border-emerald-500\\/70, .border-red-500\\/70')));assert.ok(!inBanner,`${n} lane strips, one outside the JCV`);});
+  await step('Opacity setting scales every HUD element',async()=>{await W.getByRole('button',{name:'MAPS',exact:true}).click();await page.getByRole('button',{name:'FONT/AOD'}).click();const s=page.getByLabel('UI opacity');await s.fill('50');await page.waitForTimeout(200);const v=await W.evaluate(el=>getComputedStyle(el).getPropertyValue('--watch-ui-opacity').trim());assert.equal(v,'0.5');await W.getByRole('button',{name:'Close'}).first().click();await page.waitForTimeout(300);const o=await page.locator('[data-watch-dock]').first().evaluate(el=>getComputedStyle(el).opacity);assert.equal(o,'0.5');await W.getByRole('button',{name:'MAPS',exact:true}).click();await page.getByRole('button',{name:'FONT/AOD'}).click();await page.getByLabel('UI opacity').fill('100');await W.getByRole('button',{name:'Close'}).first().click();await page.waitForTimeout(200);});
+  await step('Close button stays inside the Ultra frame on the Turns sheet',async()=>{await W.getByRole('button',{name:'NAV',exact:true}).click();await page.getByRole('button',{name:'TURNS',exact:true}).click();await page.waitForTimeout(300);const fr=await W.boundingBox();const b=await W.getByRole('button',{name:'Close'}).first().boundingBox();assert.ok(b&&b.x>=fr.x&&b.x+b.width<=fr.x+fr.width+0.5&&b.y>=fr.y&&b.y+b.height<=fr.y+fr.height,JSON.stringify({b,fr}));const tabs=await W.getByRole('button',{name:'DEMO',exact:true}).last().boundingBox();assert.ok(tabs.x+tabs.width<=fr.x+fr.width+0.5,'tab row cropped');await W.getByRole('button',{name:'Close'}).first().click();await page.waitForTimeout(300);});
+  await step('Satellite drapes the main 3D ground (not a corner inset)',async()=>{await W.getByRole('button',{name:'MAPS',exact:true}).click();await page.getByRole('button',{name:/^Satellite/}).first().click();await W.getByRole('button',{name:'Close'}).first().click();await page.waitForTimeout(4500);const st=await page.evaluate(()=>{const c=document.querySelector('.watch-ui canvas');const d=c.getContext('2d').getImageData(0,Math.floor(c.height*0.45),c.width,Math.floor(c.height*0.5)).data;let g=0,t=0;for(let i=0;i<d.length;i+=16){t++;if(d[i+1]>d[i]+25&&d[i+1]>d[i+2]+40&&d[i+1]>90)g++;}return 100*g/t;});assert.ok(st>15,`green ground ${st.toFixed(1)}%`);});
+  await W.screenshot({path:'test-results/ui-nav-satellite.png'});
+  await step('No runtime exceptions',async()=>assert.equal(errs.length,0,errs.join('; ')));
+}finally{await browser.close();await new Promise(r=>server.httpServer.close(r));}
+console.log(out.join('\n'));fs.writeFileSync('test-results/watch-ui.txt',`${new Date().toISOString()} (Chromium, not watchOS hardware)\n${out.join('\n')}\n`);process.exit(out.some(l=>l.startsWith('FAIL'))?1:0);

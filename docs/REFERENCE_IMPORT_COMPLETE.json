@@ -1,0 +1,1776 @@
+{
+  "method": "embedded public folder inventory",
+  "discoveredFiles": 1143,
+  "files": [
+    {
+      "path": "scripts/pack-shard-containers.ts",
+      "bytes": 3273
+    },
+    {
+      "path": "scripts/plan-metro-expansion.mjs",
+      "bytes": 2163
+    },
+    {
+      "path": "scripts/probe-closeup-render.mjs",
+      "bytes": 3167
+    },
+    {
+      "path": "scripts/prune-unroutable-shards.ts",
+      "bytes": 2661
+    },
+    {
+      "path": "scripts/publish-current-ledgers.mjs",
+      "bytes": 13189
+    },
+    {
+      "path": "scripts/publish-feature-ledger.mjs",
+      "bytes": 15941
+    },
+    {
+      "path": "scripts/rebuild-city-packs.mjs",
+      "bytes": 9618
+    },
+    {
+      "path": "scripts/rebuild-core-maps.mjs",
+      "bytes": 2070
+    },
+    {
+      "path": "scripts/rebuild-excerpts-paced.sh",
+      "bytes": 1884
+    },
+    {
+      "path": "scripts/rebuild-hosted-mainstreets.mjs",
+      "bytes": 8847
+    },
+    {
+      "path": "scripts/recompress-assets.mjs",
+      "bytes": 7846
+    },
+    {
+      "path": "scripts/recompress-routing.mjs",
+      "bytes": 3560
+    },
+    {
+      "path": "scripts/recompress-verified.mjs",
+      "bytes": 2374
+    },
+    {
+      "path": "scripts/reconcile-assets.mjs",
+      "bytes": 3659
+    },
+    {
+      "path": "scripts/register-terrain-receipts.mjs",
+      "bytes": 1223
+    },
+    {
+      "path": "scripts/rehydrate-db.ts",
+      "bytes": 487
+    },
+    {
+      "path": "scripts/requirements.txt",
+      "bytes": 162
+    },
+    {
+      "path": "scripts/restore-bounded-preview.py",
+      "bytes": 7754
+    },
+    {
+      "path": "scripts/restore-golden-aerial.mjs",
+      "bytes": 5452
+    },
+    {
+      "path": "scripts/restore-starter-assets.py",
+      "bytes": 4592
+    },
+    {
+      "path": "scripts/restore-terrain-seeds.mjs",
+      "bytes": 2033
+    },
+    {
+      "path": "scripts/seed-bluefield-dem.mjs",
+      "bytes": 3376
+    },
+    {
+      "path": "scripts/seed-coverage.ts",
+      "bytes": 7534
+    },
+    {
+      "path": "scripts/seed-gazetteer.ts",
+      "bytes": 3628
+    },
+    {
+      "path": "scripts/seed-geofabrik.ts",
+      "bytes": 4655
+    },
+    {
+      "path": "scripts/seed-local-roads.ts",
+      "bytes": 8267
+    },
+    {
+      "path": "scripts/seed-offline-db.ts",
+      "bytes": 341
+    },
+    {
+      "path": "scripts/seed-verified-db.ts",
+      "bytes": 8254
+    },
+    {
+      "path": "scripts/shard-container-receipt.ts",
+      "bytes": 942
+    },
+    {
+      "path": "scripts/smoke-watch.mjs",
+      "bytes": 4824
+    },
+    {
+      "path": "scripts/split-city-sectors.mjs",
+      "bytes": 3203
+    },
+    {
+      "path": "scripts/sync-asset-availability.mjs",
+      "bytes": 3558
+    },
+    {
+      "path": "scripts/test-3d-rural.mjs",
+      "bytes": 8859
+    },
+    {
+      "path": "scripts/test-500mile-routes.mjs",
+      "bytes": 10149
+    },
+    {
+      "path": "scripts/test-advances-v28.ts",
+      "bytes": 28468
+    },
+    {
+      "path": "scripts/test-ambient-pois.ts",
+      "bytes": 2636
+    },
+    {
+      "path": "scripts/test-backbone-routing.ts",
+      "bytes": 10967
+    },
+    {
+      "path": "scripts/test-bin-persistence.mjs",
+      "bytes": 5645
+    },
+    {
+      "path": "scripts/test-bin-persistence.ts",
+      "bytes": 5607
+    },
+    {
+      "path": "scripts/test-bluefield-terrain.ts",
+      "bytes": 7114
+    },
+    {
+      "path": "scripts/test-bridge-valley.ts",
+      "bytes": 7263
+    },
+    {
+      "path": "scripts/test-building-accuracy.ts",
+      "bytes": 3078
+    },
+    {
+      "path": "scripts/test-building-road-cull.mjs",
+      "bytes": 4083
+    },
+    {
+      "path": "scripts/test-city-codec.mjs",
+      "bytes": 2140
+    },
+    {
+      "path": "scripts/test-cloud-donor.ts",
+      "bytes": 10544
+    },
+    {
+      "path": "scripts/test-cloud-mask.ts",
+      "bytes": 9645
+    },
+    {
+      "path": "scripts/test-cloud-repair-browser.mjs",
+      "bytes": 6476
+    },
+    {
+      "path": "scripts/test-corridor-record-browser.mjs",
+      "bytes": 3611
+    },
+    {
+      "path": "scripts/test-coverage-ui.mjs",
+      "bytes": 2665
+    },
+    {
+      "path": "scripts/test-cross-shard.mjs",
+      "bytes": 2248
+    },
+    {
+      "path": "scripts/test-current-browser.mjs",
+      "bytes": 10047
+    },
+    {
+      "path": "scripts/test-dem-hotpath.ts",
+      "bytes": 2449
+    },
+    {
+      "path": "scripts/test-detailed-navigation.ts",
+      "bytes": 19822
+    },
+    {
+      "path": "scripts/test-directed-shard-handoff.mjs",
+      "bytes": 3308
+    },
+    {
+      "path": "scripts/test-field-console.mjs",
+      "bytes": 12685
+    },
+    {
+      "path": "scripts/test-front-range-corpus.ts",
+      "bytes": 4202
+    },
+    {
+      "path": "scripts/test-geo-pack.mjs",
+      "bytes": 1906
+    },
+    {
+      "path": "scripts/test-geofabrik-installed-state.mjs",
+      "bytes": 2446
+    },
+    {
+      "path": "scripts/test-geofabrik-routing.mjs",
+      "bytes": 5775
+    },
+    {
+      "path": "scripts/test-glide-evidence.ts",
+      "bytes": 3506
+    },
+    {
+      "path": "scripts/test-gps-start.mjs",
+      "bytes": 6365
+    },
+    {
+      "path": "scripts/test-graph-v5-exact.mjs",
+      "bytes": 1528
+    },
+    {
+      "path": "scripts/test-ground-shaders.mjs",
+      "bytes": 3404
+    },
+    {
+      "path": "scripts/test-highspeed-browser.mjs",
+      "bytes": 2332
+    },
+    {
+      "path": "scripts/test-highspeed-render.ts",
+      "bytes": 7922
+    },
+    {
+      "path": "scripts/test-horizon-real-landmarks.ts",
+      "bytes": 1855
+    },
+    {
+      "path": "scripts/test-horizon-stability.ts",
+      "bytes": 2263
+    },
+    {
+      "path": "scripts/test-hybrid-routing.mjs",
+      "bytes": 14486
+    },
+    {
+      "path": "scripts/test-hydroplaning.ts",
+      "bytes": 2177
+    },
+    {
+      "path": "scripts/test-imagery-route-align.ts",
+      "bytes": 8198
+    },
+    {
+      "path": "scripts/test-installed-data.ts",
+      "bytes": 7527
+    },
+    {
+      "path": "scripts/test-jcv-truth.mjs",
+      "bytes": 8042
+    },
+    {
+      "path": "scripts/test-joined-golden.ts",
+      "bytes": 2919
+    },
+    {
+      "path": "scripts/test-lab-and-terrain.mjs",
+      "bytes": 3804
+    },
+    {
+      "path": "scripts/test-lab-nav-hud.ts",
+      "bytes": 20512
+    },
+    {
+      "path": "scripts/test-lane-cohesion.ts",
+      "bytes": 5191
+    },
+    {
+      "path": "scripts/test-lane-layout.mjs",
+      "bytes": 4255
+    },
+    {
+      "path": "scripts/test-live-map-catalog.mjs",
+      "bytes": 2735
+    },
+    {
+      "path": "scripts/test-live-weather-and-route-visibility.ts",
+      "bytes": 3154
+    },
+    {
+      "path": "scripts/test-mach1-terrain.ts",
+      "bytes": 3946
+    },
+    {
+      "path": "scripts/test-na-500mile-routes.mjs",
+      "bytes": 16861
+    },
+    {
+      "path": "scripts/test-na-route-policies.ts",
+      "bytes": 3808
+    },
+    {
+      "path": "scripts/test-neighborhood-routes.ts",
+      "bytes": 1839
+    },
+    {
+      "path": "scripts/test-offline-mode.mjs",
+      "bytes": 4491
+    },
+    {
+      "path": "scripts/test-orbit-horizon.ts",
+      "bytes": 4027
+    },
+    {
+      "path": "scripts/test-osm-corridor.ts",
+      "bytes": 7767
+    },
+    {
+      "path": "scripts/test-poi-categories.ts",
+      "bytes": 2836
+    },
+    {
+      "path": "scripts/test-poi-icons.ts",
+      "bytes": 3594
+    },
+    {
+      "path": "scripts/test-radar-safety.ts",
+      "bytes": 6684
+    },
+    {
+      "path": "scripts/test-render-output-budget.ts",
+      "bytes": 1182
+    },
+    {
+      "path": "scripts/test-render-v32.mjs",
+      "bytes": 9859
+    },
+    {
+      "path": "scripts/test-render-weather-redteam.mjs",
+      "bytes": 7261
+    },
+    {
+      "path": "scripts/test-rendering-integrity.ts",
+      "bytes": 29557
+    },
+    {
+      "path": "scripts/test-restored-navigation-modules.ts",
+      "bytes": 8860
+    },
+    {
+      "path": "scripts/test-restored-production.mjs",
+      "bytes": 7118
+    },
+    {
+      "path": "scripts/test-road-parallel-labels.ts",
+      "bytes": 4237
+    },
+    {
+      "path": "scripts/test-road-routing.mjs",
+      "bytes": 33158
+    },
+    {
+      "path": "scripts/test-route-align-browser.mjs",
+      "bytes": 3948
+    },
+    {
+      "path": "scripts/test-route-aligner-class.ts",
+      "bytes": 6562
+    },
+    {
+      "path": "scripts/test-route-integrity.ts",
+      "bytes": 10370
+    },
+    {
+      "path": "scripts/test-route-quality.mjs",
+      "bytes": 21605
+    },
+    {
+      "path": "scripts/test-route-visible-at-speed.mjs",
+      "bytes": 2583
+    },
+    {
+      "path": "scripts/test-route-weather.ts",
+      "bytes": 3520
+    },
+    {
+      "path": "scripts/test-routing-browser.mjs",
+      "bytes": 9775
+    },
+    {
+      "path": "scripts/test-satellite-2d.mjs",
+      "bytes": 5877
+    },
+    {
+      "path": "scripts/test-seam-routing.ts",
+      "bytes": 18815
+    },
+    {
+      "path": "scripts/test-signed-endpoints.ts",
+      "bytes": 5066
+    },
+    {
+      "path": "scripts/test-start-tolerance.ts",
+      "bytes": 4470
+    },
+    {
+      "path": "scripts/test-structure-persistence.mjs",
+      "bytes": 6436
+    },
+    {
+      "path": "scripts/test-terrain-drift.ts",
+      "bytes": 7168
+    },
+    {
+      "path": "scripts/test-terrain-eye-motion.ts",
+      "bytes": 1830
+    },
+    {
+      "path": "scripts/test-terrain-route.ts",
+      "bytes": 3142
+    },
+    {
+      "path": "scripts/test-terrain-seam.ts",
+      "bytes": 3543
+    },
+    {
+      "path": "scripts/test-terrain-stability.mjs",
+      "bytes": 1608
+    },
+    {
+      "path": "scripts/test-tgr2-parity.ts",
+      "bytes": 1675
+    },
+    {
+      "path": "scripts/test-tiger-chunks.mjs",
+      "bytes": 3645
+    },
+    {
+      "path": "scripts/test-turn-restrictions.mjs",
+      "bytes": 3792
+    },
+    {
+      "path": "scripts/test-watch-glance-browser.mjs",
+      "bytes": 6588
+    },
+    {
+      "path": "scripts/test-watch-glance.ts",
+      "bytes": 3009
+    },
+    {
+      "path": "scripts/test-watch-ui.mjs",
+      "bytes": 7096
+    },
+    {
+      "path": "scripts/test-watchnav-production.mjs",
+      "bytes": 16313
+    },
+    {
+      "path": "scripts/test-weather-backup-ui.mjs",
+      "bytes": 8773
+    },
+    {
+      "path": "scripts/test-weather-imagery.ts",
+      "bytes": 8982
+    },
+    {
+      "path": "scripts/test-workspace-browser.mjs",
+      "bytes": 17205
+    },
+    {
+      "path": "scripts/test-workspace-core.ts",
+      "bytes": 4159
+    },
+    {
+      "path": "scripts/test-workspace-route-api.mjs",
+      "bytes": 2778
+    },
+    {
+      "path": "scripts/test-world-terrain.ts",
+      "bytes": 4892
+    },
+    {
+      "path": "scripts/train-raster-edge-model.mjs",
+      "bytes": 2567
+    },
+    {
+      "path": "scripts/validate-imagery-align-real.mts",
+      "bytes": 12751
+    },
+    {
+      "path": "scripts/validate-osm-corridor-offline.mts",
+      "bytes": 8016
+    },
+    {
+      "path": "scripts/verify-bin-persistence.mjs",
+      "bytes": 1837
+    },
+    {
+      "path": "scripts/verify-expansion-routes.mjs",
+      "bytes": 3278
+    },
+    {
+      "path": "scripts/verify-horizon-stability.ts",
+      "bytes": 3635
+    },
+    {
+      "path": "scripts/verify-live-3dep-cruise.mjs",
+      "bytes": 3058
+    },
+    {
+      "path": "scripts/verify-live-road-pack.mjs",
+      "bytes": 3164
+    },
+    {
+      "path": "scripts/zopfli-tiger-budgeted.py",
+      "bytes": 3633
+    },
+    {
+      "path": "public/accelerometer-probe.html",
+      "bytes": 0
+    },
+    {
+      "path": "public/offline.html",
+      "bytes": 0
+    },
+    {
+      "path": "data/geofabrik/backbone-log.jsonl",
+      "bytes": 89587
+    },
+    {
+      "path": "data/geofabrik/metro-log.jsonl",
+      "bytes": 24714
+    },
+    {
+      "path": "data/geofabrik/pipeline-log.jsonl",
+      "bytes": 35747
+    },
+    {
+      "path": "data/geofabrik/poi-refresh-log.jsonl",
+      "bytes": 1951
+    },
+    {
+      "path": "docs/reference-origin/App.tsx",
+      "bytes": 706
+    },
+    {
+      "path": "docs/reference-origin/drive-tree.json",
+      "bytes": 59476
+    },
+    {
+      "path": "docs/reference-origin/index.css",
+      "bytes": 2157
+    },
+    {
+      "path": "docs/reference-origin/index.html",
+      "bytes": 0
+    },
+    {
+      "path": "docs/reference-origin/main.tsx",
+      "bytes": 230
+    },
+    {
+      "path": "docs/reference-origin/package.json",
+      "bytes": 707
+    },
+    {
+      "path": "docs/reference-origin/tsconfig.json",
+      "bytes": 698
+    },
+    {
+      "path": "docs/reference-origin/vite.config.ts",
+      "bytes": 538
+    },
+    {
+      "path": "test-fixtures/terrain-golden/index.json",
+      "bytes": 46927
+    },
+    {
+      "path": "src/reference/engine/liveFeeds.ts",
+      "bytes": 10405
+    },
+    {
+      "path": "src/reference/engine/liveNavigator.ts",
+      "bytes": 36114
+    },
+    {
+      "path": "src/reference/engine/localCoverage.ts",
+      "bytes": 17562
+    },
+    {
+      "path": "src/reference/engine/mapRoadOverlay.ts",
+      "bytes": 9415
+    },
+    {
+      "path": "src/reference/engine/medianCrossoverParser.ts",
+      "bytes": 15235
+    },
+    {
+      "path": "src/reference/engine/memoryGovernor.ts",
+      "bytes": 9640
+    },
+    {
+      "path": "src/reference/engine/model3dStore.ts",
+      "bytes": 16337
+    },
+    {
+      "path": "src/reference/engine/naPlaces.ts",
+      "bytes": 5180
+    },
+    {
+      "path": "src/reference/engine/naRoadGraph.ts",
+      "bytes": 68668
+    },
+    {
+      "path": "src/reference/engine/nearbyPlaces.ts",
+      "bytes": 25307
+    },
+    {
+      "path": "src/reference/engine/neighborhoodBuildings.ts",
+      "bytes": 13811
+    },
+    {
+      "path": "src/reference/engine/offlineMode.ts",
+      "bytes": 3228
+    },
+    {
+      "path": "src/reference/engine/onlineRoadRouter.ts",
+      "bytes": 16670
+    },
+    {
+      "path": "src/reference/engine/osmCorridor.ts",
+      "bytes": 15068
+    },
+    {
+      "path": "src/reference/engine/osmEvidence.ts",
+      "bytes": 8459
+    },
+    {
+      "path": "src/reference/engine/otaMapSync.ts",
+      "bytes": 25311
+    },
+    {
+      "path": "src/reference/engine/packCorridor.ts",
+      "bytes": 2810
+    },
+    {
+      "path": "src/reference/engine/perspective3d.ts",
+      "bytes": 129033
+    },
+    {
+      "path": "src/reference/engine/poiIcons.ts",
+      "bytes": 8065
+    },
+    {
+      "path": "src/reference/engine/poiLocal.ts",
+      "bytes": 6705
+    },
+    {
+      "path": "src/reference/engine/poiPack.ts",
+      "bytes": 3407
+    },
+    {
+      "path": "src/reference/engine/powerGovernor.ts",
+      "bytes": 12589
+    },
+    {
+      "path": "src/reference/engine/preflightPlanner.ts",
+      "bytes": 14407
+    },
+    {
+      "path": "src/reference/engine/prepareRoadRoute.ts",
+      "bytes": 29609
+    },
+    {
+      "path": "src/reference/engine/prisecCodec.ts",
+      "bytes": 7240
+    },
+    {
+      "path": "src/reference/engine/prisecGraph.ts",
+      "bytes": 34124
+    },
+    {
+      "path": "src/reference/engine/projection3d.ts",
+      "bytes": 2812
+    },
+    {
+      "path": "src/reference/engine/rasterRefinement.ts",
+      "bytes": 7261
+    },
+    {
+      "path": "src/reference/engine/regionalAddressLookup.ts",
+      "bytes": 7392
+    },
+    {
+      "path": "src/reference/engine/regionCountry.ts",
+      "bytes": 1187
+    },
+    {
+      "path": "src/reference/engine/regionDownloader.ts",
+      "bytes": 12398
+    },
+    {
+      "path": "src/reference/engine/roadNetwork.ts",
+      "bytes": 41671
+    },
+    {
+      "path": "src/reference/engine/roadSignSymbols.ts",
+      "bytes": 9120
+    },
+    {
+      "path": "src/reference/engine/roadStyle.ts",
+      "bytes": 920
+    },
+    {
+      "path": "src/reference/engine/routeCorridor.ts",
+      "bytes": 2243
+    },
+    {
+      "path": "src/reference/engine/routeHorizon.ts",
+      "bytes": 1359
+    },
+    {
+      "path": "src/reference/engine/routeIntegrity.ts",
+      "bytes": 6767
+    },
+    {
+      "path": "src/reference/engine/routeLabels.ts",
+      "bytes": 1323
+    },
+    {
+      "path": "src/reference/engine/routeOverview.ts",
+      "bytes": 1585
+    },
+    {
+      "path": "src/reference/engine/routeSmoothing.ts",
+      "bytes": 7612
+    },
+    {
+      "path": "src/reference/engine/routeWeather.ts",
+      "bytes": 4149
+    },
+    {
+      "path": "src/reference/engine/routingDatabase.ts",
+      "bytes": 4785
+    },
+    {
+      "path": "src/reference/engine/routingSupport.ts",
+      "bytes": 8211
+    },
+    {
+      "path": "src/reference/engine/seamRouter.ts",
+      "bytes": 16850
+    },
+    {
+      "path": "src/reference/engine/signage.ts",
+      "bytes": 5625
+    },
+    {
+      "path": "src/reference/engine/skidpadEvidence.ts",
+      "bytes": 5935
+    },
+    {
+      "path": "src/reference/engine/sources.ts",
+      "bytes": 943
+    },
+    {
+      "path": "src/reference/engine/streetSignStyle.ts",
+      "bytes": 2204
+    },
+    {
+      "path": "src/reference/engine/terrainElevation3d.ts",
+      "bytes": 9724
+    },
+    {
+      "path": "src/reference/engine/terrainHorizon.ts",
+      "bytes": 3952
+    },
+    {
+      "path": "src/reference/engine/terrainPreferences.ts",
+      "bytes": 2551
+    },
+    {
+      "path": "src/reference/engine/terrainTiles.ts",
+      "bytes": 22052
+    },
+    {
+      "path": "src/reference/engine/tgr2Codec.ts",
+      "bytes": 3560
+    },
+    {
+      "path": "src/reference/engine/theme.ts",
+      "bytes": 1634
+    },
+    {
+      "path": "src/reference/engine/tigerPolicy.ts",
+      "bytes": 4595
+    },
+    {
+      "path": "src/reference/engine/tigerRouter.ts",
+      "bytes": 9180
+    },
+    {
+      "path": "src/reference/engine/tigerStreets.ts",
+      "bytes": 15668
+    },
+    {
+      "path": "src/reference/engine/topoContourBackup.ts",
+      "bytes": 9048
+    },
+    {
+      "path": "src/reference/engine/turnGeometry.ts",
+      "bytes": 3279
+    },
+    {
+      "path": "src/reference/engine/vehicleEnvelope.ts",
+      "bytes": 2442
+    },
+    {
+      "path": "src/reference/engine/vehicleModel3d.ts",
+      "bytes": 41060
+    },
+    {
+      "path": "src/reference/engine/viewport.ts",
+      "bytes": 1755
+    },
+    {
+      "path": "src/reference/engine/watchTelemetryLab.ts",
+      "bytes": 11810
+    },
+    {
+      "path": "src/reference/engine/weatherFx.ts",
+      "bytes": 9094
+    },
+    {
+      "path": "src/reference/engine/weatherRisk.ts",
+      "bytes": 6473
+    },
+    {
+      "path": "src/reference/engine/weatherRoadModel.ts",
+      "bytes": 16028
+    },
+    {
+      "path": "src/reference/engine/worldTerrainMesh.ts",
+      "bytes": 24594
+    },
+    {
+      "path": "data/geofabrik/nebraska-hwy/milestones.json",
+      "bytes": 536
+    },
+    {
+      "path": "data/geofabrik/nebraska-hwy/openings.json",
+      "bytes": 861
+    },
+    {
+      "path": "data/geofabrik/nebraska-hwy/poi.json",
+      "bytes": 1524
+    },
+    {
+      "path": "data/geofabrik/nebraska-hwy/stats.json",
+      "bytes": 1124
+    },
+    {
+      "path": "data/geofabrik/nevada-hwy/milestones.json",
+      "bytes": 4221
+    },
+    {
+      "path": "data/geofabrik/nevada-hwy/openings.json",
+      "bytes": 580
+    },
+    {
+      "path": "data/geofabrik/nevada-hwy/poi.json",
+      "bytes": 4954
+    },
+    {
+      "path": "data/geofabrik/nevada-hwy/stats.json",
+      "bytes": 1125
+    },
+    {
+      "path": "data/geofabrik/new-brunswick/milestones.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/new-brunswick/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/new-brunswick/poi.json",
+      "bytes": 56
+    },
+    {
+      "path": "data/geofabrik/new-brunswick/stats.json",
+      "bytes": 1611
+    },
+    {
+      "path": "data/geofabrik/new-brunswick-hwy/milestones.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/new-brunswick-hwy/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/new-brunswick-hwy/poi.json",
+      "bytes": 60
+    },
+    {
+      "path": "data/geofabrik/new-brunswick-hwy/stats.json",
+      "bytes": 1127
+    },
+    {
+      "path": "data/geofabrik/new-hampshire/milestones.json",
+      "bytes": 8544
+    },
+    {
+      "path": "data/geofabrik/new-hampshire/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/new-hampshire/poi.json",
+      "bytes": 8686
+    },
+    {
+      "path": "data/geofabrik/new-hampshire/stats.json",
+      "bytes": 1615
+    },
+    {
+      "path": "data/geofabrik/new-hampshire-hwy/milestones.json",
+      "bytes": 8544
+    },
+    {
+      "path": "data/geofabrik/new-hampshire-hwy/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/new-hampshire-hwy/poi.json",
+      "bytes": 8690
+    },
+    {
+      "path": "data/geofabrik/new-hampshire-hwy/stats.json",
+      "bytes": 1129
+    },
+    {
+      "path": "data/geofabrik/new-jersey/milestones.json",
+      "bytes": 11487
+    },
+    {
+      "path": "data/geofabrik/new-jersey/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/new-jersey/poi.json",
+      "bytes": 11442
+    },
+    {
+      "path": "data/geofabrik/new-jersey/stats.json",
+      "bytes": 945
+    },
+    {
+      "path": "data/geofabrik/new-jersey-hwy/milestones.json",
+      "bytes": 11487
+    },
+    {
+      "path": "data/geofabrik/new-jersey-hwy/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/new-jersey-hwy/poi.json",
+      "bytes": 11446
+    },
+    {
+      "path": "data/geofabrik/new-jersey-hwy/stats.json",
+      "bytes": 1132
+    },
+    {
+      "path": "data/geofabrik/new-mexico-hwy/milestones.json",
+      "bytes": 189967
+    },
+    {
+      "path": "data/geofabrik/new-mexico-hwy/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/new-mexico-hwy/poi.json",
+      "bytes": 192865
+    },
+    {
+      "path": "data/geofabrik/new-mexico-hwy/stats.json",
+      "bytes": 1131
+    },
+    {
+      "path": "data/geofabrik/new-york/milestones.json",
+      "bytes": 12380
+    },
+    {
+      "path": "data/geofabrik/new-york/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/new-york/poi.json",
+      "bytes": 11089
+    },
+    {
+      "path": "data/geofabrik/new-york/stats.json",
+      "bytes": 742
+    },
+    {
+      "path": "data/geofabrik/new-york-hwy/milestones.json",
+      "bytes": 11155
+    },
+    {
+      "path": "data/geofabrik/new-york-hwy/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/new-york-hwy/poi.json",
+      "bytes": 11199
+    },
+    {
+      "path": "data/geofabrik/new-york-hwy/stats.json",
+      "bytes": 1128
+    },
+    {
+      "path": "data/geofabrik/newfoundland-and-labrador-hwy/milestones.json",
+      "bytes": 131
+    },
+    {
+      "path": "data/geofabrik/newfoundland-and-labrador-hwy/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/newfoundland-and-labrador-hwy/poi.json",
+      "bytes": 203
+    },
+    {
+      "path": "data/geofabrik/newfoundland-and-labrador-hwy/stats.json",
+      "bytes": 1141
+    },
+    {
+      "path": "data/geofabrik/north-carolina/milestones.json",
+      "bytes": 16713
+    },
+    {
+      "path": "data/geofabrik/north-carolina/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/north-carolina/poi.json",
+      "bytes": 16904
+    },
+    {
+      "path": "data/geofabrik/north-carolina/stats.json",
+      "bytes": 950
+    },
+    {
+      "path": "data/geofabrik/north-carolina-hwy/milestones.json",
+      "bytes": 16713
+    },
+    {
+      "path": "data/geofabrik/north-carolina-hwy/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/north-carolina-hwy/poi.json",
+      "bytes": 16908
+    },
+    {
+      "path": "data/geofabrik/north-carolina-hwy/stats.json",
+      "bytes": 1135
+    },
+    {
+      "path": "data/geofabrik/north-dakota/milestones.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/north-dakota/openings.json",
+      "bytes": 97
+    },
+    {
+      "path": "data/geofabrik/north-dakota/poi.json",
+      "bytes": 157
+    },
+    {
+      "path": "data/geofabrik/north-dakota/stats.json",
+      "bytes": 941
+    },
+    {
+      "path": "data/geofabrik/north-dakota-hwy/milestones.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/north-dakota-hwy/openings.json",
+      "bytes": 97
+    },
+    {
+      "path": "data/geofabrik/north-dakota-hwy/poi.json",
+      "bytes": 161
+    },
+    {
+      "path": "data/geofabrik/north-dakota-hwy/stats.json",
+      "bytes": 1126
+    },
+    {
+      "path": "data/geofabrik/northwest-territories-hwy/milestones.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/northwest-territories-hwy/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/northwest-territories-hwy/poi.json",
+      "bytes": 68
+    },
+    {
+      "path": "data/geofabrik/northwest-territories-hwy/stats.json",
+      "bytes": 1132
+    },
+    {
+      "path": "data/geofabrik/nova-scotia-hwy/milestones.json",
+      "bytes": 1143
+    },
+    {
+      "path": "data/geofabrik/nova-scotia-hwy/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/nova-scotia-hwy/poi.json",
+      "bytes": 1227
+    },
+    {
+      "path": "data/geofabrik/nova-scotia-hwy/stats.json",
+      "bytes": 1127
+    },
+    {
+      "path": "data/geofabrik/ohio/milestones.json",
+      "bytes": 37821
+    },
+    {
+      "path": "data/geofabrik/ohio/openings.json",
+      "bytes": 381
+    },
+    {
+      "path": "data/geofabrik/ohio/poi.json",
+      "bytes": 38830
+    },
+    {
+      "path": "data/geofabrik/ohio/stats.json",
+      "bytes": 940
+    },
+    {
+      "path": "data/geofabrik/ohio-hwy/milestones.json",
+      "bytes": 37821
+    },
+    {
+      "path": "data/geofabrik/ohio-hwy/openings.json",
+      "bytes": 381
+    },
+    {
+      "path": "data/geofabrik/ohio-hwy/poi.json",
+      "bytes": 38834
+    },
+    {
+      "path": "data/geofabrik/ohio-hwy/stats.json",
+      "bytes": 1127
+    },
+    {
+      "path": "data/geofabrik/oklahoma-hwy/milestones.json",
+      "bytes": 15310
+    },
+    {
+      "path": "data/geofabrik/oklahoma-hwy/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/oklahoma-hwy/poi.json",
+      "bytes": 15452
+    },
+    {
+      "path": "data/geofabrik/oklahoma-hwy/stats.json",
+      "bytes": 1128
+    },
+    {
+      "path": "data/geofabrik/ontario-hwy/milestones.json",
+      "bytes": 3545
+    },
+    {
+      "path": "data/geofabrik/ontario-hwy/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/ontario-hwy/poi.json",
+      "bytes": 3689
+    },
+    {
+      "path": "data/geofabrik/ontario-hwy/stats.json",
+      "bytes": 1131
+    },
+    {
+      "path": "data/geofabrik/oregon-hwy/milestones.json",
+      "bytes": 24234
+    },
+    {
+      "path": "data/geofabrik/oregon-hwy/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/oregon-hwy/poi.json",
+      "bytes": 24675
+    },
+    {
+      "path": "data/geofabrik/oregon-hwy/stats.json",
+      "bytes": 1127
+    },
+    {
+      "path": "data/geofabrik/pennsylvania/milestones.json",
+      "bytes": 23932
+    },
+    {
+      "path": "data/geofabrik/pennsylvania/openings.json",
+      "bytes": 1371
+    },
+    {
+      "path": "data/geofabrik/pennsylvania/poi.json",
+      "bytes": 25610
+    },
+    {
+      "path": "data/geofabrik/pennsylvania/stats.json",
+      "bytes": 949
+    },
+    {
+      "path": "data/geofabrik/pennsylvania-hwy/milestones.json",
+      "bytes": 23932
+    },
+    {
+      "path": "data/geofabrik/pennsylvania-hwy/openings.json",
+      "bytes": 1371
+    },
+    {
+      "path": "data/geofabrik/pennsylvania-hwy/poi.json",
+      "bytes": 25614
+    },
+    {
+      "path": "data/geofabrik/pennsylvania-hwy/stats.json",
+      "bytes": 1136
+    },
+    {
+      "path": "data/geofabrik/prince-edward-island/milestones.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/prince-edward-island/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/prince-edward-island/poi.json",
+      "bytes": 63
+    },
+    {
+      "path": "data/geofabrik/prince-edward-island/stats.json",
+      "bytes": 1622
+    },
+    {
+      "path": "data/geofabrik/prince-edward-island-hwy/milestones.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/prince-edward-island-hwy/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/prince-edward-island-hwy/poi.json",
+      "bytes": 67
+    },
+    {
+      "path": "data/geofabrik/prince-edward-island-hwy/stats.json",
+      "bytes": 1131
+    },
+    {
+      "path": "data/geofabrik/puerto-rico-hwy/milestones.json",
+      "bytes": 1241
+    },
+    {
+      "path": "data/geofabrik/puerto-rico-hwy/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/puerto-rico-hwy/poi.json",
+      "bytes": 1321
+    },
+    {
+      "path": "data/geofabrik/puerto-rico-hwy/stats.json",
+      "bytes": 1128
+    },
+    {
+      "path": "data/geofabrik/quebec-hwy/milestones.json",
+      "bytes": 41047
+    },
+    {
+      "path": "data/geofabrik/quebec-hwy/openings.json",
+      "bytes": 97
+    },
+    {
+      "path": "data/geofabrik/quebec-hwy/poi.json",
+      "bytes": 42767
+    },
+    {
+      "path": "data/geofabrik/quebec-hwy/stats.json",
+      "bytes": 1128
+    },
+    {
+      "path": "data/geofabrik/rhode-island/milestones.json",
+      "bytes": 107
+    },
+    {
+      "path": "data/geofabrik/rhode-island/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/rhode-island/poi.json",
+      "bytes": 162
+    },
+    {
+      "path": "data/geofabrik/rhode-island/stats.json",
+      "bytes": 1608
+    },
+    {
+      "path": "data/geofabrik/rhode-island-hwy/milestones.json",
+      "bytes": 107
+    },
+    {
+      "path": "data/geofabrik/rhode-island-hwy/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/rhode-island-hwy/poi.json",
+      "bytes": 166
+    },
+    {
+      "path": "data/geofabrik/rhode-island-hwy/stats.json",
+      "bytes": 1124
+    },
+    {
+      "path": "data/geofabrik/saskatchewan-hwy/milestones.json",
+      "bytes": 8015
+    },
+    {
+      "path": "data/geofabrik/saskatchewan-hwy/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/saskatchewan-hwy/poi.json",
+      "bytes": 8204
+    },
+    {
+      "path": "data/geofabrik/saskatchewan-hwy/stats.json",
+      "bytes": 1128
+    },
+    {
+      "path": "data/geofabrik/south-carolina/milestones.json",
+      "bytes": 871
+    },
+    {
+      "path": "data/geofabrik/south-carolina/openings.json",
+      "bytes": 103
+    },
+    {
+      "path": "data/geofabrik/south-carolina/poi.json",
+      "bytes": 1047
+    },
+    {
+      "path": "data/geofabrik/south-carolina/stats.json",
+      "bytes": 947
+    },
+    {
+      "path": "data/geofabrik/south-carolina-hwy/milestones.json",
+      "bytes": 871
+    },
+    {
+      "path": "data/geofabrik/south-carolina-hwy/openings.json",
+      "bytes": 103
+    },
+    {
+      "path": "data/geofabrik/south-carolina-hwy/poi.json",
+      "bytes": 1051
+    },
+    {
+      "path": "data/geofabrik/south-carolina-hwy/stats.json",
+      "bytes": 1133
+    },
+    {
+      "path": "data/geofabrik/south-dakota/milestones.json",
+      "bytes": 630
+    },
+    {
+      "path": "data/geofabrik/south-dakota/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/south-dakota/poi.json",
+      "bytes": 698
+    },
+    {
+      "path": "data/geofabrik/south-dakota/stats.json",
+      "bytes": 938
+    },
+    {
+      "path": "data/geofabrik/south-dakota-hwy/milestones.json",
+      "bytes": 630
+    },
+    {
+      "path": "data/geofabrik/south-dakota-hwy/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/south-dakota-hwy/poi.json",
+      "bytes": 702
+    },
+    {
+      "path": "data/geofabrik/south-dakota-hwy/stats.json",
+      "bytes": 1125
+    },
+    {
+      "path": "data/geofabrik/tennessee/milestones.json",
+      "bytes": 12960
+    },
+    {
+      "path": "data/geofabrik/tennessee/openings.json",
+      "bytes": 96
+    },
+    {
+      "path": "data/geofabrik/tennessee/poi.json",
+      "bytes": 13250
+    },
+    {
+      "path": "data/geofabrik/tennessee/stats.json",
+      "bytes": 941
+    },
+    {
+      "path": "data/geofabrik/tennessee-hwy/milestones.json",
+      "bytes": 12960
+    },
+    {
+      "path": "data/geofabrik/tennessee-hwy/openings.json",
+      "bytes": 96
+    },
+    {
+      "path": "data/geofabrik/tennessee-hwy/poi.json",
+      "bytes": 13254
+    },
+    {
+      "path": "data/geofabrik/tennessee-hwy/stats.json",
+      "bytes": 1130
+    },
+    {
+      "path": "data/geofabrik/texas-central-hwy/milestones.json",
+      "bytes": 19523
+    },
+    {
+      "path": "data/geofabrik/texas-central-hwy/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/texas-central-hwy/poi.json",
+      "bytes": 20164
+    },
+    {
+      "path": "data/geofabrik/texas-central-hwy/stats.json",
+      "bytes": 1128
+    },
+    {
+      "path": "data/geofabrik/texas-east-hwy/milestones.json",
+      "bytes": 19523
+    },
+    {
+      "path": "data/geofabrik/texas-east-hwy/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/texas-east-hwy/poi.json",
+      "bytes": 20161
+    },
+    {
+      "path": "data/geofabrik/texas-east-hwy/stats.json",
+      "bytes": 1128
+    },
+    {
+      "path": "data/geofabrik/texas-hwy/milestones.json",
+      "bytes": 19523
+    },
+    {
+      "path": "data/geofabrik/texas-hwy/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/texas-hwy/poi.json",
+      "bytes": 20156
+    },
+    {
+      "path": "data/geofabrik/texas-hwy/stats.json",
+      "bytes": 1130
+    },
+    {
+      "path": "data/geofabrik/texas-west-hwy/milestones.json",
+      "bytes": 19523
+    },
+    {
+      "path": "data/geofabrik/texas-west-hwy/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/texas-west-hwy/poi.json",
+      "bytes": 20161
+    },
+    {
+      "path": "data/geofabrik/texas-west-hwy/stats.json",
+      "bytes": 1122
+    },
+    {
+      "path": "data/geofabrik/us-cityhalls/stats.json",
+      "bytes": 249
+    },
+    {
+      "path": "data/geofabrik/utah/milestones.json",
+      "bytes": 31478
+    },
+    {
+      "path": "data/geofabrik/utah/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/utah/poi.json",
+      "bytes": 31994
+    },
+    {
+      "path": "data/geofabrik/utah/stats.json",
+      "bytes": 938
+    },
+    {
+      "path": "data/geofabrik/utah-hwy/milestones.json",
+      "bytes": 31478
+    },
+    {
+      "path": "data/geofabrik/utah-hwy/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/utah-hwy/poi.json",
+      "bytes": 31998
+    },
+    {
+      "path": "data/geofabrik/utah-hwy/stats.json",
+      "bytes": 1124
+    },
+    {
+      "path": "data/geofabrik/vermont/milestones.json",
+      "bytes": 657
+    },
+    {
+      "path": "data/geofabrik/vermont/openings.json",
+      "bytes": 95
+    },
+    {
+      "path": "data/geofabrik/vermont/poi.json",
+      "bytes": 816
+    },
+    {
+      "path": "data/geofabrik/vermont/stats.json",
+      "bytes": 1601
+    },
+    {
+      "path": "data/geofabrik/vermont-hwy/milestones.json",
+      "bytes": 657
+    },
+    {
+      "path": "data/geofabrik/vermont-hwy/openings.json",
+      "bytes": 95
+    },
+    {
+      "path": "data/geofabrik/vermont-hwy/poi.json",
+      "bytes": 820
+    },
+    {
+      "path": "data/geofabrik/vermont-hwy/stats.json",
+      "bytes": 1119
+    },
+    {
+      "path": "data/geofabrik/virginia/milestones.json",
+      "bytes": 209203
+    },
+    {
+      "path": "data/geofabrik/virginia/openings.json",
+      "bytes": 191
+    },
+    {
+      "path": "data/geofabrik/virginia/poi.json",
+      "bytes": 208514
+    },
+    {
+      "path": "data/geofabrik/virginia/stats.json",
+      "bytes": 945
+    },
+    {
+      "path": "data/geofabrik/virginia-hwy/milestones.json",
+      "bytes": 209203
+    },
+    {
+      "path": "data/geofabrik/virginia-hwy/openings.json",
+      "bytes": 191
+    },
+    {
+      "path": "data/geofabrik/virginia-hwy/poi.json",
+      "bytes": 208518
+    },
+    {
+      "path": "data/geofabrik/virginia-hwy/stats.json",
+      "bytes": 1131
+    },
+    {
+      "path": "data/geofabrik/washington-hwy/milestones.json",
+      "bytes": 34014
+    },
+    {
+      "path": "data/geofabrik/washington-hwy/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/washington-hwy/poi.json",
+      "bytes": 34277
+    },
+    {
+      "path": "data/geofabrik/washington-hwy/stats.json",
+      "bytes": 1131
+    },
+    {
+      "path": "data/geofabrik/west-virginia/milestones.json",
+      "bytes": 6923
+    },
+    {
+      "path": "data/geofabrik/west-virginia/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/west-virginia/poi.json",
+      "bytes": 6992
+    },
+    {
+      "path": "data/geofabrik/west-virginia/stats.json",
+      "bytes": 943
+    },
+    {
+      "path": "data/geofabrik/west-virginia-hwy/milestones.json",
+      "bytes": 6923
+    },
+    {
+      "path": "data/geofabrik/west-virginia-hwy/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/west-virginia-hwy/poi.json",
+      "bytes": 6996
+    },
+    {
+      "path": "data/geofabrik/west-virginia-hwy/stats.json",
+      "bytes": 1130
+    },
+    {
+      "path": "data/geofabrik/wisconsin-hwy/milestones.json",
+      "bytes": 1428
+    },
+    {
+      "path": "data/geofabrik/wisconsin-hwy/openings.json",
+      "bytes": 963
+    },
+    {
+      "path": "data/geofabrik/wisconsin-hwy/poi.json",
+      "bytes": 2524
+    },
+    {
+      "path": "data/geofabrik/wisconsin-hwy/stats.json",
+      "bytes": 1128
+    },
+    {
+      "path": "data/geofabrik/wyoming/milestones.json",
+      "bytes": 12781
+    },
+    {
+      "path": "data/geofabrik/wyoming/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/wyoming/poi.json",
+      "bytes": 13034
+    },
+    {
+      "path": "data/geofabrik/wyoming/stats.json",
+      "bytes": 937
+    },
+    {
+      "path": "data/geofabrik/wyoming-hwy/milestones.json",
+      "bytes": 12781
+    },
+    {
+      "path": "data/geofabrik/wyoming-hwy/openings.json",
+      "bytes": 2
+    },
+    {
+      "path": "data/geofabrik/wyoming-hwy/poi.json",
+      "bytes": 13038
+    },
+    {
+      "path": "data/geofabrik/wyoming-hwy/stats.json",
+      "bytes": 1122
+    },
+    {
+      "path": "data/geofabrik/yukon-hwy/milestones.json",
+      "bytes": 777
+    },
+    {
+      "path": "data/geofabrik/yukon-hwy/openings.json",
+      "bytes": 195
+    },
+    {
+      "path": "data/geofabrik/yukon-hwy/poi.json",
+      "bytes": 1025
+    },
+    {
+      "path": "data/geofabrik/yukon-hwy/stats.json",
+      "bytes": 1115
+    }
+  ],
+  "errors": [
+    [
+      "public/offline.html",
+      "Drive download warning"
+    ],
+    [
+      "public/accelerometer-probe.html",
+      "Drive download warning"
+    ],
+    [
+      "docs/reference-origin/index.html",
+      "Drive download warning"
+    ]
+  ]
+}

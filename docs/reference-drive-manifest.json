@@ -1,0 +1,1737 @@
+[
+  {
+    "path": ".gitignore",
+    "bytes": 99,
+    "sha256": "25454b8de33c800aa14dec6a3dfe911c19c4ae1bcd1a0e624b68083d9aae0e13"
+  },
+  {
+    "path": "drizzle.config.json",
+    "bytes": 156,
+    "sha256": "cc44502003e85bb5258a3a5b59522c28238a052d0f19abcf14338c71474467b7"
+  },
+  {
+    "path": "eslint.config.mjs",
+    "bytes": 365,
+    "sha256": "c971926abccc506da1532570c55a95d5298b606901c4801866a4862969c13302"
+  },
+  {
+    "path": "next.config.ts",
+    "bytes": 104,
+    "sha256": "ab4c61f6ee100ae43610a18512f1ebcec842bb2405431e1009266173f21cf772"
+  },
+  {
+    "path": "package.json",
+    "bytes": 942,
+    "sha256": "3bb3c62195f3e2119c2986393f362982f240e82c9f35dab54c3324aa88367dc5"
+  },
+  {
+    "path": "postcss.config.mjs",
+    "bytes": 108,
+    "sha256": "b8cd36495468ea54e029eb4b2e0e98f0feff6f95d6513e70db37a71c0e3bfba4"
+  },
+  {
+    "path": "README.md",
+    "bytes": 6569,
+    "sha256": "065abd81ca5e3ba27d962955851fc22a66d960425ebac2b430b8badffedebcf4"
+  },
+  {
+    "path": "tsconfig.json",
+    "bytes": 723,
+    "sha256": "a171fad118ae3fc69b4b0bd55220233688a25c02ae853b3811b08724ac1eea5a"
+  },
+  {
+    "path": "docs/FEATURE_LEDGER.md",
+    "bytes": 4273,
+    "sha256": "403f4d3b25b136d2d2de8945dab2783fef351a8c2eb03fbb064f8ffaee96b8fe"
+  },
+  {
+    "path": "docs/REFERENCE_FEATURE_LEDGER.md",
+    "bytes": 15111,
+    "sha256": "1485753f2daa01f71ac9fd54672dde5c62288c649cc333a93360975215610e4b"
+  },
+  {
+    "path": "docs/REFERENCE_HISTORY.md",
+    "bytes": 29052,
+    "sha256": "b1553b42101612d8aaefc796aaa6da3fb04ea142ac9f67e730d34f94efc30589"
+  },
+  {
+    "path": "docs/ROUTING.md",
+    "bytes": 15957,
+    "sha256": "bd00fa5e004550bbf354c0ffa76a91aaa55605ab818bc91300a637e888a5c931"
+  },
+  {
+    "path": "docs/TASK_LEDGER.md",
+    "bytes": 6944,
+    "sha256": "ea7f4e2e3b3645b2b447299b7bd7bd9787e7503056f1edba6c29b14a43b616ef"
+  },
+  {
+    "path": "docs/VERIFICATION.md",
+    "bytes": 11132,
+    "sha256": "83b3e63c9624c03aec5c445bb81ea8660b042b8210666618a460285013a702bf"
+  },
+  {
+    "path": "public/icon.svg",
+    "bytes": 679,
+    "sha256": "0afb31a0595ac9cf0f155600aa36a18a7e73f08a833f36e658e6763aed48f189"
+  },
+  {
+    "path": "public/manifest.webmanifest",
+    "bytes": 672,
+    "sha256": "162dc117fe515235692a395866661ffc71524776c40f116ec55fedece2fcb501"
+  },
+  {
+    "path": "public/raster-edge-model.js",
+    "bytes": 183,
+    "sha256": "0b1af323c19b833a43ccea0c719b8ba339ac8d1564b817b8fc5d4226dbabf500"
+  },
+  {
+    "path": "public/raster-gl-refine.js",
+    "bytes": 6084,
+    "sha256": "e910ecc3b5c31661bcab26665881174642064efca87038b406020fd898bf29d5"
+  },
+  {
+    "path": "public/raster-refine.worker.js",
+    "bytes": 9162,
+    "sha256": "df33ffa15275f79a46b8a36d9ed532d9d36a6bef584b89d983d88e68b15d59b8"
+  },
+  {
+    "path": "public/sw.js",
+    "bytes": 5102,
+    "sha256": "b5eb7dfc0c834b5ac6cb905df5661befcef22b8d1033ed72b67cf66b775b8565"
+  },
+  {
+    "path": "scripts/build-advosm-sectors.mjs",
+    "bytes": 20884,
+    "sha256": "a6d5c5c1ce74764af5279183817df6f9df12349725ad9007093410afa56db2f1"
+  },
+  {
+    "path": "scripts/build-building-scenes.ts",
+    "bytes": 8250,
+    "sha256": "69b0311a5833ad7defcc27787cbc3416542d9b076cdb2d52b91112bb0a35bb59"
+  },
+  {
+    "path": "scripts/build-city-streets.mjs",
+    "bytes": 11203,
+    "sha256": "3ebe228572a0bb4aebb07f3d3363afabfa83f239e80ce87e9063f8b32bb938e8"
+  },
+  {
+    "path": "scripts/build-corridor-bounds.mjs",
+    "bytes": 1564,
+    "sha256": "25e4c1893b7209dbe07d43119e75a4bb728d80b355875bd43d82b4ba4cb62de1"
+  },
+  {
+    "path": "scripts/build-corridor-elevations.mjs",
+    "bytes": 8887,
+    "sha256": "976ef6062064db99c3674647c71dfbf847f2a77467a7a1589a4a69aeb2796095"
+  },
+  {
+    "path": "scripts/build-corridor-geometries.mjs",
+    "bytes": 11557,
+    "sha256": "800c9cae5a60128e23089b99a4034cb561107cf346a74bcd60d3f24d198c10f4"
+  },
+  {
+    "path": "scripts/build-detailed-road-packs.ts",
+    "bytes": 16510,
+    "sha256": "95f4ac8b57f1ba4f62a487fd91a0c072840de829839ecb36b36aa1dedecc8cd0"
+  },
+  {
+    "path": "scripts/build-geodata.mjs",
+    "bytes": 9206,
+    "sha256": "ab5a539a7e2d9ee0ebcee797912b98a91f190b896248080524d5e34f74f9fb8a"
+  },
+  {
+    "path": "scripts/build-na-natural.mjs",
+    "bytes": 9145,
+    "sha256": "ed8892fb4dd199d4d1e17e04cca3b9344cd2974f3ceb3b952c354e0bb166bbc7"
+  },
+  {
+    "path": "scripts/build-na-roadnet.mjs",
+    "bytes": 28179,
+    "sha256": "f78968a86b3a60c1712d13dfeb996e1a8f08336f2f94abe891316f526be60252"
+  },
+  {
+    "path": "scripts/build-nearby-pois.ts",
+    "bytes": 2335,
+    "sha256": "170cbb38692a74da50f1f002184d7b75b6a463fab281ad4c81f035922817309f"
+  },
+  {
+    "path": "scripts/collect-coverage-ledger.ts",
+    "bytes": 1598,
+    "sha256": "68e2ec9a835a7ace62682ad8de07853db75ce59079306f82b8a34a31b34c9c9f"
+  },
+  {
+    "path": "scripts/compress-city-streets.mjs",
+    "bytes": 1778,
+    "sha256": "b2540a31da987ce0c31fd6aeec73634e387e248f03e4d92703910681b9cf68f9"
+  },
+  {
+    "path": "scripts/expand-city-streets.mjs",
+    "bytes": 9326,
+    "sha256": "62c1ce93037e9f425eef7a7fd62cefa9d9a5738e354baa4b6de62ff9787082de"
+  },
+  {
+    "path": "scripts/expand-continental-backbone.mjs",
+    "bytes": 11125,
+    "sha256": "21e5fdea801be38cd61aa9f589273935f82afcfe3bf4d534c788ba58f7c225f0"
+  },
+  {
+    "path": "scripts/expand-interstates-and-state-routes.mjs",
+    "bytes": 11401,
+    "sha256": "4ca84fe6c8b5ad36c69b85397df9a938b61ecfaede0c99f8b9813f4a26258f28"
+  },
+  {
+    "path": "scripts/expand-local-streets.mjs",
+    "bytes": 10082,
+    "sha256": "102c2d7799dd3fa3ff304067b76f2cab73d8c425bace231ca78e73090357ac6c"
+  },
+  {
+    "path": "scripts/expand-metros.mjs",
+    "bytes": 12683,
+    "sha256": "7ffb2ad80cb9790db6ae7f607aadf1d42495fa20dec3e92fa4b7fe12045d03cc"
+  },
+  {
+    "path": "scripts/fetch-sector-truth.mjs",
+    "bytes": 8722,
+    "sha256": "80469e8269372c76ac5aa9edf4f443baed1a5fd1202d8bd87f7a7efe08e1ef57"
+  },
+  {
+    "path": "scripts/ledger-docs.mjs",
+    "bytes": 4168,
+    "sha256": "f67da8b92b3a0e37c1d102562e7372e145c9ce59f81505a7511b0921e622ff5f"
+  },
+  {
+    "path": "scripts/ledger-snapshot.mjs",
+    "bytes": 6013,
+    "sha256": "4b2b68c3276c5dee732e3742ce0c89028b7eddef50eca220be9020dba0334e08"
+  },
+  {
+    "path": "scripts/ledger-stats.mjs",
+    "bytes": 530,
+    "sha256": "c055380acfd7237588d7bb9a8e7a7d32bc767160b26c953d9ae74de60531f7dc"
+  },
+  {
+    "path": "scripts/measure-drape-live.mjs",
+    "bytes": 7371,
+    "sha256": "7563ef50e01ee5ec41c89309e4dd9df4e33d9a47a2b97e39c5ceefcc97755697"
+  },
+  {
+    "path": "scripts/plan-metro-expansion.mjs",
+    "bytes": 2264,
+    "sha256": "255460cc92b6c867ac059a4623d7c3dea12a84d6edf6155f8e0d824611c77e9f"
+  },
+  {
+    "path": "scripts/probe-closeup-render.mjs",
+    "bytes": 3167,
+    "sha256": "b4b704ea0b9fefc927c39c188eeffcfe29facc428dcd3f606a119cb21a3f7df7"
+  },
+  {
+    "path": "scripts/rehydrate-db.ts",
+    "bytes": 418,
+    "sha256": "586604be3f97f459cb4dfa2008e6b1e405b324514b2d0f13081d084f2eba70a9"
+  },
+  {
+    "path": "scripts/seed-coverage.ts",
+    "bytes": 7412,
+    "sha256": "51ddbd39154b001ec91d81d9355ab70178204f7042c5232304a7b7cfddebd73d"
+  },
+  {
+    "path": "scripts/seed-gazetteer.ts",
+    "bytes": 3575,
+    "sha256": "b399516c8223a83e9b59255ec7d5d55da31742f819106464042bce7e6aaf929b"
+  },
+  {
+    "path": "scripts/seed-geofabrik.ts",
+    "bytes": 4630,
+    "sha256": "369dc4ac3cf36b40b1261745b20cc6ef50102a574837454adea56d3fe549a96d"
+  },
+  {
+    "path": "scripts/seed-local-roads.ts",
+    "bytes": 8219,
+    "sha256": "bf6dc717aa2ce9a38cda0be4a787cac1c0d162dc6c33013598253a190869a038"
+  },
+  {
+    "path": "scripts/seed-verified-db.ts",
+    "bytes": 8229,
+    "sha256": "e2838fc58bdd9c55611fe7847cd4a26ef762378bd2515a568769deae743a7620"
+  },
+  {
+    "path": "scripts/split-city-sectors.mjs",
+    "bytes": 3203,
+    "sha256": "eafd2bc243b3be49df62bb8f8d43e30d2fe74fe71296e82450798872ab848f70"
+  },
+  {
+    "path": "scripts/sync-asset-availability.mjs",
+    "bytes": 1640,
+    "sha256": "f5488aba62b59a6378b80fd76da0d171aec2814d07860cc3c19242c12fc79f32"
+  },
+  {
+    "path": "scripts/test-3d-rural.mjs",
+    "bytes": 8859,
+    "sha256": "ee8720b1b94789c067fde219923c86e1902328e4b365971a697132d500379c3c"
+  },
+  {
+    "path": "scripts/test-500mile-routes.mjs",
+    "bytes": 10149,
+    "sha256": "ea76979dd0543134d204ad15b5b719b47711007cfea9f4e4f10521fee6996c02"
+  },
+  {
+    "path": "scripts/test-city-codec.mjs",
+    "bytes": 1836,
+    "sha256": "16813fc09cf5b74f22a489517c4970f27ef7fdca2a2e2bffce883062b75dfae4"
+  },
+  {
+    "path": "scripts/test-cross-shard.mjs",
+    "bytes": 2248,
+    "sha256": "3607aeb9418fd0298d30cc9ea09f5efcba10cc939ecf3ded758ee08c143b34d9"
+  },
+  {
+    "path": "scripts/test-detailed-navigation.ts",
+    "bytes": 19822,
+    "sha256": "1a9bf660ff1361b64775ad9658e27620da5c70a062ea5b588622218ea13aff6b"
+  },
+  {
+    "path": "scripts/test-geofabrik-routing.mjs",
+    "bytes": 5862,
+    "sha256": "d73bf662acae8262cfee22b33b6a8d1d590e88653c8cc3aa8971780795fa587b"
+  },
+  {
+    "path": "scripts/test-graph-v5-exact.mjs",
+    "bytes": 1528,
+    "sha256": "5c4de6bccd384af27955331d1a789f2362179cf27f7ce58c5fabd6f71ee356de"
+  },
+  {
+    "path": "scripts/test-hybrid-routing.mjs",
+    "bytes": 14486,
+    "sha256": "97107e97b717d4799bb027af23f8dca34fa50d30919633bb678a45284620255c"
+  },
+  {
+    "path": "scripts/test-installed-data.ts",
+    "bytes": 7527,
+    "sha256": "a3cadbe8e49e93aaa0f11ca3a158440ddf2146d1d6b9de1214dbf055b37dbafd"
+  },
+  {
+    "path": "scripts/test-jcv-truth.mjs",
+    "bytes": 7181,
+    "sha256": "2469c20d0514ca0dea61e239869db6703a561c281eca459cf46297df0de4732a"
+  },
+  {
+    "path": "scripts/test-lab-and-terrain.mjs",
+    "bytes": 3804,
+    "sha256": "288ade59c2060d3ab74fc844c36531ef395c33d833b1a58243854fd6cf57226b"
+  },
+  {
+    "path": "scripts/test-lane-layout.mjs",
+    "bytes": 4255,
+    "sha256": "df4a7b3609b0914a10d0ca608c52aba0834f3b5ca737a4663c493e1a9cffa024"
+  },
+  {
+    "path": "scripts/test-na-500mile-routes.mjs",
+    "bytes": 16861,
+    "sha256": "390b603377b8456cc0005291df9a7d2593e7c4165471b7f30030eee84b06273a"
+  },
+  {
+    "path": "scripts/test-rendering-integrity.ts",
+    "bytes": 29301,
+    "sha256": "9c9e84728a4542d0ae48a888a4c32f6474a1ea83c3d116f7950eab5eb76dd1f0"
+  },
+  {
+    "path": "src/instrumentation.ts",
+    "bytes": 880,
+    "sha256": "5445e06920f991504e8672ce4adc8c3b8494f385923acf84fbda7d87a531835c"
+  },
+  {
+    "path": "test-results/cross-shard.txt",
+    "bytes": 484,
+    "sha256": "c5f3df0f375d9bb976604a3354ee7fd61c7d70f0cf46f0430cdda0d0fe8601bf"
+  },
+  {
+    "path": "test-results/jcv-truth.txt",
+    "bytes": 545,
+    "sha256": "422ebff141777d33ef305b0ec5b5b5d3ccaadf8591b4b2c97d9c053ee8396603"
+  },
+  {
+    "path": "test-results/lab-and-terrain.txt",
+    "bytes": 502,
+    "sha256": "02c40af1baf051f368a9c0f3ef4b4aeedc1bb28e92830053a55b96214e9f69a9"
+  },
+  {
+    "path": "test-results/lane-layout.txt",
+    "bytes": 1022,
+    "sha256": "ea22b9c2dbfa1bb784a0ae14b29272949dfcadbb342f7d7097545e1a4c4a709a"
+  },
+  {
+    "path": "test-results/ledger-snapshot.json",
+    "bytes": 1854,
+    "sha256": "ecbbf9971cc434a1a54265a31caba2afa48d9da3ad7c9c29d76457047201c017"
+  },
+  {
+    "path": "test-results/turn-restrictions-district-of-columbia.txt",
+    "bytes": 364,
+    "sha256": "c648a6816a27ef865c1ed44be50082f6e34c31cbfa3781af88d575e7ef0b8f19"
+  },
+  {
+    "path": "test-results/turn-restrictions-west-virginia.txt",
+    "bytes": 360,
+    "sha256": "fae8c12f84753a464408ab474efcc58d47151254b6772da225515ae88ad82940"
+  },
+  {
+    "path": "data/geofabrik/pipeline-log.jsonl",
+    "bytes": 2374,
+    "sha256": "f02171779046e6d4cd9477b9c6a22c592d4e43e34ad99f66f5e13b1989178d4a"
+  },
+  {
+    "path": "public/city/index.json",
+    "bytes": 7989,
+    "sha256": "2dcb8af724a76171352445a2bd7b678e35df6a81834668d9e4a0f8af9356b76f"
+  },
+  {
+    "path": "public/packs/index.json",
+    "bytes": 5216,
+    "sha256": "7e06ec23d50efbe47a2f6822917a76286af3e7a876aafdbd4f42c6af748dcdd5"
+  },
+  {
+    "path": "public/routing/index.json",
+    "bytes": 22819,
+    "sha256": "be9f2f711fe1cb5e2abb806faca0469a079415b2f4c8286692cbf7f56d9c48e8"
+  },
+  {
+    "path": "public/samples/moab-arches-advosm.json",
+    "bytes": 77468,
+    "sha256": "7315f86af3782651ff2a08b0e9f885abb8b5af39fc37ad2b05bcd2c4911818d4"
+  },
+  {
+    "path": "public/scenes/index.json",
+    "bytes": 1961,
+    "sha256": "648947942bc28075d7bfaa75a39793b1beee630873466784fe4e93b2ccbcb929"
+  },
+  {
+    "path": "public/tiger/index.json",
+    "bytes": 185674,
+    "sha256": "b78c0f66b5090febb46625929b17456c68786e48eec7f94966f861d68e03e9e1"
+  },
+  {
+    "path": "scripts/geofabrik/build-address-pack.mjs",
+    "bytes": 6233,
+    "sha256": "035abf65bf316b3212372a62ac5ae2c3e53fa6adbdbdf5a3dc2faddc8e7eac55"
+  },
+  {
+    "path": "scripts/geofabrik/build-graph.mjs",
+    "bytes": 20597,
+    "sha256": "44a779d4d03081b299f3b6a624409c2a5eb77105ac2c3d5ac4a294d2087d6ace"
+  },
+  {
+    "path": "scripts/geofabrik/build-residential-scenes.py",
+    "bytes": 8267,
+    "sha256": "454cad5357a037d921f1b04398387fcef71c023db451cac2ed82732b9f15e391"
+  },
+  {
+    "path": "scripts/geofabrik/build-scenes.mjs",
+    "bytes": 7807,
+    "sha256": "4dd97c4ada3ed41bfc37abbad74669e39ed6928fe018d042971277e6b7dc188b"
+  },
+  {
+    "path": "scripts/geofabrik/extract.mjs",
+    "bytes": 16090,
+    "sha256": "26d7fc06b438314730796147fc2c2d5c59538fde1bf0a0d1839cf9a74f46445e"
+  },
+  {
+    "path": "scripts/geofabrik/extract.py",
+    "bytes": 6924,
+    "sha256": "53e67f77226668642498b2f63f30d607f82a29dc40621aa0fa9bc51a6594b597"
+  },
+  {
+    "path": "scripts/geofabrik/fetch.mjs",
+    "bytes": 6503,
+    "sha256": "c31477e8634283eb344307d6221e255c6a168a6a81a9ca8f04421c7996dd201d"
+  },
+  {
+    "path": "scripts/geofabrik/inventory.mjs",
+    "bytes": 2411,
+    "sha256": "564c96a916e99b19125ee31bf0018dbc5345592100a616e26f0b56698c3b3345"
+  },
+  {
+    "path": "scripts/geofabrik/pipeline.mjs",
+    "bytes": 6955,
+    "sha256": "e4df94b929faecd556bcf0d9d38e82c4dff2f64c71ca5684054a44ad7b5151a6"
+  },
+  {
+    "path": "scripts/geofabrik/regions.json",
+    "bytes": 10486,
+    "sha256": "bff5efecbf114020fdfd6708b000dbd182febd1385672c76be853f09c4f4dbea"
+  },
+  {
+    "path": "scripts/lib/city-codec.mjs",
+    "bytes": 5309,
+    "sha256": "3c76655f51f83bd8e3228204e6b79d1888c11a659afd79d6e83e497bdadd0372"
+  },
+  {
+    "path": "scripts/lib/city-store.mjs",
+    "bytes": 5218,
+    "sha256": "c6d76475a2e241328442a7e32ea767dd7d83ccb1bf224cf23620c0beb840babd"
+  },
+  {
+    "path": "scripts/lib/index-lock.mjs",
+    "bytes": 1062,
+    "sha256": "b05d3e842df3dee4ee8dacfb057a22526e6a3d916db271592777b82e1583548c"
+  },
+  {
+    "path": "scripts/lib/lanes.mjs",
+    "bytes": 2916,
+    "sha256": "c55abd92a6d5e1dc60682e4664e3f7b150b6e6d0b2ff8fdc0fcf46bdf9f17549"
+  },
+  {
+    "path": "scripts/tiger/build-intl-metros.mjs",
+    "bytes": 8927,
+    "sha256": "56548e36d8328aec944816c3f1c0e9d62a788aa7e18a2125ed9dd50009267289"
+  },
+  {
+    "path": "scripts/tiger/build-metros.mjs",
+    "bytes": 13589,
+    "sha256": "d00886f705ead1ecf0de6fd23c4693f9e8ae7b7c8fe4341618555bdf853389c9"
+  },
+  {
+    "path": "scripts/tiger/metros.json",
+    "bytes": 29156,
+    "sha256": "1292c10119b7291476d3eff9db095a8b934ce4f95f3cc178a78094318f9e05e2"
+  },
+  {
+    "path": "src/app/globals.css",
+    "bytes": 2157,
+    "sha256": "f018fff9b6751265b71d1ca5961c90ae91b98e770b5f8a407927af32cdff4262"
+  },
+  {
+    "path": "src/app/layout.tsx",
+    "bytes": 1837,
+    "sha256": "d9f25de76f3bbe451fe050fd8275eed6302a431f9a6788281309b82792d729cf"
+  },
+  {
+    "path": "src/app/page.tsx",
+    "bytes": 811,
+    "sha256": "bf050e3dc5b6b97a90489fe74b04c0909538cfccad59d7bce551c8fae4ffb9a7"
+  },
+  {
+    "path": "src/db/index.ts",
+    "bytes": 547,
+    "sha256": "44d8e984cf4d238facb3e984c6a2ffa7abfca11768da1304ff439d2b7246990b"
+  },
+  {
+    "path": "src/db/rehydrate.ts",
+    "bytes": 4973,
+    "sha256": "1f6e0c8fb7daa33bfe27796ac1f3639adff33ec76fdeb083b1d4002e4350d409"
+  },
+  {
+    "path": "src/db/roadInventory.ts",
+    "bytes": 593,
+    "sha256": "f74c0ff10e709387ad780cccac74d46f44ef47feac7c3e59f9d4f48d1e2f8573"
+  },
+  {
+    "path": "src/db/schema.ts",
+    "bytes": 7682,
+    "sha256": "5163de0eb0121f9d1a2c69c85ef5a0e98b7dac0c850d417b9b4cf57af8737350"
+  },
+  {
+    "path": "src/reference/App.tsx",
+    "bytes": 48467,
+    "sha256": "e5f88b1bb70dbff4bd13a57766a76fdfce30dfc0da4d0f33e8233234fd2ea3f5"
+  },
+  {
+    "path": "src/reference/compat.ts",
+    "bytes": 393,
+    "sha256": "5b859220134450b792907a26b8e1faf0d54dbdd5cc85e0e7b7d06bb1f5c99396"
+  },
+  {
+    "path": "data/geofabrik/arkansas/milestones.json",
+    "bytes": 12321,
+    "sha256": "80a5d77df4fab8c024739a7fd5a465db40b44dbec9a31797c30d99bb5dc4419d"
+  },
+  {
+    "path": "data/geofabrik/arkansas/openings.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "data/geofabrik/arkansas/poi.json",
+    "bytes": 11227,
+    "sha256": "d95f79c34e98272c81325dc1bbfd26c0faef258cb326148c94eb753f46eede8d"
+  },
+  {
+    "path": "data/geofabrik/arkansas/stats.json",
+    "bytes": 863,
+    "sha256": "2a84558867a4d791526691cba0eeea5b24357f27bdb04cea44950a7813864fb3"
+  },
+  {
+    "path": "data/geofabrik/colorado/milestones.json",
+    "bytes": 87789,
+    "sha256": "97b518f68963d7899c678bd80a58110ef84ecc51b32b2382eeaa14aa1facb2bf"
+  },
+  {
+    "path": "data/geofabrik/colorado/openings.json",
+    "bytes": 108,
+    "sha256": "c4eb785543fadedc51cf5d8f1f9cd585fd025fa39eb84df98be80ad45c3a5216"
+  },
+  {
+    "path": "data/geofabrik/colorado/poi.json",
+    "bytes": 80429,
+    "sha256": "5dd634c994320874a0cdd9e51a365dfc4609c1503f907204ed22e2365f1f981b"
+  },
+  {
+    "path": "data/geofabrik/colorado/stats.json",
+    "bytes": 742,
+    "sha256": "c045b0bbccd68270dea102b38980d4826c515562a179bb02bf2c96fd0923af6e"
+  },
+  {
+    "path": "data/geofabrik/connecticut/milestones.json",
+    "bytes": 103,
+    "sha256": "d14e6413b5d7e8e78ac737f209cbe22891b63531a88eae27b72f5086c31bd960"
+  },
+  {
+    "path": "data/geofabrik/connecticut/openings.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "data/geofabrik/connecticut/poi.json",
+    "bytes": 157,
+    "sha256": "41eedff6e80d56bdeb7355c50d49f09dab5edbda3faebea741228be2cd967e51"
+  },
+  {
+    "path": "data/geofabrik/connecticut/stats.json",
+    "bytes": 945,
+    "sha256": "e1f93c22255d819f5ff49d3fab2555ff98adb19c191b188e090bbc1293004f34"
+  },
+  {
+    "path": "data/geofabrik/delaware/milestones.json",
+    "bytes": 314,
+    "sha256": "1aca73840bbce63885a4b5ea74262bafeae23a3630eee0bcf1b38bdc6491a02c"
+  },
+  {
+    "path": "data/geofabrik/delaware/openings.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "data/geofabrik/delaware/poi.json",
+    "bytes": 365,
+    "sha256": "10c729e3fc05fa0a68d3301e8877575c659fc98d26cf1e868d07a713871a3227"
+  },
+  {
+    "path": "data/geofabrik/delaware/stats.json",
+    "bytes": 935,
+    "sha256": "5a846452130ea79d5ebcf7c2b7204960b2b0679e2ea1eb55600fb68338627c51"
+  },
+  {
+    "path": "data/geofabrik/district-of-columbia/milestones.json",
+    "bytes": 525,
+    "sha256": "7c88d636235bb7c088856f45b8717d5a9282e91c439cf1fd7505382561bbff3e"
+  },
+  {
+    "path": "data/geofabrik/district-of-columbia/openings.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "data/geofabrik/district-of-columbia/poi.json",
+    "bytes": 596,
+    "sha256": "24d311ed09ea8d2dc9dfe79338355ea335261af52890260c041a724c76e37272"
+  },
+  {
+    "path": "data/geofabrik/district-of-columbia/stats.json",
+    "bytes": 948,
+    "sha256": "bcd0a93020fdd649c7b2596d86c0a1a767979febdf2772a02a68bd1bdef86787"
+  },
+  {
+    "path": "data/geofabrik/indiana/milestones.json",
+    "bytes": 6559,
+    "sha256": "dbace796bee3357fa8f39edcb0dfd6ab4f243504047632d06243ca8f2883c58c"
+  },
+  {
+    "path": "data/geofabrik/indiana/openings.json",
+    "bytes": 214,
+    "sha256": "20afc280fbadfac0764fbdf7c6643bbbca638d4919f3f95f9a651bed08e8dce7"
+  },
+  {
+    "path": "data/geofabrik/indiana/poi.json",
+    "bytes": 6059,
+    "sha256": "7f9047893488d3ff05ee2b7dc056191026d17f475a5444e15915204e894148f7"
+  },
+  {
+    "path": "data/geofabrik/indiana/stats.json",
+    "bytes": 738,
+    "sha256": "3affd839d165a1140c659605b50b71f3adadb9e16d42e31f818b264aa95a59f2"
+  },
+  {
+    "path": "data/geofabrik/iowa/milestones.json",
+    "bytes": 714,
+    "sha256": "f1c1474dc801b9f42ebe540caceeedcd1f50b3f957cd52e72cc78c30845cdacd"
+  },
+  {
+    "path": "data/geofabrik/iowa/openings.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "data/geofabrik/iowa/poi.json",
+    "bytes": 687,
+    "sha256": "edde296b44faaed207f1cab64a571013303874b4024688e724acd1bf2217b532"
+  },
+  {
+    "path": "data/geofabrik/iowa/stats.json",
+    "bytes": 856,
+    "sha256": "d7a889a2270ca06b4826baec7c327f0444055f2446eeb18db283a9679edabec6"
+  },
+  {
+    "path": "data/geofabrik/maine/milestones.json",
+    "bytes": 107,
+    "sha256": "a50157c8d8761bdeef112a5daa1cdbefb451bf1e28b4bfa70095967b8e0480b1"
+  },
+  {
+    "path": "data/geofabrik/maine/openings.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "data/geofabrik/maine/poi.json",
+    "bytes": 154,
+    "sha256": "78036be51003fd99da00287489d7a4fab85e3382112b576a9053a1e61dbdf1de"
+  },
+  {
+    "path": "data/geofabrik/maine/stats.json",
+    "bytes": 936,
+    "sha256": "1b8409dc4645e987d80a1d21e539ae3a7a6dcc9a56c01c86cda824564a6b239b"
+  },
+  {
+    "path": "data/geofabrik/maryland/milestones.json",
+    "bytes": 14195,
+    "sha256": "08a3f15fc84e5999180b303044c6d489848026d847d300a8bd362b6564ca1f9f"
+  },
+  {
+    "path": "data/geofabrik/maryland/openings.json",
+    "bytes": 108,
+    "sha256": "9ab597ab79fe2baa8e32570163e1e53dbc88d97cc5b013577068519b59cfd916"
+  },
+  {
+    "path": "data/geofabrik/maryland/poi.json",
+    "bytes": 12775,
+    "sha256": "d3dcab0edc338b8cc92a5cc121d231dfcd6f686b74fc09312249e3391470f66b"
+  },
+  {
+    "path": "data/geofabrik/maryland/stats.json",
+    "bytes": 740,
+    "sha256": "5e20746ff7518029be9a5b6e5f861cfbabb66fcfe3dc4787e5a2ebc1805db95a"
+  },
+  {
+    "path": "data/geofabrik/massachusetts/milestones.json",
+    "bytes": 3685,
+    "sha256": "8ca4c5fbe94e82b183062b676ec817e12241aef60f9a6754a5482e5a113cb5fd"
+  },
+  {
+    "path": "data/geofabrik/massachusetts/openings.json",
+    "bytes": 97,
+    "sha256": "77bc4c152b7608ff23d5869e19c4549ddb1ff964d075c95a13f4e8f86b532077"
+  },
+  {
+    "path": "data/geofabrik/massachusetts/poi.json",
+    "bytes": 3917,
+    "sha256": "4a74a9277bc280b1ada5c5e2a66dc72175b8587915f8b34b163fb171c7e8e022"
+  },
+  {
+    "path": "data/geofabrik/massachusetts/stats.json",
+    "bytes": 946,
+    "sha256": "0e3e8d01de3d8627252133686db2d043f050de65de62e7ec894cb92eb3975079"
+  },
+  {
+    "path": "data/geofabrik/michigan/milestones.json",
+    "bytes": 32762,
+    "sha256": "1c0ff3b6614866ea3422d2e9aaa514c81b9d8e22353ccc5cc09e48f9dd1923d9"
+  },
+  {
+    "path": "data/geofabrik/michigan/openings.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "data/geofabrik/michigan/poi.json",
+    "bytes": 28694,
+    "sha256": "c4630953ae3291751f0d3fedb4ba2a4a8386e9bc73687dad021fcb0f21686ef2"
+  },
+  {
+    "path": "data/geofabrik/michigan/stats.json",
+    "bytes": 743,
+    "sha256": "3b5891807175547f750e2d06994c469a7ea5c001a19b0cb123eb8560d93ce703"
+  },
+  {
+    "path": "data/geofabrik/mississippi/milestones.json",
+    "bytes": 110,
+    "sha256": "42d08f0d413e731ef2f5f51ff80c988f553d3f1863b0b59709fc5a53e02078ab"
+  },
+  {
+    "path": "data/geofabrik/mississippi/openings.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "data/geofabrik/mississippi/poi.json",
+    "bytes": 169,
+    "sha256": "996a8c61742c4e5e62adeb08044be18c7b4f7789b319b7924b91b5425768c4b6"
+  },
+  {
+    "path": "data/geofabrik/mississippi/stats.json",
+    "bytes": 942,
+    "sha256": "0d90f80b5b439710f9d90694c27c4ae6d18bcb16f4299f015f60bcea84f0e4bf"
+  },
+  {
+    "path": "data/geofabrik/nebraska/milestones.json",
+    "bytes": 605,
+    "sha256": "8eb16b3445a6f95b25eca19313c1bb2dcf10ed7ce95827f18a652e2a58234969"
+  },
+  {
+    "path": "data/geofabrik/nebraska/openings.json",
+    "bytes": 968,
+    "sha256": "f54efdc06f0f90dfec8bcb0836e8e00c7be9e08fc301e7c1090b7405cf6dd152"
+  },
+  {
+    "path": "data/geofabrik/nebraska/poi.json",
+    "bytes": 1520,
+    "sha256": "f36f34128da9dbfe74228718fcd0d3d7fec0f7c5c4da568ce879fea7787b7fc7"
+  },
+  {
+    "path": "data/geofabrik/nebraska/stats.json",
+    "bytes": 861,
+    "sha256": "2adf8df3345ce23ec4a96417ecf4b0399988bc69b06792bc9826a9349494a373"
+  },
+  {
+    "path": "data/geofabrik/new-hampshire/milestones.json",
+    "bytes": 8544,
+    "sha256": "37729afe60fcec4c8c5744d493437304439e1e1ee7145d0cdc05ee8f4eeea8ed"
+  },
+  {
+    "path": "data/geofabrik/new-hampshire/openings.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "data/geofabrik/new-hampshire/poi.json",
+    "bytes": 8686,
+    "sha256": "83c1f0bdf643f3d4e51b0a614902cf62b53c7ced61100bf4dab0e6d01cd37d22"
+  },
+  {
+    "path": "data/geofabrik/new-hampshire/stats.json",
+    "bytes": 943,
+    "sha256": "ffae79c0b053c7dadeb36e0c08c25400c4bdacd0e42544b6483ca2f85e7ac79a"
+  },
+  {
+    "path": "data/geofabrik/new-jersey/milestones.json",
+    "bytes": 12970,
+    "sha256": "1d4f911b8a6b19c919b286180a4b5e082475d85f0238bb734edc9e5b10d76229"
+  },
+  {
+    "path": "data/geofabrik/new-jersey/openings.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "data/geofabrik/new-jersey/poi.json",
+    "bytes": 11442,
+    "sha256": "edc2607fa6d2c75d58e12d27e02335ace19ae8e912f8cfba9e49526c433f08df"
+  },
+  {
+    "path": "data/geofabrik/new-jersey/stats.json",
+    "bytes": 743,
+    "sha256": "f55665bd8a63725c518862e037fd551b9a491d9ed2a0500e7e6f2a7aeb102898"
+  },
+  {
+    "path": "data/geofabrik/new-york/milestones.json",
+    "bytes": 12380,
+    "sha256": "b2d84406722cdcd998e6d05fa1ae057b74ffa2af6c8adf55145cc2bee14aaaa5"
+  },
+  {
+    "path": "data/geofabrik/new-york/openings.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "data/geofabrik/new-york/poi.json",
+    "bytes": 11089,
+    "sha256": "66639c1e165bd0849497babdcc500d7928b2816419e73ccf59976a233c384ce8"
+  },
+  {
+    "path": "data/geofabrik/new-york/stats.json",
+    "bytes": 742,
+    "sha256": "c1ed57b47c577ac83f90e81fd107067d852e9a509ff0cbf8da31e5fc42b76da3"
+  },
+  {
+    "path": "data/geofabrik/north-carolina/milestones.json",
+    "bytes": 18910,
+    "sha256": "876d4d45ef18fb888c94be50ae8d6ddf4fb6ede714c9000b37e804d805613acb"
+  },
+  {
+    "path": "data/geofabrik/north-carolina/openings.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "data/geofabrik/north-carolina/poi.json",
+    "bytes": 16904,
+    "sha256": "3f6c482842d845618444571c1dea15b4dcd6ead104eee0b481a4273336231d58"
+  },
+  {
+    "path": "data/geofabrik/north-carolina/stats.json",
+    "bytes": 749,
+    "sha256": "743cedadd3082440d0da062d2a937711727bfe1248caaab86c3fb5b1c4d7317a"
+  },
+  {
+    "path": "data/geofabrik/north-dakota/milestones.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "data/geofabrik/north-dakota/openings.json",
+    "bytes": 108,
+    "sha256": "866e9a084cb082493f565ea44f7707eb93b425fe784d29ae738329908e5ec422"
+  },
+  {
+    "path": "data/geofabrik/north-dakota/poi.json",
+    "bytes": 157,
+    "sha256": "605ea00275d5861c921933e98baca420efefe02e8b9424663e6ec4e0191611ef"
+  },
+  {
+    "path": "data/geofabrik/north-dakota/stats.json",
+    "bytes": 862,
+    "sha256": "e68e7ffa72bef74ba13d657c08e6b74839c1cc43f995fc89d736149eeeb3d769"
+  },
+  {
+    "path": "data/geofabrik/ohio/milestones.json",
+    "bytes": 42776,
+    "sha256": "9312918acc8c8d3dca77f50cdc3386400d6c75676de353328d599e431b179d46"
+  },
+  {
+    "path": "data/geofabrik/ohio/openings.json",
+    "bytes": 428,
+    "sha256": "1133d0135d65ac60ee04dd9dada52f603fb4b85b48d0404aff4380ab0d23a843"
+  },
+  {
+    "path": "data/geofabrik/ohio/poi.json",
+    "bytes": 38830,
+    "sha256": "f1025ca8035c418ec7b3052fe9605d7bacb364c1583debe9add3fe4c52e810fa"
+  },
+  {
+    "path": "data/geofabrik/ohio/stats.json",
+    "bytes": 739,
+    "sha256": "ac0aa2b96874561ba0cca9aab602cf005284c2b862ce3824478424c0a691db6c"
+  },
+  {
+    "path": "data/geofabrik/pennsylvania/milestones.json",
+    "bytes": 27067,
+    "sha256": "f96a00533781e11a22277c2177afc1e895463e761231cfc9e1806351e45e0cb6"
+  },
+  {
+    "path": "data/geofabrik/pennsylvania/openings.json",
+    "bytes": 1538,
+    "sha256": "328114e1fe1d30b6ac9360d4c56b8ee5bdc64703876ae0b33ced93cd8836ea02"
+  },
+  {
+    "path": "data/geofabrik/pennsylvania/poi.json",
+    "bytes": 25610,
+    "sha256": "b39620ddcc0f8bad150d7ba701b8cdbfd1c65e2c59d9d79e2f42c324639c4ec6"
+  },
+  {
+    "path": "data/geofabrik/pennsylvania/stats.json",
+    "bytes": 748,
+    "sha256": "1cb6987310544dc745726c9cbb23dd2ef543ddf374f5eda7f851c9050631dd5e"
+  },
+  {
+    "path": "data/geofabrik/rhode-island/milestones.json",
+    "bytes": 107,
+    "sha256": "ff53954306a4e6edf8f19c5720a7d5af03944bb022b3ce185325701b2f49ecf5"
+  },
+  {
+    "path": "data/geofabrik/rhode-island/openings.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "data/geofabrik/rhode-island/poi.json",
+    "bytes": 162,
+    "sha256": "6c239ca40d34dc48bdb24246e32e416e04a668f51ff83e6f130588a57e02ca76"
+  },
+  {
+    "path": "data/geofabrik/rhode-island/stats.json",
+    "bytes": 939,
+    "sha256": "723e74fcf76aae6e48d47a316863180f392beecca0a6bcbe56e872d9019a1e28"
+  },
+  {
+    "path": "data/geofabrik/south-carolina/milestones.json",
+    "bytes": 982,
+    "sha256": "e32301848a3486651dcb9a541aa36508ce6c581d3385da790930993f55c48af0"
+  },
+  {
+    "path": "data/geofabrik/south-carolina/openings.json",
+    "bytes": 114,
+    "sha256": "639611050061dc8e6b16e2766be6ed23a539ec4070c6b4241826cd1e41145909"
+  },
+  {
+    "path": "data/geofabrik/south-carolina/poi.json",
+    "bytes": 1047,
+    "sha256": "d632f5134a08804b76069e7b710ced5b144237fb2ae9b783e21359ce86c412f3"
+  },
+  {
+    "path": "data/geofabrik/south-carolina/stats.json",
+    "bytes": 744,
+    "sha256": "90db8bde1ba19490fbd61b3105507aa84849dfb447f11010b0e278e2932f4185"
+  },
+  {
+    "path": "data/geofabrik/south-dakota/milestones.json",
+    "bytes": 713,
+    "sha256": "3765cd0843a8040059cc9b574800d5447134bf87527050b880d9bc472bd9e2bf"
+  },
+  {
+    "path": "data/geofabrik/south-dakota/openings.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "data/geofabrik/south-dakota/poi.json",
+    "bytes": 698,
+    "sha256": "914da5393a126a13b50184cbdb3a43906daf7d3aa286cd7579e07dc931620d1b"
+  },
+  {
+    "path": "data/geofabrik/south-dakota/stats.json",
+    "bytes": 860,
+    "sha256": "6f449eee16d562b201dd7c4a0036a21e29c893d215e767cb660420255ecdd81c"
+  },
+  {
+    "path": "data/geofabrik/utah/milestones.json",
+    "bytes": 35551,
+    "sha256": "47e6eb9c607a46f6de75fdcb10d5474c03b66e2884acfe0f4f19549ca08b181b"
+  },
+  {
+    "path": "data/geofabrik/utah/openings.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "data/geofabrik/utah/poi.json",
+    "bytes": 31994,
+    "sha256": "c1f5762de26057a459b5b4de97198ebfabc45ebf10dd607a36f506aa00e1d418"
+  },
+  {
+    "path": "data/geofabrik/utah/stats.json",
+    "bytes": 736,
+    "sha256": "814053810fd44aca6532e5e69bf11c831c75fd84eed4811d58bda40751072167"
+  },
+  {
+    "path": "data/geofabrik/vermont/milestones.json",
+    "bytes": 657,
+    "sha256": "a835700ac47f070117dcf19618bc51f625c6ab0d3a035972534bfa1c7c7fdf50"
+  },
+  {
+    "path": "data/geofabrik/vermont/openings.json",
+    "bytes": 95,
+    "sha256": "876f83803a7e77b3d7aed35733c918f05c41973d55df88506a8a4c96f8ee85e9"
+  },
+  {
+    "path": "data/geofabrik/vermont/poi.json",
+    "bytes": 816,
+    "sha256": "eb33e01e44a980601923f34ffd55cac554f51f6f914d043cb5f43a143e7fcbf6"
+  },
+  {
+    "path": "data/geofabrik/vermont/stats.json",
+    "bytes": 937,
+    "sha256": "02c9ee57c016217599557e7db31775a707dbd198b24655fae9f70b39ad1fe4b8"
+  },
+  {
+    "path": "data/geofabrik/virginia/milestones.json",
+    "bytes": 236012,
+    "sha256": "da08787ef3acd634f6856563518c72f1168e0501767354e0292283b322b65832"
+  },
+  {
+    "path": "data/geofabrik/virginia/openings.json",
+    "bytes": 214,
+    "sha256": "6b7852933e6f31b686089cd13e54940ab00bbbc7f9bc71206a8e7d75ecc83186"
+  },
+  {
+    "path": "data/geofabrik/virginia/poi.json",
+    "bytes": 208514,
+    "sha256": "2f44fda9b40bbff69ad99f51beeafc5745a7d2431bb77bbdac6bbb501c34851a"
+  },
+  {
+    "path": "data/geofabrik/virginia/stats.json",
+    "bytes": 744,
+    "sha256": "c9cc34112662192f15ee5131cfbd0b034e4c8d7a93de19ad29c492eac3d2c667"
+  },
+  {
+    "path": "data/geofabrik/west-virginia/milestones.json",
+    "bytes": 6923,
+    "sha256": "80e4a2cbfb2ee40a8dc187963f70f003e523bc47a87e39d6ac2924722efa5ed1"
+  },
+  {
+    "path": "data/geofabrik/west-virginia/openings.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "data/geofabrik/west-virginia/poi.json",
+    "bytes": 6992,
+    "sha256": "3471577241ddd67d51d90323f3c059a291ba86caaad9ff03f2643bd57b52e9f6"
+  },
+  {
+    "path": "data/geofabrik/west-virginia/stats.json",
+    "bytes": 943,
+    "sha256": "a4fd2e858ee3ad50cf080f6714f40d16de2a6645b1bb68cb8c9cb668c96a8755"
+  },
+  {
+    "path": "data/geofabrik/wyoming/milestones.json",
+    "bytes": 14460,
+    "sha256": "696ce2f56865c370795061e39d98f5e6493250af1d6112a8771ba008397a3317"
+  },
+  {
+    "path": "data/geofabrik/wyoming/openings.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "data/geofabrik/wyoming/poi.json",
+    "bytes": 13034,
+    "sha256": "787ccec2288c47f7f2420a051be0291d29738ce2358ea02086e4516b493983c5"
+  },
+  {
+    "path": "data/geofabrik/wyoming/stats.json",
+    "bytes": 858,
+    "sha256": "4fcb49ba387d332d7bf326d723f00fdf0e6cc9aa32750fb019ad3a2e398a45f1"
+  },
+  {
+    "path": "src/reference/components/AdvOsmCanvas.tsx",
+    "bytes": 113287,
+    "sha256": "c613b0f2ed89394cb714021fade1f26253d7e1078be28d33a7134c77db7ac375"
+  },
+  {
+    "path": "src/reference/components/AlertRelaySheet.tsx",
+    "bytes": 15556,
+    "sha256": "a02edfe420cdf57db4c1346ef96bf5a6ba79d9c30e9ccb39b436cee76d1515b7"
+  },
+  {
+    "path": "src/reference/components/CoverageMap.tsx",
+    "bytes": 6247,
+    "sha256": "924b5bae047d46ac1fe0cb21fb198fcc46dcabf6e76a25da268523b7d97c0e9a"
+  },
+  {
+    "path": "src/reference/components/GuideAndDiagnosticsSheet.tsx",
+    "bytes": 25708,
+    "sha256": "dedf6ea410b26fdec5cc3e91cf7809e847575216a325ca57ba588eb1c2e910c7"
+  },
+  {
+    "path": "src/reference/components/JunctionViewPanel.tsx",
+    "bytes": 34900,
+    "sha256": "b781c89edabe63a3463f58e3c1645f6935fd14fbd315b554a64d468c515ea6b3"
+  },
+  {
+    "path": "src/reference/components/NavHud.tsx",
+    "bytes": 26400,
+    "sha256": "6e119990fd99ce25268c299850e66687653028c81c06b8dac883d5713f4c431d"
+  },
+  {
+    "path": "src/reference/components/NearbySearchPanel.tsx",
+    "bytes": 6208,
+    "sha256": "347db781b63e55d23a88c138d678820c70da7ff281152468369acd1588407275"
+  },
+  {
+    "path": "src/reference/components/OfflineMapDownloads.tsx",
+    "bytes": 8591,
+    "sha256": "7609e028460ecd4c43f14bb236aaaafc3beb7f8940ee1813b431533ccdd021b5"
+  },
+  {
+    "path": "src/reference/components/PowerAndMapsSheet.tsx",
+    "bytes": 80924,
+    "sha256": "9bd05b6723e57aea280497b0539ffb7e2b4d9db211d8f13b1f9bc70ba037496c"
+  },
+  {
+    "path": "src/reference/components/RegionDownloadPanel.tsx",
+    "bytes": 14518,
+    "sha256": "860c8a35101df79e66eec893283791db05c2db23eaff0259291167f09f33d07a"
+  },
+  {
+    "path": "src/reference/components/RouteAndSearchSheet.tsx",
+    "bytes": 69247,
+    "sha256": "80f5e9ff095e3639435d65148e1445afec1039ca09c5f35f3c92cd5b614ff8a7"
+  },
+  {
+    "path": "src/reference/components/RoutingPreparationPanel.tsx",
+    "bytes": 10555,
+    "sha256": "fdebfa055a5a5e7c948558a03172bdb05f490bd41eb2edf2da5fd591b515664a"
+  },
+  {
+    "path": "src/reference/components/StatsAndLabSheet.tsx",
+    "bytes": 40426,
+    "sha256": "1e2b3100df2165cf791223f7b728659d1c944ad0f9849a3bfc4beee24803bbd7"
+  },
+  {
+    "path": "src/reference/components/TrekkingAndCalibrationSheet.tsx",
+    "bytes": 28215,
+    "sha256": "201342848961bb346a54cbcd6d4678f8bc4e4835741078c6cb53beb6db45ebc5"
+  },
+  {
+    "path": "src/reference/components/UturnChip.tsx",
+    "bytes": 3106,
+    "sha256": "cbdbbc5fb45a2e2b8b97c43abd889c24fe646feff65e93fc42961b2b353ef2f6"
+  },
+  {
+    "path": "src/reference/components/WatchApp.tsx",
+    "bytes": 187524,
+    "sha256": "10616c1a9ea1b20e777c0797959f3e42482013c0ba100a915e910a46e08db979"
+  },
+  {
+    "path": "src/reference/data/advosmContinentalData.ts",
+    "bytes": 142244,
+    "sha256": "1fd1aec026a1ae42d76efa28eef639aebdf2f4dfb98f8f701c577ff2a4fdd525"
+  },
+  {
+    "path": "src/reference/data/regionCatalog.ts",
+    "bytes": 5535,
+    "sha256": "bfe7bbbfbd3949ee4909f9ed3b076fde983352ecc370ba25cbc40f2ad15b2472"
+  },
+  {
+    "path": "src/reference/data/vehicleSilhouettes.ts",
+    "bytes": 39117,
+    "sha256": "bf59b762532e4675dfc9635814bbda83a27cfb41d8bb042b1957611ea2688f4f"
+  },
+  {
+    "path": "src/reference/engine/addressPack.ts",
+    "bytes": 3537,
+    "sha256": "27839cf0197dab7138188fad7ef4de0c0f361f1adf4bc7596d0ea05fc122a853"
+  },
+  {
+    "path": "src/reference/engine/advosmSectorEngine.ts",
+    "bytes": 62128,
+    "sha256": "0bdd45ccb0f9d92dad3d9488db040b2a7cdd9ae8435e27ea0a6b232ab6b50d21"
+  },
+  {
+    "path": "src/reference/engine/aerialVisionParser.ts",
+    "bytes": 14063,
+    "sha256": "4f6aa2d32d6ed354d08c32930224b831a67069c431ec6952637dc198ac70b98d"
+  },
+  {
+    "path": "src/reference/engine/altitudeTrend.ts",
+    "bytes": 5955,
+    "sha256": "5e81abe490d6c6232a318a1a6c6635327baed676a71cccfa9b53509633b5f3d5"
+  },
+  {
+    "path": "src/reference/engine/buildingGeometry.ts",
+    "bytes": 4652,
+    "sha256": "df2d58445ce4e12a2a62cba2c43c1ef3c84643a6cc79a3ca13f57a3dfa41449c"
+  },
+  {
+    "path": "src/reference/engine/buildingScenes.ts",
+    "bytes": 2889,
+    "sha256": "230100466e20f55d3c4535dda6638fa204183ae7491032e0b57cab864b7e3845"
+  },
+  {
+    "path": "src/reference/engine/bundledRoadPacks.ts",
+    "bytes": 4129,
+    "sha256": "c30f951b4862323b4d0fb8923568ea2382c4fdfaf8abd4c4fe05a90be1e09de1"
+  },
+  {
+    "path": "src/reference/engine/celestialSky.ts",
+    "bytes": 16508,
+    "sha256": "2919cad1d3b593202d334c14b4ddf51e517591b85a173040a02bfaeed58449f9"
+  },
+  {
+    "path": "src/reference/engine/cityCodec.ts",
+    "bytes": 3990,
+    "sha256": "7cae0b18afcc60c7f2d9e3fed524e54e11985871bb026c6b9a062ae66fe05c70"
+  },
+  {
+    "path": "src/reference/engine/cityStore.ts",
+    "bytes": 7799,
+    "sha256": "9d9910c950b3a1dd846c01a1aa716c4178de2b27c8a7489eb67ada090f19a80c"
+  },
+  {
+    "path": "src/reference/engine/clip3d.ts",
+    "bytes": 1684,
+    "sha256": "61f2cf5cff2fe1b3abbb2fffbd9a8e25d7c3b654ae8f10b8c054c25df2ea424a"
+  },
+  {
+    "path": "src/reference/engine/communityAlerts.ts",
+    "bytes": 13877,
+    "sha256": "fe73900798d2e26cf8b96f365fc64c510d290f62b996ea136b2cf11cadfa9b42"
+  },
+  {
+    "path": "src/reference/engine/continentalRouter.ts",
+    "bytes": 37568,
+    "sha256": "962929ac3c84ece7b237123b03d36858099bae3ba4b27017d43f4b998c202a71"
+  },
+  {
+    "path": "src/reference/engine/corridorGeometry.ts",
+    "bytes": 6250,
+    "sha256": "0d7c66e0b1fb003f08685df1efecd6cd0f282d05474d2f8a8ee01ffbd913a35c"
+  },
+  {
+    "path": "src/reference/engine/cruiseSupport.ts",
+    "bytes": 17819,
+    "sha256": "8117928058e4de0ee976c85067082fdda9637a8c2bf306d155f8bb07b8928da5"
+  },
+  {
+    "path": "src/reference/engine/dataLedger.ts",
+    "bytes": 2769,
+    "sha256": "0f401482c4a71841c9d37b9800586013dfe0d4513647c0c1a4a6eb4583551202"
+  },
+  {
+    "path": "src/reference/engine/dem.ts",
+    "bytes": 3689,
+    "sha256": "22772028e1f155bfd5880e34424b38d7bf8d9b987a81a1fae480bcd31f36e113"
+  },
+  {
+    "path": "src/reference/engine/elevationProfile.ts",
+    "bytes": 29865,
+    "sha256": "68c797c186f51c724a219f9639a55245388007ed98218ed9c456b23344689ce1"
+  },
+  {
+    "path": "src/reference/engine/gasPrices.ts",
+    "bytes": 2739,
+    "sha256": "c62a5dc8acb5b658ce61ba6a75ceb3af5e4578dca4d336d6be3ae80d1d7b57fa"
+  },
+  {
+    "path": "src/reference/engine/geocoder.ts",
+    "bytes": 18032,
+    "sha256": "576834f19b47ac89003182dfdf0b29fcf9b81fc02f8d2a44b09a26c7ea572002"
+  },
+  {
+    "path": "src/reference/engine/geofabrikGraph.ts",
+    "bytes": 32990,
+    "sha256": "6ce6889ec1a402c27c4234e1a4d4c0baf60be9924d739017083bb851719a43f1"
+  },
+  {
+    "path": "src/reference/engine/geoLayers.ts",
+    "bytes": 10340,
+    "sha256": "338ce04fb634cd3c55eafa41e175f64c4c1700af68a381d91b8d62ee259d7403"
+  },
+  {
+    "path": "src/reference/engine/ground3d.ts",
+    "bytes": 46943,
+    "sha256": "1cbbf2f9c71c97436018f865946fc7f9170cce6e544dd34b669f9e716a14797b"
+  },
+  {
+    "path": "src/reference/engine/ground3dWebGL.ts",
+    "bytes": 27311,
+    "sha256": "26c1d80e79b534e472dcf1ebb5070ea09d612049f990d99e5ad97fbca13515ce"
+  },
+  {
+    "path": "src/reference/engine/groundFrame.ts",
+    "bytes": 10526,
+    "sha256": "17f32203a5a16e7764d740ca192b7949212dca66768962814a668417f428e09f"
+  },
+  {
+    "path": "src/reference/engine/hardwareProbe.ts",
+    "bytes": 10622,
+    "sha256": "9ffc991d04ed259f9a4ff51ba03d36824430742d0a610c5fc4f8ea44d927eb59"
+  },
+  {
+    "path": "src/reference/engine/hybridRouter.ts",
+    "bytes": 28134,
+    "sha256": "c7904e718c1d558d047a9beb3edd96052dec4a0da7d462c557d1fd61dc722ba6"
+  },
+  {
+    "path": "src/reference/engine/imageryCache.ts",
+    "bytes": 48513,
+    "sha256": "da40925ecbd19878cfbf996aa2047eeb435b297304c330145a0e7c174d19858d"
+  },
+  {
+    "path": "src/reference/engine/imgGpxParser.ts",
+    "bytes": 8546,
+    "sha256": "4b05dfc0d960fa0176ad30859c1ddd2c0ad60c30932c641e252d82da4506a6d3"
+  },
+  {
+    "path": "src/reference/engine/incidentProximity.ts",
+    "bytes": 1397,
+    "sha256": "3081f10d0112d5ba31991ec9ef948a1ba2dd564ef5b244e23ede4ecd655661e6"
+  },
+  {
+    "path": "src/reference/engine/inertialPdr.ts",
+    "bytes": 10223,
+    "sha256": "acc9bfa04ffb7698cab3dd16c62aa361e0abcac1e58ff56f666369c516141522"
+  },
+  {
+    "path": "src/reference/engine/insideLanePotential.ts",
+    "bytes": 8239,
+    "sha256": "b0e736b19213a1fe259b8b41c2c94057550ed8351e8de67f0321e92c6490d5c3"
+  },
+  {
+    "path": "src/reference/engine/junctionGuide.ts",
+    "bytes": 4453,
+    "sha256": "7f7c606e132baca6d97e2d80444338eb7598d98ba32a0308fa4e66b1ed9077bb"
+  },
+  {
+    "path": "src/reference/engine/liveFeeds.ts",
+    "bytes": 10405,
+    "sha256": "38b1073b9f711932b9020672c43342b616141c8c3b575e17ccec5a670dab5457"
+  },
+  {
+    "path": "src/reference/engine/liveNavigator.ts",
+    "bytes": 34998,
+    "sha256": "0e1a29eb79e6e1b951c462a49ecc46416bb7885a05c7dc63604c978e1e9d88c7"
+  },
+  {
+    "path": "src/reference/engine/mapRoadOverlay.ts",
+    "bytes": 7601,
+    "sha256": "4b0990f98e3d3526e27a5bf50d8e68c4a8ab4ebd19bbd5a004f7bd464b80c53f"
+  },
+  {
+    "path": "src/reference/engine/medianCrossoverParser.ts",
+    "bytes": 15101,
+    "sha256": "197f9e24162c556df726f7e665e1e26b7097293cc0a48639461a8e995836540e"
+  },
+  {
+    "path": "src/reference/engine/memoryGovernor.ts",
+    "bytes": 9119,
+    "sha256": "9ccf0e050fe7ff0180c89f1ce12435a15c9b7bb512603e47396d3f5649c62181"
+  },
+  {
+    "path": "src/reference/engine/model3dStore.ts",
+    "bytes": 12033,
+    "sha256": "22f341f346fea55f904d80b30743678640dee1bd890bc46f0d5d7701bf7da8dc"
+  },
+  {
+    "path": "src/reference/engine/naPlaces.ts",
+    "bytes": 5182,
+    "sha256": "a21252e0114b753fec805203c58dc0fb8fccdd2ef881f95bdde98645a490f29f"
+  },
+  {
+    "path": "src/reference/engine/naRoadGraph.ts",
+    "bytes": 54310,
+    "sha256": "525265a8020465093e4f43a8a5d9ea0637d6a80009f37f23e6da9c9d743b9551"
+  },
+  {
+    "path": "src/reference/engine/nearbyPlaces.ts",
+    "bytes": 8217,
+    "sha256": "b088d5ee68bcb5da2903c34b7c1b64c6af3c4fb495f3521a44522e3a5a2ed3e1"
+  },
+  {
+    "path": "src/reference/engine/onlineRoadRouter.ts",
+    "bytes": 15747,
+    "sha256": "1da0329bb872f32a99aeabf150d2834979f4a324ca02a0728dfc04b69fb63c3b"
+  },
+  {
+    "path": "src/reference/engine/osmEvidence.ts",
+    "bytes": 6760,
+    "sha256": "615d84d30ab11e9e824018327550d8fcbec1e538cb36d3609617ec02c6073277"
+  },
+  {
+    "path": "src/reference/engine/otaMapSync.ts",
+    "bytes": 24025,
+    "sha256": "d5d5c5dec7a1041e6a43c418446bbf6bf1b26fd112660f7e0f7b2cf97de5eeb6"
+  },
+  {
+    "path": "src/reference/engine/packCorridor.ts",
+    "bytes": 2810,
+    "sha256": "934729d638acb989672b2e2217e0948c56e244976b1ecda596732ee4a43f45a4"
+  },
+  {
+    "path": "src/reference/engine/perspective3d.ts",
+    "bytes": 74141,
+    "sha256": "0b093bf98c26b07b995097513c3c671ab582dbb065d553cf94d37f6426b0f4e5"
+  },
+  {
+    "path": "src/reference/engine/powerGovernor.ts",
+    "bytes": 11663,
+    "sha256": "f9683bdb0f06b1542d567e836ba6622771c573f08fc29fe64de670c96a9fb8e1"
+  },
+  {
+    "path": "src/reference/engine/prepareRoadRoute.ts",
+    "bytes": 21900,
+    "sha256": "ea6fd5826d334fbeee1683fe53beeaa59189db5f316169ff7192aaedeba437e6"
+  },
+  {
+    "path": "src/reference/engine/projection3d.ts",
+    "bytes": 2812,
+    "sha256": "e6a7857b876de917c53e5ff377d3e2f2dfd6a2597f341952447d340dc8f205d3"
+  },
+  {
+    "path": "src/reference/hooks/useLiveLocation.ts",
+    "bytes": 6179,
+    "sha256": "ec0acd7e1a18b70328bd6dc15efcb2dc7eed4325a18fde8fd7c56a2e56c95419"
+  },
+  {
+    "path": "src/reference/types/navigation.ts",
+    "bytes": 24314,
+    "sha256": "7b3e8e736b28265bf6fff219ae93834dc9effdec626bf25d95dca42791eff56d"
+  },
+  {
+    "path": "src/reference/utils/cn.ts",
+    "bytes": 169,
+    "sha256": "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27"
+  },
+  {
+    "path": "src/reference/utils/compactPayload.ts",
+    "bytes": 2267,
+    "sha256": "35902ecf99944cf8661da9f032b97e6f009b00bbf5db79efb8194f5a91017358"
+  },
+  {
+    "path": "src/reference/utils/format.ts",
+    "bytes": 1548,
+    "sha256": "15a5607e82d432f2b1da6dd83b2987760f0100827b073c902753377cec3a6755"
+  },
+  {
+    "path": "src/app/api/coverage/route.ts",
+    "bytes": 9334,
+    "sha256": "38d51db4d9abe46dabecdd9f6ababbf9196b31c973f4f1f5e30aa8a52f0f832c"
+  },
+  {
+    "path": "src/app/api/gas-prices/route.ts",
+    "bytes": 5449,
+    "sha256": "7eae467fbb4d281f6b987401dd932def3a199de12c2c134402bc60b7b8a1c66e"
+  },
+  {
+    "path": "src/app/api/health/route.ts",
+    "bytes": 295,
+    "sha256": "85ecde9db86952d444d593f4133df2b517ed768accc487350d35bb0db498357f"
+  },
+  {
+    "path": "src/app/api/local-streets/route.ts",
+    "bytes": 4102,
+    "sha256": "9728fd0e9fd8ac182bdf19357e78a069a79ed4d783da07057a05fc043f1eea51"
+  },
+  {
+    "path": "src/app/api/median-crossovers/route.ts",
+    "bytes": 7048,
+    "sha256": "afa56df41b6f0fa260356b0fdb07b74fbb62ef4cbecadbfb4862e0c6d3c9b366"
+  },
+  {
+    "path": "src/app/api/route/route.ts",
+    "bytes": 5750,
+    "sha256": "7c318705e4def64670f3a54a68df364b7b46ed6576c988aeae24c827b9f9d266"
+  },
+  {
+    "path": "src/reference/data/geo/advosmSectors.generated.ts",
+    "bytes": 641510,
+    "sha256": "f6b9211902a8643e4c0ed3bf0780bceaddc6367b4edd9b043117ac54dedf1427"
+  },
+  {
+    "path": "src/reference/data/geo/basemap.generated.ts",
+    "bytes": 406090,
+    "sha256": "d57164983633408877c400bb3484ba5c9dfd87cf9bfcbc15f590008e7251ed87"
+  },
+  {
+    "path": "src/reference/data/geo/bundledTerrain.ts",
+    "bytes": 712,
+    "sha256": "a1a112774094c0c608e1497fa682eb5fca99208247f2c7748936c45bd14a6ec8"
+  },
+  {
+    "path": "src/reference/data/geo/cityMainStreets.generated.ts",
+    "bytes": 47530,
+    "sha256": "050a0b7e745343b5399ed12b246cceafb401723d67b3f17842885e4254d664bb"
+  },
+  {
+    "path": "src/reference/data/geo/corridorBounds.generated.ts",
+    "bytes": 21901,
+    "sha256": "dfb96499f24ebbe28516fd07b3e4892fddad2ceafd1d9220e46ccaccdc818a43"
+  },
+  {
+    "path": "src/reference/data/geo/corridorElevations.generated.ts",
+    "bytes": 248539,
+    "sha256": "1c467b13fde61d54afbddb90ec90542528c3c0d2a278a52de3101aaa7fa177aa"
+  },
+  {
+    "path": "src/reference/data/geo/corridorGeometries.generated.ts",
+    "bytes": 92748,
+    "sha256": "9b07f5a28a27505fa1358185555b959251c5f90ef313de63418916ce1fd697ac"
+  },
+  {
+    "path": "src/reference/data/geo/naNatural.generated.ts",
+    "bytes": 2357825,
+    "sha256": "5aeee4567d4d52360ab81f7459fd0988100a2aab00ea70a004146e722d2cfe35"
+  },
+  {
+    "path": "src/reference/data/geo/naPlaces.generated.ts",
+    "bytes": 481499,
+    "sha256": "a316cc7bce513ff33e0910c2846ff3a836448d977ebdb3966fc57add007eab66"
+  },
+  {
+    "path": "src/reference/data/geo/naRoadNetwork.generated.ts",
+    "bytes": 3108409,
+    "sha256": "8b99f3c6582b64248a728702f263c68d74c02e6f08baa50fb0b21d00939f6733"
+  },
+  {
+    "path": "src/reference/data/geo/nearbyPois.generated.ts",
+    "bytes": 872913,
+    "sha256": "441fa2b77982b3a05bdc54eb04df1a58c9535270f2df6616c66b447487c38c4d"
+  },
+  {
+    "path": "src/reference/data/geo/residentialScenes.generated.json",
+    "bytes": 9967,
+    "sha256": "2da260843b3ddd5fbfc15ceabbda940f42f9d35b2bcfd66344f358cbeb02e7f3"
+  },
+  {
+    "path": "src/reference/data/geo/roadPacks.generated.ts",
+    "bytes": 45723,
+    "sha256": "69b119ebbba479b71fa057d29cbd6491691cdfd8f7f2acae79851ecb157ffac9"
+  },
+  {
+    "path": "src/reference/data/geo/scenePacks.generated.ts",
+    "bytes": 15399,
+    "sha256": "94f02b101cc316bb432cee52805d8fbf3381e86080b269afa51c9bbf794c4851"
+  },
+  {
+    "path": "src/reference/engine/rasterRefinement.ts",
+    "bytes": 6576,
+    "sha256": "ce7df675da5717af7670fd9ff3a3ee25eb8a1f55883977cfa6515659332622df"
+  },
+  {
+    "path": "src/reference/engine/regionDownloader.ts",
+    "bytes": 12398,
+    "sha256": "63967321c984359423ab5334ad1ae697e6154ebdb9fa2f1f1b0a5ed1b3d75c42"
+  },
+  {
+    "path": "src/reference/engine/roadNetwork.ts",
+    "bytes": 41370,
+    "sha256": "0a88461bf6aec320edc5650250cbd3bc177b353f77ce7e8e03ec668b2e96358f"
+  },
+  {
+    "path": "src/reference/engine/roadSignSymbols.ts",
+    "bytes": 9120,
+    "sha256": "bdda7128e299f5955b3050684dfd3f394f835f9e0bd507ccd0f11667bf1c7421"
+  },
+  {
+    "path": "src/reference/engine/roadStyle.ts",
+    "bytes": 920,
+    "sha256": "3beb99f1c4b04c06ccd4c6181f65c267ebcde64c676bb43a169cd4e16f6faa58"
+  },
+  {
+    "path": "src/reference/engine/routeCorridor.ts",
+    "bytes": 2243,
+    "sha256": "c54f4f5e0c4fa984387198ed211d33fde881ab05c4df73ba842c41cd3a5b288b"
+  },
+  {
+    "path": "src/reference/engine/routeHorizon.ts",
+    "bytes": 1359,
+    "sha256": "2d9f282801bae4f2c19e7c1eee06bafcc48d2ba9e86387e792205912ef5fa910"
+  },
+  {
+    "path": "src/reference/engine/routeOverview.ts",
+    "bytes": 1585,
+    "sha256": "cd68794627985445eb085180b1faf4466e887e6305d821968a4f8283ff28ddb4"
+  },
+  {
+    "path": "src/reference/engine/routingDatabase.ts",
+    "bytes": 4785,
+    "sha256": "fa4337ede380dc53229e06cfe2a48a0a28ec2771d8f201ef5f563f409fa8c42c"
+  },
+  {
+    "path": "src/reference/engine/routingSupport.ts",
+    "bytes": 5763,
+    "sha256": "ca869701b548b61d05bfb104662575eda5732aadf8ec552b7c4b943252cce304"
+  },
+  {
+    "path": "src/reference/engine/signage.ts",
+    "bytes": 5625,
+    "sha256": "6e3910456de93e8f6bb699357120c852b3890348605d27f62aa2a3fe3490f0bb"
+  },
+  {
+    "path": "src/reference/engine/sources.ts",
+    "bytes": 943,
+    "sha256": "899932506872ea4705599685d2f3ffc7a6612bbd67b4ac0cf599cb7f213425ce"
+  },
+  {
+    "path": "src/reference/engine/terrainElevation3d.ts",
+    "bytes": 1742,
+    "sha256": "13a4a3be05a65a0e7d7a827111cc0dfd77835f38e81812f2fa94bdd51bfe6bb0"
+  },
+  {
+    "path": "src/reference/engine/terrainPreferences.ts",
+    "bytes": 1761,
+    "sha256": "827a7be3bd21f7d1a2fcf1b89ae5447b5cd7b5214eff7e484e7e05a0a5229929"
+  },
+  {
+    "path": "src/reference/engine/terrainTiles.ts",
+    "bytes": 9798,
+    "sha256": "09028dfd861b1624a2e7735d2133914507febba8ed185b7ee95e375ad8b5b044"
+  },
+  {
+    "path": "src/reference/engine/theme.ts",
+    "bytes": 1634,
+    "sha256": "8a4e9793b45d56602b0126b07102643c53a48ec7ab070e7a1fb3ca69d008a062"
+  },
+  {
+    "path": "src/reference/engine/tigerStreets.ts",
+    "bytes": 10893,
+    "sha256": "2d44e1e988e72b6061306bc8b2cafe5de7df0b6ec93da932f671146203760c69"
+  },
+  {
+    "path": "src/reference/engine/topoContourBackup.ts",
+    "bytes": 5340,
+    "sha256": "e0bd398f6acbc2679060858b01f3b2202d263429f76fd3c11246241f823b360b"
+  },
+  {
+    "path": "src/reference/engine/turnGeometry.ts",
+    "bytes": 2321,
+    "sha256": "b02adfe04a551c9889b9fcc3dc9b9c73d22522a841296dda16b3c03385d02f08"
+  },
+  {
+    "path": "src/reference/engine/viewport.ts",
+    "bytes": 1755,
+    "sha256": "e0539e43f973bda721fe0a69bd2e7615c4bce6be7832fae64e39305944fdd2d6"
+  },
+  {
+    "path": "src/reference/engine/weatherRoadModel.ts",
+    "bytes": 9384,
+    "sha256": "9c1fad5630134665eae57b670c22ba027b4c75a004b97310baca240d8a16f08b"
+  },
+  {
+    "path": "scripts/test-road-routing.mjs",
+    "bytes": 33158,
+    "sha256": "15b3db7c96af8006bd2903fc10fa13844129d661464893e8e5fefc7fd914e019"
+  },
+  {
+    "path": "scripts/test-routing-browser.mjs",
+    "bytes": 9775,
+    "sha256": "da5f3dccbac6b0182f4cf808932c67f8e3bfbe85bfe18c0e3874ac70aeeb69c8"
+  },
+  {
+    "path": "scripts/test-satellite-2d.mjs",
+    "bytes": 5877,
+    "sha256": "dfb39d1ecf69023136112b6005324d459ac86bbb0fe1dfc85adab823164ed54a"
+  },
+  {
+    "path": "scripts/test-terrain-route.ts",
+    "bytes": 3142,
+    "sha256": "8ebe193a9c15ab7c41d634a85ec35d528c03e52ae61a919c9ee3f8cca3bae8cc"
+  },
+  {
+    "path": "scripts/test-tiger-chunks.mjs",
+    "bytes": 3488,
+    "sha256": "34601472f3cd6146002ff6dc8e58306a684608b093b43f4d7ffc59ec15668d9d"
+  },
+  {
+    "path": "scripts/test-turn-restrictions.mjs",
+    "bytes": 3792,
+    "sha256": "72f2fccbebeeac8fcd98588c8ca13a65158442ccdac56775a3a0038ea819f48e"
+  },
+  {
+    "path": "scripts/test-watch-ui.mjs",
+    "bytes": 7096,
+    "sha256": "921b67d12283829cb57fa67cb88546bcbd74dca8bb96fb0fbea48f4fc8c1b010"
+  },
+  {
+    "path": "scripts/test-watchnav-production.mjs",
+    "bytes": 16313,
+    "sha256": "fd810bf70bb00aa7b729f22e99b6585ef9d1d0410ebebc57db9e195191e40cfb"
+  },
+  {
+    "path": "scripts/train-raster-edge-model.mjs",
+    "bytes": 2567,
+    "sha256": "d0c5c1860fbb2abcffa1bd76134c58f497b1bdcb06f72cfa28469535ee41d7d0"
+  },
+  {
+    "path": "scripts/verify-expansion-routes.mjs",
+    "bytes": 3278,
+    "sha256": "8e7d1f881a608bdbd88800602544f5ab4b0f37462562ae1fd948f218781f7fd2"
+  },
+  {
+    "path": "scripts/verify-live-3dep-cruise.mjs",
+    "bytes": 3058,
+    "sha256": "252f8bb70cf58dccc25901f4b684aa9592c395abda62983748113abe2e06504c"
+  },
+  {
+    "path": "scripts/verify-live-road-pack.mjs",
+    "bytes": 3164,
+    "sha256": "e0da2b1bb9c78f10f5e444aa888b8fe55775e6513ffbec7c6c1a00d95ce1415e"
+  }
+]

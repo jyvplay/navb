@@ -1,0 +1,28 @@
+{
+  "source": "idaho.osm.pbf",
+  "sourceSha256": "f8a13fd48886b24a998a3ebcff5f267c2bf22d6c14f63b147544e30b2ba09c2e",
+  "mode": "backbone",
+  "extractSeconds": 10.8,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 1250107,
+    "ways_kept": 13638,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 1025,
+    "milestones": 27,
+    "openings": 0,
+    "address_nodes": 0,
+    "nodes_seen": 17753071,
+    "poi_nodes": 6144,
+    "poi_ways": 14123,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "a7b896e82dca036120b8b027f2497997273d273bb8c3baa5d38ca3758a8903ba",
+    "restrictions.jsonl.gz": "7434bd9b9306254a698bf107ad64f10b6cb084dca14463f28b8228a0c6f01801",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "1bd14e09b5eb7553f50a47207955b9e647b49a2cc464546e12e6e61032348e44",
+    "milestones.json": "ba73006dd801f01e3c68fc966c29f0e8682d54142a11756d8ac6ec503b9e0afe",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

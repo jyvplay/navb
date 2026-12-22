@@ -1,0 +1,28 @@
+{
+  "source": "kentucky.osm.pbf",
+  "sourceSha256": "7846ff5f9502f849da87cdafb61b475e0fe57fa9c2a23c8182a5c3aef1b5a4ba",
+  "mode": "backbone",
+  "extractSeconds": 18,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 1860516,
+    "ways_kept": 44011,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 1872,
+    "milestones": 6,
+    "openings": 0,
+    "address_nodes": 0,
+    "nodes_seen": 20658895,
+    "poi_nodes": 10902,
+    "poi_ways": 24767,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "d46258d222920445438b65b7ccc97603693d3507e421082a7644e134fbeb0588",
+    "restrictions.jsonl.gz": "215fc5fdaf136ed66864c7181bbcaa23090ce1b4150cbca4606cdd32c1d12889",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "3c1eba35d72e4545d06a941722c2c13c41852cb6a51a140759d0e17e4dc17a46",
+    "milestones.json": "e5f8bc056c51ba798ab22318d3b5f80ce3e85a2c051b9ea8efd34ff796654b20",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

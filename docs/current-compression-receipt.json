@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-16T06:47:23.151Z",
+  "codec": "raw-DEFLATE (decoder unchanged)",
+  "files": [
+    {
+      "id": "arkansas-hwy",
+      "part": "graph",
+      "before": 2044496,
+      "after": 2025581,
+      "decodedSha256": "34fb47358e81a973fe52f37862b354a5ad94278928a93d29f37aa4e8ba499dd4",
+      "exact": true,
+      "zopfliCompleted": true
+    },
+    {
+      "id": "arkansas-hwy",
+      "part": "poi",
+      "before": 427589,
+      "after": 412069,
+      "decodedSha256": "fe78868b300a089cd2d75c029c34ed01989fbbb6f2b72a35a21732e9627a4a8e",
+      "exact": true,
+      "zopfliCompleted": true
+    },
+    {
+      "id": "iowa-hwy",
+      "part": "graph",
+      "before": 2155375,
+      "after": 2131664,
+      "decodedSha256": "c283d9c94447ebbe04bc045aad308f8440ccb10428b7d53ba01dcd00ece1d229",
+      "exact": true,
+      "zopfliCompleted": true
+    },
+    {
+      "id": "iowa-hwy",
+      "part": "poi",
+      "before": 567268,
+      "after": 552651,
+      "decodedSha256": "c77bf2b5712c617b4d4b90cd4e0bee05dae6b8f7a7f41d3cb0516a16061f823e",
+      "exact": true,
+      "zopfliCompleted": true
+    }
+  ],
+  "before": 5194728,
+  "after": 5121965,
+  "savedBytes": 72763,
+  "savedPercent": 1.400708564529269
+}

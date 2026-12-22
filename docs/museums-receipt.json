@@ -1,0 +1,53 @@
+{
+  "id": "na-museums",
+  "path": "/places/na-museums.4f8039f4c621.bin",
+  "sha256": "4f8039f4c621f858b331ecebec63d741855e1d9a96220bfd4af1d774200db7b3",
+  "bytes": 547252,
+  "rawBytes": 1478367,
+  "records": 11020,
+  "withTaggedAddress": 5488,
+  "numberAndStreet": 5487,
+  "counts": {
+    "art": 2458,
+    "history": 1194,
+    "science": 73,
+    "museum": 7295
+  },
+  "source": "OpenStreetMap mapped tourism=museum / amenity=museum / tourism=gallery / museum=art|history|science (ODbL)",
+  "sourceSha256": "d0cc38eb7ccc7a9b052cac0f202f9eba4090b23ff58ce288c16ae2fd3766cea8",
+  "retrievedAt": "2026-12-18T03:21:30.157Z",
+  "sourceDataAt": "2026-12-18T03:18:49Z",
+  "bbox": [
+    14.007827,
+    -110.224797,
+    53.5344293,
+    -52.6234768
+  ],
+  "completenessPercent": null,
+  "note": "Deduplicated US+Canada+Mexico/Alaska/Hawaii museum/gallery features returned from complete bounded Overpass tiles. Address values are mapper-entered tags only. This is an OSM snapshot, not all real-world museums; missing addresses and classifications remain unknown. Tile coverage: 4/11; complete count-sentinel set: false. This bounded extract is not a completeness percentage.",
+  "coverage": {
+    "retrievedTiles": [
+      "mx-caribbean",
+      "na-se-west",
+      "na-nc",
+      "na-ne-east"
+    ],
+    "missingTiles": [
+      "na-sw",
+      "na-tx-ok",
+      "na-se-east",
+      "na-nw",
+      "na-ne-west",
+      "ak-ca-north",
+      "hawaii"
+    ],
+    "totalTiles": 11,
+    "complete": false
+  },
+  "compression": {
+    "before": 547252,
+    "after": 547252,
+    "saved": 0,
+    "roundTrip": "exact IDs, coordinates, categories and address fields"
+  }
+}

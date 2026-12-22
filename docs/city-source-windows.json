@@ -1,0 +1,1086 @@
+{
+  "measuredAt": "2026-12-18T12:18:41.642Z",
+  "note": "Derived display-only excerpts. Quantization is explicit and does not alter the full directed routing payloads. Existing richer city/lane data is preserved.",
+  "receipts": [
+    {
+      "id": "city_lax",
+      "sourceGraphs": [
+        "nbh:los-angeles-center"
+      ],
+      "sourceEdges": 248,
+      "limitReached": false,
+      "sha256": "be2fba6e77065047b69b36be4c4dc3d3531f7fe0640f9d077ae3f585acb79292",
+      "bytes": 4055,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_dal",
+      "sourceGraphs": [
+        "nbh:dallas-center"
+      ],
+      "sourceEdges": 314,
+      "limitReached": false,
+      "sha256": "5917b8228572692f1c9ec951adeb297bcb1693045a423136a425b71b21c83a3e",
+      "bytes": 5071,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_jax",
+      "sourceGraphs": [
+        "nbh:jacksonville-center"
+      ],
+      "sourceEdges": 178,
+      "limitReached": false,
+      "sha256": "f4f5231f424ec568ef137e68642dc4ac34c8709fca690c7873cc4a0bfc89aa69",
+      "bytes": 3426,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_cmh",
+      "sourceGraphs": [
+        "nbh:columbus-center"
+      ],
+      "sourceEdges": 309,
+      "limitReached": false,
+      "sha256": "74731a6e09f50aaeda975798c4f5276a2d95454222231fc2e301bc9fb4463863",
+      "bytes": 3833,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_ind",
+      "sourceGraphs": [
+        "nbh:indianapolis-center"
+      ],
+      "sourceEdges": 280,
+      "limitReached": false,
+      "sha256": "3b1439755e71263145605a05a4858625cb02c2b685fa0eac2306a71b2fbffb78",
+      "bytes": 3982,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_den",
+      "sourceGraphs": [
+        "nbh:denver-center",
+        "geo:colorado",
+        "geo:colorado-hwy"
+      ],
+      "sourceEdges": 1556,
+      "limitReached": false,
+      "sha256": "907e4d8367975d13579ddd51ceb98b3adf9c0757cc5deb17bf7924085f8097de",
+      "bytes": 21354,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_det",
+      "sourceGraphs": [
+        "nbh:detroit-center"
+      ],
+      "sourceEdges": 402,
+      "limitReached": false,
+      "sha256": "952ca692583d86e68ee7cd39f6bdcc84012a1161a5314c94c03cbaaf2d1107a8",
+      "bytes": 6493,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_nol",
+      "sourceGraphs": [
+        "nbh:new-orleans-center"
+      ],
+      "sourceEdges": 303,
+      "limitReached": false,
+      "sha256": "ca84a9e01455b09e8ca9c3d130dca285f4b711683c9e9ddaa12c856436951e3b",
+      "bytes": 4371,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_mtl",
+      "sourceGraphs": [
+        "nbh:montreal-center"
+      ],
+      "sourceEdges": 302,
+      "limitReached": false,
+      "sha256": "e344548e2fe85fc2fccac4adca5b78a7c42f45be0514055245c2ccaa2a21e94d",
+      "bytes": 5542,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_van",
+      "sourceGraphs": [
+        "nbh:vancouver-center"
+      ],
+      "sourceEdges": 195,
+      "limitReached": false,
+      "sha256": "bd4686488cce376bced23f1cd621ad66dd6dc8bc897598d095990bb0d12a4a8f",
+      "bytes": 3553,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_cal",
+      "sourceGraphs": [
+        "nbh:calgary-center"
+      ],
+      "sourceEdges": 192,
+      "limitReached": false,
+      "sha256": "fc7d4494e4a30003ac45032d0af10c82329cd62ac0887410273159e6506a00f4",
+      "bytes": 2943,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_kcm",
+      "sourceGraphs": [
+        "nbh:kansas-city-center"
+      ],
+      "sourceEdges": 199,
+      "limitReached": false,
+      "sha256": "d3669cd71f4c0ae176cdc117976c9d0e5598b458d81add4b24b36f3721870f68",
+      "bytes": 3342,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_abq",
+      "sourceGraphs": [
+        "nbh:albuquerque-center",
+        "geo:new-mexico",
+        "geo:new-mexico-hwy"
+      ],
+      "sourceEdges": 941,
+      "limitReached": false,
+      "sha256": "11e8e7e681304093d0a92e1214652ec633cee063690e4171db9f4887b3aa1960",
+      "bytes": 12714,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_elp",
+      "sourceGraphs": [
+        "geo:new-mexico",
+        "geo:new-mexico-hwy"
+      ],
+      "sourceEdges": 16,
+      "limitReached": false,
+      "sha256": "838ca57e7ee542c0db5b647149368705a5a0f556feba9040f688d747dcd263ac",
+      "bytes": 752,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_rdu",
+      "sourceGraphs": [
+        "nbh:raleigh-center"
+      ],
+      "sourceEdges": 150,
+      "limitReached": false,
+      "sha256": "f92a9754543dc65f1d64653194a9110d6a3c3895cc29fa0011107917a4031fda",
+      "bytes": 2884,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_mke",
+      "sourceGraphs": [
+        "nbh:milwaukee-center"
+      ],
+      "sourceEdges": 474,
+      "limitReached": false,
+      "sha256": "2dc8d9ee01bb791a745c42e5cf411e3c448e7ac83f359c3482f1bd9287e8cc8f",
+      "bytes": 6667,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_sfo",
+      "sourceGraphs": [
+        "nbh:san-francisco-center"
+      ],
+      "sourceEdges": 281,
+      "limitReached": false,
+      "sha256": "5fd7d6245b452f383f14b42df4ef304c2f10b1f193b831aeda04a551c82cce9a",
+      "bytes": 4362,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_tul",
+      "sourceGraphs": [
+        "nbh:tulsa-center"
+      ],
+      "sourceEdges": 282,
+      "limitReached": false,
+      "sha256": "d11ca2683b0c5ef273122e5defd4058d27e4ac8fd978106846df9b1c07d7b415",
+      "bytes": 4558,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_pvd",
+      "sourceGraphs": [
+        "geo:rhode-island",
+        "geo:rhode-island-hwy"
+      ],
+      "sourceEdges": 2800,
+      "limitReached": true,
+      "sha256": "2179c836193fe7c1343f32e10018426d50c7ecd046afa7c9c8b93bea3ffd5004",
+      "bytes": 53860,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_cos",
+      "sourceGraphs": [
+        "geo:colorado",
+        "geo:colorado-hwy"
+      ],
+      "sourceEdges": 2800,
+      "limitReached": true,
+      "sha256": "abf8a941a839fcd7d922a3269beaa0f05b55b7ca0db7e856095f1fc496b3b9be",
+      "bytes": 57030,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_boi",
+      "sourceGraphs": [
+        "nbh:boise-center"
+      ],
+      "sourceEdges": 219,
+      "limitReached": false,
+      "sha256": "88621495860d802eb485c5ff5d63abdea21763f5fd7e8a37d061643e7e5052ef",
+      "bytes": 3921,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_msn",
+      "sourceGraphs": [
+        "nbh:madison-center"
+      ],
+      "sourceEdges": 229,
+      "limitReached": false,
+      "sha256": "e2f5b6f71bba6e3985856e15af8c7bf3eaae05ec8e8d6814b4c594420c1d281a",
+      "bytes": 4497,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_ict",
+      "sourceGraphs": [
+        "nbh:wichita-center"
+      ],
+      "sourceEdges": 127,
+      "limitReached": false,
+      "sha256": "a066643bd2f0d37fc2c1767bfcc01d31fc8553326b9a4436b8d6299723e197c2",
+      "bytes": 2634,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_jax2",
+      "sourceGraphs": [
+        "nbh:savannah-center"
+      ],
+      "sourceEdges": 495,
+      "limitReached": false,
+      "sha256": "51749970fc9ee8ef359a86b810b1877d8602ff69698cf5cb7a37b7a0724da790",
+      "bytes": 5797,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_abq2",
+      "sourceGraphs": [
+        "geo:new-mexico",
+        "geo:new-mexico-hwy"
+      ],
+      "sourceEdges": 2800,
+      "limitReached": true,
+      "sha256": "b1483e0b4c703970d030a91a42d0b436f3e2f40c25e7b9ba1f753975caf1fecd",
+      "bytes": 57788,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_gjt",
+      "sourceGraphs": [
+        "geo:colorado",
+        "geo:colorado-hwy"
+      ],
+      "sourceEdges": 2800,
+      "limitReached": true,
+      "sha256": "9319943d97a66036ab33f33e027ac417fe20972a92991fe8b864104becec0467",
+      "bytes": 45795,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_cle",
+      "sourceGraphs": [
+        "nbh:cleveland-center"
+      ],
+      "sourceEdges": 197,
+      "limitReached": false,
+      "sha256": "ae19b974a34f8eaa08a379132980aff2c709662c161bbb0e6d8ab9568f666047",
+      "bytes": 3772,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_oma",
+      "sourceGraphs": [
+        "nbh:omaha-center"
+      ],
+      "sourceEdges": 244,
+      "limitReached": false,
+      "sha256": "d0384b27f9cc38a5b5caa7b4f1e5e90aa3bccf49cfd0147df34e2a9b25674abc",
+      "bytes": 3480,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_mty",
+      "sourceGraphs": [
+        "nbh:monterrey-center"
+      ],
+      "sourceEdges": 283,
+      "limitReached": false,
+      "sha256": "8002743848b2b27fff5986e35b0015f055b239b23c1ce981d7a177d66321fa8c",
+      "bytes": 4190,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_gdl",
+      "sourceGraphs": [
+        "nbh:guadalajara-center"
+      ],
+      "sourceEdges": 250,
+      "limitReached": false,
+      "sha256": "0a8be6b5ff15a4c7d808d508cd27f174255fb44bb77a986c8092b3859e65150e",
+      "bytes": 3636,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_cjs",
+      "sourceGraphs": [
+        "geo:new-mexico",
+        "geo:new-mexico-hwy"
+      ],
+      "sourceEdges": 22,
+      "limitReached": false,
+      "sha256": "9370a27ddb8bdb8a643b45987ee049ebacc548215e42f17093881360132912e5",
+      "bytes": 805,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_den_loc",
+      "sourceGraphs": [
+        "nbh:denver-center",
+        "geo:colorado",
+        "geo:colorado-hwy"
+      ],
+      "sourceEdges": 1556,
+      "limitReached": false,
+      "sha256": "4b58873c4f4696830c25249f6e6722e35e0a846ea9281bb611e8856edcda13a8",
+      "bytes": 21355,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_nyc_loc",
+      "sourceGraphs": [
+        "nbh:manhattan-center"
+      ],
+      "sourceEdges": 248,
+      "limitReached": false,
+      "sha256": "1af3e39273a9359e64b904638e336472ccbf053e2177d5f5bcb31eaac6c926c3",
+      "bytes": 3796,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_lax_loc",
+      "sourceGraphs": [
+        "nbh:los-angeles-center"
+      ],
+      "sourceEdges": 248,
+      "limitReached": false,
+      "sha256": "1f82c0697a4b5a12b456fb530066b2ad7c50ab1100958d175f7fc98164e2357c",
+      "bytes": 4060,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_chi_loc",
+      "sourceGraphs": [
+        "nbh:chicago-center"
+      ],
+      "sourceEdges": 298,
+      "limitReached": false,
+      "sha256": "b3943e05a265cff34a5fd40967260e72bba2a92d67ecec8e2f9c3f1897de18c3",
+      "bytes": 4265,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_phx_loc",
+      "sourceGraphs": [
+        "nbh:phoenix-center"
+      ],
+      "sourceEdges": 223,
+      "limitReached": false,
+      "sha256": "cfed654397b72044983a7f1fe9cc8fb805359521f0c4d9aff10bb6465e4a2b02",
+      "bytes": 3506,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_phl_loc",
+      "sourceGraphs": [
+        "nbh:philadelphia-center"
+      ],
+      "sourceEdges": 327,
+      "limitReached": false,
+      "sha256": "a225c75c1bf2683b2789f79768dba14d7a8d2d87524e36af6a46b055493b27bc",
+      "bytes": 5161,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_dal_loc",
+      "sourceGraphs": [
+        "nbh:dallas-center"
+      ],
+      "sourceEdges": 314,
+      "limitReached": false,
+      "sha256": "f70393f86d07bc95d8f3ae0d48d3363723f265e55a34384a65b395eec45eefd6",
+      "bytes": 5076,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_aus_loc",
+      "sourceGraphs": [
+        "nbh:austin-center"
+      ],
+      "sourceEdges": 246,
+      "limitReached": false,
+      "sha256": "1a7b0923bba2ccfd246cec9b9480fa3d6773700bb3beb1cd9353b8ac3e636176",
+      "bytes": 3890,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_jax_loc",
+      "sourceGraphs": [
+        "nbh:jacksonville-center"
+      ],
+      "sourceEdges": 178,
+      "limitReached": false,
+      "sha256": "94ed47ce5a23926946d255c2af7303719533f2a03dea1ce984cd39835fd8ab38",
+      "bytes": 3426,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_cmh_loc",
+      "sourceGraphs": [
+        "nbh:columbus-center"
+      ],
+      "sourceEdges": 309,
+      "limitReached": false,
+      "sha256": "919541481870a0e85b81479bc89d50fa5f43d4d6d3d90bf0af5da3e3684a1f32",
+      "bytes": 3833,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_ind_loc",
+      "sourceGraphs": [
+        "nbh:indianapolis-center"
+      ],
+      "sourceEdges": 280,
+      "limitReached": false,
+      "sha256": "cd3b1521556772e5cab86b63615ac3cb1b5c26eb8d99993c1353eab72e45a1f4",
+      "bytes": 3985,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_sea_loc",
+      "sourceGraphs": [
+        "nbh:seattle-center"
+      ],
+      "sourceEdges": 404,
+      "limitReached": false,
+      "sha256": "5dee94c28e20aab27eec1d0145296666447d6171aeeba92083e677f4d90a7744",
+      "bytes": 6486,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_bos_loc",
+      "sourceGraphs": [
+        "nbh:boston-center"
+      ],
+      "sourceEdges": 328,
+      "limitReached": false,
+      "sha256": "bd8e5ecc8419ac071884a1ca3964537bb1a7b9b7466acbfa7f89acb3bf9da654",
+      "bytes": 6035,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_nsh_loc",
+      "sourceGraphs": [
+        "nbh:nashville-center"
+      ],
+      "sourceEdges": 257,
+      "limitReached": false,
+      "sha256": "7df350c2aa6167eac15364de0d8e876d9d4d8823a9f9b19e124b1204b0cfe4f1",
+      "bytes": 4097,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_det_loc",
+      "sourceGraphs": [
+        "nbh:detroit-center"
+      ],
+      "sourceEdges": 402,
+      "limitReached": false,
+      "sha256": "402998aaa8b2f8cb8a6cde62b4f12f8f4c47924ca23e90a486014cc703f65efa",
+      "bytes": 6497,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_mia_loc",
+      "sourceGraphs": [
+        "nbh:miami-center"
+      ],
+      "sourceEdges": 281,
+      "limitReached": false,
+      "sha256": "3ffddb765ec4ae1a4988b978e7edbcd35172858f97dcd3529a60e7fb7be1fc28",
+      "bytes": 4722,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_msp_loc",
+      "sourceGraphs": [
+        "nbh:minneapolis-center"
+      ],
+      "sourceEdges": 171,
+      "limitReached": false,
+      "sha256": "ba3ed1b6d82cfec77b6cebaf2f465d63de303c35d6cde33cfe7bb85d26107aaf",
+      "bytes": 3081,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_nol_loc",
+      "sourceGraphs": [
+        "nbh:new-orleans-center"
+      ],
+      "sourceEdges": 303,
+      "limitReached": false,
+      "sha256": "61a2d92eb37f8c27ed8b9bc12c0304030283f0413d3506d34d8650ee704c7186",
+      "bytes": 4374,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_was_loc",
+      "sourceGraphs": [
+        "geo:district-of-columbia",
+        "geo:district-of-columbia-hwy"
+      ],
+      "sourceEdges": 2800,
+      "limitReached": true,
+      "sha256": "6c615da0e517a7780b1a417460b64e26dfa3f554a8b94be74ba2ae7e60138b1e",
+      "bytes": 52149,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_tor_loc",
+      "sourceGraphs": [
+        "nbh:toronto-center"
+      ],
+      "sourceEdges": 203,
+      "limitReached": false,
+      "sha256": "71284f9774b43adf032292c339a9c271732c7e1532955021476f645cbf4f5394",
+      "bytes": 3536,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_mtl_loc",
+      "sourceGraphs": [
+        "nbh:montreal-center"
+      ],
+      "sourceEdges": 302,
+      "limitReached": false,
+      "sha256": "c840dd77cd8554068c88824e1f456da088acea22f9bded18ef2820acbed49394",
+      "bytes": 5543,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_mex_loc",
+      "sourceGraphs": [
+        "nbh:mexico-city-center"
+      ],
+      "sourceEdges": 142,
+      "limitReached": false,
+      "sha256": "89cd5d0e588154663e60f5cf6ce9e0e2a8b7a4d42837fc7320bddf28219acfbb",
+      "bytes": 2331,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_hou_loc",
+      "sourceGraphs": [
+        "nbh:houston-center"
+      ],
+      "sourceEdges": 324,
+      "limitReached": false,
+      "sha256": "088e18e6cc715bdf34d099b4613532268adba2c1ea57c01d203390d7e959c645",
+      "bytes": 5211,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_sfo_loc",
+      "sourceGraphs": [
+        "nbh:san-francisco-center"
+      ],
+      "sourceEdges": 281,
+      "limitReached": false,
+      "sha256": "7ad911c26c3755f3ffe7212c6beb8ee307ac79999aa0f45d6b711cf702ecf70b",
+      "bytes": 4357,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_iztapalapa",
+      "sourceGraphs": [
+        "nbh:mexico-city-center"
+      ],
+      "sourceEdges": 142,
+      "limitReached": false,
+      "sha256": "c1612a019515934263d5f95bca3f0998e043aa4a233ba0164360b939abd56f16",
+      "bytes": 2334,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_alvaroobre",
+      "sourceGraphs": [
+        "nbh:mexico-city-center"
+      ],
+      "sourceEdges": 142,
+      "limitReached": false,
+      "sha256": "761cfec17efa496a5d9e8bad6c895b7556fc5b7f40716af010885027c3126b41",
+      "bytes": 2334,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_ric",
+      "sourceGraphs": [
+        "geo:virginia-hwy-cell-63-51",
+        "geo:virginia-hwy"
+      ],
+      "sourceEdges": 2800,
+      "limitReached": true,
+      "sha256": "cfaa71d6a861a61a8f918b8a936b14672598e461875b3c63735bef55c8e80db2",
+      "bytes": 65815,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_orf",
+      "sourceGraphs": [
+        "geo:virginia-hwy-cell-63-51",
+        "geo:virginia-hwy"
+      ],
+      "sourceEdges": 2800,
+      "limitReached": true,
+      "sha256": "e3779f68174fab3c4f6428042c2760406506e30df191f54ff5a83ec4e719e472",
+      "bytes": 59175,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_bdl",
+      "sourceGraphs": [
+        "geo:connecticut",
+        "geo:connecticut-cell-65-53-3-2",
+        "geo:connecticut-cell-65-53-3-3",
+        "geo:massachusetts",
+        "geo:connecticut-hwy",
+        "geo:massachusetts-hwy"
+      ],
+      "sourceEdges": 2800,
+      "limitReached": true,
+      "sha256": "218ee08899dc8a3e9e5657484f0d8d197925ec4fe3e996a3b008e3913da721b0",
+      "bytes": 56531,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_tus",
+      "sourceGraphs": [
+        "geo:arizona-hwy",
+        "geo:mexico-hwy"
+      ],
+      "sourceEdges": 2800,
+      "limitReached": true,
+      "sha256": "1e68ee469da88de1f6842841d3e974a255e6d30a90738619e9ce7f488b985469",
+      "bytes": 52533,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_tij",
+      "sourceGraphs": [
+        "geo:mexico-hwy-cell-61-31",
+        "geo:mexico-hwy"
+      ],
+      "sourceEdges": 1350,
+      "limitReached": false,
+      "sha256": "58aeb399150b321269e2dded3ce614802f36d739e929cafbb2e4c452c65e647e",
+      "bytes": 24088,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_pbc",
+      "sourceGraphs": [
+        "geo:mexico-hwy-cell-54-40",
+        "geo:mexico-hwy"
+      ],
+      "sourceEdges": 2800,
+      "limitReached": true,
+      "sha256": "b54485c6644cec8a2e6b4787ae4fe884dfd0d6483e5e487409d79d8765f371c7",
+      "bytes": 53635,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_mid",
+      "sourceGraphs": [
+        "geo:mexico-hwy-cell-55-45",
+        "geo:mexico-hwy"
+      ],
+      "sourceEdges": 2800,
+      "limitReached": true,
+      "sha256": "9520890fcffc873844eff32678aaa24bfc21847f794c77ccad93430a3c9135a8",
+      "bytes": 45866,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_qro",
+      "sourceGraphs": [
+        "geo:mexico-hwy-cell-55-39",
+        "geo:mexico-hwy"
+      ],
+      "sourceEdges": 2800,
+      "limitReached": true,
+      "sha256": "5e461983f61a07f0a2ec204504a721ca8bac2ef9dcfb1ae10bf2d551ba483f11",
+      "bytes": 51398,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_bjx",
+      "sourceGraphs": [
+        "geo:mexico-hwy-cell-55-38",
+        "geo:mexico-hwy-cell-55-39",
+        "geo:mexico-hwy"
+      ],
+      "sourceEdges": 2800,
+      "limitReached": true,
+      "sha256": "03f0a95096d44a792c91465505f53fe2719fba5ec1904ee54f38909bfe0b1f2b",
+      "bytes": 55250,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_cun",
+      "sourceGraphs": [
+        "geo:mexico-hwy-cell-55-46",
+        "geo:mexico-hwy"
+      ],
+      "sourceEdges": 2800,
+      "limitReached": true,
+      "sha256": "8157eaf3e00596bd4a4ba00cbaa064200072247c50bf8cbdd9b92dabfd3c2c05",
+      "bytes": 42583,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_chi2",
+      "sourceGraphs": [
+        "geo:mexico-hwy-cell-59-36",
+        "geo:mexico-hwy-cell-59-37",
+        "geo:mexico-hwy"
+      ],
+      "sourceEdges": 2800,
+      "limitReached": true,
+      "sha256": "6b57d00c08d46bc5170259381a32069cdc14a76c73dd8798f0a2611e6c3e129e",
+      "bytes": 55178,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_hmo",
+      "sourceGraphs": [
+        "geo:mexico-hwy-cell-59-34",
+        "geo:mexico-hwy"
+      ],
+      "sourceEdges": 2203,
+      "limitReached": false,
+      "sha256": "8928c0732a2a56f08511486cbb41e5f174952c2d26183b1ea555aa3ddae2e39a",
+      "bytes": 41958,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_mxl",
+      "sourceGraphs": [
+        "geo:mexico-hwy-cell-61-32",
+        "geo:mexico-hwy"
+      ],
+      "sourceEdges": 2800,
+      "limitReached": true,
+      "sha256": "6380f9747f21300ae54aad5899fae1d9498e3264c768b23ac65740228fb6e1ae",
+      "bytes": 43537,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_tgz",
+      "sourceGraphs": [
+        "geo:mexico-hwy-cell-54-40",
+        "geo:mexico-hwy"
+      ],
+      "sourceEdges": 2800,
+      "limitReached": true,
+      "sha256": "5129d5fd22687c59f1f71fb23cb9ab663780137f54814bfbb7f86f1c0c452408",
+      "bytes": 53561,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_slp",
+      "sourceGraphs": [
+        "geo:mexico-hwy-cell-55-39",
+        "geo:mexico-hwy-cell-56-39",
+        "geo:mexico-hwy"
+      ],
+      "sourceEdges": 2800,
+      "limitReached": true,
+      "sha256": "d287858e14b6bb6446a79c6dcb8785bdcdcc03a01bcd68d6362578146c7befc0",
+      "bytes": 47134,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_ver",
+      "sourceGraphs": [
+        "geo:mexico-hwy-cell-54-41",
+        "geo:mexico-hwy"
+      ],
+      "sourceEdges": 1611,
+      "limitReached": false,
+      "sha256": "d52a7a2fee24f70d582acd5989d2ee78b82c8b793409d747571b67fdf715aada",
+      "bytes": 30518,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_acp",
+      "sourceGraphs": [
+        "geo:mexico-hwy-cell-53-39",
+        "geo:mexico-hwy-cell-53-40",
+        "geo:mexico-hwy"
+      ],
+      "sourceEdges": 1528,
+      "limitReached": false,
+      "sha256": "226b147060177f9591c1a8de30241b398e03b8db1b1694069b542d01aa5e17a2",
+      "bytes": 33706,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_mzt",
+      "sourceGraphs": [
+        "geo:mexico-hwy-cell-56-36",
+        "geo:mexico-hwy"
+      ],
+      "sourceEdges": 1363,
+      "limitReached": false,
+      "sha256": "83f85f7cd02fc30743f4155e23dac1b2283b5bdcb87d6e45ed2ab692893eac30",
+      "bytes": 31297,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_mex2",
+      "sourceGraphs": [
+        "geo:mexico-hwy-cell-55-40",
+        "geo:mexico-hwy-cell-55-41",
+        "geo:mexico-hwy-cell-56-40",
+        "geo:mexico-hwy-cell-56-41",
+        "geo:mexico-hwy"
+      ],
+      "sourceEdges": 1119,
+      "limitReached": false,
+      "sha256": "b9991b3b8be3fa9f016ca3900fa2626e2e219a729bd032b0eab1b199ac6a260a",
+      "bytes": 25765,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_brooklyn",
+      "sourceGraphs": [
+        "geo:new-jersey",
+        "geo:new-jersey-cell-65-52-1-3-1",
+        "geo:new-jersey-cell-65-52-1-3-3",
+        "geo:new-jersey-cell-65-53",
+        "geo:new-jersey-hwy"
+      ],
+      "sourceEdges": 308,
+      "limitReached": false,
+      "sha256": "cf79692d916dfcce5ddf18ab3a5ee24a42d37d374fcd064fa1910b30f1d494ac",
+      "bytes": 5424,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_ecatepecde",
+      "sourceGraphs": [
+        "geo:mexico-hwy-cell-54-40",
+        "geo:mexico-hwy"
+      ],
+      "sourceEdges": 1101,
+      "limitReached": false,
+      "sha256": "223b94ae427c56de72f2a54e2f46745d572738e9213e2a11cd6db9fdda15210e",
+      "bytes": 20234,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_thebronx",
+      "sourceGraphs": [
+        "geo:new-jersey",
+        "geo:new-jersey-cell-65-52-1-3-3",
+        "geo:new-jersey-cell-65-53",
+        "geo:new-jersey-hwy"
+      ],
+      "sourceEdges": 604,
+      "limitReached": false,
+      "sha256": "236665620792c2e73c86551e3c57d0d9b76ebcda26fa86ec5804747e6130d404",
+      "bytes": 10458,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_ciudadneza",
+      "sourceGraphs": [
+        "geo:mexico-hwy-cell-54-40",
+        "geo:mexico-hwy"
+      ],
+      "sourceEdges": 2800,
+      "limitReached": true,
+      "sha256": "9221addbac0964f75aed4a5960379033bc9193e6c64728cb17bb72431131b055",
+      "bytes": 47075,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_naucalpand",
+      "sourceGraphs": [
+        "geo:mexico-hwy-cell-54-40",
+        "geo:mexico-hwy"
+      ],
+      "sourceEdges": 2800,
+      "limitReached": true,
+      "sha256": "a1faf2b2eec81543a2bc3d088e29376e9f4517601e78615dfdf0283dd7bc8cc0",
+      "bytes": 51552,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_culiacan",
+      "sourceGraphs": [
+        "geo:mexico-hwy-cell-57-36",
+        "geo:mexico-hwy"
+      ],
+      "sourceEdges": 1985,
+      "limitReached": false,
+      "sha256": "61751a155c8414e1068b481cbb2a7e141436c1629a772b34d67c9b7f31aca216",
+      "bytes": 39230,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_morelia",
+      "sourceGraphs": [
+        "geo:mexico-hwy-cell-54-39",
+        "geo:mexico-hwy"
+      ],
+      "sourceEdges": 2018,
+      "limitReached": false,
+      "sha256": "ece7c8214107042a4b97ddf7ecd25cdbc8111057042ed4377d3c55e6bbbb611e",
+      "bytes": 36803,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_torreon",
+      "sourceGraphs": [
+        "geo:mexico-hwy-cell-57-38",
+        "geo:mexico-hwy"
+      ],
+      "sourceEdges": 2800,
+      "limitReached": true,
+      "sha256": "c36f7c0b0ee0c634c1a23d748c3611a6868a0d91992c3cf8dca40564f38a641e",
+      "bytes": 52898,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    },
+    {
+      "id": "city_aguascalie",
+      "sourceGraphs": [
+        "geo:mexico-hwy-cell-55-38",
+        "geo:mexico-hwy-cell-55-39",
+        "geo:mexico-hwy-cell-56-38",
+        "geo:mexico-hwy-cell-56-39",
+        "geo:mexico-hwy"
+      ],
+      "sourceEdges": 2800,
+      "limitReached": true,
+      "sha256": "ef7279e22958eee7531d355265bfee2cabf6fc9b7f6fdba9c4df68dcb3544107",
+      "bytes": 47714,
+      "displayPrecisionDegrees": 0.00001,
+      "lanesSurveyed": false
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "query": "[out:json][timeout:90];area[\"ISO3166-1\"=\"US\"][\"admin_level\"=\"2\"]->.us;nwr[\"amenity\"=\"townhall\"](area.us)->.h;.h out center meta;.h out count;",
+  "retrievedAt": "2026-12-16T06:40:24.404Z",
+  "sourceDataAt": "2026-12-16T06:37:35Z",
+  "sha256": "61392fb1b6bc1f9a852f0fdbc99c1bbd67a12321d5bdfc53aeb21a93ce4163c4",
+  "bytes": 8385667
+}

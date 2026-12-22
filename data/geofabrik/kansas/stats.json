@@ -1,0 +1,23 @@
+{
+  "source": "kansas.osm.pbf",
+  "sourceSha256": "05ad8808a9025346b6b854de5ad09b16c6c2f45f32607ea6c64482a81e71668b",
+  "extractSeconds": 27.6,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 1694925,
+    "ways_kept": 204766,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 3204,
+    "milestones": 56,
+    "openings": 1,
+    "address_nodes": 113903,
+    "nodes_seen": 16198829
+  },
+  "files": {
+    "ways.jsonl.gz": "f31d64119ffe6862cfd772ed19b3d9ea207e218fd11a787df56d5055f22c0f28",
+    "restrictions.jsonl.gz": "120833c1f8305f6cd2f074b96fb26ffd861736c802cc5f8290aa27c04d5795d6",
+    "addresses.jsonl.gz": "4849b74f90e0a4d31960a00ff0822aaf402cd56d8198ba5dc6b78781c2bb80f2",
+    "milestones.json": "7b43bc8213f7fd82f9e9e3d91f2eeebfa5caa0b98ac91687dcc37f43635062cb",
+    "openings.json": "c8094ffd60ce3c960a290476b6f2fbfc489b78214a0134b258c78589661886b0"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "checkedAt": "2026-12-18T03:21:32.470Z",
+  "cases": [
+    {
+      "case": "missing coordinates",
+      "status": 400
+    },
+    {
+      "case": "invalid profile",
+      "status": 400
+    },
+    {
+      "case": "over-limit endpoint snap",
+      "status": 400
+    },
+    {
+      "case": "same endpoint",
+      "status": 422
+    },
+    {
+      "case": "driving",
+      "status": 200,
+      "provider": "router.project-osrm.org",
+      "km": 0.9278,
+      "vertices": 59
+    },
+    {
+      "case": "foot",
+      "status": 200,
+      "provider": "routing.openstreetmap.de",
+      "km": 0.8532000000000001,
+      "vertices": 52
+    }
+  ]
+}

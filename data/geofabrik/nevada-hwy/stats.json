@@ -1,0 +1,28 @@
+{
+  "source": "nevada.osm.pbf",
+  "sourceSha256": "d1ba53d77b4275ba578011d6780c79e37689644809214304c5477d6300fc337a",
+  "mode": "backbone",
+  "extractSeconds": 13.9,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 1766393,
+    "ways_kept": 38998,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 3249,
+    "milestones": 39,
+    "openings": 6,
+    "address_nodes": 0,
+    "nodes_seen": 21291285,
+    "poi_nodes": 5252,
+    "poi_ways": 17137,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "5cb32c84415bec8b9327ef964662ea50dfa559d6c2357822fac2ee8df5fa49fb",
+    "restrictions.jsonl.gz": "6e5b51a94698e67d238cc7058300a197fe648032f9b8a6c8c6fcc0cf89c6cf73",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "1b4bc05cca46d42aaf01ba14160bc6af440af9d1e6c32369f66bdaec9fc373df",
+    "milestones.json": "bef3594d58477699c7f5fd0df23ade6f667e1a51b74ccefdb81a68be00f94abf",
+    "openings.json": "416acd2e27313181044c6e0384404495f3eca1bd7553388fc5dc30557bda9ddb"
+  }
+}

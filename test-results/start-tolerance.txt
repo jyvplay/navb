@@ -1,0 +1,11 @@
+PASS origin + 450 m is accepted (GPS tolerance) — origin 450 m
+PASS origin + 520 m is rejected — min 527 m
+PASS start on path at 2.5 km joins mid-route — alongKm 2.500 · cross 30 m
+PASS 480 m beside the path at 3.7 km is accepted (approach) — alongKm 3.700 · cross 480 m
+PASS progress catches up from a stale origin hint to 4.1 km — alongKm 4.100 · remaining 0.900 km · offRoute false
+PASS approach at 300 m reports off-corridor but within start tolerance (no reroute) — cross 300 m · corridor 48 m
+PASS fuzzy nav snaps 20 m offset when GPS accuracy 15 m (diameter 30 m) — along 1.200 · cross 20 m
+PASS fuzzy nav keeps raw GPS at 45 m offset when error diameter is 30 m — snap null
+PASS fuzzy nav snaps 80 m offset when GPS accuracy 50 m (diameter 100 m) — cross 80 m
+
+9/9 start-tolerance checks passed

@@ -1,0 +1,29 @@
+{
+ "measuredAt": "2026-12-08T00:02:15.152149Z",
+ "method": "scripts/compact-zopfli.py on three smallest bundled TGR2 counties; identical inflated bytes asserted; files left unchanged",
+ "sample": [
+  {
+   "fips": "36061",
+   "county": "New York County, NY",
+   "bytes": 76819,
+   "zopfliBytes": 73516,
+   "savedPct": 4.3
+  },
+  {
+   "fips": "34017",
+   "county": "Hudson County, NJ",
+   "bytes": 104903,
+   "zopfliBytes": 100563,
+   "savedPct": 4.14
+  },
+  {
+   "fips": "36005",
+   "county": "Bronx County, NY",
+   "bytes": 109219,
+   "zopfliBytes": 104436,
+   "savedPct": 4.38
+  }
+ ],
+ "sampleSavedPct": 4.27,
+ "note": "Extrapolation to all 234 counties is an estimate, not a measurement."
+}

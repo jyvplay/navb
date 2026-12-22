@@ -1,0 +1,23 @@
+{
+  "source": "arkansas.osm.pbf",
+  "sourceSha256": "9a771a9a4e91157a8c3bfbc86cb67ecb97ec74b156961ae16464439a93219aa5",
+  "extractSeconds": 31.8,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 1273068,
+    "ways_kept": 205810,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 2907,
+    "milestones": 90,
+    "openings": 0,
+    "address_nodes": 201353,
+    "nodes_seen": 13235639
+  },
+  "files": {
+    "ways.jsonl.gz": "c259db54dd77f77fb3352f51c339844ea2822bdcfbbf36a18d8785a14b047c85",
+    "restrictions.jsonl.gz": "b136b86fd96ebd48ea60a356cd16cbb2c02c9537a1c90aadef6940eee21787ab",
+    "addresses.jsonl.gz": "ed983bce4b45362487f9dbef4a2079c778bb2be9e519105560007a3023b04d1c",
+    "milestones.json": "3b0aa9ba2addf9796b805b6e90427000531536bff7461dadf1d44be54e4f4a37",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

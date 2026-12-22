@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-18T05:11:24.895Z",
+  "method": "zopfli (20 iterations) or zlib-9 or original, whichever is smallest; inflated bytes asserted identical",
+  "files": [
+    {
+      "file": "golden-front-range-local.addr.bin",
+      "before": 9438,
+      "after": 9327,
+      "savedPct": 1.18,
+      "sha256": "20d04c60287d0e1f812aded42c943c87e46867fc87a474dddb2a6feff4dc4367",
+      "previousSha256": "749538ee3315394362b6d970c84c0f3769a5bd85b0c7c2982a40fdfc87ccc4aa"
+    },
+    {
+      "file": "golden-front-range-local.poi.bin",
+      "before": 32863,
+      "after": 32577,
+      "savedPct": 0.87,
+      "sha256": "69c53080edea1fe1e22aec094376eb761115d87e14a71a29e967143e8f783262",
+      "previousSha256": "c91ebdec2592f04086e07f8266feab93759a98d789a7dac2143f76ec4296ab9a"
+    },
+    {
+      "file": "prince-edward-island.poi.bin",
+      "before": 44491,
+      "after": 43893,
+      "savedPct": 1.34,
+      "sha256": "0ceb101f553b614a0990495d4c4e7d2b05661a75169ad188ba3df9bb8e083e5b",
+      "previousSha256": "55b144f5183f478188cc0e8a7ec0836b90648001917f0016c68437593a36331c"
+    },
+    {
+      "file": "rhode-island.addr.bin",
+      "before": 44936,
+      "after": 44882,
+      "savedPct": 0.12,
+      "sha256": "4ed4a80141e1c0b1dbbda05a6b72667bb0d3010af251ae363fd3c2b3e4f8bb8a",
+      "previousSha256": "44e58bfb15ab5c45fab9e8d384b392ff5b574c58e597075ee3769475e5e43c29"
+    },
+    {
+      "file": "maine.addr.bin",
+      "before": 4382407,
+      "after": 4379037,
+      "savedPct": 0.08,
+      "sha256": "315e281e77b6ab09c46c30697a98a531d867a06433f3ed500b9ac13adbc39b4c",
+      "previousSha256": "0cb5340d54af04be42f4cba2c30b2300baeda5aa99f43109ef783cb678a8a5de"
+    }
+  ],
+  "totals": {
+    "files": 5,
+    "considered": 310,
+    "before": 43327679,
+    "after": 43323260,
+    "savedPct": 0.01
+  }
+}

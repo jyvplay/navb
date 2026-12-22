@@ -1,0 +1,28 @@
+{
+  "source": "delaware.osm.pbf",
+  "sourceSha256": "787813485c32cbd92684e50615ac66b37d50d30fa33f416cc5ccc56122159ec2",
+  "mode": "full",
+  "extractSeconds": 6,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 313879,
+    "ways_kept": 44031,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 1916,
+    "milestones": 3,
+    "openings": 0,
+    "address_nodes": 8116,
+    "nodes_seen": 2808132,
+    "poi_nodes": 1577,
+    "poi_ways": 7077,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "53ef0db1939b812ab6144daf4a8afac8def76eefaf72228aab7c625c9580783d",
+    "restrictions.jsonl.gz": "c2265dfe09353e6c69931150081c0d229d3aad9b7812530cb6f765644bf12f69",
+    "addresses.jsonl.gz": "5686df82ea3a5471b85a758faf2c5df90169ac0a3dbcf5c2a60d57fa5ed4b98e",
+    "pois.jsonl.gz": "715d146cb3288efac315fc4e71afe94cdd87c8ef2cef92709afd7a5cb5ef18bc",
+    "milestones.json": "1aca73840bbce63885a4b5ea74262bafeae23a3630eee0bcf1b38bdc6491a02c",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

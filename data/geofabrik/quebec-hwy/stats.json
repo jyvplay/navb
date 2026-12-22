@@ -1,0 +1,28 @@
+{
+  "source": "quebec.osm.pbf",
+  "sourceSha256": "0fade592de0bc144de1d82ca4c0e9a05fcbf4e9c0521fcd8923caa009237d103",
+  "mode": "backbone",
+  "extractSeconds": 68.5,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 9925479,
+    "ways_kept": 75516,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 7958,
+    "milestones": 392,
+    "openings": 1,
+    "address_nodes": 0,
+    "nodes_seen": 139379386,
+    "poi_nodes": 29138,
+    "poi_ways": 62011,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "96e3fdadceae8def02f246e6e4b7084c72ab5160a214859afc46fb29db39ccad",
+    "restrictions.jsonl.gz": "dd843273a3b57ba00ed3f521e495417b0287d4805832ff85238400ae103655db",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "27c52ecb292cea17484d59cf96562411210d07a5b8a017f470ca8056026450b5",
+    "milestones.json": "b0893fae34359fafd82c2651a58c1701ab0fd1e7b1ca005fc6a35789bc422776",
+    "openings.json": "de20b4720b043dd601a21ee62685391afc549a860436026d9e74f41cc5d884e2"
+  }
+}

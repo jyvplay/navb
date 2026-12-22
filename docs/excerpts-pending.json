@@ -1,0 +1,11 @@
+{
+ "generatedAt": "2026-12-06T07:09:53.619Z",
+ "note": "Session 9: all queued new-city excerpts built; 14 duplicates of existing city centres (different slug, same place) were removed: jackson-ms, lincoln-ne, long-beach, madison-wi, newark-nj, pensacola, plano, puebla, richmond-va, riverside, rockford, st-petersburg, tacoma, worcester",
+ "referenceTotal": 310,
+ "rebuilt": 310,
+ "pending": 0,
+ "pendingReferenceWays": 10947,
+ "pendingReferenceAddresses": 15764,
+ "resume": "bash scripts/rebuild-excerpts-paced.sh   # then the AGENTS.md pack pipeline",
+ "items": []
+}

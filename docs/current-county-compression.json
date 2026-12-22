@@ -1,0 +1,10 @@
+{
+  "dry": false,
+  "converted": 40,
+  "alreadyTgr2": 0,
+  "missing": 3196,
+  "beforeMiB": 22.81,
+  "afterMiB": 15.91,
+  "savedPct": 30.2,
+  "failures": []
+}

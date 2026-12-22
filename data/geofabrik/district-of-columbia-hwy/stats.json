@@ -1,0 +1,28 @@
+{
+  "source": "district-of-columbia.osm.pbf",
+  "sourceSha256": "42a1aa8af8270621864de98660d597da83d745ee10e26c7afcab6750dd2e9d2d",
+  "mode": "backbone",
+  "extractSeconds": 3,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 288831,
+    "ways_kept": 7152,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 1467,
+    "milestones": 5,
+    "openings": 0,
+    "address_nodes": 0,
+    "nodes_seen": 1970610,
+    "poi_nodes": 3142,
+    "poi_ways": 6237,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "357afee4c39be936bbb948b43ac9c9edf363952a9b62ded5febf66c3ee1aa7e4",
+    "restrictions.jsonl.gz": "a3ba521ca50d29a57f08251c8cf544f450d72d277a4970048d214fecfa1ac087",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "2674136ef53947b209ffcdb806456dee1d454805fd7dd54a68322969e137369e",
+    "milestones.json": "7c88d636235bb7c088856f45b8717d5a9282e91c439cf1fd7505382561bbff3e",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

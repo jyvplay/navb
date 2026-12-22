@@ -1,0 +1,28 @@
+{
+  "source": "oregon.osm.pbf",
+  "sourceSha256": "16198af1d515d840da84d09e013a6b113e1512afa79963a0d1c38a7c01ff5aaa",
+  "mode": "backbone",
+  "extractSeconds": 25.1,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 3087929,
+    "ways_kept": 44352,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 5084,
+    "milestones": 224,
+    "openings": 0,
+    "address_nodes": 0,
+    "nodes_seen": 32680663,
+    "poi_nodes": 13731,
+    "poi_ways": 36776,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "503ffccc231aba8e64635a90dd4d77111bacd43ea4174a16535bc0c2baad1c0d",
+    "restrictions.jsonl.gz": "cf129bdda3fc9a5e8afc631824954ed9fd01ab64d5440e3ad078dff1fc43d887",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "95556a3325277459eb34d715ec0dca5b5216bbb497759a739917c95074555770",
+    "milestones.json": "e647d4af3690fb056d951d5f75fd54a098c667fe0be9ce14da4baef48d51de4d",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-18T03:26:56.784Z",
+  "cases": 32,
+  "passed": true,
+  "bytes": 5408,
+  "ms": 219,
+  "note": "Same routes and failures as the original linear endpoint scan, not a field survey."
+}

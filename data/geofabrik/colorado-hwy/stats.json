@@ -1,0 +1,28 @@
+{
+  "source": "colorado.osm.pbf",
+  "sourceSha256": "85adbd06fef52c565f0e36e4a7c66cd54b0b10ee5aee9eb05210680b6081b785",
+  "mode": "backbone",
+  "extractSeconds": 39.6,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 4415033,
+    "ways_kept": 82926,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 5733,
+    "milestones": 726,
+    "openings": 1,
+    "address_nodes": 0,
+    "nodes_seen": 54281810,
+    "poi_nodes": 23505,
+    "poi_ways": 57467,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "e2f0b9c3fbf4d995a48c1cfd6a8e447ca0d8f6069a004e1fd2e1abfde1206dfd",
+    "restrictions.jsonl.gz": "dcfe8f4119a04dc110b51fa1830d961ef3aba8a9cb30b2b4b17b6995ff607763",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "d9a3f364297f447022fdef445872c44ef6a0cd9bc6920acbf53a60033a12f4c1",
+    "milestones.json": "7ce47bd92fd31957d6c4352a1dfd28ddd0f9b723bea5995e3d4bf1664bef93b9",
+    "openings.json": "87681eccd158983279678f70cb132eaa1f283fd6cc0409554cd956d8851944c8"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "source": "florida.osm.pbf",
+  "sourceSha256": "f6030158fc99676057b85beb46394e5f71dec117800d8ccb2194f32de6a5b8ec",
+  "mode": "backbone",
+  "extractSeconds": 72.6,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 10465653,
+    "ways_kept": 197015,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 15018,
+    "milestones": 274,
+    "openings": 11,
+    "address_nodes": 0,
+    "nodes_seen": 103106250,
+    "poi_nodes": 33484,
+    "poi_ways": 79701,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "849c9ed37a9b391ce29aa986ababe6b4da8a63d142be357805a63975ca7330f4",
+    "restrictions.jsonl.gz": "2bbfb32469deb28511d7ddd69cbe2ed10d7fefad2e6db00521f44a302712afa6",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "174d42e0da3cf177dfd74af0f0da18e405477a982ac2c8cd262d984be187a2da",
+    "milestones.json": "22c185b748c87571ab982dbb5ca7141c167b1ebcf2591b2f1f05de08f9451f1e",
+    "openings.json": "d35f5fdf90332ba421ab22e1923992ae954f9c3fcc7995e556819955cc58867e"
+  }
+}

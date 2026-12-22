@@ -1,0 +1,28 @@
+{
+  "source": "south-dakota.osm.pbf",
+  "sourceSha256": "51707f2e6794b03e7b22ff464dc84a58895f62d8444f8d646fc5a46f416dbf35",
+  "mode": "full",
+  "extractSeconds": 11.8,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 590130,
+    "ways_kept": 76526,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 1008,
+    "milestones": 6,
+    "openings": 0,
+    "address_nodes": 8936,
+    "nodes_seen": 7415480,
+    "poi_nodes": 3707,
+    "poi_ways": 7828,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "ab64b0165ce286f4b6b76c64a14dc47f1ff899cf58e7e2464ac9aa813fba9593",
+    "restrictions.jsonl.gz": "ea0f81070c5e8401c5bec7a0da4a03e1c464a058a03569e1b980774142701690",
+    "addresses.jsonl.gz": "d0e0024eedf4ae44d378678894df91e228359152d25a328dfc56890c63ec6cad",
+    "pois.jsonl.gz": "57c63b8234ccd3d8362779d1fb8800a678e3af6eca3c1ee8c260bec64be3ad3e",
+    "milestones.json": "f1fc13542a6d2866da5bbc43dd2ba380df16c072db27c56e3a4ad264d3a79f3f",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

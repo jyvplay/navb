@@ -1,0 +1,14 @@
+{
+  "observedAt": "2026-12-18T11:38:00Z",
+  "sourceSnapshotMeasuredAt": "2026-12-18T07:51:49.801Z",
+  "roadWayIds": 770861,
+  "taggedAddressNodes": 1097027,
+  "physicalRoutingAddressPoiBinFiles": 39,
+  "regionalGraphFiles": 19,
+  "countyFiles": 226,
+  "censusPrimarySecondaryFiles": 52,
+  "cityWindows": 21,
+  "terrainTiles": 44,
+  "aerialWindows": 4,
+  "note": "Binaries were physically present after this workspace restart; counts inherited only for the explicitly dated prior database snapshot."
+}

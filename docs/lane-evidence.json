@@ -1,0 +1,27 @@
+{
+  "measuredAt": "2026-12-05T19:54:17.756Z",
+  "rows": [
+    {
+      "id": "city_den",
+      "file": "data/lane-truth/city_den_truth.json.gz",
+      "rawBytes": 1041127,
+      "gzipBytes": 72444,
+      "rawSha256": "08768b3eb48301ad225d36942fe26fb7ecf6e52f39c1eeaca188692fd2c81167",
+      "gzipSha256": "42697521768e22260fb8c2453e291d2507695beb380dc25dc76872fa79a099e9",
+      "fetchedAt": "2026-12-05T19:52:22.978Z",
+      "source": "OpenStreetMap via one of the public Overpass mirrors in fetch-sector-truth.mjs; endpoint not recorded",
+      "note": "Retrieval time, not a survey date. Lane tags may change."
+    },
+    {
+      "id": "city_den_loc",
+      "file": "data/lane-truth/city_den_loc_truth.json.gz",
+      "rawBytes": 1120325,
+      "gzipBytes": 77532,
+      "rawSha256": "8f4b6b7ef2830ac020c6f8818767518f24f14dd9c057c25b93458c3ab3c58984",
+      "gzipSha256": "f613cdc7fd57d080b6128360f6c18e05e2fab43d3a5d5fa9552990623d7b248b",
+      "fetchedAt": "2026-12-05T19:54:03.663Z",
+      "source": "OpenStreetMap via one of the public Overpass mirrors in fetch-sector-truth.mjs; endpoint not recorded",
+      "note": "Retrieval time, not a survey date. Lane tags may change."
+    }
+  ]
+}

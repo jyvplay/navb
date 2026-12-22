@@ -1,0 +1,28 @@
+{
+  "source": "wyoming.osm.pbf",
+  "sourceSha256": "b6ffeacd3b9f21e2b8239dd6054369358d73a6b1caf7dc8f7e324209ba766595",
+  "mode": "full",
+  "extractSeconds": 13.1,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 883425,
+    "ways_kept": 50372,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 260,
+    "milestones": 120,
+    "openings": 0,
+    "address_nodes": 7994,
+    "nodes_seen": 16635645,
+    "poi_nodes": 3736,
+    "poi_ways": 7930,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "d3e0b303803b9f1579244a8a4b57e9c7f17bedb2884c6a96746a6d2843ec2903",
+    "restrictions.jsonl.gz": "5674615a34001fa6a4454d5521f507d8cd04b82c604d43329274c89da6dd6624",
+    "addresses.jsonl.gz": "90d0910562c93df11f934e7a4764867f65fe130e060f2cbc133a06bd430d7ab0",
+    "pois.jsonl.gz": "cdcf118f8715abd9a94d472cfee69a526af1508286db0dcfd293307a01fe591b",
+    "milestones.json": "3853ea9a3bfc8764f9042db1e5fd1521404c7dcc89aa6f3a8dffef40c01e76db",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

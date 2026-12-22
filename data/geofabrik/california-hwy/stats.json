@@ -1,0 +1,28 @@
+{
+  "source": "california.osm.pbf",
+  "sourceSha256": "39c4d2ba93e319be1e93a05bfd77d73905ca155705839b7d69c0cf6610e355fb",
+  "mode": "backbone",
+  "extractSeconds": 143.7,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 17367516,
+    "ways_kept": 388600,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 51892,
+    "milestones": 402,
+    "openings": 3,
+    "address_nodes": 0,
+    "nodes_seen": 168501963,
+    "poi_nodes": 83299,
+    "poi_ways": 162719,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "9fc9a66dfe9dea585bcc7b16ce8be3d3e82f646ea23576b5bbbf79ba6a08ff66",
+    "restrictions.jsonl.gz": "b001160e1206d48228d7d96d9e5490dda4c6c1b5f037f9c7722ac4d2714ce542",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "93e405db5207ea9e2d758d7e6ed59c1c9159c503316fbf6844efc1445dd3f7da",
+    "milestones.json": "512e426d9d4dbdca0268ccef09dc24a9e7b185d8793134b3db77562f6f7fac8a",
+    "openings.json": "acbceaaf2b266df4b0d6347beb9e234057c5169ed171675d00ce3980e647a220"
+  }
+}

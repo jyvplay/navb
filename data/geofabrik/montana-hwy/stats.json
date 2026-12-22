@@ -1,0 +1,28 @@
+{
+  "source": "montana.osm.pbf",
+  "sourceSha256": "638c069cf38834dfc9fa332bab3d6e40d139c6cc2f75f3ebc9ae98bb973a6499",
+  "mode": "backbone",
+  "extractSeconds": 8.9,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 1047585,
+    "ways_kept": 12890,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 274,
+    "milestones": 0,
+    "openings": 0,
+    "address_nodes": 0,
+    "nodes_seen": 14575325,
+    "poi_nodes": 7091,
+    "poi_ways": 15373,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "767159ec402e63a28ee8a965712e4f51f4f9b13494ad9ae7d00b09e3c2d446c8",
+    "restrictions.jsonl.gz": "8513c2ade249c1bc29d4e01d191b1a49ea78e0605062ac0723f9e806388a40ce",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "5e9d1c40e46168c2dc1988a2e26f765355c9bba974a189e549e1ef2b1905a340",
+    "milestones.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

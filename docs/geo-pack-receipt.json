@@ -1,0 +1,106 @@
+{
+  "naRoadNetwork": {
+    "columns": {
+      "nodes": {
+        "rawBytes": 545680,
+        "rawSha256": "3fc4960c825eccd58ef8a88460a763b5f71ed5b98efc2b0bdd623ccfbeda7785",
+        "stride": 8,
+        "packedBytes": 293301
+      },
+      "from": {
+        "rawBytes": 391772,
+        "rawSha256": "2dd953a4d51a978c4df44a5e994ae3687b578bc27a9171d465af4d7fdf5d184b",
+        "stride": 4,
+        "packedBytes": 108481
+      },
+      "to": {
+        "rawBytes": 391772,
+        "rawSha256": "59d293322a9b97de186a239d3d75603be1fae5e53a509a35c7177ae92f6430e9",
+        "stride": 4,
+        "packedBytes": 110362
+      },
+      "name": {
+        "rawBytes": 195886,
+        "rawSha256": "3813c9d8ed5e2a540de6ee5b4c35d2b0a64ca2bef30e2650647f5254f9dface5",
+        "stride": 2,
+        "packedBytes": 28998
+      },
+      "flags": {
+        "rawBytes": 97943,
+        "rawSha256": "82d83585c8277f3c0fc502896fc9bf017f0a99ee62ccf5a3320f547b20aecb2f",
+        "stride": 0,
+        "packedBytes": 3431
+      },
+      "country": {
+        "rawBytes": 97943,
+        "rawSha256": "ca6d1b255a4672fa419aea8785cb8eef6a73fea75afdb9575cba3aded7499fab",
+        "stride": 0,
+        "packedBytes": 328
+      },
+      "len": {
+        "rawBytes": 195886,
+        "rawSha256": "5b952d0b2816dc76733614ac1ae9df66def7374f680761cff89b87326317bc97",
+        "stride": 2,
+        "packedBytes": 149311
+      },
+      "gn": {
+        "rawBytes": 195886,
+        "rawSha256": "e11bc5e9bed340777d203bbe1a0e0a20a48687ff7eb52d5b773d3675ac009dc2",
+        "stride": 0,
+        "packedBytes": 57095
+      },
+      "geom": {
+        "rawBytes": 1617122,
+        "rawSha256": "2b9f182792b71282fa40a5f3dfb8b4fd05c99f0f90d768efd7c7cdfe3a62e322",
+        "stride": 0,
+        "packedBytes": 1394178
+      },
+      "comp": {
+        "rawBytes": 272840,
+        "rawSha256": "5ed7a0662b3c878287d89377d6705158ba5c72337a828d870e3efd3e414edb65",
+        "stride": 0,
+        "packedBytes": 1014
+      }
+    },
+    "moduleBytesBefore": 5432022,
+    "moduleBytesAfter": 2957579,
+    "savedPct": 45.55
+  },
+  "naNatural": {
+    "rawBytes": 2299826,
+    "rawSha256": "1727aaa1158ffb7ff540d2ecc435bfb99629718cda91d8319876b4ed65283ad7",
+    "moduleBytesBefore": 2231144,
+    "moduleBytesAfter": 536817,
+    "savedPct": 75.94
+  },
+  "naPlaces": {
+    "rawBytes": 470379,
+    "rawSha256": "98f0ebe5665ad3683cbbc7c58bb208434d3fa35a706aacd2bf36abf69a5bb9ff",
+    "moduleBytesBefore": 480204,
+    "moduleBytesAfter": 247795,
+    "savedPct": 48.4
+  },
+  "nearbyPois": {
+    "rows": 11465,
+    "rawBytes": 872704,
+    "rawSha256": "1cad6b898ed9ce007399a807425d2057868091e4fdabf5528926ea1e3fb9bf66",
+    "moduleBytesBefore": 872298,
+    "moduleBytesAfter": 306502,
+    "savedPct": 64.86
+  },
+  "corridorElevations": {
+    "entries": 499,
+    "rawBytes": 248251,
+    "rawSha256": "de21f19a0f9cfcc4ef13051c2ca006011915b3e65d4065cbf6e57ecb4e703a66",
+    "moduleBytesBefore": 248539,
+    "moduleBytesAfter": 184281,
+    "savedPct": 25.85
+  },
+  "basemap": {
+    "rawBytes": 314610,
+    "rawSha256": "09be87b65ba3faf7f3af7e92c6a18ecaa8c46bc03b748dfb950d91cfbf99e0c6",
+    "moduleBytesBefore": 405951,
+    "moduleBytesAfter": 399128,
+    "savedPct": 1.68
+  }
+}

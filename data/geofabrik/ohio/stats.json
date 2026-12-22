@@ -1,0 +1,23 @@
+{
+  "source": "ohio.osm.pbf",
+  "sourceSha256": "d0fdc0036b5caef78bba7b8ea67057efd30885c6f62bca8b108bde820cd90508",
+  "extractSeconds": 62.2,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 5338051,
+    "ways_kept": 426624,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 21006,
+    "milestones": 354,
+    "openings": 4,
+    "address_nodes": 109973,
+    "nodes_seen": 44491491
+  },
+  "files": {
+    "ways.jsonl.gz": "c0d4b001f08f6a6512aa35f024ea3c5b371e70d646995f56cd6899a4bd0fea57",
+    "restrictions.jsonl.gz": "6cdd7187926e8ccc6ea4944907a67245a218f520ca1b964c0c04b08f13645a1c",
+    "addresses.jsonl.gz": "4e9c38f96f7b6406d2811b8ee95aa947edd72115b1c67d36e41d1d857b3cb864",
+    "milestones.json": "40b273bd5e1e148a64a197a2a7e4fca0e67e58dcaff712233917cf24a1fdc590",
+    "openings.json": "981675c4859d1792a72dc33419824fd0a5391dcc77fc6777fb2acb2202d08791"
+  }
+}

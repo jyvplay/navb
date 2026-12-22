@@ -1,0 +1,28 @@
+{
+  "source": "new-hampshire.osm.pbf",
+  "sourceSha256": "2d15f0eaeeb57eb0e688099e4e8f0ba910f18ed420d4da9445b771c5e129026b",
+  "mode": "full",
+  "extractSeconds": 13.5,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 905958,
+    "ways_kept": 66753,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 2069,
+    "milestones": 74,
+    "openings": 0,
+    "address_nodes": 16396,
+    "nodes_seen": 9703576,
+    "poi_nodes": 4750,
+    "poi_ways": 16892,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "bd97a942e98e8b26531680d0759f2a51bc9eca9fba83da5289b0352968c5f232",
+    "restrictions.jsonl.gz": "1fb4b7b60e45f65e97a3f22b31a3d43949d89a7dc6b6b490c3a64fda345a232e",
+    "addresses.jsonl.gz": "630e0d83eb558d9dd94be0fa70bee8016ef3ffc24814690d1fab585f7babb809",
+    "pois.jsonl.gz": "91b20ce9fe8dc9f14e12224badaaf8d35887fc28b17a716e08b9bd5c69568775",
+    "milestones.json": "37729afe60fcec4c8c5744d493437304439e1e1ee7145d0cdc05ee8f4eeea8ed",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

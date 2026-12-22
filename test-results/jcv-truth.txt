@@ -1,0 +1,6 @@
+PASS 1. Natural Earth signed-network route claims no lanes, turn:lanes or sign text — 29 maneuvers, all NONE
+FAIL 2. Denver sector route: every turnLanes / lanes value exists verbatim in the OSM truth file; sector surveyed: no sector
+FAIL 3. Direction awareness: a two-way way driven backward never receives the forward turn:lanes string: Cannot read properties of null (reading 'roads')
+PASS 4. Unsurveyed sector: no controls are inferred (controlsSurveyed=false, zero counts) — every loaded sector is surveyed
+
+2/4 JCV truth checks passed

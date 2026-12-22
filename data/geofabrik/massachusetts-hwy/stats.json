@@ -1,0 +1,28 @@
+{
+  "source": "massachusetts.osm.pbf",
+  "sourceSha256": "3bdb53c4af84cc53fdd58527da5654dcfde5682425278915c7b3fc9b23c1c081",
+  "mode": "backbone",
+  "extractSeconds": 31.2,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 4174156,
+    "ways_kept": 53752,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 5810,
+    "milestones": 39,
+    "openings": 1,
+    "address_nodes": 0,
+    "nodes_seen": 38025816,
+    "poi_nodes": 16102,
+    "poi_ways": 47219,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "f70e25c02e9120955131f72e5289f86bd6386689f54acbdc5de36d3d86b40f2f",
+    "restrictions.jsonl.gz": "c1a0b9203b7b73156432a7db3c458ddd8f022aa5fafd0658bf8caaf6c172e15e",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "06ded291141f9d4b0b22a881c2fab2d5f7139c85e11790890c5494c2874d1b06",
+    "milestones.json": "ce699cc1c30b0c5ab7241a3271f6d95b31cadff788eb98fdadda39c6d193daba",
+    "openings.json": "77bc4c152b7608ff23d5869e19c4549ddb1ff964d075c95a13f4e8f86b532077"
+  }
+}

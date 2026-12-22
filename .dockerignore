@@ -1,0 +1,14 @@
+node_modules
+.next
+.git
+.env
+.env.*
+.runtime
+.venv
+public/exports
+test-results
+*.log
+data/geofabrik/*.osm.pbf*
+data/geofabrik/*/ways.jsonl.gz
+data/geofabrik/*/addresses.jsonl.gz
+data/geofabrik/*/restrictions.jsonl.gz

@@ -1,0 +1,51 @@
+{
+ "cells": {
+  "files": 11,
+  "before": 190396,
+  "after": 184688,
+  "savedPct": 3,
+  "seconds": 6,
+  "at": "2026-12-07T08:23:35.298Z"
+ },
+ "packs": {
+  "files": 30,
+  "before": 1883719,
+  "after": 1558166,
+  "savedPct": 17.28,
+  "seconds": 38,
+  "at": "2026-12-07T08:24:13.521Z"
+ },
+ "scenes": {
+  "files": 12,
+  "before": 1192938,
+  "after": 992667,
+  "savedPct": 16.79,
+  "seconds": 30,
+  "at": "2026-12-07T08:24:43.453Z"
+ },
+ "geo": {
+  "literals": 11,
+  "moduleCharsBefore": 4429771,
+  "moduleCharsAfter": 4419479,
+  "savedPct": 0.23,
+  "seconds": 26,
+  "at": "2026-12-07T08:25:09.836Z"
+ },
+ "tiger": {
+  "files": 32,
+  "before": 25401586,
+  "after": 25015712,
+  "savedPct": 1.52,
+  "seconds": 93,
+  "at": "2026-12-15T07:03:47.241Z"
+ },
+ "routing": {
+  "files": 0,
+  "names": [],
+  "before": 81182510,
+  "after": 81182510,
+  "savedPct": 0,
+  "seconds": 466,
+  "at": "2026-12-15T07:25:47.103Z"
+ }
+}

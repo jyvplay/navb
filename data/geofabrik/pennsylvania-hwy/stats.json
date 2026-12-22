@@ -1,0 +1,28 @@
+{
+  "source": "pennsylvania.osm.pbf",
+  "sourceSha256": "8d9cc89d5e959f8f0fe3a17cff54a8e4b4d76c41b81f8fe6ddba837d36cbd9be",
+  "mode": "backbone",
+  "extractSeconds": 45.2,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 4977596,
+    "ways_kept": 109938,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 12268,
+    "milestones": 224,
+    "openings": 14,
+    "address_nodes": 0,
+    "nodes_seen": 46229387,
+    "poi_nodes": 32201,
+    "poi_ways": 85354,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "10078689b1da8a7a780b2023a4805a553bfb621ef5399f007411a600dbee6b9c",
+    "restrictions.jsonl.gz": "3f596ee72852b7ad9e0bd0b57edad5fe6ba8b26ebad3a34582a0395750b73958",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "503339e5e87e59d419c768c3abf059c8d18da32f2ac05220fe618936edc8548f",
+    "milestones.json": "c8107a8de99309ccf8d2dc073173836e4f0ac9508489ecaa03125d78d6770a21",
+    "openings.json": "fc7dacc3b234b2cf0349a4b95ebdf87f33e02d12e3f6ed6159c3e1f99e5c4137"
+  }
+}

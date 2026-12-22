@@ -1,0 +1,100 @@
+{
+  "testedAt": "2026-12-18T12:22:37.226Z",
+  "passed": true,
+  "suites": 13,
+  "passedSuites": 13,
+  "results": [
+    {
+      "script": "test-directed-road-policy.ts",
+      "passed": true,
+      "exit": 0,
+      "seconds": 0.17,
+      "output": "PASS 10 directed-policy checks: county exemptions, multiplexes, state-maintained FM routes, and conservative unsigned-freeway rejection. Synthetic classification fixtures, not a continental route-coverage claim.\n"
+    },
+    {
+      "script": "test-streaming-addresses.ts",
+      "passed": true,
+      "exit": 0,
+      "seconds": 5.46,
+      "output": "{\"passed\":true,\"cases\":96,\"sourceRows\":2500007,\"maxAvoidedTypedArrayBytes\":37930104}\n"
+    },
+    {
+      "script": "test-bin-persistence.ts",
+      "passed": true,
+      "exit": 0,
+      "seconds": 0.25,
+      "output": "PASS real .bin persistence: District of Columbia · 260,590 B · SHA-256 readback and saved receipt survive modeled shell-cache rotation. Browser/device eviction is not covered by this harness.\n"
+    },
+    {
+      "script": "test-lane-cohesion.ts",
+      "passed": true,
+      "exit": 0,
+      "seconds": 0.92,
+      "output": "{\"pass\":19,\"fail\":0}\n"
+    },
+    {
+      "script": "test-route-integrity.ts",
+      "passed": true,
+      "exit": 0,
+      "seconds": 2.27,
+      "output": "PASS 1. geometry-length integrity — good 0.12% · inflated 20.1% · chord-vs-arc caught\nPASS 2. building-crossing detection — through=1 · endpoint-inside caught · road & graze clean\nPASS 3. imagery re-trace gates — near accepted (max 43.7 m) · 130 m track rejected · inference opt-in\nPASS 4. display smoothing bound — max cut 1 m · worst deviation 0.33 m · cap 8 m\nPASS 5. 3D generalized lines removed — corridor + Natural Earth overview passes gated off in perspective view\nPASS 6. provider drawn-length validation — consistent accepted · corner-cut claim rejected\n{\"passed\":true,\"checks\":6}\n"
+    },
+    {
+      "script": "test-na-route-policies.ts",
+      "passed": true,
+      "exit": 0,
+      "seconds": 0.69,
+      "output": "PASS offline NA policies: no-freeway 5791 km; no-Interstate 5787 km; no-Interstate/no-state 4818 km; Toronto–Montreal 535 km; Mexico City–Guadalajara 529 km.\nScope: generalized named-route planning geometry (Natural Earth 10m), not legal or live turn-by-turn guidance.\n"
+    },
+    {
+      "script": "test-lab-nav-hud.ts",
+      "passed": true,
+      "exit": 0,
+      "seconds": 0.57,
+      "output": "PASS 1. corner advisory — R 76 m (truth 80) · 0.84 g · advisory 24 mph · 597 m ahead · DEM claims withheld\nPASS 2. inside-line potential — 1.2 m total over 1 bend(s) · 0 surveyed / 1 modelled · sums consistent\nPASS 3. Eco-Glide honesty — no manoeuvre → \"Steady Cruise\" · missing inputs → \"Coasting estimate unavailable here\" (0 km/h, score 0)\nPASS 4. radar classification — exact palette 1–5 · blended samples classified · clutter/transparent ignored\nPASS 5. radar overlay stability — scratch canvas cleared · 6 s cell hold · view-max band reported to the UI chip\nPASS 6. side translucency + Lab HUD — road 0.8 · casing 0.62 · water 0.72 alpha; bottom-right horizontal dock with Eco/Corner/Inside/Radar; horizon label in separate top bar\nPASS 7. railway-first road snap — arterial chosen over closer residential street · right carriageway locked on divided freeway\nPASS 8. red-teamed math + railway track preservation + tallest horizon + Ackermann turn — 1L/2L/3L=2.4/5.3/10.7 m · DEM parity · tallest \"Mount Morrison\" · arc yaw 3.08°\n{\"passed\":true,\"checks\":8}\n"
+    },
+    {
+      "script": "test-restored-navigation-modules.ts",
+      "passed": true,
+      "exit": 0,
+      "seconds": 0.2,
+      "output": "PASS WNP1 decode, directed seam routing, vehicle settings, dated sign evidence, no-bubble terrain and low-poly infrastructure.\n"
+    },
+    {
+      "script": "test-start-tolerance.ts",
+      "passed": true,
+      "exit": 0,
+      "seconds": 0.47,
+      "output": "PASS origin + 450 m is accepted (GPS tolerance) — origin 450 m\nPASS origin + 520 m is rejected — min 527 m\nPASS start on path at 2.5 km joins mid-route — alongKm 2.500 · cross 30 m\nPASS 480 m beside the path at 3.7 km is accepted (approach) — alongKm 3.700 · cross 480 m\nPASS progress catches up from a stale origin hint to 4.1 km — alongKm 4.100 · remaining 0.900 km · offRoute false\nPASS approach at 300 m reports off-corridor but within start tolerance (no reroute) — cross 300 m · corridor 48 m\nPASS fuzzy nav snaps 20 m offset when GPS accuracy 15 m (diameter 30 m) — along 1.200 · cross 20 m\nPASS fuzzy nav keeps raw GPS at 45 m offset when error diameter is 30 m — snap null\nPASS fuzzy nav snaps 80 m offset when GPS accuracy 50 m (diameter 100 m) — cross 80 m\n\n9/9 start-tolerance checks passed\n"
+    },
+    {
+      "script": "test-glide-evidence.ts",
+      "passed": true,
+      "exit": 0,
+      "seconds": 0.12,
+      "output": "PASS glide evidence: tap-gated permission, 3s linear-IMU/GPS confirmation, exact route deltas/time, bad-fix/simulation/gravity-only rejection.\n"
+    },
+    {
+      "script": "test-hydroplaning.ts",
+      "passed": true,
+      "exit": 0,
+      "seconds": 0.13,
+      "output": "PASS hydroplaning physics {\"film\":0.024574680152257288,\"onset\":59,\"advice\":45,\"far\":1.62}\n"
+    },
+    {
+      "script": "test-radar-safety.ts",
+      "passed": true,
+      "exit": 0,
+      "seconds": 0.18,
+      "output": "PASS NEXRAD red-team: provider by footprint at z2-14, per-provider epochs + previous-frame swap, ceiling crop, pinned pool ≥ 2× view, cross-source pin & rotation-invariant zoom hysteresis\nPASS exact IEM reflectivity bins, no unknown/isolated/weak artifacts, radar under route\n"
+    },
+    {
+      "script": "test-release-watch.ts",
+      "passed": true,
+      "exit": 0,
+      "seconds": 0.15,
+      "output": "{\n  \"testedAt\": \"2026-12-18T12:22:37.220Z\",\n  \"passed\": true,\n  \"checks\": 20,\n  \"cadence\": [\n    {\n      \"cap\": 60,\n      \"scheduledFps\": 60\n    },\n    {\n      \"cap\": 30,\n      \"scheduledFps\": 30\n    },\n    {\n      \"cap\": 15,\n      \"scheduledFps\": 15\n    },\n    {\n      \"cap\": 5,\n      \"scheduledFps\": 5\n    },\n    {\n      \"cap\": 1,\n      \"scheduledFps\": 1\n    }\n  ],\n  \"civic\": \"Unavailable; failure-isolation verified\",\n  \"physicalWatchTest\": false\n}\n"
+    }
+  ],
+  "note": "Named current software regression suites, not a device, road-safety, or all-feature certification."
+}

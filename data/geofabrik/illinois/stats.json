@@ -1,0 +1,14 @@
+{
+  "source": "illinois.osm.pbf",
+  "sourceSha256": null,
+  "osmBase": "2026-12-03T19:50:20Z",
+  "counts": {
+    "milestones": 511,
+    "openings": 0
+  },
+  "files": {
+    "milestones.json": "219f8f97292e0aca466e400275f20e5eb6b139d9c2ee29274ecd931e1ba5dbdc",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "poi.json": "5ba51c0e46bfe8a758ea47be93d0afef5bd4106e63ad16a7ae36c197f998eb63"
+  }
+}

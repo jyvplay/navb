@@ -1,0 +1,9 @@
+{
+  "source": "OSM Overpass amenity=townhall in ISO3166-1=US",
+  "sourceSha256": "overpass-live",
+  "counts": {
+    "poi_nodes": 13698,
+    "address_nodes": 7286
+  },
+  "note": "OSM-tagged city/town halls only. Not a census of US municipalities."
+}

@@ -1,0 +1,28 @@
+{
+  "source": "maryland.osm.pbf",
+  "sourceSha256": "192fb8097f3b4079b66e9551179a7522ff63697ede0fa0e44d6fb19c76a67ad5",
+  "mode": "backbone",
+  "extractSeconds": 25.8,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 3262782,
+    "ways_kept": 56762,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 5853,
+    "milestones": 118,
+    "openings": 1,
+    "address_nodes": 0,
+    "nodes_seen": 27847010,
+    "poi_nodes": 14975,
+    "poi_ways": 36722,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "10b1beea999230e92d8bb0a0ef06f0c676700bb0f6f23fd43536a6ec3d55174f",
+    "restrictions.jsonl.gz": "b35157f13987ae69821ff78f8884da9296f58f7b1e7eb184e0cf05ada3d42f74",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "c807634d06671bb3619b476a2bdfd4502206fd1a6404d339fe3ed2f61f5d4802",
+    "milestones.json": "25933f658852fc91264de33940e15497feb46253358d4865e0a1e1746220b3af",
+    "openings.json": "931ee85f234fe588bf7778ac6bf1e1f05af8a7f3c3aecaae6dfa9d1e053c5030"
+  }
+}

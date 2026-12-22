@@ -1,0 +1,19 @@
+/**
+ * Runs once when the Next.js server starts. Seeds the PostgreSQL cache of the offline corpus in the
+ * background so health checks and the watch shell are never blocked by it.
+ */
+export async function register() {
+  if (process.env.NEXT_PHASE === "phase-production-build") return;
+  if (process.env.NEXT_RUNTIME !== "nodejs") return;
+  if (process.env.WATCHNAV_SKIP_DB_SEED === "1") return;
+  const { ensureDatabase } = await import("./db/bootstrap");
+  ensureDatabase()
+    .then((r) => {
+      console.log(
+        `[watchnav] db seed ${r.status}: seeded=${r.regionsSeeded.join(",") || "-"} skipped=${r.regionsSkipped.join(",") || "-"} tiger=${r.tigerCounties}` +
+          (r.regionErrors.length ? ` errors=${JSON.stringify(r.regionErrors)}` : "") +
+          (r.error ? ` error=${r.error}` : ""),
+      );
+    })
+    .catch((err) => console.error("[watchnav] db seed failed", err));
+}

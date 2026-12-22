@@ -1,0 +1,4093 @@
+{
+  "driveFolder": "1tynaqFQT4afk_IJWE89em3sWXPiEKwss",
+  "files": [
+    {
+      "path": "README.md",
+      "id": "1cqzvEhnAAmG_gK0A83hzfJCpa02GlCpt",
+      "bytes": 5954,
+      "sha256": "2016584fd8ea7be7f0696539aad63daf10a3b4e674de0b75ce383e26667057c3",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/alabama/milestones.json",
+      "id": "1YVkKfLOyd9TISz1_fBX-zgqpeZ90yWHg",
+      "bytes": 3307,
+      "sha256": "5c2d8d33371dc9d1c6c989f8c634d9a5a995985c03ebca91f264724cee85e3c0",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/alabama/openings.json",
+      "id": "1aTMtQICtMeMfO7QBHziiXEv5Ewmjvg3x",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/alabama/poi.json",
+      "id": "17LyuO1edXEwnWoO3rtJTvbt76V46kPzA",
+      "bytes": 3396,
+      "sha256": "d74f0d00c43cfca9d5c2c3d3b84bc85852c89abb25a785bb577a19694334382b",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/alabama/stats.json",
+      "id": "1WRGmq1OhLDPdw6sHWZfP8kbZ4Vx3LQQS",
+      "bytes": 940,
+      "sha256": "f8bd98c7861f74560bb9a4c12e10b91a35cc07e407fd9f6f66f24d9f6e3adad7",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/arkansas/milestones.json",
+      "id": "1xNuHbqeHrVFvyyh5k8-yWDJrwbquO20p",
+      "bytes": 11062,
+      "sha256": "3b0aa9ba2addf9796b805b6e90427000531536bff7461dadf1d44be54e4f4a37",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/arkansas/openings.json",
+      "id": "1BP-QFah8DfV-SLOxx4-c2nOaJGh0KMzD",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/arkansas/poi.json",
+      "id": "1PwkH-xKPlidrCTdtQ0yoHoLoteM6xoOq",
+      "bytes": 11227,
+      "sha256": "d95f79c34e98272c81325dc1bbfd26c0faef258cb326148c94eb753f46eede8d",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/arkansas/stats.json",
+      "id": "1-varb_tt8duVl0-auHY1I-DbPsoZm6io",
+      "bytes": 942,
+      "sha256": "b989b5c5eb5819923abf722eda6fc40e6a6f078c0f22156c1ea0eef933b48e33",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/colorado/milestones.json",
+      "id": "1hI_B2KaKYz-j62jEiSLVeCu3bQt9GilY",
+      "bytes": 77626,
+      "sha256": "5e8190e8d80560140827cbcf14cc51c9ada2a46e6b2a7e27fbdb3e19bef6e47a",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/colorado/openings.json",
+      "id": "1DULQssy5QV5type6c0gT5flR7K4Rq3yU",
+      "bytes": 97,
+      "sha256": "87681eccd158983279678f70cb132eaa1f283fd6cc0409554cd956d8851944c8",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/colorado/poi.json",
+      "id": "1igbPhJGPj7i6cwJDRkoAkQyR2DtWtVdC",
+      "bytes": 80429,
+      "sha256": "5dd634c994320874a0cdd9e51a365dfc4609c1503f907204ed22e2365f1f981b",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/colorado/stats.json",
+      "id": "1dmQA9STT0xmE7yIpYS2sV-u4NA3BjaeW",
+      "bytes": 943,
+      "sha256": "063a005844a7f8d57dffa6382d9dcc64136a78e6fffb700f2271773297d70a17",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/connecticut/milestones.json",
+      "id": "1OhGDud0KUdPdGp0bbwVUKXF1MAjhyYca",
+      "bytes": 103,
+      "sha256": "d14e6413b5d7e8e78ac737f209cbe22891b63531a88eae27b72f5086c31bd960",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/connecticut/openings.json",
+      "id": "1tor1WDA3CG36KseQCQ_6J9wKko-c0lRp",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/connecticut/poi.json",
+      "id": "1gvDWVuLGyy9lKRu7r9vBhEp5fGxaL5pF",
+      "bytes": 157,
+      "sha256": "41eedff6e80d56bdeb7355c50d49f09dab5edbda3faebea741228be2cd967e51",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/connecticut/stats.json",
+      "id": "1LalS_GVBwnuILezS8AxP6V7NtWtXuS8k",
+      "bytes": 945,
+      "sha256": "f68c356c38cbc54c7fd0e95b6d5664903788dd9288ffb2bff2603d611cb0b953",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/delaware/milestones.json",
+      "id": "1FE-DAWbEAvjTBGShYos8hk2_5amnHMXK",
+      "bytes": 314,
+      "sha256": "1aca73840bbce63885a4b5ea74262bafeae23a3630eee0bcf1b38bdc6491a02c",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/delaware/openings.json",
+      "id": "1Ke3w7Sfy57cqYMK9A-Um1WoUI8JmUTkU",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/delaware/poi.json",
+      "id": "1tVj3rP_QvDxXZsT4ljnLWiVdr3uacOur",
+      "bytes": 365,
+      "sha256": "10c729e3fc05fa0a68d3301e8877575c659fc98d26cf1e868d07a713871a3227",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/delaware/stats.json",
+      "id": "1Gh4aDQ7iyemeiQIWe3WUXwY7JtaWabYh",
+      "bytes": 935,
+      "sha256": "6a09379dd712344b649a87bc0821b06dca8448ae22373f1fcb60f6c4a6a00bf4",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/district-of-columbia/milestones.json",
+      "id": "1I1KDx_Zff2M52qEVrJFMHpJobwldjN7x",
+      "bytes": 525,
+      "sha256": "7c88d636235bb7c088856f45b8717d5a9282e91c439cf1fd7505382561bbff3e",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/district-of-columbia/openings.json",
+      "id": "1lhvkxu8zRU_wD9AhdM-dUfFY83CKyDDT",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/district-of-columbia/poi.json",
+      "id": "18RDJdF3UdLGlPa137tLaTCWwpAbnstFd",
+      "bytes": 596,
+      "sha256": "24d311ed09ea8d2dc9dfe79338355ea335261af52890260c041a724c76e37272",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/district-of-columbia/stats.json",
+      "id": "1YoYVQL8hReRqyNJWFmM0Xy_u2Ok6P9DT",
+      "bytes": 948,
+      "sha256": "5d40c190263961c092a1c15323c9f5836b5b2992037e941a64cf272d8d40e1ca",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/illinois/milestones.json",
+      "id": "1NCYmObRhfMXVYsddkbXfXLGLX7m3Nt4r",
+      "bytes": 57034,
+      "sha256": "219f8f97292e0aca466e400275f20e5eb6b139d9c2ee29274ecd931e1ba5dbdc",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/illinois/openings.json",
+      "id": "12O_WqQz77Yb7N1fpnIKrgPzmj1I7Gc5g",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/illinois/poi.json",
+      "id": "1uNHsvSG4r_-YGcGuqqTTidhr4pG12h5z",
+      "bytes": 57315,
+      "sha256": "5ba51c0e46bfe8a758ea47be93d0afef5bd4106e63ad16a7ae36c197f998eb63",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/illinois/stats.json",
+      "id": "1H-FfZrNfpczi9Uh_GdN2qqwkSefApTWa",
+      "bytes": 436,
+      "sha256": "3fb13a2bf5eaa07ca3b510e7f6e623ad40075ff45868a3cea438ea0e9fa22d30",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/indiana/milestones.json",
+      "id": "1sPbQHkC1DVj16XsWQyKbFvpHtPuef5tY",
+      "bytes": 5804,
+      "sha256": "f8fe16478478ca1267aaf6345b41cb8b604445ce85dee9cf2d96c9d3eff1cc07",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/indiana/openings.json",
+      "id": "1-jItxajKQCf_dpHKdqxYkmJ8_UW5RdHR",
+      "bytes": 191,
+      "sha256": "2e36606dd0c70eaca5eb72bc2045bf95972089190a3a22eb29dd3a49d846feed",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/indiana/poi.json",
+      "id": "1oGhFxQZuGhUw71G4sNlLOOCT3G3zCm-y",
+      "bytes": 6059,
+      "sha256": "7f9047893488d3ff05ee2b7dc056191026d17f475a5444e15915204e894148f7",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/indiana/stats.json",
+      "id": "1DeheOn6FXNLH6VohoIav402-vLaHTiAv",
+      "bytes": 941,
+      "sha256": "5d1b3472fd316bbb37fac89def41a2609b36d657ddcb953d717c78a8cf96329a",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/iowa/milestones.json",
+      "id": "1lwmcaDA7jWxe7K1VDYjcJG2g2pk6Lkp6",
+      "bytes": 631,
+      "sha256": "d99faaf6c28a737ea8c8a7231377cc66f8a67e0a8ea233222cc742d02e4a73df",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/iowa/openings.json",
+      "id": "1zOABkqkMlZQaIIq10uBz1pYwJk0LY3HE",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/iowa/poi.json",
+      "id": "1HPYUaHGBN8rKiA2vhfI0K0vXlXoqwa7F",
+      "bytes": 687,
+      "sha256": "edde296b44faaed207f1cab64a571013303874b4024688e724acd1bf2217b532",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/iowa/stats.json",
+      "id": "1i65bLpfI2IK8Wt0gkSJfjyuWlUy5GcRu",
+      "bytes": 935,
+      "sha256": "5469c2b146bd7ef149ff99e149eeba7c072d75e91c9e73de2d2ef221c1fd61cd",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/kentucky/milestones.json",
+      "id": "1sbJ1gEaaoCEtpqIsrIhH3satplm09o54",
+      "bytes": 635,
+      "sha256": "e5f8bc056c51ba798ab22318d3b5f80ce3e85a2c051b9ea8efd34ff796654b20",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/kentucky/openings.json",
+      "id": "1T8H7G8EnQr9-VbiNap1GZ43u-2lCHLSo",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/kentucky/poi.json",
+      "id": "1D-dJjRGfox9FEilAvBtKdnrK2XgtWw1Z",
+      "bytes": 690,
+      "sha256": "bf6251079667a9e850fd726d948f8cc9a1a4452cf85a24bfa1d91b27e1f678f4",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/kentucky/stats.json",
+      "id": "11oLPnJF-8Pfd8tG_yvC_LRCxA8qk9ZRF",
+      "bytes": 941,
+      "sha256": "691636d86ab50521bef478112503d0eb68c5cc4e2a03d1f3e2c0aa51ce2d7aec",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/maine/milestones.json",
+      "id": "12XovTUDVfEWUBesRM7FuLE7SJ0P_ejwz",
+      "bytes": 107,
+      "sha256": "a50157c8d8761bdeef112a5daa1cdbefb451bf1e28b4bfa70095967b8e0480b1",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/maine/openings.json",
+      "id": "1DlBMJwi7AWnGyveGeokIB-png4ly53v3",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/maine/poi.json",
+      "id": "1N1WBCrL4OZ3gGcbDNlQ8IN1S01Fxg5-5",
+      "bytes": 154,
+      "sha256": "78036be51003fd99da00287489d7a4fab85e3382112b576a9053a1e61dbdf1de",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/maine/stats.json",
+      "id": "1kCGBajPNDRxSqGRvZ9YHwEYf8Q7VEtiY",
+      "bytes": 936,
+      "sha256": "9644041a6e30453cf1d13ddb5ff3502fa79109f6e970bf3b7f4b64b4c5252e95",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/maryland/milestones.json",
+      "id": "1izS-CEvOhptVpD8fY8vBf_JoFZsh75XD",
+      "bytes": 12544,
+      "sha256": "25933f658852fc91264de33940e15497feb46253358d4865e0a1e1746220b3af",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/maryland/openings.json",
+      "id": "1P9wle6wmTeBVwum2VNdZ3nG7evOeemiK",
+      "bytes": 97,
+      "sha256": "931ee85f234fe588bf7778ac6bf1e1f05af8a7f3c3aecaae6dfa9d1e053c5030",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/maryland/poi.json",
+      "id": "1lHfYda-3d7D_9wxJ7ipoxz0ljTufwsiT",
+      "bytes": 12775,
+      "sha256": "d3dcab0edc338b8cc92a5cc121d231dfcd6f686b74fc09312249e3391470f66b",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/maryland/stats.json",
+      "id": "1aIaX8clcE_vPD0nI3uoXPsDqU0dGNfzR",
+      "bytes": 943,
+      "sha256": "9247c7de033f90d38bb92f0c170b1500caca01e2885aa097a31f3a0716bd78d8",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/massachusetts/milestones.json",
+      "id": "1OnwutNapTzN_hnCZGbTzTZ6NAbLZOZuz",
+      "bytes": 3685,
+      "sha256": "8ca4c5fbe94e82b183062b676ec817e12241aef60f9a6754a5482e5a113cb5fd",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/massachusetts/openings.json",
+      "id": "1ixbatPdYE-7u6st8tcuM4oB1zkl0j1wT",
+      "bytes": 97,
+      "sha256": "77bc4c152b7608ff23d5869e19c4549ddb1ff964d075c95a13f4e8f86b532077",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/massachusetts/poi.json",
+      "id": "1hftqVP_R95ngHlrqQuT_kDYZZ0HKxzlX",
+      "bytes": 3917,
+      "sha256": "4a74a9277bc280b1ada5c5e2a66dc72175b8587915f8b34b163fb171c7e8e022",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/massachusetts/stats.json",
+      "id": "1zp4CBVm-kq8RjwoYXiMpmGvnm-Ktfjpd",
+      "bytes": 946,
+      "sha256": "d660a94d2411e1a65417500d4bfd8cb95ee12f323139bed8f957c82bd6bc01e1",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/michigan/milestones.json",
+      "id": "1sGX_THPizSFeE4PTJGLF0E-mG9hDmY2-",
+      "bytes": 29011,
+      "sha256": "7fa0c8ae28df0e20a33c20694ad3364d4e7da81ca6fd23b79d964056428f9630",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/michigan/openings.json",
+      "id": "1pwkF05JvIiKtHZJZ8C4ATqT-b8mjghnV",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/michigan/poi.json",
+      "id": "1gJpiIA9IHajO75F3zBKaeJEGZ68WndWS",
+      "bytes": 28694,
+      "sha256": "c4630953ae3291751f0d3fedb4ba2a4a8386e9bc73687dad021fcb0f21686ef2",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/michigan/stats.json",
+      "id": "1GF8g13yCPpK5poonvtIEm0gpgN8u1IAs",
+      "bytes": 941,
+      "sha256": "ba8d3aa55a03eb48425c1ee3957885ef4294b198c7b88a8c577099b8228b0438",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/mississippi/milestones.json",
+      "id": "18muy9GfxpMRs-jffF6wrvwQtHzLYg2Nw",
+      "bytes": 110,
+      "sha256": "42d08f0d413e731ef2f5f51ff80c988f553d3f1863b0b59709fc5a53e02078ab",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/mississippi/openings.json",
+      "id": "1OajRyhbEtRZOyE0Eka7VPrgOt1cGPmrw",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/mississippi/poi.json",
+      "id": "1qpk6MB42KEf39cPDks2uFsMlsuaVHzKF",
+      "bytes": 169,
+      "sha256": "996a8c61742c4e5e62adeb08044be18c7b4f7789b319b7924b91b5425768c4b6",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/mississippi/stats.json",
+      "id": "1cvS-Th_ENfQxuml3bnmdBiRlW3onKIZ1",
+      "bytes": 942,
+      "sha256": "a04321cb31c67236c4fbf88446b80b594ec60b9ac5801dbf7a5cd7dad00d7fa7",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/nebraska/milestones.json",
+      "id": "1WCOHTQSQ7vJ6Un2bDDSGyTazNrqG996p",
+      "bytes": 536,
+      "sha256": "c701a70cc34235b2a4595842a06f593008186263f3a53a85eee3870d9ec90fa5",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/nebraska/openings.json",
+      "id": "1bywPWjlp-9YjzE68iQ5Ftgph0qL15Ph9",
+      "bytes": 861,
+      "sha256": "89300fcf334755782e6469239d6d2939c684f52a046112ca67baa49ac5f325b9",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/nebraska/poi.json",
+      "id": "1nR9Gd_cIFLbjQOOqjc4i46RgQ9j3Tx9V",
+      "bytes": 1520,
+      "sha256": "f36f34128da9dbfe74228718fcd0d3d7fec0f7c5c4da568ce879fea7787b7fc7",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/nebraska/stats.json",
+      "id": "1yczblmocUTAsRyRjNZY7umQEwCbRqq1k",
+      "bytes": 940,
+      "sha256": "2270dc6fea5b66fae1616b1d31475bd684f8e09d6b424282857a4ea54080dbe1",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/new-hampshire/milestones.json",
+      "id": "1xhRh1uVQ2EWY6IdFPJaAOMvYqbqwgDCJ",
+      "bytes": 8544,
+      "sha256": "37729afe60fcec4c8c5744d493437304439e1e1ee7145d0cdc05ee8f4eeea8ed",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/new-hampshire/openings.json",
+      "id": "12R3i9DiYp7uL6sUj4_a_iThcYQ5cBuFI",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/new-hampshire/poi.json",
+      "id": "1kzjbgPPZ7z5dMMR32sHg5xWSNd2Y-TWe",
+      "bytes": 8686,
+      "sha256": "83c1f0bdf643f3d4e51b0a614902cf62b53c7ced61100bf4dab0e6d01cd37d22",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/new-hampshire/stats.json",
+      "id": "1375eVQwgq763uxWU0wkOsj6iohOQUhCZ",
+      "bytes": 941,
+      "sha256": "a51101c3f3d9a8beaa03a276aff25d7b2c984b6f09621285e56ca06e325bfc4f",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/new-jersey/milestones.json",
+      "id": "105st6Yxx71V8lqLkbLBLKRHHD4EBBuhx",
+      "bytes": 11487,
+      "sha256": "4f65400937ff6f2211078805d4bc5e9aed16489951f3c882bd1e1ad71107b80e",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/new-jersey/openings.json",
+      "id": "1uocRTBlG7OytDWeE-oGejk0comvl3baa",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/new-jersey/poi.json",
+      "id": "1I3DEE2bgHqJJy7wnF4Ju0fxR6dmMnESD",
+      "bytes": 11442,
+      "sha256": "edc2607fa6d2c75d58e12d27e02335ace19ae8e912f8cfba9e49526c433f08df",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/new-jersey/stats.json",
+      "id": "1r5bln-4i9WBSpbU4lS016BAlsJF9lirz",
+      "bytes": 945,
+      "sha256": "bb0ae0cd2937d63214aed7bd086c1912ff8e83783fc31f0ef7a61af3bad06c28",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/new-york/milestones.json",
+      "id": "1oeXoLESYB2ZBEOeVc3MZwj2_rIvfHMuy",
+      "bytes": 12380,
+      "sha256": "b2d84406722cdcd998e6d05fa1ae057b74ffa2af6c8adf55145cc2bee14aaaa5",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/new-york/openings.json",
+      "id": "1z1zoGs-3t9Rh4jjQXASbMwRVYghTmZHz",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/new-york/poi.json",
+      "id": "1WygHeMV0VSy2FFmEabwSGpmQiqDAe4zp",
+      "bytes": 11089,
+      "sha256": "66639c1e165bd0849497babdcc500d7928b2816419e73ccf59976a233c384ce8",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/new-york/stats.json",
+      "id": "144wy6RRc0aFcvIGdAvxeB8uMEN1ak2o0",
+      "bytes": 742,
+      "sha256": "c1ed57b47c577ac83f90e81fd107067d852e9a509ff0cbf8da31e5fc42b76da3",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/north-carolina/milestones.json",
+      "id": "15lXuO_P5cln2tG2jU0_h7_GpkXtS1Fnr",
+      "bytes": 18910,
+      "sha256": "876d4d45ef18fb888c94be50ae8d6ddf4fb6ede714c9000b37e804d805613acb",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/north-carolina/openings.json",
+      "id": "1d2bq0H7IU0x1Gxinb78YPrF12kRnkZ8L",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/north-carolina/poi.json",
+      "id": "10MadZPZiBKi-lvAE6fNwnljb7w2caE4Q",
+      "bytes": 16904,
+      "sha256": "3f6c482842d845618444571c1dea15b4dcd6ead104eee0b481a4273336231d58",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/north-carolina/stats.json",
+      "id": "1SjhQSsbgG5eW72KBcXtzsY7wa1Icadhs",
+      "bytes": 749,
+      "sha256": "743cedadd3082440d0da062d2a937711727bfe1248caaab86c3fb5b1c4d7317a",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/north-dakota/milestones.json",
+      "id": "1kutftqAJp9csSuYZbGFXoKs-hGVRgURj",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/north-dakota/openings.json",
+      "id": "10cbKVsuBTnXmA-jZsXIv_KaxR8FNR3zZ",
+      "bytes": 97,
+      "sha256": "a9d3325df4b5564d31621f97bab33b603bbd2179a69341fd2d5d790a73126450",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/north-dakota/poi.json",
+      "id": "1Zq2n-RbcHtyhEeDhwOE8hy2z4LFEhfHz",
+      "bytes": 157,
+      "sha256": "605ea00275d5861c921933e98baca420efefe02e8b9424663e6ec4e0191611ef",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/north-dakota/stats.json",
+      "id": "1IR283vMiDasvwcXLdwhkLtzx6eGQNgeT",
+      "bytes": 941,
+      "sha256": "36b58b4aacc3d62915fc37a0be6b87e2de1fccf3bfcd45145bb54cf4627e45d3",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/ohio/milestones.json",
+      "id": "1B2Y0_tYhG3CPSGxoeu9ahHjzv_3pVMOC",
+      "bytes": 42776,
+      "sha256": "9312918acc8c8d3dca77f50cdc3386400d6c75676de353328d599e431b179d46",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/ohio/openings.json",
+      "id": "1ZctXmKuHEaNoi9omHGro6ZZSMtzutG1S",
+      "bytes": 428,
+      "sha256": "1133d0135d65ac60ee04dd9dada52f603fb4b85b48d0404aff4380ab0d23a843",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/ohio/poi.json",
+      "id": "15T1RA_DfiwBaycG6nJGlA3yd6XlaHdkj",
+      "bytes": 38830,
+      "sha256": "f1025ca8035c418ec7b3052fe9605d7bacb364c1583debe9add3fe4c52e810fa",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/ohio/stats.json",
+      "id": "1c_vY0TMVr0aVtn9mhk7YZvK64lYCxMzf",
+      "bytes": 739,
+      "sha256": "ac0aa2b96874561ba0cca9aab602cf005284c2b862ce3824478424c0a691db6c",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/pennsylvania/milestones.json",
+      "id": "1b7SfdaUDZwPyBmsHoXfAf9jkaZi_oCrf",
+      "bytes": 27067,
+      "sha256": "f96a00533781e11a22277c2177afc1e895463e761231cfc9e1806351e45e0cb6",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/pennsylvania/openings.json",
+      "id": "1GwB5tgiFgTLoMRnd8e91sw6U1qfnGb_1",
+      "bytes": 1538,
+      "sha256": "328114e1fe1d30b6ac9360d4c56b8ee5bdc64703876ae0b33ced93cd8836ea02",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/pennsylvania/poi.json",
+      "id": "1QVyKAyaKk2q-fqaFFKATaLLkrSZeOfRf",
+      "bytes": 25610,
+      "sha256": "b39620ddcc0f8bad150d7ba701b8cdbfd1c65e2c59d9d79e2f42c324639c4ec6",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/pennsylvania/stats.json",
+      "id": "10ti3az8ptWzqQHJ1aAM8850sSLdYb-w6",
+      "bytes": 748,
+      "sha256": "1cb6987310544dc745726c9cbb23dd2ef543ddf374f5eda7f851c9050631dd5e",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/pipeline-log.jsonl",
+      "id": "1vzciPH2-DP5jpSRlOPYOfyWGTSmW3VJM",
+      "bytes": 18170,
+      "sha256": "bfeb1e79f57e792891401f2299dbf3d00a7065066e8b26f1e1375929eb1112f0",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/rhode-island/milestones.json",
+      "id": "1TwDrTraAmy9PqiOf43oGTDsx-rApH79y",
+      "bytes": 107,
+      "sha256": "ff53954306a4e6edf8f19c5720a7d5af03944bb022b3ce185325701b2f49ecf5",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/rhode-island/openings.json",
+      "id": "1j2QjCPeIWxp6YGHkb3J3g_HJDUK2KAPR",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/rhode-island/poi.json",
+      "id": "1GVuij3KtebGEm-SpfT0by_NCWHKujOKR",
+      "bytes": 162,
+      "sha256": "6c239ca40d34dc48bdb24246e32e416e04a668f51ff83e6f130588a57e02ca76",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/rhode-island/stats.json",
+      "id": "1C7hm9z4oWI_LKeXBaIClheoL3DrFd1ma",
+      "bytes": 939,
+      "sha256": "64988585afadbeaa773ccd8db57b92c16ce473c3807a12f44b6dc3ad834adc23",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/south-carolina/milestones.json",
+      "id": "1w1jD03lSaZjvo9-JrNl4B16Sf9TzDoE9",
+      "bytes": 871,
+      "sha256": "1812dfd8437db259cde7000a3291ca3419deeea2070c5536f249a523ed38d0ab",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/south-carolina/openings.json",
+      "id": "1bLGgl0QcDaGb4upAzXjpqzrF1uyAjpnY",
+      "bytes": 103,
+      "sha256": "f01f6be3cec2cf90a085db02cb8d47fd93c5d5f66b36f473c2697da824311b66",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/south-carolina/poi.json",
+      "id": "13svjnTZ6LxWBGb_YH392tLlQs1h0BZX2",
+      "bytes": 1047,
+      "sha256": "d632f5134a08804b76069e7b710ced5b144237fb2ae9b783e21359ce86c412f3",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/south-carolina/stats.json",
+      "id": "1jRhswmus4-N2R5EfVeUrwiyX8SuXmR4p",
+      "bytes": 947,
+      "sha256": "027adefa5efdd7bdd7e8eddb1c31d05aee14b3cd202e430a1b14828e62dace6c",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/south-dakota/milestones.json",
+      "id": "16biOO-gO7Te-G-1yJeTyLw96CsAeZMuQ",
+      "bytes": 630,
+      "sha256": "f1fc13542a6d2866da5bbc43dd2ba380df16c072db27c56e3a4ad264d3a79f3f",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/south-dakota/openings.json",
+      "id": "1ipqPH0UOdq8szPauHjOyahMAjNeoaCjR",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/south-dakota/poi.json",
+      "id": "13uVeQJbbjE7Wq45oFftsflL_wtg3l5qv",
+      "bytes": 698,
+      "sha256": "914da5393a126a13b50184cbdb3a43906daf7d3aa286cd7579e07dc931620d1b",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/south-dakota/stats.json",
+      "id": "1fQxNhIuM9-99Bv9fA_LUGr365ayMjkiy",
+      "bytes": 938,
+      "sha256": "cbacb957c85c7d800bf51a282eb58bb4a3ccd9d41a01c611e896db46ed2126f7",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/tennessee/milestones.json",
+      "id": "1xauF0KnLULOycgLZKvdjRsBVPgmn7jEE",
+      "bytes": 16509,
+      "sha256": "812cf631b04ce8729a2f763d83061025cd5d3e744e7b47a42526cda1291f01e5",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/tennessee/openings.json",
+      "id": "1aNz8-kqrG1yyJbP0q5tG2pEvaZ-onwo0",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/tennessee/poi.json",
+      "id": "1i889VpVCM7z-JNLGwgbRbZLD5iqxokBJ",
+      "bytes": 16845,
+      "sha256": "08d6d1f92bc925e5f47ee7315c4e601d8233980f80ae1fef1dc102441ea36e9c",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/tennessee/stats.json",
+      "id": "1X8mh3Bb_AMraZbN_kiZHDWa9HVj-cP73",
+      "bytes": 437,
+      "sha256": "96198db5a59a252e835d0ffa7f9491e305656b6a534f984991917eb5d990011b",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/utah/milestones.json",
+      "id": "1dMYdv4kmzZI1MJp5Ax0zlVXHkLJwvlnH",
+      "bytes": 31478,
+      "sha256": "246519be5f0313257129470ea76ce31c08653396123a483e2a9def672ba9d950",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/utah/openings.json",
+      "id": "1jqK8-8oIYj4F9NVorbWSE5OlTOao1a4K",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/utah/poi.json",
+      "id": "1Fz5Vv-sTPLT5pay2F7fhFXG2TR4vA7BS",
+      "bytes": 31994,
+      "sha256": "c1f5762de26057a459b5b4de97198ebfabc45ebf10dd607a36f506aa00e1d418",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/utah/stats.json",
+      "id": "161_cW6Q0vVo4gttURtKF-vuqfhhHw1hl",
+      "bytes": 938,
+      "sha256": "4d87bb9ec4b78a3dfa03c02c5322c98fc142c29a91d5ab6cd896bdc0ac464bcd",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/vermont/milestones.json",
+      "id": "1y5hC_Z1Tprxl3JTgkvZfvGiwCZ3xTILB",
+      "bytes": 657,
+      "sha256": "a835700ac47f070117dcf19618bc51f625c6ab0d3a035972534bfa1c7c7fdf50",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/vermont/openings.json",
+      "id": "1CTe3dAWLxSp8hW6TyIjdoTZtzhU3-2QA",
+      "bytes": 95,
+      "sha256": "876f83803a7e77b3d7aed35733c918f05c41973d55df88506a8a4c96f8ee85e9",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/vermont/poi.json",
+      "id": "1TfpzruVUKHQ4m2otmS6nE5wd74UNldh6",
+      "bytes": 816,
+      "sha256": "eb33e01e44a980601923f34ffd55cac554f51f6f914d043cb5f43a143e7fcbf6",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/vermont/stats.json",
+      "id": "1q_hwIA43XlhoLJqIrG1xvVoURra4Otnp",
+      "bytes": 937,
+      "sha256": "a763e7c575d4aaf59fb434bd17a641c3cfd03759448d679a7774f11913ed10ed",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/virginia/milestones.json",
+      "id": "1t_1JuXOHaNijO_Wn3MAXFcaABcgRi9JH",
+      "bytes": 209203,
+      "sha256": "a333d72169aae3405023d443ca2004849006a0ef303b5f94168bdee503956810",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/virginia/openings.json",
+      "id": "1LY2lLYhwZp4Pve0m-ZI1tCLUe38E-O4z",
+      "bytes": 191,
+      "sha256": "7bd2a589b23e171d28cad643454fbe34d8e85b55940be300cced5ba31b941613",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/virginia/poi.json",
+      "id": "12bYfkcVnxKJQOqLMGZFALvwahQHkB7Yu",
+      "bytes": 208514,
+      "sha256": "2f44fda9b40bbff69ad99f51beeafc5745a7d2431bb77bbdac6bbb501c34851a",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/virginia/stats.json",
+      "id": "1Ac0ZQ342a7KXn6GakvwZCNGOMbJtgb9D",
+      "bytes": 945,
+      "sha256": "f99570ef8f866fd0570f397be1f147339edf758fc367f5643dc6d4a186c510c5",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/west-virginia/milestones.json",
+      "id": "1DxwQJJyf2rZ7ltpUqjeS-L1wGyGqeNPN",
+      "bytes": 6923,
+      "sha256": "80e4a2cbfb2ee40a8dc187963f70f003e523bc47a87e39d6ac2924722efa5ed1",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/west-virginia/openings.json",
+      "id": "1ktTbpY7YpZ7OjfE-KYAQmEnjP11aodxC",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/west-virginia/poi.json",
+      "id": "1ZEA93d8HscMZ_YfMFhxkr084wsx_84TP",
+      "bytes": 6992,
+      "sha256": "3471577241ddd67d51d90323f3c059a291ba86caaad9ff03f2643bd57b52e9f6",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/west-virginia/stats.json",
+      "id": "1YydcTXabq1buc5iXypv_IAEXkQZgsc_2",
+      "bytes": 943,
+      "sha256": "b5609f32889c09ac0ce80bc396fa84e35b4496841338261a835ad52e00233dcc",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/wyoming/milestones.json",
+      "id": "15Y8b0AnbnrzlPCUEDfzgR_X331PTHaxO",
+      "bytes": 12781,
+      "sha256": "3853ea9a3bfc8764f9042db1e5fd1521404c7dcc89aa6f3a8dffef40c01e76db",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/wyoming/openings.json",
+      "id": "1VcLD04MKD543HCBXhmK3o773TTYhshdF",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/wyoming/poi.json",
+      "id": "1y53NpatSd3ZwN8jMa9-6ciQ_YJINKBGg",
+      "bytes": 13034,
+      "sha256": "787ccec2288c47f7f2420a051be0291d29738ce2358ea02086e4516b493983c5",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "data/geofabrik/wyoming/stats.json",
+      "id": "18k64eNpKUZWD7M-UBq89_yncgk5-2VAI",
+      "bytes": 937,
+      "sha256": "409bb6be774e78f9f185b448b5f697fa8eece2798c0691e331e27d5c73ec049a",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/DATA_SOURCES.md",
+      "id": "1tRItB4w31f4IBzMsgPqQoR2JRQDn15Xc",
+      "bytes": 12718,
+      "sha256": "f585408ecb4000f5d92741b899b2852355591beeac622e5f18f6f47127ffadbd",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/FEATURE_LEDGER.md",
+      "id": "1xbdYdut_Frt24HQDSSYTowWgakkDo9IM",
+      "bytes": 33479,
+      "sha256": "ab82c22b3ac59c6b7540032e66f6527462c68da82c8d9426385107ea821db3a8",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/FEATURE_LEDGER_EXTRA.md",
+      "id": "1CLVy2OGHddbFSMpRt9zYE_LRo1QyMDMh",
+      "bytes": 3919,
+      "sha256": "128dba1f2b3b00c2ce0f85449ef1543b21db38dde3ab817d21b05b13f19d6244",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/REFERENCE_FEATURE_LEDGER.md",
+      "id": "1NevJjte5kh5GRb2dNZ5XwNjqX58ZF0CF",
+      "bytes": 15111,
+      "sha256": "1485753f2daa01f71ac9fd54672dde5c62288c649cc333a93360975215610e4b",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/REFERENCE_FEATURE_LEDGER_IMPORTED.md",
+      "id": "1JUJDFsA1MODrBQry9RiYyfh3GY0JeUco",
+      "bytes": 17848,
+      "sha256": "6f65c3308faba4af9730e35d89fd5ab38cb4e132478a087758369eefe502d3b5",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/REFERENCE_HISTORY.md",
+      "id": "1IdgFfk4tV1GUyYwYqYijfkiuDKNEvZVv",
+      "bytes": 29052,
+      "sha256": "b1553b42101612d8aaefc796aaa6da3fb04ea142ac9f67e730d34f94efc30589",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/REFERENCE_IMPORT_src_docs_public_data_scripts.json",
+      "id": "1EyDbRSIhFr6F5SutPr1-XdDQvBIaFZEM",
+      "bytes": 117953,
+      "sha256": "90c08ef16436dcfe0df5a8737dbd7d6a8e6de0316027033975f1f02a0a78ef82",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/REFERENCE_TIGER_AUDIT.json",
+      "id": "1HTbIZQpi6RWd7TGVi7kYYZPIoMTGLLOz",
+      "bytes": 6816,
+      "sha256": "69d1063edd993675e5fb971ade5fae6618c5144d67ec7f5e0152de6fc27463e5",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/ROUTING.md",
+      "id": "1hx3HdiDd3IjXkG2pQQzjOEDWJS8RX86d",
+      "bytes": 15957,
+      "sha256": "bd00fa5e004550bbf354c0ffa76a91aaa55605ab818bc91300a637e888a5c931",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/TASK_LEDGER.md",
+      "id": "1wuvTRLZUibE_USGTp-rf5fw51LZ0ktT-",
+      "bytes": 35116,
+      "sha256": "5f8b60b2444a3babdcd3bbf5849f2d25504f5109d7c4638ef91167b6d75582ef",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/VERIFICATION.md",
+      "id": "1lvwGnpAB2lyxLvxAN2DNF3j0oh_vAzi7",
+      "bytes": 4961,
+      "sha256": "2236cac8ec93c928855911bbc650a4d7ac988f475a9761f6b223ca4a2e4ac783",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/WEATHER.md",
+      "id": "1sq4DFV0iPsDlG-FxbNupQ0EMVTE2V6ER",
+      "bytes": 5447,
+      "sha256": "02b9ed15b692cf7cf6df3067c6e45bda3187cda16827239751414852c24380c4",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/WORKSPACE_IMPORT.json",
+      "id": "1Fmrwj8ehCCjfzuTN2-I97rQxwLcv9lu2",
+      "bytes": 90706,
+      "sha256": "0bd3f40cb0ab2b56a36ccd79c72c3b943ce667057e3f8a1639e490d05f546fd4",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/WORKSPACE_VERIFICATION.md",
+      "id": "1NoIqIE4sR2M9t8VraYQjq37TQuhENS2S",
+      "bytes": 3181,
+      "sha256": "bd027c40faaf88da0569566f4a2f2a8a492e556a160c071545bc551d5c7c3e0d",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/asset-audit.json",
+      "id": "1VHh1opbrZJKOa08g3Tb2ZxkBgSrjQKYf",
+      "bytes": 6372,
+      "sha256": "f1d88baa1205e691b04c98c963d2688aa02d45d601115b877e800de071db7619",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/city-compression-receipt.json",
+      "id": "1bM6mtPpB3AL6cqnawPsdjqut8Y8YDFvv",
+      "bytes": 6240,
+      "sha256": "75cf74225f1581d13b92b000b3bef8fc6769b0960798ff2e71ad7504994e2e4e",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/compression-headroom-tiger.json",
+      "id": "1630jmkbh7XE06rq0pRs24-augtKMVAbF",
+      "bytes": 693,
+      "sha256": "a2266ca6ece690ca12adaa3b51e04fdb5760b15999a5ac969e47348cabf010ee",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/compression-headroom.json",
+      "id": "1SuKBgCV98G0dmA4Q8Mdds19IFTD41_h-",
+      "bytes": 264,
+      "sha256": "1ea0a6fdc6c40e1acff8056866a131349d5d4d115bdd0561df8b2df1dac683c6",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/excerpts-pending.json",
+      "id": "1RuwDIb7OpEEQ7kGtZiyuGHOWeS-2Bixj",
+      "bytes": 568,
+      "sha256": "b973867904be77c05ef72ee53490ac751731f4aa059a608e724f55c5ddc0a800",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/geo-pack-receipt.json",
+      "id": "1y1T7sr_kz7Gr7wAirMM6vf28t4g2AEXG",
+      "bytes": 3198,
+      "sha256": "6681ae3cb38ed20de0b64027cb73496303d8e6b8e937c7592058c650b5340424",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/golden-aerial-receipt.json",
+      "id": "1dNhuqdI79O4N0M_Q3LV8uvB-lUx_xopd",
+      "bytes": 13401,
+      "sha256": "05dc10828039f1bd348e0a81eb57c5bcb47a3e02a7e1bb5d6e4407649d0f03f9",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/lane-evidence.json",
+      "id": "1Ip8yYO7N1YSdFCMVS8vl_vNR9G24oTud",
+      "bytes": 1195,
+      "sha256": "f5a3112d3d58ccb204131a56d649e9e30f603e6c08dec677d8065c0902ed201b",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/prisec-compression-receipt.json",
+      "id": "1n0NazoFuY-VRUM3LtddXhFmUUgmjUjvG",
+      "bytes": 9008,
+      "sha256": "01d91c032234691a5528346cf558d625a46b1fd7954e297b91eaa8da65dc404c",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/recompress-receipt.json",
+      "id": "1Qzg5wAldlPLr-FgQNKthXDkfCwYEvbQW",
+      "bytes": 743,
+      "sha256": "bed8285d3d3f4420855e270a9561ca18a49ed5727e20da9ea31965d28a3225a9",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/reference-coverage-snapshot.json",
+      "id": "1Y2NpXCC3POP5KblEFugKfQ3QP1oPemiK",
+      "bytes": 92514,
+      "sha256": "592e5423848f64139526853d27ec6d0b80050f76873e2c59f370d2cf75162e9b",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/reference-drive-manifest.json",
+      "id": "1QCsq-vqg2FlQ-B5GWYCRXNyVvSdQCMXl",
+      "bytes": 55312,
+      "sha256": "f1722e9c04ca672cbd70c38cb7235a6b2c223a5e410e015f28667b695f1ca5ee",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/reference-neighborhood-catalog.json",
+      "id": "1MxpAGo86y8b3RLCYGmTl2R-Zc96LcD2m",
+      "bytes": 397685,
+      "sha256": "167e0a0340124e84266a0e0c5276f146e8339bd2a2d7ac535b14e6d544ac6966",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/reference-origin/App.tsx",
+      "id": "1Uh4bKVQRRmxQF8xjnmYhGxm5xHcirWU-",
+      "bytes": 706,
+      "sha256": "3d9524bd77f85394c31f91a1975fd0b0515c28f709305f43508735dc80c6b517",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/reference-origin/drive-tree.json",
+      "id": "1_G8zBYE4rLB0bY1wSUKkmdoWFY6sc7iB",
+      "bytes": 59476,
+      "sha256": "742cd8a878421b3d8d22f3e8c2c0b9e8318b3c617f353dafbdf17f944db46775",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/reference-origin/index.css",
+      "id": "1oJA2KPjHodhvUmIE3tYVz0Wjiv9oM9DA",
+      "bytes": 2157,
+      "sha256": "f018fff9b6751265b71d1ca5961c90ae91b98e770b5f8a407927af32cdff4262",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/reference-origin/index.html",
+      "id": "1IAZzmkxgy9gZoJTDKfVh98zU7yUIuOIY",
+      "bytes": 1484,
+      "sha256": "4efa97bc5af44416e64e74068bffe40406769f88ff807b53a36fe2208e68efe7",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/reference-origin/main.tsx",
+      "id": "1k3jOLo51QFUbKidGAQTErfOJt0LmQaRh",
+      "bytes": 230,
+      "sha256": "f268dc44f71240012de0cfb1569d8ac906265cccd45eb3a99059c1a663d2f830",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/reference-origin/package.json",
+      "id": "1CDTqNnReAIhzQkNAQfxIxbqHoh7bn1tN",
+      "bytes": 707,
+      "sha256": "7286f6005704ec199023d3f0c03d741dc7e781e36fe2513b0587fa6cf45b32ec",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/reference-origin/tsconfig.json",
+      "id": "1tFG3FBbYILsBlmLp192a9RvW9Hpzr6Uj",
+      "bytes": 698,
+      "sha256": "29dc5a0046a47a5e9b52dafd4349fc675a5b87f721fdb6c3487b52017cf4190f",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/reference-origin/vite.config.ts",
+      "id": "1m-PNph8MBcev2ZSP4vIkBdrH1ClXEzJI",
+      "bytes": 538,
+      "sha256": "18dd184b9091357fe23797ee047138e6af7663b59697ac45d6c3c219522db9fa",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/reference-unrecovered-scenes.json",
+      "id": "15di0Pj8f8gePDtyfWjcoumcQbqYAq9_j",
+      "bytes": 4624,
+      "sha256": "76de6a4c1e6392d1c4ef9f6f70c7b1ee3a251c2c05c793ecf789b5f759a5389e",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/shard-container-receipt.json",
+      "id": "1sk_MrKbYg6AnhIP83L117JlSPZcwmPS0",
+      "bytes": 24911,
+      "sha256": "8ef2c1d5aefa3f916875956ebcb275ea0dc22d323095b26ddb6b11ebe76da573",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/shard-rejects.json",
+      "id": "1qtyI6VR1s3AR6ce9YkF987nLxVXOGxIz",
+      "bytes": 79,
+      "sha256": "32d404f8b3f55d567a4f181e1bc56caf6f23b785ac0e4c840df5fe4e27c8dc9d",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/terrain-restoration.json",
+      "id": "1j7XKK6187zP08rWSnhih5OHTtVqaD0lt",
+      "bytes": 7342,
+      "sha256": "1a81181e7081a0b116e5ee479a034c6a5a6db515824725d8abd7bb85676fe5df",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/tiger-bundle-receipt.json",
+      "id": "1Z3Z9xylc1XtJTk70E1OdfdgWdtgC6Vec",
+      "bytes": 3938,
+      "sha256": "d844f1d46983db805a7aa6829990b52afb101bae1599a1d8d86bb3e792121825",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "docs/tiger-zopfli-receipt.json",
+      "id": "1XUN2g9mGXytVAxJZ4--AjWSJBmPw-am5",
+      "bytes": 380,
+      "sha256": "dda7d762a0afd74b078865c2372f3ce544a4d200b5a494bd0b6798b6f679ecda",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "drizzle.config.json",
+      "id": "1zHRzbf_sayKxarr1cJkTbgURmySAXHgn",
+      "bytes": 156,
+      "sha256": "cc44502003e85bb5258a3a5b59522c28238a052d0f19abcf14338c71474467b7",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "eslint.config.mjs",
+      "id": "1BtalFkGpP3RdYkeUU2lFP1mTHlHCDf5R",
+      "bytes": 365,
+      "sha256": "c971926abccc506da1532570c55a95d5298b606901c4801866a4862969c13302",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "next.config.ts",
+      "id": "1VlEvOS7nhVOFFmjCr43ZdFyMLgQbTOza",
+      "bytes": 1342,
+      "sha256": "49c437d30a83d601fd08e4849bf5db000527956031b9d604d5a84dc1fed8dfee",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "package.json",
+      "id": "1PnAfDwEXpjhUg6MPtK553k69498gbPsG",
+      "bytes": 971,
+      "sha256": "a01e04ca1b5ed9d3fe9bb3822ae523206d3f04f5f94bc2101102dfd7f59f00cc",
+      "workspaceDisposition": "Dependencies installed via npm; platform manifest retained."
+    },
+    {
+      "path": "postcss.config.mjs",
+      "id": "1x62Rqkw-ceOJI9gdcBJWnAQ9HZniS3pi",
+      "bytes": 108,
+      "sha256": "b8cd36495468ea54e029eb4b2e0e98f0feff6f95d6513e70db37a71c0e3bfba4",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "public/asset-audit.json",
+      "id": "1p3Mo9UiiCvrDcgArjHkK3FTF92GJ3-zZ",
+      "bytes": 5360,
+      "sha256": "d9331e0484fbedfdf08cf0acf03e531d0f47b1a0018d689cb97f7e7e61527079",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "public/city/index.json",
+      "id": "1eYQyixgHbqyoH_ky1YYDEACtZKPhGb6g",
+      "bytes": 9211,
+      "sha256": "486ca602f13bbeb6517c6a4f303459aff8a429ebcce94bc79faeba0452709aeb",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "public/city/rebuild-sources.json",
+      "id": "1MzcgrT6sAvdVmlDZjqvbdqdBjbqDis8o",
+      "bytes": 14275,
+      "sha256": "b7cf89c572d8a938e66de1ff4fc1757711a7a906047f2b90663848651ee3d441",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "public/continental-connectivity.json",
+      "id": "1QiDLcG0SQ-QIbJObF6E6cq2Zg8NXstd7",
+      "bytes": 57814,
+      "sha256": "c2490d16881640d2662bcabd1965eab7c9daecca82d66bb434d57ae896e3a1a3",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "public/coverage.json",
+      "id": "1dM8hraXDoVf8T3sXumi-sDfY9ubqnoaI",
+      "bytes": 83464,
+      "sha256": "ea9ecb7efe6d0798d3046c63ea26a7b4068df44f8510e1927210a1e2f05d0662",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "public/demo-tiles/index.json",
+      "id": "1sN1_few4IGA6pfLVYV3SU-qRLX7_WGPO",
+      "bytes": 1995,
+      "sha256": "119da21ff3614c97983a3d028ef30197bb92e3404dad2014d9a60c0b42f499b9",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "public/fonts/OFL.txt",
+      "id": "1QD3k61pG397YVB9lRpZCr_n2TteFCjed",
+      "bytes": 4387,
+      "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "public/hosted-assets.json",
+      "id": "1eQW-XR-_Xm7gp0sSDy4_2UBve0Br3FZ-",
+      "bytes": 11552,
+      "sha256": "4e368731ba01b83092713adcb01e7477ecb6dd464d2a19f17541cdb414653711",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "public/icon.svg",
+      "id": "1by9Svj36ddcuoQIDE57IRfFwm92qvkBo",
+      "bytes": 679,
+      "sha256": "0afb31a0595ac9cf0f155600aa36a18a7e73f08a833f36e658e6763aed48f189",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "public/manifest.webmanifest",
+      "id": "1Tms3dPepMK8E8rakkFZyGvZJhWHS68P1",
+      "bytes": 874,
+      "sha256": "f9a4ca2101b922cb373661dfb8c4c89b7056de45b6e5b90ef7350345304d64be",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "public/master-map.json",
+      "id": "1Luq9Yq19lIaSNY2GPmNNxC8AtB7j0tYX",
+      "bytes": 2503,
+      "sha256": "321a3c4c69f18d365cb131fe08ef1e1262bdf4c2e14fee74c4bab708bbb33242",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "public/neighborhood-demos.json",
+      "id": "14HI0g1HRi0KpfuELte0dJ1C4_iYDwbdN",
+      "bytes": 46471,
+      "sha256": "7b68599e69ccafca7c3b8eb5ebd643bd6c2d43186fd4c21602ef49aba98b42f6",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "public/neighborhoods.json",
+      "id": "1WJU4KNX0jSk5Y-2DqUvMz0IR_RFYRvds",
+      "bytes": 303850,
+      "sha256": "57428836cdeeead71b6632ef55f7480fd33d62cb0cab9a0da0451153cda739b9",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "public/packs/index.json",
+      "id": "1jLu8fJFIV35YgC7MPJfkrkVIC5zF2hDs",
+      "bytes": 1494,
+      "sha256": "a6a06c7eca92f351560dcb128250fa943e84ddac8dac4f4f41e640d32b13392c",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "public/persist-probe/written-at.txt",
+      "id": "1NWpYfYkyRWs9FxwekYGqLyADlPsWb4XJ",
+      "bytes": 28,
+      "sha256": "3abe445d2e3fb688d9dff9fd85efe6604274c29584152080ac6f3a3746c95a23",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "public/prisec/connectivity.json",
+      "id": "1OgQxaG0xCCN3yPLMRL89hFEgSm8-jCE2",
+      "bytes": 7904,
+      "sha256": "be77de9f7cecd3ff10cacde9eed77580698e87a3fb776d7c7a41ab833daf498d",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "public/prisec/index.json",
+      "id": "1nzYKCxqyNHqGnpubjSxsz6F2h_z9NSzO",
+      "bytes": 38150,
+      "sha256": "2db95ef78738635f6eb6234abce65289d3a19a45ad714561771b3a2165c4a787",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "public/raster-edge-model.js",
+      "id": "1-zmuqe9ohz3K3Kr628PO4R8GWplzA368",
+      "bytes": 183,
+      "sha256": "0b1af323c19b833a43ccea0c719b8ba339ac8d1564b817b8fc5d4226dbabf500",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "public/raster-gl-refine.js",
+      "id": "1xBSGzy5VoWQ178vJ_bks1IFthLHQm7AR",
+      "bytes": 6424,
+      "sha256": "7dc527a8d57d1011f7ea84e3b77a1902eee6d54148bafae8c0396e02ccc6a38f",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "public/raster-refine.worker.js",
+      "id": "1zHrZI8l09tNKzuTSBrxtRK4Dox9Pk3Nc",
+      "bytes": 9414,
+      "sha256": "c1f6d61c5588c5dde72ee4a73f81f7650fc184da5132d38666a91e1382b95e64",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "public/routing/index.json",
+      "id": "17SeBpCwAeqXcNvvsX7V6FvmUEdm6KVqi",
+      "bytes": 441085,
+      "sha256": "c68b5ebc01ee9a4076c3d5a52bc3f20a489ac21d78332dd3f7db2593e088e5a0",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "public/samples/moab-arches-advosm.json",
+      "id": "12vnRaFIb8fMfavwXdIXGkUSf307kgSix",
+      "bytes": 77468,
+      "sha256": "7315f86af3782651ff2a08b0e9f885abb8b5af39fc37ad2b05bcd2c4911818d4",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "public/scenes/index.json",
+      "id": "1SoePuMvzaH5-QdsKgfYHQ4vN1gs1A3G6",
+      "bytes": 562,
+      "sha256": "d5f55b41aa94852792367a6c58f62baed26ce1fcb21e8608613cacb988ec8bea",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "public/structure-cells/index.json",
+      "id": "19vn_zDpMuMDMgxzzWNM5vacPxUHpPFsR",
+      "bytes": 4828,
+      "sha256": "45ab27af47b83fc752f789e27ea251af71b4975bd64b4190bc3a84e203e2f3f9",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "public/studio-contours.svg",
+      "id": "1kipemTwysbYfyz9SduMP-HP3pY0dvjhG",
+      "bytes": 285323,
+      "sha256": "d97977f480d1e0312ae97de3e4ddad60457c0dabda1e5950b33d72e064251c88",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "public/sw.js",
+      "id": "1qCTIY4lZB-GYZpsXFXS35Sthahs-X194",
+      "bytes": 8076,
+      "sha256": "488bfdd0e55bd19204e36e6658e8c1cadcdd2ea1c2762adcdb7518ca9cebb70f",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "public/terrain/index.json",
+      "id": "1xYh5SzpnRgKufqBJITuHoqxHPMV6SO24",
+      "bytes": 18730,
+      "sha256": "f6fc8e5c48ba94b009dc6135755009483ed8699bdbd417c3a0ca81aaccf7c388",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "public/tiger/index.json",
+      "id": "1Xl4K0MHdFCmauVt9RclVyWXHjnr2J45l",
+      "bytes": 3225702,
+      "sha256": "7db568a304214d6b79b426dc54bc4b148023206426994e33e8a3008a461df6bd",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "public/tiger/national-audit.json",
+      "id": "1IV_hepta5yzcLACX7LEPwaPdroFpkBl0",
+      "bytes": 229,
+      "sha256": "117d100452fee333e6c3c7ca5106d47b5b4d9721f0507fe4dea58a799de1740e",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/audit-assets.mjs",
+      "id": "1lg-aBDDTk3UtzDEQgD4yqXUBpBCrc6iH",
+      "bytes": 7950,
+      "sha256": "c7ba5666bbf46f1d0f326fd177ba05dc1c1632f990f79c6322b8135eba51955c",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/audit-continental-connectivity.ts",
+      "id": "1TxDYpO_g_-EgXEXRHxp43ye0cx32cd9c",
+      "bytes": 26026,
+      "sha256": "1a2fba1511753c2f0dda7a7ea444224edd804429f43becc7988e6a9e7f4d2cf4",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/audit-metro-buildings.ts",
+      "id": "1lo155101r9h6InSHxFMHGOQtoESiO1_w",
+      "bytes": 2093,
+      "sha256": "849132fb399f5b11a3fffdacb3518505d44678b0b1eb9cb527ff91944ede028d",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/build-advosm-sectors.mjs",
+      "id": "1Il76LGhMiBUqPbMH7Q56TqBtYzZKSIq1",
+      "bytes": 20884,
+      "sha256": "a6d5c5c1ce74764af5279183817df6f9df12349725ad9007093410afa56db2f1",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/build-building-scenes.ts",
+      "id": "1ghsaRKBuGIvUOM6aQ1coD6QETL3mW3Wy",
+      "bytes": 8871,
+      "sha256": "c5c051608344ff5b6da75f059276159845609d7575ac354d6e0d7ccd1e490ed2",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/build-city-streets.mjs",
+      "id": "10DfWGWXAZPLNtAaYjgliV7-HCIShY90M",
+      "bytes": 11203,
+      "sha256": "3ebe228572a0bb4aebb07f3d3363afabfa83f239e80ce87e9063f8b32bb938e8",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/build-corridor-bounds.mjs",
+      "id": "1cXSvBAw4xFsK-iZp8aTOBCPHvkLqbUEw",
+      "bytes": 1564,
+      "sha256": "25e4c1893b7209dbe07d43119e75a4bb728d80b355875bd43d82b4ba4cb62de1",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/build-corridor-elevations.mjs",
+      "id": "1_OclMskvfZMDV0miicHjknY3ukBR-s8e",
+      "bytes": 8887,
+      "sha256": "976ef6062064db99c3674647c71dfbf847f2a77467a7a1589a4a69aeb2796095",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/build-corridor-geometries.mjs",
+      "id": "1fUgZKT-O8k09Rfbi01kPrlpfPUc98fDR",
+      "bytes": 11557,
+      "sha256": "800c9cae5a60128e23089b99a4034cb561107cf346a74bcd60d3f24d198c10f4",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/build-detailed-road-packs.ts",
+      "id": "1GoK1EndBH-q6ZYUpEshIDZbJWyKiJeC9",
+      "bytes": 16514,
+      "sha256": "090571fb2c885ff6e297726f04daffa8f2dd8ce30ba024c43051fa0ad14365b5",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/build-geodata.mjs",
+      "id": "1VPtr4wswMLlX50omd3La2sw7YXVusNes",
+      "bytes": 9206,
+      "sha256": "ab5a539a7e2d9ee0ebcee797912b98a91f190b896248080524d5e34f74f9fb8a",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/build-master-map.mjs",
+      "id": "1n1Iw5a8azOI-wbIa1YFjjqi63fmMaeN1",
+      "bytes": 5851,
+      "sha256": "e9cb0dd9cb433ca091b9a9b9f19f9db2b2c6649a97dcf4aff5e1f6f7d22365cd",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/build-na-natural.mjs",
+      "id": "1Q2ezeJAKvrzvtwOTGsL2pvj8dcHbrsKg",
+      "bytes": 9145,
+      "sha256": "ed8892fb4dd199d4d1e17e04cca3b9344cd2974f3ceb3b952c354e0bb166bbc7",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/build-na-roadnet.mjs",
+      "id": "1HDgZLMyNuTlGHQYqD5-11gpDgDkgUVAs",
+      "bytes": 26429,
+      "sha256": "b1ea887c6cb22b3aaf064ab608a07e3eacd49c3c81b5ed4ffbffa6242f98380b",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/build-nearby-pois.ts",
+      "id": "1rtMRfsHpHRYOxy29wy1ECvueiwkFraMA",
+      "bytes": 2333,
+      "sha256": "6d05237c450da2858404a680788111317278df93f864f762868da48c45795525",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/build-neighborhoods.py",
+      "id": "1zCAHWzzgOXBdsdC_uM_H3dMhkBKCZKcV",
+      "bytes": 40908,
+      "sha256": "276166f4df4135a3a8b506c68f64a65ddb880a0055ba9cafc615a7e522c0da79",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/build-structure-seeds.ts",
+      "id": "1V06Ffunvsp-QYxZ0hdyz4qsKvDwDsUFM",
+      "bytes": 2587,
+      "sha256": "3ef3e51ba6f1c39e6f3d00c0b21fde1f1a497bc5d0e5dbd9a9d67c33457df3f1",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/bundle-tiger-counties.mjs",
+      "id": "1HLADcTG4NUgU1_CfLWiy7vZ81zU8I7E6",
+      "bytes": 3819,
+      "sha256": "a74b4bcdd5955a660d2782ae68e496383c855c332d97db1cc00b0ebb1a12d765",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/collect-coverage-ledger.ts",
+      "id": "1Fi63TGm_juNle4yHoce2i0MdVSumAu4P",
+      "bytes": 1614,
+      "sha256": "15f809d121030fee5078a4622bc616f95d6f6369064df8811a462e567b24029c",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/compact-zopfli.py",
+      "id": "19lDknFkDtEeCmXwVVOCMPXRkrISDq16q",
+      "bytes": 679,
+      "sha256": "f23b1d211efd3add2e2afc7865579456124860b5bccfeb71eee433ac5a0c901a",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/compress-city-streets.mjs",
+      "id": "16bigfW_weTHsGID2jIcIqQpSU1TrzWXe",
+      "bytes": 1778,
+      "sha256": "b2540a31da987ce0c31fd6aeec73634e387e248f03e4d92703910681b9cf68f9",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/compress-tiger-tgr2.mjs",
+      "id": "1Mj8zfTo5LVk8Mnc10i4xgnFkYd2LsrWw",
+      "bytes": 3204,
+      "sha256": "2eea07b5a7a4eb30400a74de8383d03dda05c1674c77c7d9090914e1955a402c",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/expand-city-streets.mjs",
+      "id": "1_6J1ctuuZSNsDso86F5Cbm_EwxYRSnHd",
+      "bytes": 9326,
+      "sha256": "62c1ce93037e9f425eef7a7fd62cefa9d9a5738e354baa4b6de62ff9787082de",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/expand-continental-backbone.mjs",
+      "id": "1yIv4VNJ0Cv0bcDj3eEt5pzMIPZt8ZVoR",
+      "bytes": 11125,
+      "sha256": "21e5fdea801be38cd61aa9f589273935f82afcfe3bf4d534c788ba58f7c225f0",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/expand-county-catalog.py",
+      "id": "1msU5LZcY6UIZd6bbwQ9WI18VMKet40tJ",
+      "bytes": 3777,
+      "sha256": "10aa290abb649a279bde8a2feb48a80c03fb965cb76e9b73614b5a686713730d",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/expand-interstates-and-state-routes.mjs",
+      "id": "1d00JsPilnBTHjB_E6z2uJNF2hWn-2y1G",
+      "bytes": 11401,
+      "sha256": "4ca84fe6c8b5ad36c69b85397df9a938b61ecfaede0c99f8b9813f4a26258f28",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/expand-local-streets.mjs",
+      "id": "1kUcGJ_tJJr8okJ8TsDUGbSxw1--Ez17Z",
+      "bytes": 10082,
+      "sha256": "102c2d7799dd3fa3ff304067b76f2cab73d8c425bace231ca78e73090357ac6c",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/expand-metros.mjs",
+      "id": "1miJDyMsbrr1eikARGgj3q6uUIG6Jg16I",
+      "bytes": 12683,
+      "sha256": "7ffb2ad80cb9790db6ae7f607aadf1d42495fa20dec3e92fa4b7fe12045d03cc",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/fetch-sector-truth.mjs",
+      "id": "1RNDFuRCr3Pww-64NSn8JsNpuADZuNDBC",
+      "bytes": 8977,
+      "sha256": "4ca293206e0b52198f2df80c9f81285d55cecb88e9904739979f2510c63e8c94",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/field-ledger.mjs",
+      "id": "1Of_HbH6jSWNDZhm7P9kZ-KDtwHSOdpRw",
+      "bytes": 15953,
+      "sha256": "57542843b7ac8ac272c976a593a1511ce63a54f2c9e8a8523532874fc67f8009",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/geofabrik/build-address-pack.mjs",
+      "id": "1Duv_xc3MQXAJIBbhKG4OhuiSlF3Eo3mc",
+      "bytes": 6267,
+      "sha256": "0126387fa1f3e1014c25503662b52d7bbc06e59d2bde62d1fb34ab9449bb228f",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/geofabrik/build-graph.mjs",
+      "id": "1A9Td8MvYw0qNEu5rKKiBQ6cTmnTJWI_G",
+      "bytes": 20672,
+      "sha256": "da7597042c449694440039c65b85e18e23df1359a5781288bc4309a2b49200e5",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/geofabrik/build-residential-scenes.py",
+      "id": "1F2SZlxhtOHQBO4dNxeSMl9b9j4XsHFhl",
+      "bytes": 8267,
+      "sha256": "454cad5357a037d921f1b04398387fcef71c023db451cac2ed82732b9f15e391",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/geofabrik/build-scenes.mjs",
+      "id": "1-ujvy8ywM98gbPreGCYrZ_MFpMlGw-5Z",
+      "bytes": 7700,
+      "sha256": "52af10d5cd612bb9df128bc6db4aaa782ff8f358188591e6af31187d909dbc8e",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/geofabrik/extract.mjs",
+      "id": "1c191zgHOybkDPKMedCJMMX143_wdJvwn",
+      "bytes": 16090,
+      "sha256": "26d7fc06b438314730796147fc2c2d5c59538fde1bf0a0d1839cf9a74f46445e",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/geofabrik/extract.py",
+      "id": "17ZzHDq5RcbP4bIacufmAAbxPbdoE9VaC",
+      "bytes": 6924,
+      "sha256": "53e67f77226668642498b2f63f30d607f82a29dc40621aa0fa9bc51a6594b597",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/geofabrik/fetch.mjs",
+      "id": "1eFAVDOISYfjLr04c0rIdT62O7RMrgCil",
+      "bytes": 6503,
+      "sha256": "c31477e8634283eb344307d6221e255c6a168a6a81a9ca8f04421c7996dd201d",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/geofabrik/inventory.mjs",
+      "id": "18yb1PMIrqVTer4ItBJFuSl0DoaryFErK",
+      "bytes": 2411,
+      "sha256": "564c96a916e99b19125ee31bf0018dbc5345592100a616e26f0b56698c3b3345",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/geofabrik/pipeline.mjs",
+      "id": "1jJnZ5gtN-ICe-R6puQ4Zr96sGH1dPQyX",
+      "bytes": 6955,
+      "sha256": "e4df94b929faecd556bcf0d9d38e82c4dff2f64c71ca5684054a44ad7b5151a6",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/geofabrik/regions.json",
+      "id": "1LTEp-FoTGahVHNXSJNIzdh-QzUHfX67Z",
+      "bytes": 10486,
+      "sha256": "bff5efecbf114020fdfd6708b000dbd182febd1385672c76be853f09c4f4dbea",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/import-reference.py",
+      "id": "1_Tp1MWK6iMcsc4cHTtKJ38PdmnooYzbf",
+      "bytes": 4549,
+      "sha256": "d9b99a1b5b1ab7d00825260c5d8e657f49c196fc976051dded98306d706636b0",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/ledger-docs.mjs",
+      "id": "1ame_WoX7AXpir9VzJV5SzTTkP2jct56t",
+      "bytes": 4168,
+      "sha256": "f67da8b92b3a0e37c1d102562e7372e145c9ce59f81505a7511b0921e622ff5f",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/ledger-snapshot.mjs",
+      "id": "1ROwtKf_FiyNcHiGkTwiDjxNVJruyQMSg",
+      "bytes": 489,
+      "sha256": "4027c990dca3dcdfec9bbb0b0c3410411ef26d69412477e7f74fe2e6be366d3d",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/ledger-stats.mjs",
+      "id": "1b84Rx74MvmSoGVSP35PW9KgoqQfpc6S0",
+      "bytes": 530,
+      "sha256": "c055380acfd7237588d7bb9a8e7a7d32bc767160b26c953d9ae74de60531f7dc",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/lib/city-codec.mjs",
+      "id": "1Szem91qASrdXK_h8Ymw68pVwlYnJHd9n",
+      "bytes": 10276,
+      "sha256": "eb691c32496ccae6bb5d50da07045f5bc66e6e253cc1d33f135500edfc432782",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/lib/city-store.mjs",
+      "id": "13kQOCZ3Vn_7Y1xFhpW_fMPlzqhV2glHG",
+      "bytes": 5218,
+      "sha256": "c6d76475a2e241328442a7e32ea767dd7d83ccb1bf224cf23620c0beb840babd",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/lib/geo-unpack.mjs",
+      "id": "14eN6SqCKvBxSbZK78LZXKKLtKMv4zPsY",
+      "bytes": 993,
+      "sha256": "7453737ccf868948942720dfc72057f8f78c9a53b956827f20ec2b30afa945bf",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/lib/index-lock.mjs",
+      "id": "1KIk9fXC1BF51f157c8EiG0OGNiy3qfIJ",
+      "bytes": 1062,
+      "sha256": "b05d3e842df3dee4ee8dacfb057a22526e6a3d916db271592777b82e1583548c",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/lib/lanes.mjs",
+      "id": "1qpP7f9_obzJJ_rPnoMppos4RICVoU9yX",
+      "bytes": 2830,
+      "sha256": "dcf97a6cdc2ffe646a477e3c3d875233140ab2d2cfdb972bf352929138ee1343",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/lib/tgr-codec.mjs",
+      "id": "1Zey2y-9uJe3bcUIhdgpFxaKs5ShFo3aI",
+      "bytes": 11232,
+      "sha256": "89a4a2811e0eaf58adf8865db299fd9f20df2f0c0d819ef63addeebc84cdbae7",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/measure-compression-headroom.py",
+      "id": "1n-ZJPzJpB3rvNBmjrYLY-9zkLePbWluU",
+      "bytes": 1224,
+      "sha256": "fdec9a6dc40de343247c554691885427a2d52f959eb0cc12297df53d1c7a4bde",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/measure-corpus.ts",
+      "id": "1-ARPMc45Rry2AupJtPIWApRCKo05CdAc",
+      "bytes": 608,
+      "sha256": "50c6ea243bcc9da1ec33985ade2f81357b3fbce28b618bed0a0e83d48940e19c",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/measure-drape-live.mjs",
+      "id": "1r7w54-wASFFc_MB9rNsajYvOSYUk1jBB",
+      "bytes": 7371,
+      "sha256": "7563ef50e01ee5ec41c89309e4dd9df4e33d9a47a2b97e39c5ceefcc97755697",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/optimize-city-payloads.mjs",
+      "id": "15VU0rND6r70Ohv7IW2DDD0RQERf39awh",
+      "bytes": 3550,
+      "sha256": "93e1a1fd851c6964dd2011d40898137370cf5a5fe00fee7f6b84afbd393f1533",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/pack-field-data.ts",
+      "id": "1lldPMmSvqETge6-MKEVZ7kxIaq-W6ZpW",
+      "bytes": 5486,
+      "sha256": "fe133b9003177cd00ceadd38f1d9f479dc1572c1c1bc4ccac88e7dc0a19aa5d1",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/pack-geo-modules.mjs",
+      "id": "1bf9rmSpzAt9ty7cRBcA0Yrfw_2z6NM5j",
+      "bytes": 11621,
+      "sha256": "f188fb7dbce37cb1657bd9302f581f41189f316b25bda4c552f34cf5ac230c27",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/pack-shard-containers.ts",
+      "id": "1ZsfAGLziXluW4V5b538KeEvlM7KmrFqN",
+      "bytes": 3273,
+      "sha256": "b5d00aaea0bc67b7602d23b322d2556b75f04a1fc7cd65bc73268c41f3f9fe7e",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/plan-metro-expansion.mjs",
+      "id": "1EqxyJnZ7CMtBxUa-X4L07W3CLuCpuZzA",
+      "bytes": 2163,
+      "sha256": "6d5a3fbad05aff3625e395e65b8aab688f3e4da6fabe825aa1e9ba1930544483",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/probe-closeup-render.mjs",
+      "id": "1u69wxARgPdDv7pKfBZO5_efhOlg2ZUaw",
+      "bytes": 3167,
+      "sha256": "b4b704ea0b9fefc927c39c188eeffcfe29facc428dcd3f606a119cb21a3f7df7",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/prune-unroutable-shards.ts",
+      "id": "1i3HN8o_b12fJVuObtWwOWlR7Izq7XHiE",
+      "bytes": 2661,
+      "sha256": "40fc4e279f772ed96a33e156b5c0896bc9b4f53335530ce1fa1737f156d6d2a8",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/publish-feature-ledger.mjs",
+      "id": "1z02q2ot3gJPqpLZ2EWjWR40TLpFHPkbv",
+      "bytes": 16059,
+      "sha256": "3cfe946eaff11266c0c727fd38056764ebeae472f98c7124efd6c2383056d19c",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/rebuild-city-packs.mjs",
+      "id": "1XuRnPLc7tcLeaWtJjFIGxAGCL7ugu3Vj",
+      "bytes": 9618,
+      "sha256": "69aef4666c553f8c13bdd6e818f1e365c9daffdb8ef45675a15bd7d78ba95ee4",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/rebuild-core-maps.mjs",
+      "id": "1DCdJxRs468W-rUlCDVFl5-fL_cd-VeQ2",
+      "bytes": 2070,
+      "sha256": "4112ab97795cf34f2d31c74ecc39899db19dbdb0818c6d1ec3e65d5a8eb9348e",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/rebuild-excerpts-paced.sh",
+      "id": "1Ceb6g11KwyeI_AdMRT-Y2Z6Nf3wbn5px",
+      "bytes": 1884,
+      "sha256": "b91169c826fe16a268e0411439b2fb668fc4d9c593c8f875951f0fdb0af9a2bd",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/rebuild-hosted-mainstreets.mjs",
+      "id": "1Hn387db3BtuFyjpWojrB-TBYyPHzESVA",
+      "bytes": 8847,
+      "sha256": "3b13b3c2c4e65c8e5d98f3a22a79a6fa4ed385faf61f9f78cbb2c293f2393b6d",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/recompress-assets.mjs",
+      "id": "13wvhY414DRKZkMeMJeabVPAm9aws3uz5",
+      "bytes": 6040,
+      "sha256": "babbdf44f945d81dd2040d5022303dad74291b5b119e18286a2ba7de66af0d93",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/reconcile-assets.mjs",
+      "id": "1dFM9Eb7vgaW4nEeoobBaZu4KMgmBKWQo",
+      "bytes": 2697,
+      "sha256": "4fd04e7d48bba3c2a4642a92725b3dd5de0599fd7add2c8ce2b3ab46e7389f5a",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/register-terrain-receipts.mjs",
+      "id": "1QexNbRGLLZQ6I_tUIE-q15kCfV0MN_L_",
+      "bytes": 1223,
+      "sha256": "df562926b558d6fbf518474a44c1d336124c72d0627b71d65d327dd89744d5c8",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/rehydrate-db.ts",
+      "id": "17pKr2-HS3JgW_fLSBmp9gSD8PIsW6zo-",
+      "bytes": 487,
+      "sha256": "660ff4572590c0e0ce66d273fc6c84f77cd0ac8d0502e4e0702e45d8f50a573e",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/requirements.txt",
+      "id": "1OAwiDocJ341fFN0VPOX_0nQ4l2LlEQ6M",
+      "bytes": 162,
+      "sha256": "016dae246289e4ebd5d9baa85ce7ce2fe88d4c2f49566001587bc8194d87580d",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/restore-bounded-preview.py",
+      "id": "1ffH27dyovDv_95sdxzONulRBfPRSJM85",
+      "bytes": 7754,
+      "sha256": "d41313db8b8421fc3d98476b20152f9c2deac6e39797c80a5ff001f15923286d",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/restore-golden-aerial.mjs",
+      "id": "1_GiZnt5B9gpqrJgDTUqyoXw7AjPd21v2",
+      "bytes": 5452,
+      "sha256": "2c2f37d42b270481c2543d53fc0ea46e128b502194e9bc60b0bae8898afbdc69",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/restore-terrain-seeds.mjs",
+      "id": "1WsK095C7l2Yf42jKT1Z-xBWXfjEkAJHg",
+      "bytes": 2033,
+      "sha256": "876768c062f1f5719ab01922e62126217e7d19b60ddc2884615e788cee13e51f",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/seed-bluefield-dem.mjs",
+      "id": "1T28F1hsZ_76c3T1ef3yIKR66dOXM40Ck",
+      "bytes": 3376,
+      "sha256": "6f0c729ef61d5684ea5ee284ff9d56d10552c9f8f7280c99af983a2b40db41b1",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/seed-coverage.ts",
+      "id": "1K-q97yV8G68Z8o11DEEZBMMYbbsr9Xz0",
+      "bytes": 7534,
+      "sha256": "bd015467f57ca6dc4e86080acb43d9f0a6a9d49660232f13b18e512d3b14e895",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/seed-gazetteer.ts",
+      "id": "1f4cP-nx8pvWF0fSD6PKy8NcEvIL-F5qw",
+      "bytes": 3628,
+      "sha256": "611829f1ca4316f6e1653260c733c1d8e7e94decbf9a6a5ee1ebf8264db9f04e",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/seed-geofabrik.ts",
+      "id": "1WUbxta7HR_gaggRas7sGZvcHOG_yXPB3",
+      "bytes": 4655,
+      "sha256": "90ef2228f85e2d4d9715f839702910642f8aef8d4322b56afb150acb2655a6ef",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/seed-local-roads.ts",
+      "id": "1_-rMoB75J2aHVWZ5hd-fm1bf-2vpDk3j",
+      "bytes": 8276,
+      "sha256": "520d93b5d90b553977a188eda5a84cce7149b98a6c25baff50a4e85a0dd31a67",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/seed-offline-db.ts",
+      "id": "1nZV9iTCtr4oSDyz-qMbItVXUKP1-WDFQ",
+      "bytes": 341,
+      "sha256": "d4248a434755c4f228655ecaaadb6ade3f6cc82acfd70de9d29f8ed4105f3c82",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/seed-verified-db.ts",
+      "id": "1KzUJN92cvtpYUsuC-vTSL3fW7agG9jGT",
+      "bytes": 8254,
+      "sha256": "6611444f7f671445b06a46362d10f5f2dd53181cfd879dfdba8ed01b6999613f",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/shard-container-receipt.ts",
+      "id": "1qIu8fKwCSbSi7v6B1fDHq-xCLzlK1xDR",
+      "bytes": 942,
+      "sha256": "577eb2e81b4a289e3a8041ba60e2bf8ba2afac699203400a5b660413e771e7e5",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/smoke-watch.mjs",
+      "id": "1G0eDG7uJDzWWiq9O5oVY9j40iCaCS8M0",
+      "bytes": 4824,
+      "sha256": "1968ab61ba8c3ceef250d043fad8401a67a778c1eb6b843279f8db20b3c5252e",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/split-city-sectors.mjs",
+      "id": "1xUgkHUaF2K59jo4sDtGiwx3xNq_sJKAu",
+      "bytes": 3203,
+      "sha256": "eafd2bc243b3be49df62bb8f8d43e30d2fe74fe71296e82450798872ab848f70",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/sync-asset-availability.mjs",
+      "id": "1nt0ddgh6I5tc0fbQnzQJ_Lm25HGglF9Q",
+      "bytes": 3395,
+      "sha256": "ab4add3de09396ddf2f106dbb3ab8a096001352875bd35f12a5f4e59a905d2e3",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-3d-rural.mjs",
+      "id": "14JeWLcMDNryqtMO2ARraP-6WYlV0MOCl",
+      "bytes": 8859,
+      "sha256": "ee8720b1b94789c067fde219923c86e1902328e4b365971a697132d500379c3c",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-500mile-routes.mjs",
+      "id": "1o2cedkdEaco5Y_Qe6ss5dy4fX1_t8foR",
+      "bytes": 10149,
+      "sha256": "ea76979dd0543134d204ad15b5b719b47711007cfea9f4e4f10521fee6996c02",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-advances-v28.ts",
+      "id": "1XHt7KNFZK74PsQw8YBU2fsRkspm3Wm_1",
+      "bytes": 28468,
+      "sha256": "4189d8ca9544e27c14c8bcb4367686086862c0e265c63b6bdacc9f40214a9daa",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-bin-persistence.mjs",
+      "id": "1PLqYkhLxo9F6P_LfrJv-CFSUHlY9k8yH",
+      "bytes": 5645,
+      "sha256": "ea35baf60bd3edf39349803ddeec8191cc19478f26d63e95ce3d0e8a9b378fe8",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-bluefield-terrain.ts",
+      "id": "11IKZuWR9aweGkpk1dsEReuhuRmth-yZK",
+      "bytes": 7114,
+      "sha256": "791d9c71d404f7d9a47e12470de559d5ea9a71709defe91ea736660d9e854ada",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-building-accuracy.ts",
+      "id": "1kQSGyCIckw0oxUOXAX53SbgNo-qaEzgH",
+      "bytes": 3078,
+      "sha256": "1ebd37fb7c253029a0642a50252ba8611a1f9fa92a6f16c120e487cf92704c50",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-building-road-cull.mjs",
+      "id": "198pbl2w938Pq1SQi29jsNwUrPtX4B9WS",
+      "bytes": 4083,
+      "sha256": "9dc39733d7ffbccb256473bb6fa8f58d6c394366c6a7e80ecf70d489885121fe",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-city-codec.mjs",
+      "id": "1HWSUvDPXWZxkkRzhpHYEq4F_4bAVnrUD",
+      "bytes": 2140,
+      "sha256": "5969323b9b5e30517454b6e4a463608c1a90538a6e0fee42fd59588a860a46dc",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-cloud-mask.ts",
+      "id": "1FIxFmatjLriIEz51f448RJfQClnbS9JG",
+      "bytes": 6674,
+      "sha256": "ce4f5740adba7b04b39823d31a9496c0b8027983a76e690b974424c96de3886b",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-cloud-repair-browser.mjs",
+      "id": "1Yipz8ZD_MXpKRRf9BG3riwRZ3Xhpx-KG",
+      "bytes": 6178,
+      "sha256": "cf846f80fbd7ace63c1d0a5e2bcf092490c7dda3f157ba3f7e69a1c294c396e1",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-corridor-record-browser.mjs",
+      "id": "1usrkO28Ree8LkTOMJcCyP6vDWzCdYr2S",
+      "bytes": 3611,
+      "sha256": "5ca4619d5203529f608549d3fa92728db953f6ab45efad8974ee4d7466fd5931",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-coverage-ui.mjs",
+      "id": "1hqz41-lCJtN_hcEzlRToD11jcQnVkEm6",
+      "bytes": 2665,
+      "sha256": "20ee9b23cc6b7449472fac24a7f2d09a6f16fb91033d75c38e9df9d6dfcdb01b",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-cross-shard.mjs",
+      "id": "1mMo1pa9taXPwNajMad5gQc3fHKsIMLb0",
+      "bytes": 2248,
+      "sha256": "3607aeb9418fd0298d30cc9ea09f5efcba10cc939ecf3ded758ee08c143b34d9",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-dem-hotpath.ts",
+      "id": "1Xec8lBsxwgeUY7JRwYmjC87xDJeqh6ph",
+      "bytes": 2449,
+      "sha256": "1db5a11eef3d7beddc64905f3e1bd1fffc4a48f26c9f19449de15138b854592d",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-detailed-navigation.ts",
+      "id": "1W6CtCb63th6M6ifDeTlPzRn08-Pc90sC",
+      "bytes": 19822,
+      "sha256": "1a9bf660ff1361b64775ad9658e27620da5c70a062ea5b588622218ea13aff6b",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-directed-shard-handoff.mjs",
+      "id": "1I2syNu0VoX4vVKCaPBKY3CQAsEBx7VVw",
+      "bytes": 2510,
+      "sha256": "e3bb77d5f1b47defd2a0c001d631fe953660ebd6437dc42326a31b26a9ec1122",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-field-console.mjs",
+      "id": "1YbsTmW31YwOZ18xgcQ_bru404AB7TcCx",
+      "bytes": 12685,
+      "sha256": "b5f3b4e2b334a488767e933410174565141ad28944cd6059ba5ca4f2a202cbf5",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-geo-pack.mjs",
+      "id": "1j0o-qMXV-PP3uJwjvneHM0l7v0WZBjop",
+      "bytes": 1906,
+      "sha256": "0db56d6a629b75e1d7b247bcdbd7ff84f3b2f8d8548c785989749eabb1340e11",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-geofabrik-routing.mjs",
+      "id": "1wsshXgpbK_2T-JInXtJuTkbPJra9pjHu",
+      "bytes": 5862,
+      "sha256": "d73bf662acae8262cfee22b33b6a8d1d590e88653c8cc3aa8971780795fa587b",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-gps-start.mjs",
+      "id": "1z_gNzeTucTkcA2HeFMVxk7RaFECy0WXp",
+      "bytes": 6365,
+      "sha256": "4162907e73fcb0b4bc41cda250375ed1f7078d5ed3e8c611d5c32369a1596f24",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-graph-v5-exact.mjs",
+      "id": "1wKQgt3FdMpFm-J5ykozZw1h6KgHHmNg1",
+      "bytes": 1528,
+      "sha256": "5c4de6bccd384af27955331d1a789f2362179cf27f7ce58c5fabd6f71ee356de",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-ground-shaders.mjs",
+      "id": "1zYpqZPU0wZIpbSy8pzpx1VSLEXnwWOVb",
+      "bytes": 3404,
+      "sha256": "a9052a30927a8efe96bb870160c61935b01246156d9ec187e3b91f3f928ee6c9",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-highspeed-browser.mjs",
+      "id": "1Xbdl6-ZAfW8tDoLLiKswKAXWHgwNra24",
+      "bytes": 2332,
+      "sha256": "47acc122d59c97273fc9f2ef2a41cc50cef89f18c082e98cd2f614a10f4a7a8b",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-highspeed-render.ts",
+      "id": "1PBuwVj1wB8NEDBSu34TsqXw2zAudLHBC",
+      "bytes": 7922,
+      "sha256": "28e36470f4d4af28499eb31e9da16bc25c6a550cf33ddf9330a4e62a7ea107e9",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-hybrid-routing.mjs",
+      "id": "1BNVsOFyozZQd14B0FyA8IcSmLxJXGZSt",
+      "bytes": 14486,
+      "sha256": "97107e97b717d4799bb027af23f8dca34fa50d30919633bb678a45284620255c",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-hydroplaning.ts",
+      "id": "1Ijqb8Nu6Moqyi-VsdSjkrqN2n_huNsUn",
+      "bytes": 2177,
+      "sha256": "8a3b494c6ea52a6e6090b75f5d93042965627acd28ce4176b099dfddc33ce518",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-imagery-route-align.ts",
+      "id": "1AQJfft5kq8rICDyk_kFsUKkW7GNls3fU",
+      "bytes": 8198,
+      "sha256": "45a050319b0e97f29a3028b4f667fe2635325944b4d192f84ba398435ce71b9b",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-installed-data.ts",
+      "id": "1mBOv82fGxHvYkwH89LXjaM8S4UVMDLT8",
+      "bytes": 7527,
+      "sha256": "a3cadbe8e49e93aaa0f11ca3a158440ddf2146d1d6b9de1214dbf055b37dbafd",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-jcv-truth.mjs",
+      "id": "10cXbm3OI_kInbgPBLQht6Ki_9MiUeYE2",
+      "bytes": 8042,
+      "sha256": "4ba7183b3cfcb035074629d80f64e3e334c949aea7997b5d500fc604476db4a3",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-joined-golden.ts",
+      "id": "105XXmN_hxHe239JU90J4zvf91Gn_c5Iw",
+      "bytes": 2449,
+      "sha256": "f857b8665cab534f64fc99bbfce4a91a2a2aaa7b234bea29849788b8133de226",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-lab-and-terrain.mjs",
+      "id": "1PGTTZco3hzx6J10ahfzLBsFq6K6vi9z5",
+      "bytes": 3804,
+      "sha256": "288ade59c2060d3ab74fc844c36531ef395c33d833b1a58243854fd6cf57226b",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-lab-nav-hud.ts",
+      "id": "1mpFvQsKiN6Boh4wZRvsdM-uO3Dy26KM3",
+      "bytes": 19434,
+      "sha256": "856a73836430e4d77210b7a89e39661233fef1be109d9dfd52965574356be541",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-lane-cohesion.ts",
+      "id": "1rjEcDU3iBoQNpgQXAnfAepIKu2U1YNOu",
+      "bytes": 4564,
+      "sha256": "a0619c7b124f29b551d583b832df3ca0c9b01f8f7ccb9f5961241d764af63c16",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-lane-layout.mjs",
+      "id": "1ExDBd9kf7HzUjo-MLOg-7bhquNzTYPM3",
+      "bytes": 4255,
+      "sha256": "df4a7b3609b0914a10d0ca608c52aba0834f3b5ca737a4663c493e1a9cffa024",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-live-weather-and-route-visibility.ts",
+      "id": "1vPZmaR8l5lNSBoeznGM46Zg7AnirdKWw",
+      "bytes": 3154,
+      "sha256": "fb100de12f779d2c392337f3951ff0d92488522540e2bb3fe457231f1b2d10ab",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-mach1-terrain.ts",
+      "id": "1HoElDlFCsQW-m02YGq-u24DjTH4BZx8E",
+      "bytes": 3946,
+      "sha256": "a8a2cf5ee9469663c37ce6a9b588245b5185d4078f27e584c11d47c0834f2b7d",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-na-500mile-routes.mjs",
+      "id": "1eHUsJ8E8LPbPDt8w9-nLMxiBw8UGvy9M",
+      "bytes": 16861,
+      "sha256": "390b603377b8456cc0005291df9a7d2593e7c4165471b7f30030eee84b06273a",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-neighborhood-routes.ts",
+      "id": "1_7LRqgJphc9-YV6Pa3A2y4PJSjxtf2v1",
+      "bytes": 1839,
+      "sha256": "5c630207c4cf92c59dc91cad48d493ac7dc00ffb436f257e099d7ec24453aeec",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-offline-mode.mjs",
+      "id": "1OPkEWpFPRmB6lHzYLudLyzP1oW0k0MbQ",
+      "bytes": 4491,
+      "sha256": "ea7afe46519ec2489f5e20059e43263367c53c02628a2153a93c1c71de07e1c9",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-orbit-horizon.ts",
+      "id": "1mOfsbpE4UyiP84h0TTTQqNEKGK2G33St",
+      "bytes": 4027,
+      "sha256": "eadf9b88240a1dac87cf2c75f53a0b610e541385addfbb30f2fdae9e8995e414",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-osm-corridor.ts",
+      "id": "17WXbYbVTnRRM3HrGyl2rRk5RdQKHaBLs",
+      "bytes": 7767,
+      "sha256": "3e6bd4fc1f2b848580e4bcfee971de748bbf52d2753f6896c61de58a174c5939",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-radar-safety.ts",
+      "id": "1ve42Qe2lpT_0pf8DLSAMgJM__e72boDo",
+      "bytes": 6684,
+      "sha256": "e654353732a8e0bbc73eb2d4f97c6690d6ea59b66701efca5bbeca294f0b5f5b",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-render-v32.mjs",
+      "id": "1gBM-ryLsTATxo2uM2QP8Et_snufOTBRh",
+      "bytes": 9859,
+      "sha256": "01cc01424d7957ddb15247c595a63bb0762d7bdcfa2f61dca5a9fb423df1bb18",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-render-weather-redteam.mjs",
+      "id": "1d14sy-CVdrR40yJl0IKxPRXA3CrlXuPI",
+      "bytes": 7261,
+      "sha256": "51edd6a8e03c95005a2ea06a539adecdf58e4be7f518f84a7e895fb51f31aac2",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-rendering-integrity.ts",
+      "id": "1FNVxPlb69kOqgwYYoe89CZ3osxDup3de",
+      "bytes": 29557,
+      "sha256": "0b4b9981fc11267070cf24b3517e87e222fd5022f21b20f24cbcd1b9482cb3f1",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-restored-production.mjs",
+      "id": "1MNAaijOO7wSVQYmdL4iyKeGN50key6T6",
+      "bytes": 7118,
+      "sha256": "799675f731b58df8d288c73ebd70318635839dd9b153e65bb33ce82e3165a9a6",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-road-routing.mjs",
+      "id": "16-7CQ9C_CMgXlAsZcemH3-ftvdByCHmC",
+      "bytes": 33158,
+      "sha256": "15b3db7c96af8006bd2903fc10fa13844129d661464893e8e5fefc7fd914e019",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-route-align-browser.mjs",
+      "id": "1cib9rvl0MYczjo1eTOCbRG1H24EPKcmh",
+      "bytes": 3948,
+      "sha256": "e30ea85fca2c6eade18c2ae69a6011a6b5e586931f092f69a2581390c52699e2",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-route-aligner-class.ts",
+      "id": "1S_I_fmdcNll7cGBUbPizUwnB-s3OkKq6",
+      "bytes": 6562,
+      "sha256": "abf9e6bc656ffc7debd43c067118614836407c3a0156676e880df6a61eed2212",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-route-integrity.ts",
+      "id": "1OGu5elT9gFRUpExihrFX7PRfNV1Y6VvZ",
+      "bytes": 10370,
+      "sha256": "97ff184304b0776ce6fddd175e71a70fabf14440589efdc0176cc21fa95c9a6a",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-route-quality.mjs",
+      "id": "1YnyDgGx4vZdDcGJSSYMRKz_xDacIUwjJ",
+      "bytes": 21605,
+      "sha256": "9e281548df1171a9e295ca05424e23e0a871aa4a96fdacf1cb5b78d0f99ea25e",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-route-visible-at-speed.mjs",
+      "id": "1f7jTgLs4PKUyI6q8QthOou-_kZ43h8pO",
+      "bytes": 2583,
+      "sha256": "025c1bf27b3e9760be1598b8f8b35d91922293d62c499256ecd7046a8bf1c2f6",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-route-weather.ts",
+      "id": "1ido5VsqBYe_hF2NwgEXOYMav9FZVgsZO",
+      "bytes": 3520,
+      "sha256": "45c99c5f05b91b42649b0a1e31ff524da4035112af121b15672d4c93d63b032a",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-routing-browser.mjs",
+      "id": "1q6mTQZhbV3s4w0gTdDMXaujdJA7OkcIt",
+      "bytes": 9775,
+      "sha256": "da5f3dccbac6b0182f4cf808932c67f8e3bfbe85bfe18c0e3874ac70aeeb69c8",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-satellite-2d.mjs",
+      "id": "1Ua6jyZLjj67RRIIf7uTJKazjT5_GUeKz",
+      "bytes": 5877,
+      "sha256": "dfb39d1ecf69023136112b6005324d459ac86bbb0fe1dfc85adab823164ed54a",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-start-tolerance.ts",
+      "id": "1RIO4rlx0aYz17g0eapcNdyqPc9w7y_DY",
+      "bytes": 4470,
+      "sha256": "8b25c6b865207dacd197c95dbb4d452bba1580cd41dbd9d02c68627f28ec7b2a",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-structure-persistence.mjs",
+      "id": "1IiJB5DKFHw1uucbl5pkh8lmASPc48gHf",
+      "bytes": 6436,
+      "sha256": "245ab0ffbffc4a2c3fd71d8547311329d03887032d2b396572fa1c559fe93c0a",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-terrain-route.ts",
+      "id": "1ZK_DVtac4lDBzxvaUSJgu58SA-lEe8j9",
+      "bytes": 3142,
+      "sha256": "8ebe193a9c15ab7c41d634a85ec35d528c03e52ae61a919c9ee3f8cca3bae8cc",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-terrain-seam.ts",
+      "id": "1HazQZfJu-h6rjuzODywz5fK15SraLNJt",
+      "bytes": 3543,
+      "sha256": "eb9f5be22ee0fd43cc9fff2788b6839953427fb4bbc9d398d92f2286eca5bf94",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-terrain-stability.mjs",
+      "id": "1laUcCtmDcTEyQqkFKRkKznOIIrJT5LBE",
+      "bytes": 1608,
+      "sha256": "a35a040fb75e07d88c86c7bc11f33f7583df90e2a0746785b7efbcb3c7065c91",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-tgr2-parity.ts",
+      "id": "1wWPswcJck2YoLJoW_Jpaz43qQmotAB18",
+      "bytes": 1675,
+      "sha256": "7897295e5e17bc905be16d43edcb577868058e41968e09321bca17b87cc92f48",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-tiger-chunks.mjs",
+      "id": "1exAIPaPcKOcKOHBXO1NaCxnl6UBMzfZC",
+      "bytes": 3645,
+      "sha256": "bddf82d70dd791616edc27b224e8e88abcc8ea70dc6efa8e8486a6b526277e7a",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-turn-restrictions.mjs",
+      "id": "1woouQmkAnlL0pbr42dlimfdNZILXbBWK",
+      "bytes": 3792,
+      "sha256": "72f2fccbebeeac8fcd98588c8ca13a65158442ccdac56775a3a0038ea819f48e",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-watch-ui.mjs",
+      "id": "1xR2poi0oS3_CotscTMO_MvYio28CLSUM",
+      "bytes": 7096,
+      "sha256": "921b67d12283829cb57fa67cb88546bcbd74dca8bb96fb0fbea48f4fc8c1b010",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-watchnav-production.mjs",
+      "id": "1RNJ21iQtvXtB6X7N6oE-j-_CRq77EE5q",
+      "bytes": 16313,
+      "sha256": "fd810bf70bb00aa7b729f22e99b6585ef9d1d0410ebebc57db9e195191e40cfb",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-weather-backup-ui.mjs",
+      "id": "1klL8IAxBpHasBLIL_JgyEkQ30wmHnvz3",
+      "bytes": 8773,
+      "sha256": "db3840e3f7d3611fa7b188ae071200da6725cd0ac006dc49935449d75ff5c7a8",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-weather-imagery.ts",
+      "id": "1vwlEDYuM7NdhktBCWCJ6GHqyakfyxiQv",
+      "bytes": 8982,
+      "sha256": "4fce12b189e7b7f36a77fcc77ffc6814df1150c655acd66b3fd5bfbbdf0162a4",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-workspace-browser.mjs",
+      "id": "16UBiYsp5zU_NrbTxBiNgcUhCInWOeXDI",
+      "bytes": 11496,
+      "sha256": "a7fc0f6eab085b2aee19140f8808c8dd259efa5ccde2fdc6330ba885247fea0d",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-workspace-core.ts",
+      "id": "1j_TwhYVdaQir4AJvFWhSYpYfcE_8L5KB",
+      "bytes": 4132,
+      "sha256": "37979aa125029d94d388bf581ae4ce8df15c677f5acbb8de5b38e5ee09c9fe8e",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-workspace-route-api.mjs",
+      "id": "11oWKU3ruHf6kWbIqd11mVMzTz8uOW57Y",
+      "bytes": 2778,
+      "sha256": "cdbfb3970406aac111d9d353aead03fad47ad24816f020bed5f73e0eda9b3d8d",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/test-world-terrain.ts",
+      "id": "1DRBkXc0GnMs5KOos0zvKLDl3qiwHK5RO",
+      "bytes": 4892,
+      "sha256": "34e96cd5262cd63d0f934bc226c1572538d1db88f575675c74b0663bfb480523",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/tiger/audit-us-street-network.ts",
+      "id": "1725wtoSBqFcEf-vwq7R0PQz_-qsqohmv",
+      "bytes": 17781,
+      "sha256": "0f55dbcc452cab39e1f960b4bf89c6237c202fd7872b7794c36ef7719c2481b3",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/tiger/build-intl-metros.mjs",
+      "id": "1KlmNpu5W0RljLBRv5CPjQIBW9KuRTlFa",
+      "bytes": 9114,
+      "sha256": "f811627e3c5db9e93eaac59bb0e4344c84a9e933a8c1767966d374d47a99d58a",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/tiger/build-metros.mjs",
+      "id": "1dcS-Pbm82ExFjk0OTSv6jiDZPOQHk5ZJ",
+      "bytes": 16561,
+      "sha256": "bf97116d07bfed17bb9143d82b8f5c6ddacb2417daba2e95a5a57e44ecc78f21",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/tiger/build-prisec-graph.ts",
+      "id": "1J_Zjf6FQNwoqPW2rbAfPGCEUrKXwG7vt",
+      "bytes": 22147,
+      "sha256": "af26ce1ba10eaa4a16cdc713ca6d599fa084f64d9e550e2df7ab2da12527d543",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/tiger/metros.json",
+      "id": "1O3jq3BQD6A0tn-erF3Q_Ui4N1cSRIZmm",
+      "bytes": 29156,
+      "sha256": "1292c10119b7291476d3eff9db095a8b934ce4f95f3cc178a78094318f9e05e2",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/train-raster-edge-model.mjs",
+      "id": "1B6AX81rGBKo3TxZaEhOu3Kxx8M7NTAOx",
+      "bytes": 2567,
+      "sha256": "d0c5c1860fbb2abcffa1bd76134c58f497b1bdcb06f72cfa28469535ee41d7d0",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/validate-imagery-align-real.mts",
+      "id": "16znmXuATAcPUvyWtRkAdkTWHMyOugBUc",
+      "bytes": 12751,
+      "sha256": "af55c9d7f7b28d15a3bfd55d47cfb5e01324303a055c3d092e43fe902fca9c20",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/validate-osm-corridor-offline.mts",
+      "id": "1v6Bu1ULBGG2h5Jqr9wC1yuDbZzeXpya2",
+      "bytes": 8016,
+      "sha256": "c87c00e362b8a400386def909b7522e044bdcdb4057c124dd7e1aa0b9d3ca63a",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/verify-expansion-routes.mjs",
+      "id": "1Z51gFbMyDvlobVV8CxgFtrheYIOG1dXn",
+      "bytes": 3278,
+      "sha256": "8e7d1f881a608bdbd88800602544f5ab4b0f37462562ae1fd948f218781f7fd2",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/verify-live-3dep-cruise.mjs",
+      "id": "10bP4xan4Do5l_kXhad77hqyp0J903bUV",
+      "bytes": 3058,
+      "sha256": "252f8bb70cf58dccc25901f4b684aa9592c395abda62983748113abe2e06504c",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/verify-live-road-pack.mjs",
+      "id": "1viBR1hibWJ7wueKI6rQ9VAJPYSQnqmbM",
+      "bytes": 3164,
+      "sha256": "e0da2b1bb9c78f10f5e444aa888b8fe55775e6513ffbec7c6c1a00d95ce1415e",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "scripts/zopfli-tiger-budgeted.py",
+      "id": "1lP7P92CbLlgEk9ZIiCU9aruy-aQDMMlX",
+      "bytes": 3633,
+      "sha256": "8815e102e2b6d65ca2832aedc2cc7456220bac4c3ab246aded93434ddd138623",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/app/WatchShell.tsx",
+      "id": "1CaivSavQeyt-FRTWWAqEjnLZiBsaSzwJ",
+      "bytes": 1359,
+      "sha256": "b731c3f4815801610a4547f7f101073f095076d353aec2600fbb040228c5dddc",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/app/api/addresses/route.ts",
+      "id": "1J_CYDVzvYNShuna0JewJz-TMF4wDJiah",
+      "bytes": 4064,
+      "sha256": "6801147aa0fee6117a63de7bf82218cb2cd918438a7fb0881fd721e0744c02fb",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/app/api/coverage/route.ts",
+      "id": "1a6oc1Bm20n38FmANKrk2H0oGno2y01GA",
+      "bytes": 204,
+      "sha256": "d464fef0996787438691a1b597c5b5862326c90fc93c9c5e7e43e641d8eb43b7",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/app/api/footprints/route.ts",
+      "id": "1O5ohJ9e8wMC8CTjUWLNIJPK3JXbqUoJU",
+      "bytes": 8220,
+      "sha256": "4826a741e52462db5f3c89d79bfc76501e112ac103a6971a0a11a781df93ca81",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/app/api/gas-prices/route.ts",
+      "id": "1y6Sjgn6lLI5Sf9TYZjCjB3N8q643SlF1",
+      "bytes": 3704,
+      "sha256": "8804f3a68e6768b8bb0b85c2683bd4b18dbda2f9702845e2a4f59ffdeacfde60",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/app/api/health/route.ts",
+      "id": "19gRybJoarYFi_PhAuh1YvLadE7hdzEJ3",
+      "bytes": 295,
+      "sha256": "85ecde9db86952d444d593f4133df2b517ed768accc487350d35bb0db498357f",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/app/api/journeys/route.ts",
+      "id": "1Uc-MXPlX3XV3s_QltQqtoe2FmGMzlZOQ",
+      "bytes": 4448,
+      "sha256": "483639bbad91555cd2dcfb852a1964004c258ddb0ebd9d356482ad9967dc6bde",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/app/api/local-streets/route.ts",
+      "id": "1EUQrgCVv0yCDZEdNJJO4ozLZPuFiw5FU",
+      "bytes": 3038,
+      "sha256": "fba13a450145f841f826472f128935c23436364536f368211f104e8aaf28274e",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/app/api/map-asset/[...path]/route.ts",
+      "id": "1HwoPBXG9WgAzjOEvFnTJW1QfmIRGXieI",
+      "bytes": 5893,
+      "sha256": "e1b62b7b7f367ace18b3ae084235f35d8bed5b2cb7302733fbf8b353b01f335b",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/app/api/median-crossovers/route.ts",
+      "id": "1jTXFUbzKrd4QTD0UQTIpEmg3MZAN_oAX",
+      "bytes": 4026,
+      "sha256": "10241bf585e757f5eb05afd4e0bc6c37603018ddc359b52088679feddee0d643",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/app/api/offline-shell/route.ts",
+      "id": "18noSTOnMtyPJgcATAd19NeaZaMtRxCkN",
+      "bytes": 625,
+      "sha256": "bc452d18b2dd57043090f0c3764c2419a691a41ddc9cb33a3c24bc8cfb609122",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/app/api/route-weather/route.ts",
+      "id": "1zvkaDHE0skck24i3gFsr7pj7SVgmY8r6",
+      "bytes": 7715,
+      "sha256": "21f5a3db5e7dff5878edfe44b25945b77babf2e1914ea4b2465262a6953ad2b6",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/app/api/route/route.ts",
+      "id": "1TjXeO5dD5gawD-fPwcwFvqk0W6SKPfAt",
+      "bytes": 7607,
+      "sha256": "fe3d1a51c25ff2b560e1d30210e9488f09035d0624b6bb0b4016f31d6787df6b",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/app/api/service-worker/route.ts",
+      "id": "1e-PAryxcskUtP47K1kysgh0hI40tzt9z",
+      "bytes": 609,
+      "sha256": "9a6e30b5fa9e0cb64bb41bdb4de6c071ffddc3664eddbf062a328e1d2027b6a2",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/app/globals.css",
+      "id": "1LQvb1STAHfvUztmSGaj7rqbfd_yO_Bdd",
+      "bytes": 3790,
+      "sha256": "84781d14aa418c090b907c3938e5e5ea245446bb73153d6c8ec3e9b09f1ddc43",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/app/layout.tsx",
+      "id": "1N8MTDcNUNLbuTkjpgC44oL37TtVATFBb",
+      "bytes": 1800,
+      "sha256": "4de51ecb4fd6080dc9282cee18d36ea7841a1a881f82a4e4c1faecb04ff91ed8",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/app/page.tsx",
+      "id": "1mS6yu99B7UZ4MXLF2s4SQHDHkInArPn-",
+      "bytes": 291,
+      "sha256": "f08e310622cc0c49758251b616658ea00beebe4b5f9d57ea6e2c671792d7e633",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/app/studio.css",
+      "id": "1r88UkyZLVJPxcyMuFCln_g1Ieg3H3QD7",
+      "bytes": 30308,
+      "sha256": "644ec885b0463b1aa53bcd2da1572e5b67fabf9401c0732f68495729519f5708",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/app/workspace.css",
+      "id": "1RvsZ6wXLHOyvEtPCcMNDNjsw49s8KkFe",
+      "bytes": 15097,
+      "sha256": "f78794be1b0727cc9ba84182ac82dded1b007b95ed7d8b85877eb3d656f25764",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/db/bootstrap.ts",
+      "id": "1iL4H8nyPoOjX6EEYgDHOQNfqgBNwrpbU",
+      "bytes": 27585,
+      "sha256": "bf9f2d3d234a70c9ef1875356202040479798c99d096ea9ffb4d7ed7f423ee7c",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/db/index.ts",
+      "id": "1NafaUitU3uwH-rBYsWMxpVU5fl2Zj1kV",
+      "bytes": 547,
+      "sha256": "44d8e984cf4d238facb3e984c6a2ffa7abfca11768da1304ff439d2b7246990b",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/db/query.ts",
+      "id": "1kzbmgVJTjttDkk6XEfBqpi1DvpJ5iVZE",
+      "bytes": 712,
+      "sha256": "8083ef28e32853ee02860e46ea91267d8a3cfd87e6b6406f513e6afcb8085f03",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/db/roadInventory.ts",
+      "id": "1FdI6h4BTgPinDUctsy7B0szw1WjCAkh0",
+      "bytes": 2037,
+      "sha256": "8d82492f2dea438a8929675fdae90b8f81886d2597dfc4f44068c4d159229629",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/db/schema.ts",
+      "id": "1Uf9WAWgrSMRJTSQJ39wU_WGIyM-9mHe3",
+      "bytes": 6220,
+      "sha256": "ac80af73fadf289fe6f120074d67048b2fc6d11100256f6acf74ff129385580d",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/instrumentation.ts",
+      "id": "14BdoPNVUAjeTNBDMCb_KE4wYr3TixbFX",
+      "bytes": 895,
+      "sha256": "e6af74ce8866b699120072bbb1d64797045be04da7d425d4db739ff7918642e1",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/lib/boundedFetch.ts",
+      "id": "1u1LcL8JgrUIKZpSqRJiiWEhAGKiO7llK",
+      "bytes": 679,
+      "sha256": "5ecb0a7d0431becbdfdffc2797c9698eb9bef859d0f2a7c7883dee82fc16a38a",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/lib/inventory.ts",
+      "id": "1CyhRe41zYxBs8k48MdeJJzPZ0TScqmDn",
+      "bytes": 23054,
+      "sha256": "2914011603e251e63492c884b4ab9035f603effed4ffd649fed40e7a65aa3196",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/lib/journeys.ts",
+      "id": "1WVE2yAYXlt0DrDnIGiswsAuHvx2JxeN6",
+      "bytes": 1668,
+      "sha256": "79745e2b636f223729950509d7aa3330becbc4cb24fdb4832be6b1d08b24a691",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/lib/mergeBuildingFootprints.ts",
+      "id": "1dzpAvEgWLUYf24TBG2FduID0EKvljZXf",
+      "bytes": 3165,
+      "sha256": "e4dfbeef9abb9743fb98151c5451654f105e3779f08aa2c62851d06e1c592ea8",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/lib/neighborhoods.ts",
+      "id": "1RvfItU-IUwlT6KAmaFmRr0p3VadcOsS5",
+      "bytes": 2380,
+      "sha256": "5e31b6d1a62c8fafa103a0e1ca7cfbc5fa311db0379793849e768d3033c45100",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/lib/osmWindow.ts",
+      "id": "1VRNocQOgqYYUJeYGckWPn6xZuek_XelV",
+      "bytes": 1108,
+      "sha256": "2e143594c25322466864f18e85eb808039228865e5167951a9ad268f693ed7bd",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/lib/residentialFootprints.ts",
+      "id": "1XvdGuWcCoboh8pyGgwwJPNZetFx9HmgM",
+      "bytes": 5976,
+      "sha256": "b7faf502ab6a2a932e0244e57eaed1625ab0c655db8a0509eb7a18a7f2fbbbaf",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/lib/route-validation.ts",
+      "id": "1QHxG4w7GWmOkFTHg2VK4plH1HROAQI9O",
+      "bytes": 5262,
+      "sha256": "2e4299892929e9c9b4cc3d7001a9e96727d184c2444167e15663bd21e6b43987",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/lib/shardContainer.ts",
+      "id": "1XDBEo-33hJ9dLN_8tErSc3y0GkWn_C5r",
+      "bytes": 6055,
+      "sha256": "023c2c513235cc3dab23725196cb1dbd416bfc9c9fd6a053f54e054c8d193281",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/lib/streamMapAsset.ts",
+      "id": "1Z3TpZ-ejgkx1eIAnl6OBsRD_kU70jrbX",
+      "bytes": 21384,
+      "sha256": "8f4c81a12f4ab4d56dccd5e93e1c6509bbbaf91c11c0ac024677cc7a9aa110e5",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/App.tsx",
+      "id": "1stzg74tHgbgqYgwcrXdonO6V5gaNqZTL",
+      "bytes": 56469,
+      "sha256": "65be369fb170decdf54c0c75608736e3ee455a03324de00236eb000f0ae8dd2c",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/compat.ts",
+      "id": "19fAPvnEbyTBo6LJ4oxI4KGRuZuUnkznD",
+      "bytes": 353,
+      "sha256": "97c328293ffde7ee7e7b199f82918eac6301391f50fa97252cfcbebf23ca4a35",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/components/AdvOsmCanvas.tsx",
+      "id": "1WXpwN-jcaXtswwROwz-mWsbrdK5qyXgw",
+      "bytes": 132313,
+      "sha256": "5ae3c392577eb625881322baf2970e994784c30f341993f221c88bd06940d2d7",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/components/AlertRelaySheet.tsx",
+      "id": "1SUabdLIjt-2i813qUF4GmS2-UePUJcg_",
+      "bytes": 15556,
+      "sha256": "a02edfe420cdf57db4c1346ef96bf5a6ba79d9c30e9ccb39b436cee76d1515b7",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/components/AutoDownloadPanel.tsx",
+      "id": "1pVXkX7Raw0JuyqM0mzl2nZ5-ZTa230Ab",
+      "bytes": 3039,
+      "sha256": "0d88edb32b73b262c61fe259cbd4e39ef529309da6d5f6ef43073a50a201aa81",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/components/CoverageMap.tsx",
+      "id": "19C4wyopJMvVEPTCaFF6Pn3pR9hBYk0MM",
+      "bytes": 6247,
+      "sha256": "924b5bae047d46ac1fe0cb21fb198fcc46dcabf6e76a25da268523b7d97c0e9a",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/components/FieldConsole.tsx",
+      "id": "1bYvp8LRgds69rEYfF4iIlYDzIOdzE48Y",
+      "bytes": 47092,
+      "sha256": "a849f3520b9c2b9f56d3d85810fdd30b73fb2d47b08db720d415304bb9d04dac",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/components/FieldLibrary.tsx",
+      "id": "12hn7OJjfuXhEg6Cc1cqeX7YZPwFsUcAW",
+      "bytes": 28268,
+      "sha256": "27c6547c916df08266fee2afa6923c250f22272c0781d0007245a76f04c79bd4",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/components/GuideAndDiagnosticsSheet.tsx",
+      "id": "1HHSS5RdmeNK_TLkzIYVL5k5EfZyE_gJE",
+      "bytes": 25646,
+      "sha256": "595265403a81f198e09b606c1413b4b24d4931a722ee35e80d65035a768d7e4c",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/components/HydroplaneSign.tsx",
+      "id": "1Aw4r7xYa3BpGnQy-_EeiTjku-8gpOmuc",
+      "bytes": 1127,
+      "sha256": "e586e19f805f895016e0de32b1f895400ca211b0dcc5d48bfb93d3ab4c624bd1",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/components/JunctionViewPanel.tsx",
+      "id": "1S0gAOJhpSM7pvVKgmrex9JVngR7oQY-O",
+      "bytes": 33117,
+      "sha256": "3827cd7efeeeb9e84e605ba85f03228670be44b452194cf1c4b47a8984c04715",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/components/LabNavHud.tsx",
+      "id": "17yd9wnRqy2MrEp4xUpaLFA0kK-1iF6_h",
+      "bytes": 13370,
+      "sha256": "0afd39bd83ee7405316a8059892cfda1ed76a0ec3c83e7da6492a1381f12d64f",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/components/NavHud.tsx",
+      "id": "1yI9PTcLePojlfqF5N1IomrT4YTBsNm0F",
+      "bytes": 26705,
+      "sha256": "ccb423b66189bd3d80efe9040b0cba85997a938293c51c8d1fe1ded8ef1f4672",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/components/NearbySearchPanel.tsx",
+      "id": "1zvQMN_9YeNtpNI3pFdSLmZ09ukODjg5A",
+      "bytes": 6208,
+      "sha256": "347db781b63e55d23a88c138d678820c70da7ff281152468369acd1588407275",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/components/OfflineMapDownloads.tsx",
+      "id": "1uNHKR3QOizL9uazMxLN1Cis6-Q2DJk9c",
+      "bytes": 405,
+      "sha256": "d03e7751db41e5a3793c69fd9d19ba59e37a54bd35d976e0ec4f30d1b8cd5d08",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/components/PowerAndMapsSheet.tsx",
+      "id": "1c6NRGNPf-u-pxl6ZlkFwj2uB8ygxQaaC",
+      "bytes": 90549,
+      "sha256": "0831f64d07d54ec7dc574e5c789844ac5f1d06557d3fe0662e887c164198ac29",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/components/RegionDownloadPanel.tsx",
+      "id": "1nH6d-uXiC0AQM30FzFI2q5ODUn0Md_af",
+      "bytes": 14518,
+      "sha256": "860c8a35101df79e66eec893283791db05c2db23eaff0259291167f09f33d07a",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/components/RouteAndSearchSheet.tsx",
+      "id": "1mmhmf73k3I1kTTn56ed4wEWwdot9CCKM",
+      "bytes": 65316,
+      "sha256": "5cfa04a4b131ad5319318162b65eb6d876f2bc409ef24b08d9701623dd6e9013",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/components/RouteWeatherReadout.tsx",
+      "id": "1NiNfCGvqMXRBVCA4e5C4yPh5clU8pbU3",
+      "bytes": 13766,
+      "sha256": "e83335558f83f7d2fa950221b46745fc9bb8668087602b3788f9093c1916dfa5",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/components/RoutingPreparationPanel.tsx",
+      "id": "10I0eJywC2Q7Wkbor4d-ENyP4KR3sVcYp",
+      "bytes": 10555,
+      "sha256": "fdebfa055a5a5e7c948558a03172bdb05f490bd41eb2edf2da5fd591b515664a",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/components/RuntimeDiagnostics.tsx",
+      "id": "1L6EVylypN9zb9QtHNVAXdMp_CyeE3Miu",
+      "bytes": 3810,
+      "sha256": "0e5245d05607068d3cdc9269e5ab7ad18347fbb0543f67c489e3b9d492c8ee16",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/components/SavedJourneys.tsx",
+      "id": "1kVTMikDc3fvtFxI69wRqkPc80NeqQw6M",
+      "bytes": 3606,
+      "sha256": "38332abb0e72bd302dc64f06adf2b3c798be9fbfd65fedff6ab08b58bc4edb70",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/components/StatsAndLabSheet.tsx",
+      "id": "1pDjTcS8kpsipV5-VtUmzQ7kV3tTN2wB4",
+      "bytes": 61805,
+      "sha256": "16508738d5741f019354b5bf5c7e6af1bff60364b3331c26633ff42039a045ee",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/components/TrekkingAndCalibrationSheet.tsx",
+      "id": "1sI4xvfn2pW8d5tHKdUSSLVOwcaSWRo8f",
+      "bytes": 28215,
+      "sha256": "201342848961bb346a54cbcd6d4678f8bc4e4835741078c6cb53beb6db45ebc5",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/components/UturnChip.tsx",
+      "id": "1imUdgfBfkIpS66eSz9KLeeNRhGibJA2M",
+      "bytes": 3106,
+      "sha256": "cbdbbc5fb45a2e2b8b97c43abd889c24fe646feff65e93fc42961b2b353ef2f6",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/components/WatchApp.tsx",
+      "id": "1uXcjuaBj5IqbufSDzRivEewbwzGewnm2",
+      "bytes": 220546,
+      "sha256": "3bcfcc98cf020e0e4a2f6c95cfa92ca33a4c2d398ae2c5a1c858550d611ca31a",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/components/WorkspacePlanner.tsx",
+      "id": "18X80i4BG5zXMcdRH2NkUEx_FwGGqVAWk",
+      "bytes": 8498,
+      "sha256": "06396622aed7190c1a1f308db423c34651c0140f79114866d86505384c56e4e4",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/data/advosmContinentalData.ts",
+      "id": "1OCsGT9pfWYcSTi6k-Deafdc-aOeAkl6Y",
+      "bytes": 142244,
+      "sha256": "1fd1aec026a1ae42d76efa28eef639aebdf2f4dfb98f8f701c577ff2a4fdd525",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/data/geo/advosmSectors.generated.ts",
+      "id": "14cy_ZLbrGNIGfMZlp794DiqIbZToFnq8",
+      "bytes": 277421,
+      "sha256": "e5eefe53f0403d23b6fe5a6d1164ff70bc5c21659374ab4a21f04e286117745c",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/data/geo/basemap.generated.ts",
+      "id": "1TOm9k-JQicw1IfVURUmePsvhJHnkwpBH",
+      "bytes": 397296,
+      "sha256": "c85a7ae17312f709f2fd2a1c88e4516a6937199d0424163afa5969bc4462baeb",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/data/geo/bundledTerrain.ts",
+      "id": "1FiX-S8uA0Jyxek2lKSYt_tmvqI7-4Gnk",
+      "bytes": 750,
+      "sha256": "619e3fd5b782d2aeab76ddd62f85f0dfc12af0c54430865cdde6dc9493be590c",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/data/geo/cityMainStreets.generated.ts",
+      "id": "1kxslaNs7UoUXxuH65qV_jRMfU-TPWGlj",
+      "bytes": 50839,
+      "sha256": "d01945ffa3fbb8ab5ec3a6027b2f4e03fc69bc9c978fe55ea17d25061824dc20",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/data/geo/corridorBounds.generated.ts",
+      "id": "1FWT1X05gHePJX4uhY7DYJ1fDzyZEn3fc",
+      "bytes": 21901,
+      "sha256": "dfb96499f24ebbe28516fd07b3e4892fddad2ceafd1d9220e46ccaccdc818a43",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/data/geo/corridorElevations.generated.ts",
+      "id": "1wCFH8C54z0OWy6hcd69OoIYqVkVk8dk9",
+      "bytes": 178441,
+      "sha256": "6cf08a8fb10ce6c5571e0f838d14771f4f39d2834af992780a6f743af2e0fbbd",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/data/geo/corridorGeometries.generated.ts",
+      "id": "10uOotkZ1j4UXl2mzbTv-WiOn5HT2advj",
+      "bytes": 92748,
+      "sha256": "9b07f5a28a27505fa1358185555b959251c5f90ef313de63418916ce1fd697ac",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/data/geo/demoImagery.ts",
+      "id": "1kvsf49CTNV1t4jQJj65KNsBbcAtZNLZL",
+      "bytes": 2213,
+      "sha256": "5b3e6e61f9af76cb4e297a430e798981d7c451e2cb054868914194439fd619bf",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/data/geo/naNatural.generated.ts",
+      "id": "1035AQ3BjEFitmTYzd3wZMt3shDVKPhpX",
+      "bytes": 536813,
+      "sha256": "768c32b1b3e9291273ffa5d520184436e2c96297914792b5a26706278c52b69a",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/data/geo/naPlaces.generated.ts",
+      "id": "1KMkO7h52sTQ6hIN78L9wy-hUjsAuFD4n",
+      "bytes": 247791,
+      "sha256": "a5ff1b9b791226edeb188ed71bffc9beacfeb17b3e2fc9f8151894d7ddfba438",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/data/geo/naRoadNetwork.generated.ts",
+      "id": "1FIaf_OQsKkaCoU-kl5QEXYfLqhVyPdbK",
+      "bytes": 2957579,
+      "sha256": "e223a1748a6b328980bfa93f312fbafd7c0528896aa7d8e8ccc67612fc97eecd",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/data/geo/nearbyPois.generated.ts",
+      "id": "1NtitXynmMHDHvXvV0BShmQ8wl6M7Ep5c",
+      "bytes": 306502,
+      "sha256": "0d38c2d9b42662515583937a42916a524f8f55a873bb01c394dc63402ef29c5b",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/data/geo/packedPayload.ts",
+      "id": "1nCZq3W9bjp_CA-_H-IL4JPndMYGHxH23",
+      "bytes": 1356,
+      "sha256": "5acde490b00b29aee84b71500bf9def5d64733f595c6678c260689cd1310ab65",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/data/geo/radarPalettes.ts",
+      "id": "1QtEuJaSDsYnLugCDxMw-rPpw4UaP-n5t",
+      "bytes": 3405,
+      "sha256": "d841c58f578b45f5f0291ab76b00be676122d308e3fd79da2cdd3d0702cb94e1",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/data/geo/residentialScenes.generated.json",
+      "id": "1hKxHCXVQryzgFRVoL3GYWaFFPbVhJ0mJ",
+      "bytes": 185314,
+      "sha256": "a95a90a1bb219e99f73ec2dc326b19a69ebbeff3c4b6e9502551fa3d8c4b444f",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/data/geo/roadPacks.generated.ts",
+      "id": "1yJUQ0h_XHibrbWD-A8oxZcHQ7RxeEewI",
+      "bytes": 14203,
+      "sha256": "75ba393379b5c6e0ffb348c22d31e5ef6ccf5965b299a27f5ed43589f35cec41",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/data/geo/scenePacks.generated.ts",
+      "id": "1r9yU_oMmVoxCpEdbkA9BXwNHQy8RYP9w",
+      "bytes": 5974,
+      "sha256": "2cd64f5e2842c0addc9c6159d2d7f830d7628c6be01d1b75a12dab44fe1aa63f",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/data/offlineCorridors.ts",
+      "id": "1mNUmLKQ4SlPcvfe0qpdmcQ8ZAAsnWZGE",
+      "bytes": 1910,
+      "sha256": "bdb301f0d64e2bd9e014fc9b07943591e44d9bf970f33ce9d6839f3564a845e9",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/data/regionCatalog.ts",
+      "id": "1-iTP_sPTf5-lBJHcKONdsoF4sQyDKpRT",
+      "bytes": 5535,
+      "sha256": "bfe7bbbfbd3949ee4909f9ed3b076fde983352ecc370ba25cbc40f2ad15b2472",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/data/vehicleSilhouettes.ts",
+      "id": "1xovU9m4R-_dul8P63Thr8IkyM0QqHBLO",
+      "bytes": 40084,
+      "sha256": "3f9448e774d6d9e3941a94fd51afc3825c63585a0f009eb71f8c052718462394",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/addressPack.ts",
+      "id": "1BKrFpZlAHnxm6BfNfHaFUvqoxTPcURQJ",
+      "bytes": 3537,
+      "sha256": "27839cf0197dab7138188fad7ef4de0c0f361f1adf4bc7596d0ea05fc122a853",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/advosmSectorEngine.ts",
+      "id": "1TcKQ14oyh-rxqGW9bPUUC84_jlwp3S-u",
+      "bytes": 64271,
+      "sha256": "64edd3f6dd6fdbfd3282101a83338ab445ad355ade92e610186bd067ea604f58",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/aerialBase720.ts",
+      "id": "1ML2UFIdawayg-lsQ3xGlfpowwav4M42n",
+      "bytes": 5476,
+      "sha256": "15625020baf9d30d2ee64833bccdbf7e9afa8534d6cad3bc3214bb3db1cb0106",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/aerialVisionParser.ts",
+      "id": "1ga6Q3tZ985S_dj6yfWMbK443xCbDY4aL",
+      "bytes": 14063,
+      "sha256": "4f6aa2d32d6ed354d08c32930224b831a67069c431ec6952637dc198ac70b98d",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/altitudeTrend.ts",
+      "id": "1e30KMR-D3zHYqUNXV4PMr9rS7NcuNhpy",
+      "bytes": 5955,
+      "sha256": "5e81abe490d6c6232a318a1a6c6635327baed676a71cccfa9b53509633b5f3d5",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/autoDownload.ts",
+      "id": "1966N6QsBKuLEQfR2Vr-eRvfFpYIPSBAt",
+      "bytes": 10310,
+      "sha256": "dbda964af8106bf7be047382d2e7c638db8009a8650ab7c0f2fa50944feeed08",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/buildingCodec.ts",
+      "id": "16oVHR1uktIFjujhDi8YUsC_U3Tfp4MOz",
+      "bytes": 8832,
+      "sha256": "f3eb788fa38bd1db0411f8db952b824700162dd11c4e9f7a6667311fd51cc9e3",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/buildingGeometry.ts",
+      "id": "1KskTlPaOsTOzs0cPvNFsvGx8Xxp7yRs2",
+      "bytes": 12539,
+      "sha256": "034ab5e91f951d775ef41279e7ab7e7ed6ea2609476af8e7b778ea0cf5ca5d7a",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/buildingMeshGL.ts",
+      "id": "1Rumv70d2vktzWyKHs7xVaZLAesUZvqtK",
+      "bytes": 9161,
+      "sha256": "94f66697b46ec3db47c8619bdc7c991ce5f400a7d786982ae3a0bb408de84b72",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/buildingScenes.ts",
+      "id": "18po_diTQQ3sdU6zIHeu0ZL21y88fPRLO",
+      "bytes": 4571,
+      "sha256": "63b415ae5e76da0c82837ed0037f3857279d8f3c5bd21dd00386d99fd5415761",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/bundledRoadPacks.ts",
+      "id": "17_Kmjo9c3PeveDMNql7HnsjZv00qS0hx",
+      "bytes": 4129,
+      "sha256": "c30f951b4862323b4d0fb8923568ea2382c4fdfaf8abd4c4fe05a90be1e09de1",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/celestialSky.ts",
+      "id": "14chR92IDZOWplmqbohaWK1yIfjtaW8pz",
+      "bytes": 16508,
+      "sha256": "2919cad1d3b593202d334c14b4ddf51e517591b85a173040a02bfaeed58449f9",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/cityCodec.ts",
+      "id": "1Sz00ai1BTV8Lm5kCCvMvCb_D-s0zCQko",
+      "bytes": 12601,
+      "sha256": "0e5bec606c7c69f07e555b36ebd4e00eb3bde422f092bf3c0d605d06294d6871",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/cityStore.ts",
+      "id": "1gMrEp6s0t0P2-XFjbARN9KGFKxTist6N",
+      "bytes": 8965,
+      "sha256": "b870b90ef7a613138a5066454414b8ef763f848779b8a8c02341c6ec212a9d3e",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/clip3d.ts",
+      "id": "1yI4XImOZUcWs3ePauSv6k2YjAo3kNB6D",
+      "bytes": 1684,
+      "sha256": "61f2cf5cff2fe1b3abbb2fffbd9a8e25d7c3b654ae8f10b8c054c25df2ea424a",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/cloudMask.ts",
+      "id": "1xxBVXZNS3NnH43vADUTpKdRjXFZnLQR7",
+      "bytes": 15470,
+      "sha256": "caa62ce10c23694b935237999f239f5f987b948e0c860e05721255e41973da88",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/communityAlerts.ts",
+      "id": "1dP9fGFSqCpzd8WCqf7VPmBGUw_hn8CHF",
+      "bytes": 13877,
+      "sha256": "fe73900798d2e26cf8b96f365fc64c510d290f62b996ea136b2cf11cadfa9b42",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/continentalRouter.ts",
+      "id": "1xFzENzZKrTXvMHzzE0tOl_4wX-8oy6Ut",
+      "bytes": 37568,
+      "sha256": "962929ac3c84ece7b237123b03d36858099bae3ba4b27017d43f4b998c202a71",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/corridorGeometry.ts",
+      "id": "16VqQyYsUWe1qDX5X_g26wYkO4SVRrb19",
+      "bytes": 6250,
+      "sha256": "0d7c66e0b1fb003f08685df1efecd6cd0f282d05474d2f8a8ee01ffbd913a35c",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/cruiseSupport.ts",
+      "id": "12E0NtEKZwGym3iuSjCApA-LyDEzjEZdr",
+      "bytes": 17819,
+      "sha256": "8117928058e4de0ee976c85067082fdda9637a8c2bf306d155f8bb07b8928da5",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/dataLedger.ts",
+      "id": "1yiR0jApRHxhf6RolQWRpiryHrbUA9mQq",
+      "bytes": 2965,
+      "sha256": "812787251d8fb2593bd5981a0c94f4e20a02eb00f1e123c6ce245182e533db3f",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/dem.ts",
+      "id": "1y2dEiiJmSYpnST2J7BaBYTqSoYSvBpKQ",
+      "bytes": 3689,
+      "sha256": "22772028e1f155bfd5880e34424b38d7bf8d9b987a81a1fae480bcd31f36e113",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/destinationOrbit.ts",
+      "id": "1snnA4bldbsrDUhtcFHNH2UIeMPBvPK_7",
+      "bytes": 1845,
+      "sha256": "cace5449e2b06aedd56c2cdc0404e08f9b88e1eadc3f61d11ed583908745e23f",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/deviceLibrary.ts",
+      "id": "1-i3QQOLU7ZxKd9pOkYxF4AgDPnSWaziI",
+      "bytes": 10679,
+      "sha256": "1e4919984fd4848c9598ab7f8d63fa26deca17ce67532f5a59ff1539b5a7080c",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/elevationProfile.ts",
+      "id": "1J3LGjzTyPDlHedbkasr0F0ciQRgeAmOw",
+      "bytes": 29865,
+      "sha256": "68c797c186f51c724a219f9639a55245388007ed98218ed9c456b23344689ce1",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/gasPrices.ts",
+      "id": "1meGgZjfV4bYSQmhNfXQ3Vl8qgEv9JrWm",
+      "bytes": 2739,
+      "sha256": "c62a5dc8acb5b658ce61ba6a75ceb3af5e4578dca4d336d6be3ae80d1d7b57fa",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/geoLayers.ts",
+      "id": "1A1-GNXLuoelBxC_8QWKFgdGkl8g7iXe_",
+      "bytes": 10338,
+      "sha256": "f3dc7aa2d36eec6cf29595729d374edcdeceacc70d64d7810621fb441fa104c9",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/geocoder.ts",
+      "id": "1lXR_gSCERKDw4GHSent2DwwW_z9rHxg4",
+      "bytes": 18825,
+      "sha256": "29f18a6e073009e1995fc9f03ed207529d4d57907b3d904e96e141f7fb437acf",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/geofabrikGraph.ts",
+      "id": "1uLxYocUSpURyY7Y6JvJvjVXpueVMvB3S",
+      "bytes": 52115,
+      "sha256": "533421f0c1be9faabb614778ec98037f377505e919a965baab613ed4b82103b6",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/ground3d.ts",
+      "id": "1Hz29qIHpbMgcUdybn1COM_VyCF9Vc4BB",
+      "bytes": 62003,
+      "sha256": "c93a68fbee7c0530b4edc12ad8d083606b523e99afb30211ef70725e6ddc8283",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/ground3dWebGL.ts",
+      "id": "1tFLEblz_c9djXDkeCAO56mnj8d8Xq3Uj",
+      "bytes": 40179,
+      "sha256": "41dfceceb58c82dbde1e613554d3629ddb6390f006606808bc7b408e4cb84431",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/groundFrame.ts",
+      "id": "1QqIP_a3gzJyMZStHOuvXR37Hxw07xjWy",
+      "bytes": 14041,
+      "sha256": "43cf1bd529b9467c5911df9d5ecd2422e428d6230be63b93c9f0a3a2babb22ed",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/hardwareProbe.ts",
+      "id": "1aKU3S8y5M8xpyKqN3Q6CDXIgF3Xb0DMJ",
+      "bytes": 10622,
+      "sha256": "9ffc991d04ed259f9a4ff51ba03d36824430742d0a610c5fc4f8ea44d927eb59",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/hazardSign.ts",
+      "id": "1KkyZoxCL2NT2qMjjsXX2PId8OwmvDlK7",
+      "bytes": 3077,
+      "sha256": "81b8d226c142eeb7d823331cd584226013a716c98e943074c5445f867575a765",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/horizonPeak.ts",
+      "id": "1sJd8UWfYInsFb3E-TMDZqoHaoYow9W57",
+      "bytes": 16043,
+      "sha256": "e0ee1fda0f2abd756c5def7bb5d92fb91f96f1ceced521f616f4e02b25a59753",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/hybridRouter.ts",
+      "id": "1jGx17nQNwVjzvA8TOILdjR2rTGRxMnzo",
+      "bytes": 28164,
+      "sha256": "eb5726bbe5d1951f4d735b3776af97587e3e193a06cb9042e26bba6a882e370a",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/hydroplaning.ts",
+      "id": "1oz1mkWudt4fmT0R8Su9XXHEbqeFhLPZT",
+      "bytes": 13439,
+      "sha256": "5117e1b152639f9303bdbea0b9a92ae9ea2444cdff9f4f9a577e555981fe5ead",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/imageryCache.ts",
+      "id": "1lV2KPanPZgWvRIWThum8G8OEybc8PTi9",
+      "bytes": 80424,
+      "sha256": "240a5193c15d82e1b169db30531b39310298c805688dddc2b09fd80c63a0a73d",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/imageryRouteAlign.ts",
+      "id": "1BB59N7oyfOoGENhlrGYlHuEKRy82l8yu",
+      "bytes": 44881,
+      "sha256": "ecb540ee09619dd3fffc47f3efaf815cf1bf2b1e126ab324ea5d0d720f3e1b0b",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/imgGpxParser.ts",
+      "id": "1xOL1c9LO4l2hYe-QeRygM-NWX0F7YAcv",
+      "bytes": 8624,
+      "sha256": "43c0be8671eb2903c0d379552fa494c75fc6b9c7958180b095cd5836c758f584",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/incidentProximity.ts",
+      "id": "17BnNRMrLaa0OCOfy0WZzbTbRGA1FCRBf",
+      "bytes": 1397,
+      "sha256": "3081f10d0112d5ba31991ec9ef948a1ba2dd564ef5b244e23ede4ecd655661e6",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/inertialPdr.ts",
+      "id": "1xBh37eus3c7ZQZjwjf-yLnFDzmTVW39c",
+      "bytes": 10223,
+      "sha256": "acc9bfa04ffb7698cab3dd16c62aa361e0abcac1e58ff56f666369c516141522",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/insideLanePotential.ts",
+      "id": "1iq3KqtDaXfrtWv2y6yqQsMyLUebp3vkR",
+      "bytes": 10722,
+      "sha256": "56ae6ae1a4ed6982d708bd7dc5f5a4bf43d2b05bf50853f1b6181a6bb5257a03",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/junctionGuide.ts",
+      "id": "1bk-7QE_s5V05kqBnM5yLRqzizFmKn7FN",
+      "bytes": 4453,
+      "sha256": "7f7c606e132baca6d97e2d80444338eb7598d98ba32a0308fa4e66b1ed9077bb",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/laneGeometry.ts",
+      "id": "1VCUIMZxQdx7JKSiC-DCAD1TM4DLVr7sO",
+      "bytes": 10268,
+      "sha256": "caa102f57f3fa234bcbb3712b56d185ca127c66be4170b6e6e48c9d96d4957ff",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/liveFeeds.ts",
+      "id": "124XCKtKo6d1XIm_opwco8tPbt4rL3ZYU",
+      "bytes": 10405,
+      "sha256": "38b1073b9f711932b9020672c43342b616141c8c3b575e17ccec5a670dab5457",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/liveNavigator.ts",
+      "id": "1BaKp2jSYOTOGjbuxv07iErTBwaLiobl1",
+      "bytes": 36114,
+      "sha256": "12863064cd75eda1ec2fad082f550743597c1e4065563dff26f01eb60aa60da2",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/localCoverage.ts",
+      "id": "13a40q5vocJ2PH6p79ph5MaSiULzvBkys",
+      "bytes": 16235,
+      "sha256": "fb1f30571ea9c44c8ff3b7ca666109876b9fceb97228da8e17b8a835f3ad8ad0",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/mapRoadOverlay.ts",
+      "id": "1M2kCy7idFBK--eND24bVchx9crWGOvCr",
+      "bytes": 8448,
+      "sha256": "6e3685fa72cf31ecffaa14b0596082e22a6c8f7e35f1a5b0b4b5a1df000bf1a3",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/medianCrossoverParser.ts",
+      "id": "12y4PXjgDEROEyYzpJsBPjdIgMjxXJrC3",
+      "bytes": 15235,
+      "sha256": "a5fef22264b2a8e4593efb4c728509587e7e06e97d9e24519b69803888a09d2f",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/memoryGovernor.ts",
+      "id": "1Fzai-jdQzOvnAEGm2ushvbjLuNTk6W-Z",
+      "bytes": 9640,
+      "sha256": "69b92c8588afc89746fa703ffbd19ff8ad0dc3c72b18ffb8affb618ba4c0bc0a",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/model3dStore.ts",
+      "id": "1ofSRcsoHKvoT2jyaGhmphPgz7zv7r09C",
+      "bytes": 12033,
+      "sha256": "22f341f346fea55f904d80b30743678640dee1bd890bc46f0d5d7701bf7da8dc",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/naPlaces.ts",
+      "id": "1coD5FOxNXX3NIOBH-2Kj5vt0cPrFDvdF",
+      "bytes": 5180,
+      "sha256": "bcdc83a049e0ad93aa32d964f36fd60067eee60af7ada86c70f70163d8d7be3d",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/naRoadGraph.ts",
+      "id": "148kjPxHmfLsWEIPsxYJ_HU_Ca0BXqgqV",
+      "bytes": 68668,
+      "sha256": "b9ef7fc6ca083e150947e6ad51e8d08fcf5adb33c82bd5ba8e221c50582a6714",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/nearbyPlaces.ts",
+      "id": "163tG3oFP7XPQv5DgaiXvQ85YOCoBHfLd",
+      "bytes": 8215,
+      "sha256": "f6d82da3f6934b6b6d8e7eed6780c94553be256f8ca81058ddf6c70c79f54565",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/neighborhoodBuildings.ts",
+      "id": "1qRfOktYRQSEABWYWAQteqLxtcFWLe4oC",
+      "bytes": 13811,
+      "sha256": "19b8029988edda9ffe751f3ef85482b74ac9d94dba8f229112b507e5e9b35a8a",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/offlineMode.ts",
+      "id": "1-EFIaoevt1S4KMsXZ0LbL9-g0dQkodcX",
+      "bytes": 3228,
+      "sha256": "47c1b61ac530d25b9f99413e8652aac7d483f5afcd26015432264f4a10f73f96",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/onlineRoadRouter.ts",
+      "id": "1I_23ARA79gAOxC2IxOSAP0Xq_9lR6Cqr",
+      "bytes": 16670,
+      "sha256": "80c7d678d01cb17ba8389cf7a53d0a7ae9a939966ed252f095b96df9efea3cac",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/osmCorridor.ts",
+      "id": "1ID74GIabxNGYo-YvdxmCNw8mrEH-MjI6",
+      "bytes": 14858,
+      "sha256": "b11cf85979b4a8b772d4a94ef6628cb1330425220d9860996f24eb113dec0cac",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/osmEvidence.ts",
+      "id": "13ZKhevOURQDI5ncsUwADktO5ZfIACH_t",
+      "bytes": 8459,
+      "sha256": "d03e33db1cfb234d4c8507b166db131b8f75d2b9123240777f688a3f4434cda7",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/otaMapSync.ts",
+      "id": "1Tqg0_sQxanG72HkMgevdTjDe5vWVcfPZ",
+      "bytes": 25311,
+      "sha256": "8767cbb868998dec34e180a6479b3b0c3f6f328426b688762dc8338376facff2",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/packCorridor.ts",
+      "id": "1IixANSO_7H9fLukRwXun8M5QyFFQkD9y",
+      "bytes": 2810,
+      "sha256": "934729d638acb989672b2e2217e0948c56e244976b1ecda596732ee4a43f45a4",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/perspective3d.ts",
+      "id": "1uO7-rDw_V4d6oKegkeHOHGIKMh7kWvek",
+      "bytes": 120779,
+      "sha256": "637ceec841ac28bd1e792762ca2857fe7ac73df3ef7a06d706d65497e8db5564",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/powerGovernor.ts",
+      "id": "1L7XiKR8JNdKLLDHM7nOfbNp_FMuaGJCK",
+      "bytes": 11750,
+      "sha256": "37d6c97bf27a3b05241fd2db5d55c1a3980af0ffd0bb4568b52afb7b146f01cd",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/preflightPlanner.ts",
+      "id": "1VhuRzwRJEdWimK5_f36r6wCWcHJiACsy",
+      "bytes": 14407,
+      "sha256": "43a69636b0d4355a004dded6923349b2c7322e411c0c6d83cfc4da3d6e3095ec",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/prepareRoadRoute.ts",
+      "id": "1NC864ZBwHwrTxugC8fUpX_hENM5x6HWn",
+      "bytes": 28789,
+      "sha256": "2f01f4c1f78ccd0f7f365e67e6537417da6f66f521f4dcd5cb03f9e2dd46aed7",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/prisecCodec.ts",
+      "id": "1pG8gg4YbdHJjQG7NrIWXkkC4uC_eIOmi",
+      "bytes": 7220,
+      "sha256": "a8d2edd10a09ce3df1cf7c46e3129aa99e57c2829da6aaa2f104fcbd2ebfd1be",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/prisecGraph.ts",
+      "id": "1Ptpp00y2LboRTAF89QfqQLQeKEcs54-E",
+      "bytes": 33492,
+      "sha256": "cbac9858976bf6012077fbfe6aa9c12133456fd0492664a2641b9e648c74e2aa",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/projection3d.ts",
+      "id": "12v9O2i9oGiOvyPzibzO1-ka1UjF3v1ZA",
+      "bytes": 2812,
+      "sha256": "e6a7857b876de917c53e5ff377d3e2f2dfd6a2597f341952447d340dc8f205d3",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/rasterRefinement.ts",
+      "id": "1U2QPvX7ycLVW9RZaMOO4RIHvXqXi0kgp",
+      "bytes": 7261,
+      "sha256": "8a396a15e46792f8416655a91e683ece076fb36482165adbd11b965b560335bd",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/regionCountry.ts",
+      "id": "141QQ7SL6YbI4yAESWlNK-J3e04oFKRwV",
+      "bytes": 1187,
+      "sha256": "eb1aca2cf4ade5e90d0a1daf50a59514e4b19ec73e528c8bdfc56301118782d8",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/regionDownloader.ts",
+      "id": "1T4TMGZzJCdSxhIPlLTg6jK0BBQtAmqHC",
+      "bytes": 12398,
+      "sha256": "63967321c984359423ab5334ad1ae697e6154ebdb9fa2f1f1b0a5ed1b3d75c42",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/regionalAddressLookup.ts",
+      "id": "1Ar_au_4CqI2d7YWqbKa1h3CiFFE253gi",
+      "bytes": 7392,
+      "sha256": "4db774efa90f01f4a2b769a3ac920ee8658bfe575e0a67de7db4237036d257d8",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/roadNetwork.ts",
+      "id": "1cFDftsLcwKkyDUK1U6G1mjVqC0V9QdNw",
+      "bytes": 41671,
+      "sha256": "f1f4680fde2e4615c5597e467d99f661a8aa305bd7fdc13819a22d907e83c02d",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/roadSignSymbols.ts",
+      "id": "1VkgkLGqlL8zNhs4nsyMYIyn6QaKw9Dax",
+      "bytes": 9120,
+      "sha256": "bdda7128e299f5955b3050684dfd3f394f835f9e0bd507ccd0f11667bf1c7421",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/roadStyle.ts",
+      "id": "1sSvjve22QMmkVRFO5pPPwTP-yiIOlGv3",
+      "bytes": 920,
+      "sha256": "3beb99f1c4b04c06ccd4c6181f65c267ebcde64c676bb43a169cd4e16f6faa58",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/routeCorridor.ts",
+      "id": "1wi5KUtsjoFvk4b2BlSpWRx85l8fLdNnA",
+      "bytes": 2243,
+      "sha256": "c54f4f5e0c4fa984387198ed211d33fde881ab05c4df73ba842c41cd3a5b288b",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/routeHorizon.ts",
+      "id": "1V226sllZtUHIO8Lh2oP8bMnfwYeQrG1m",
+      "bytes": 1359,
+      "sha256": "2d9f282801bae4f2c19e7c1eee06bafcc48d2ba9e86387e792205912ef5fa910",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/routeIntegrity.ts",
+      "id": "1_KwjZ8_dN7WPzOms4_h1nLRLriJ2CPrW",
+      "bytes": 6767,
+      "sha256": "f4d4552ed54eec8bb0b8411050fea7c12033714f9ecf45ff298a5e5646c30fbd",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/routeLabels.ts",
+      "id": "1_vUSx0_8FlQuQ-YWps79jnRxSPOBOqz8",
+      "bytes": 1323,
+      "sha256": "c1ab1e6eb7b6f0a2b8e05dd328767b997d5f87447b49d316e9a0d58de7abec49",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/routeOverview.ts",
+      "id": "1BPmO8zDrXu-9zhbtJlt4pffYxCEARvIZ",
+      "bytes": 1585,
+      "sha256": "cd68794627985445eb085180b1faf4466e887e6305d821968a4f8283ff28ddb4",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/routeSmoothing.ts",
+      "id": "17TXVFrBGa84fBtwUoD4Ki_12DUcdSjEM",
+      "bytes": 7612,
+      "sha256": "0b82c280602c6724e83567f65cbbad38f0ee9415d5534ea2eef7bd1c673e4f3f",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/routeWeather.ts",
+      "id": "1mHAz-GCfZDfRtARSezTb3qJfrZ-LgbM3",
+      "bytes": 4149,
+      "sha256": "c02e8c7af11f9b8af9b083caab41eee47fbc23efe79ae6609e015afcb609d593",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/routingDatabase.ts",
+      "id": "1DDkVtxA-k_RVMFv_kBr6ex0UGqhpRGLI",
+      "bytes": 4785,
+      "sha256": "fa4337ede380dc53229e06cfe2a48a0a28ec2771d8f201ef5f563f409fa8c42c",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/routingSupport.ts",
+      "id": "158eVMBLd6npoWeu29Gw6vC3bAKmYxLxJ",
+      "bytes": 7386,
+      "sha256": "615e305d13c59ad067e71b3f42a73794d5826b1f14d66d9a42be9ae408b56841",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/signage.ts",
+      "id": "1CEUxwSlHvAbtNG-L1W0HLBTARm4eKw3b",
+      "bytes": 5625,
+      "sha256": "6e3910456de93e8f6bb699357120c852b3890348605d27f62aa2a3fe3490f0bb",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/sources.ts",
+      "id": "1SPwS9OwTqbjscnxustoejFpUqOflAk2L",
+      "bytes": 943,
+      "sha256": "899932506872ea4705599685d2f3ffc7a6612bbd67b4ac0cf599cb7f213425ce",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/terrainElevation3d.ts",
+      "id": "1jhmfJnfvISMH26IcGIOQqUf0NekvF08G",
+      "bytes": 9724,
+      "sha256": "1b91affefdd64494f49a5322a01513afdc5c6c0e00ffd7fa97710dc1c6eed6b1",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/terrainHorizon.ts",
+      "id": "1s3dEeksvMl1H0C8dCFJg1epgY0PfZCO6",
+      "bytes": 3952,
+      "sha256": "b4e3d27a5b801ecd043004de90c2bf3593941357e0b3ef50cc7fc58e126c21c6",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/terrainPreferences.ts",
+      "id": "1TW6IQivUM-FJj1xjmLzv03JV2uXM_Tq5",
+      "bytes": 2481,
+      "sha256": "a213d634f0e58c716f88031d97e5d8797331c2bf16e3d5098be7451b50b0ede2",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/terrainTiles.ts",
+      "id": "1lPk5lHRunBK7Nl6KVpmdofl_3edKrk0r",
+      "bytes": 22052,
+      "sha256": "ac1f595db2cfb158475fb96a55c6be892357655b5c258d419d52b20b7fe75a46",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/tgr2Codec.ts",
+      "id": "1UKBRNufqo1HhGb4BlOls0qnITLfNDfu4",
+      "bytes": 3540,
+      "sha256": "8e12ea402cc4ddef1deeda608b1650427c2f543d24e87f43a4db2b585cb3672d",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/theme.ts",
+      "id": "1nj1UHUUSghh4HT5NYhIJ88xt7upGJVp8",
+      "bytes": 1634,
+      "sha256": "8a4e9793b45d56602b0126b07102643c53a48ec7ab070e7a1fb3ca69d008a062",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/tigerPolicy.ts",
+      "id": "1f59Gv0lf4vlYCjcD-hffsQSMbD_hKzKS",
+      "bytes": 4595,
+      "sha256": "6676788c59074201b8cc2945faf741e7c9eafa6bf787935ba9d4625acd49403a",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/tigerRouter.ts",
+      "id": "1KjE0-lbRnXUUD-oy2qtki0ScO75PYcC1",
+      "bytes": 9156,
+      "sha256": "6a4038e2c857aa1ebdf9b970ec037cc5c9ab37ca205f7aa31b300b51c4be1fe9",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/tigerStreets.ts",
+      "id": "1iZayxinw5ivKLQaiV3t8Wib3yV84oi1J",
+      "bytes": 15327,
+      "sha256": "f9705cbab3ff719d5a7c0bc80cab54e9c80e78779ecf5b572473941ae36d9392",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/topoContourBackup.ts",
+      "id": "1HwkzWbRmD31b_EAGhVn7Pf2MP8q8IsWF",
+      "bytes": 9048,
+      "sha256": "f16f798f0045bffe45c635a09d8eff4d4faceb86e190fdaf420a036a9859a698",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/turnGeometry.ts",
+      "id": "1kG3rQK71zzyRS-vibJElsjgudt-0IfWR",
+      "bytes": 3279,
+      "sha256": "5afef83f6e53cca65333833a7f10bcdf72206d591c77f848e7846b7d2032a227",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/vehicleModel3d.ts",
+      "id": "1uGt6Jbk78lTK5xnShPxz2ofvsc6ru9nA",
+      "bytes": 41060,
+      "sha256": "d727c34333a4f17b76cccd109586f7fdd1a98cb719cafb6d31b600336e904ae4",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/viewport.ts",
+      "id": "1IJFluXgv-tmbnF36_PrIgSCvplTlliGq",
+      "bytes": 1755,
+      "sha256": "e0539e43f973bda721fe0a69bd2e7615c4bce6be7832fae64e39305944fdd2d6",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/watchTelemetryLab.ts",
+      "id": "1wsyyyXv53D2YJHlUgfN_Ng2Mlod3iYh7",
+      "bytes": 11033,
+      "sha256": "2ab5a7a4e28172e618b1bbd3ae00a5e4d674d478f4b02a130af14ed5da0f5df3",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/weatherFx.ts",
+      "id": "1wlUUOWg6TtlXKXMH_Keso4OYJ4sHqjGY",
+      "bytes": 9094,
+      "sha256": "323cc5623f545fe324cc596d7d273462bd5f6a75fe751277710a9b8c3db42d23",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/weatherRisk.ts",
+      "id": "1XlGLNF8JjsDRQaT_sxB7wEIULll6JFDH",
+      "bytes": 6473,
+      "sha256": "64018969aebc1048c0641ad6c8443f5d81d0884ee53975e0995f85f9d66342b1",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/weatherRoadModel.ts",
+      "id": "1mxci6zVDDK7GAP_j_gROhbxPzyRSW2fD",
+      "bytes": 16028,
+      "sha256": "7312fdbde483d1c3cccf1a77ad5a20a59284348d64765baa3088c4b52be7d2c3",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/engine/worldTerrainMesh.ts",
+      "id": "1cd0lGaTr3XdaeB-n15h6DDCb83SbiMpa",
+      "bytes": 21780,
+      "sha256": "cccd2d474128d1c14e92471ee738e672d9bbc5dd0454f763f5595b4005b471e3",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/hooks/useImageryAlignedRoute.ts",
+      "id": "1MtoMWyKm9GgifgdZeqygYgxT7zNy_P8U",
+      "bytes": 7418,
+      "sha256": "acd2308564236c2c3872e121a558fd2db19fa9c324f4c329388242b408abccfa",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/hooks/useJunctionEvidence.ts",
+      "id": "16c5IzUNbYVjeWhBtatJZmxK5Mk7MpAq9",
+      "bytes": 1518,
+      "sha256": "4243828bbaf69cb4f66cddba808687ef19d56496596390822db5da4f035c3879",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/hooks/useLiveLocation.ts",
+      "id": "1kLH5pjbygzkUY4A-F3xyeD-doy-8lRV0",
+      "bytes": 7586,
+      "sha256": "06e6a6db055b6c33c698c00370b17189d24cc43620efeb0ca20d9e439d8fbb87",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/types/navigation.ts",
+      "id": "14k0XXfSVHZctn6PAl4Zn1sQcsTh33NZX",
+      "bytes": 24531,
+      "sha256": "d2b0152f7b1340cf788c89c6446552bb8a85c98a630c40b40ce581a3d7323357",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/utils/cn.ts",
+      "id": "1e3ZR8aKEwtfZjaLGjt1PHO2Ig0a5Zxbh",
+      "bytes": 169,
+      "sha256": "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/utils/compactPayload.ts",
+      "id": "1YJ0pG669EeWqxstT737CA1A5-O27Ra_G",
+      "bytes": 2267,
+      "sha256": "35902ecf99944cf8661da9f032b97e6f009b00bbf5db79efb8194f5a91017358",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/reference/utils/format.ts",
+      "id": "1qkTzs2THIukHr8y3CeJA_JGq1X37m4Nf",
+      "bytes": 1548,
+      "sha256": "15a5607e82d432f2b1da6dd83b2987760f0100827b073c902753377cec3a6755",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "src/utils/cn.ts",
+      "id": "1lT3NaT4cEpR2kxiRYiacRo02zZ7MEE4-",
+      "bytes": 169,
+      "sha256": "d1f1e0d62cb8d8d1e04c26e14de842d8a151f75812d81b046c65b5d1fe8e4b27",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "test-results/bin-persistence.json",
+      "id": "1-7eTVdJv9pL_A6LIPZIVlw-T1Dhs8Zwy",
+      "bytes": 554,
+      "sha256": "10dbed09c39b095b9fcce82a0513c8e66db4a90d386d73db5e863dcd57b07c8f",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "test-results/continental-connectivity.json",
+      "id": "1Nd49ZYwdsVvH6O-DmbqyyVSNq487F6wz",
+      "bytes": 78474,
+      "sha256": "20eacb9c7df233190601c423257d37f16aa4c383d7046fa5abfb1c1cd88f7ba1",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "test-results/field-compression.json",
+      "id": "1owSf3FM7-kvxLCnvd7NiZg-FXlGyGeSz",
+      "bytes": 219,
+      "sha256": "1659fd3d5a64d0d00ec946388b129dbf78c6ba76f4e6fcf80cb53882029c2c62",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "test-results/highspeed-render.json",
+      "id": "12I87dZDic1ZEzSpuSOL0GC-shPEK4DfK",
+      "bytes": 677,
+      "sha256": "eaeda7caa3905361fec47cc71307ba772e309f3cd6dcb5e717dcfe927fd511b4",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "test-results/imagery-route-align-synthetic.json",
+      "id": "11S6HNWwXeQrMohv1Z1mEYvMlwpnezhjs",
+      "bytes": 853,
+      "sha256": "1e1ac8df4301deccc98c39a1d6638b570f40b08a6f4c0efcb5db53ead7515577",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "test-results/lab-and-terrain.txt",
+      "id": "1OUK8uIk7dcnlz_W_WCY6vBQK-S55xw_g",
+      "bytes": 502,
+      "sha256": "02c40af1baf051f368a9c0f3ef4b4aeedc1bb28e92830053a55b96214e9f69a9",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "test-results/lab-nav-hud.json",
+      "id": "1IWwRVMTWtyh4ouEqeYeggpDhzII_lZ0g",
+      "bytes": 1190,
+      "sha256": "6aba96516eacee7ccabc03b3538986630f93a2e4c96c5f507a1dc520888cf781",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "test-results/ledger-snapshot.json",
+      "id": "1Ajms9o2tjDZoGXMECNjvIvnJMtY65y2o",
+      "bytes": 83464,
+      "sha256": "ea9ecb7efe6d0798d3046c63ea26a7b4068df44f8510e1927210a1e2f05d0662",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "test-results/mach1-terrain.json",
+      "id": "1JcWyQdkI99qvfB3zu9eLY9-BR0Ic3Fto",
+      "bytes": 637,
+      "sha256": "6dc8db445a76bd787f93ccda197d433b1755ef6d8a0cad830fa436d8ff0345da",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "test-results/osm-corridor-synthetic.json",
+      "id": "1NtpNycuBAkU6BdeZV7-2xqL5qIQBtMsz",
+      "bytes": 604,
+      "sha256": "59a929b2c45eb1781d1c4be5378c2317173a9f13b206fcbc3b872c34f12594d9",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "test-results/prisec-connectivity.json",
+      "id": "1mAIMmcH8qHdDCBF1wwwm_540ePjjuwnD",
+      "bytes": 7904,
+      "sha256": "be77de9f7cecd3ff10cacde9eed77580698e87a3fb776d7c7a41ab833daf498d",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "test-results/route-quality.json",
+      "id": "1gl0YY-FTvOFidTQ0E-b6kP2nJ1YCSh2c",
+      "bytes": 3861,
+      "sha256": "853138705b207f9f2bf664e04c57f4144bb5da3ded619fc4f4aa728a57cc93cd",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "test-results/workspace-browser.json",
+      "id": "1QIqfLFZ6GR6HVSC13vV26HC2w4bfCkN2",
+      "bytes": 942,
+      "sha256": "13fd3ed5be8476dc986d0436791f9dd3ba32d92ee8b56f4f1c6fed9e74abb173",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "test-results/workspace-core.json",
+      "id": "1TU8hSy7PLsgsHuHz6ms0JxboP38G9RRu",
+      "bytes": 284,
+      "sha256": "7902ed42bad717c53408c96f01084fbfb93c5fbff7c290633ba2780eefb8f7c7",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "test-results/world-terrain.json",
+      "id": "14Wg9rj6KnlYsFz0JQBu3LADvh43Snigh",
+      "bytes": 375,
+      "sha256": "858589468c7edfe0d78e87df5b2395a5c10b8da7b5ff40949ef0d18a0fa12a65",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    },
+    {
+      "path": "tsconfig.json",
+      "id": "1HIfryJqx5834Oq8LZUUFhep6fS6BgBhx",
+      "bytes": 767,
+      "sha256": "9b5a38624d241909eb9f1a865d3033d13e7f26db8609a47603ff836c7076172f",
+      "workspaceDisposition": "Imported; subsequent changes are tracked in the continuation ledgers."
+    }
+  ]
+}

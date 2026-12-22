@@ -1,0 +1,28 @@
+{
+  "source": "new-york.osm.pbf",
+  "sourceSha256": "36bfeb6987368368747a46a4e31c97084b17ba29525d113233e9c343c7897165",
+  "mode": "backbone",
+  "extractSeconds": 65,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 7347996,
+    "ways_kept": 123248,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 14518,
+    "milestones": 96,
+    "openings": 0,
+    "address_nodes": 0,
+    "nodes_seen": 57172466,
+    "poi_nodes": 46676,
+    "poi_ways": 78581,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "dfb7b3dd2ea620f37c4908b7464256e10371f16c8e9d19832d15975368ae2fa9",
+    "restrictions.jsonl.gz": "a617412c07a55878a74b67afd25532046b1240f6894a7000cf0d187d56d0d3b0",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "8965aa5dfa52122e6f04119f4b78ed4728c5ba8a79e34e4cf60c36e92ece2dc6",
+    "milestones.json": "49645a0887a170acd53462ce4b96c29dde74b41dd5c84a31407286b708923c00",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

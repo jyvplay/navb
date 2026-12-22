@@ -1,0 +1,19 @@
+{
+ "startedAt": "2026-12-18T11:55:30.331Z",
+ "budgetBytes": 1468006400,
+ "restored": [],
+ "added": [
+  {
+   "fips": "12007",
+   "county": "Bradford County, FL",
+   "bytes": 125033,
+   "roads": 2584,
+   "shaMatch": false
+  }
+ ],
+ "oversize": [],
+ "failed": [],
+ "finishedAt": "2026-12-18T11:55:31.079Z",
+ "totalInstalledBytes": 1005644670,
+ "installedCounties": 3233
+}

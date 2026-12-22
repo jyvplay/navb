@@ -1,0 +1,256 @@
+{
+ "generatedAt": "2026-12-10T02:31:59.480Z",
+ "source": "US Census Bureau TIGER/Line 2024 ROADS — one public-domain county file per county equivalent, hosted here and SHA-256 verified",
+ "counties": {
+  "hosted": 3233,
+  "catalog": 3233,
+  "missing": [],
+  "hashVerified": 3233,
+  "bytes": 1003193868
+ },
+ "features": 17864334,
+ "vertices": 346131868,
+ "rawRecordClassKm": {
+  "primary": 313044,
+  "secondary": 1395981,
+  "local": 10779102,
+  "ramp": 63336,
+  "servicePrivate": 550053,
+  "vehicularTrail": 383303,
+  "walkway": 47323,
+  "other": 59904
+ },
+ "carRoadKm": 10179262,
+ "rawRecordCarKm": 12551463,
+ "routeTypeKm": {
+  "LOCAL": 9744092,
+  "STATE": 1052972,
+  "COUNTY": 1243189,
+  "US": 350159,
+  "INTERSTATE": 160394,
+  "FRONTAGE": 656
+ },
+ "references": {
+  "usPublicRoadKm": 6760000,
+  "northAmericaRoadKm": 8300000
+ },
+ "coverage": {
+  "countyFilesPct": 100,
+  "usShareOfNaRoadReferencePct": 81.4,
+  "canadaMexicoStreetLayer": "not hosted (bounded OSM excerpts and the generalized continental overview only)",
+  "note": "TIGER car-class linework exceeds the FHWA public-road inventory (both carriageways of divided roads, ramps, non-inventory local roads), so a length ratio is not a completeness percentage; county-file coverage is."
+ },
+ "ratios": {
+  "carRoadKmPctOfUsReference": 150.58,
+  "carRoadKmPctOfNaReference": 122.64
+ },
+ "policies": {
+  "all": {
+   "label": "All public car roads (primary, secondary, local, ramps)",
+   "allowedFeatures": 15109305,
+   "allowedKm": 10179262,
+   "rawRecordKm": 12551463,
+   "components": 155211,
+   "largestComponentKm": 9585473,
+   "largestComponentPct": 94.17,
+   "secondComponentKm": 33870,
+   "lower48HubsConnected": 49,
+   "lower48Hubs": 49,
+   "hubsNotConnected": [],
+   "pairs": [
+    {
+     "from": "Seattle, WA",
+     "to": "Miami, FL",
+     "connected": true
+    },
+    {
+     "from": "San Diego, CA",
+     "to": "Bangor, ME",
+     "connected": true
+    },
+    {
+     "from": "Bismarck, ND",
+     "to": "Brownsville, TX",
+     "connected": true
+    },
+    {
+     "from": "Los Angeles, CA",
+     "to": "New York, NY",
+     "connected": true
+    },
+    {
+     "from": "Denver, CO",
+     "to": "Atlanta, GA",
+     "connected": true
+    },
+    {
+     "from": "Chicago, IL",
+     "to": "Houston, TX",
+     "connected": true
+    }
+   ]
+  },
+  "noInterstate": {
+   "label": "No Interstates",
+   "allowedFeatures": 15102818,
+   "allowedKm": 10092136,
+   "rawRecordKm": 12391069,
+   "components": 158912,
+   "largestComponentKm": 9501742,
+   "largestComponentPct": 94.15,
+   "secondComponentKm": 33870,
+   "lower48HubsConnected": 49,
+   "lower48Hubs": 49,
+   "hubsNotConnected": [],
+   "pairs": [
+    {
+     "from": "Seattle, WA",
+     "to": "Miami, FL",
+     "connected": true
+    },
+    {
+     "from": "San Diego, CA",
+     "to": "Bangor, ME",
+     "connected": true
+    },
+    {
+     "from": "Bismarck, ND",
+     "to": "Brownsville, TX",
+     "connected": true
+    },
+    {
+     "from": "Los Angeles, CA",
+     "to": "New York, NY",
+     "connected": true
+    },
+    {
+     "from": "Denver, CO",
+     "to": "Atlanta, GA",
+     "connected": true
+    },
+    {
+     "from": "Chicago, IL",
+     "to": "Houston, TX",
+     "connected": true
+    }
+   ]
+  },
+  "noInterstateNoState": {
+   "label": "No Interstates and no state routes (US routes, county and local roads allowed)",
+   "allowedFeatures": 14882799,
+   "allowedKm": 9663182,
+   "rawRecordKm": 11282111,
+   "components": 428383,
+   "largestComponentKm": 8723977,
+   "largestComponentPct": 90.28,
+   "secondComponentKm": 6752,
+   "lower48HubsConnected": 49,
+   "lower48Hubs": 49,
+   "hubsNotConnected": [],
+   "pairs": [
+    {
+     "from": "Seattle, WA",
+     "to": "Miami, FL",
+     "connected": true
+    },
+    {
+     "from": "San Diego, CA",
+     "to": "Bangor, ME",
+     "connected": true
+    },
+    {
+     "from": "Bismarck, ND",
+     "to": "Brownsville, TX",
+     "connected": true
+    },
+    {
+     "from": "Los Angeles, CA",
+     "to": "New York, NY",
+     "connected": true
+    },
+    {
+     "from": "Denver, CO",
+     "to": "Atlanta, GA",
+     "connected": true
+    },
+    {
+     "from": "Chicago, IL",
+     "to": "Houston, TX",
+     "connected": true
+    }
+   ]
+  },
+  "localOnly": {
+   "label": "Local and county roads only (no Interstate, US or state route; no limited-access roads or ramps)",
+   "allowedFeatures": 14648764,
+   "allowedKm": 9398530,
+   "rawRecordKm": 10868616,
+   "components": 497836,
+   "largestComponentKm": 7798858,
+   "largestComponentPct": 82.98,
+   "secondComponentKm": 37928,
+   "lower48HubsConnected": 47,
+   "lower48Hubs": 49,
+   "hubsNotConnected": [
+    {
+     "place": "Houston, TX",
+     "state": "TX",
+     "snapM": 58,
+     "connected": false,
+     "reason": "separate network piece"
+    },
+    {
+     "place": "New Orleans, LA",
+     "state": "LA",
+     "snapM": 20,
+     "connected": false,
+     "reason": "separate network piece"
+    }
+   ],
+   "pairs": [
+    {
+     "from": "Seattle, WA",
+     "to": "Miami, FL",
+     "connected": true
+    },
+    {
+     "from": "San Diego, CA",
+     "to": "Bangor, ME",
+     "connected": true
+    },
+    {
+     "from": "Bismarck, ND",
+     "to": "Brownsville, TX",
+     "connected": false
+    },
+    {
+     "from": "Los Angeles, CA",
+     "to": "New York, NY",
+     "connected": true
+    },
+    {
+     "from": "Denver, CO",
+     "to": "Atlanta, GA",
+     "connected": true
+    },
+    {
+     "from": "Chicago, IL",
+     "to": "Houston, TX",
+     "connected": false
+    }
+   ]
+  }
+ },
+ "tileDeg": 0.5,
+ "maxTileVertices": 601886,
+ "decodes": 3349,
+ "seconds": 168,
+ "method": "Features sharing an identical 1e-6° vertex are joined (within and across county files); union–find per policy. Lengths count each distinct undirected segment once (TIGER repeats geometry for concurrent routes and county-boundary roads; raw record lengths are reported separately). A hub is connected when its nearest allowed vertex (≤15 km) lies in the largest piece.",
+ "limits": [
+  "TIGER/Line has no one-way, turn-restriction, access-condition or grade-separation attributes; a shared vertex can be a grade-separated crossing, so connectivity can be overstated there. Path existence is not a legal, current or turn-by-turn itinerary.",
+  "Route designation comes from the primary FULLNAME (RTTYP is not stored in TGR); concurrent routes held only as alternate names can be missed. Ambiguous numbered highways count as state routes.",
+  "Service drives/frontage (S1640), private roads (S1740) and parking-lot roads (S1780) share one TGR class and are excluded from every car policy. Ferries are not in TIGER ROADS.",
+  "Canada and Mexico are not in TIGER: their street-level connectivity is not measured here.",
+  "Ratios compare TIGER line length with FHWA/national reference lengths; they are not completeness measurements."
+ ]
+}

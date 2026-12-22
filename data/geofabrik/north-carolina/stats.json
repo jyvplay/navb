@@ -1,0 +1,23 @@
+{
+  "source": "north-carolina.osm.pbf",
+  "sourceSha256": "b8e27ff8c0769f08e1c40ecddf82d98eb35f891a737806d159962da6997fafec",
+  "extractSeconds": 84.4,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 6161627,
+    "ways_kept": 506672,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 11763,
+    "milestones": 157,
+    "openings": 0,
+    "address_nodes": 349843,
+    "nodes_seen": 56958623
+  },
+  "files": {
+    "ways.jsonl.gz": "5208bf25ac02bf0304d7e511433427dddba148b5ed29ad4495a92e5c22b83423",
+    "restrictions.jsonl.gz": "d22fa699b19e7ef6f58a28159a483c9b15a3357625e157190cfe840d97ef85dc",
+    "addresses.jsonl.gz": "f226337bb322b81d1a9b1680874547b3ba26b3a448b1ce7e311ec453d79d734a",
+    "milestones.json": "000563ef6aac5ef169e230383aa471383225825e238ffd426e868526c3f63676",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "source": "mississippi.osm.pbf",
+  "sourceSha256": "8abec7815500449b77d16e3bbb16d1550e8eb90df2e60ead96d297ada80d7616",
+  "mode": "backbone",
+  "extractSeconds": 9.9,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 1033271,
+    "ways_kept": 29381,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 901,
+    "milestones": 1,
+    "openings": 0,
+    "address_nodes": 0,
+    "nodes_seen": 11470151,
+    "poi_nodes": 9909,
+    "poi_ways": 15105,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "3e0c72095bc02023fdd2a72c7f4aaab32c2b313d9cb2828acfe7a3cfb3a4250c",
+    "restrictions.jsonl.gz": "763ce8fba4849b5e53e7a3d39f5917accfa6eb3011ec1e3dbe0f80e3d34e048c",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "12f92ab20694609c27e96c0223d03d17d7cb6f980bd862b8ae8c409433a9a62e",
+    "milestones.json": "42d08f0d413e731ef2f5f51ff80c988f553d3f1863b0b59709fc5a53e02078ab",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

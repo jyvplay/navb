@@ -1,0 +1,53 @@
+{
+  "id": "na-pharmacy24",
+  "path": "/places/na-pharmacy24.71ec36a04185.bin",
+  "sha256": "71ec36a041853beef3f7997880aa52538018d6ca18600d80278ec07d09a81da1",
+  "bytes": 32165,
+  "rawBytes": 79029,
+  "records": 726,
+  "withTaggedAddress": 290,
+  "numberAndStreet": 290,
+  "source": "OpenStreetMap amenity=pharmacy with explicit 24/7 / 00:00-24:00 / 24h opening_hours across North America tiles (ODbL)",
+  "sourceSha256": "5020729c91e4d9e3fd1dab2a898449ff1b35c6a207ed7f7bc2e90d9ff1ffa462",
+  "retrievedAt": "2026-12-18T03:20:44.229Z",
+  "sourceDataAt": "2026-12-18T03:17:53Z",
+  "bbox": [
+    14.5434712,
+    -158.0248361,
+    52.129782,
+    -65.9777954
+  ],
+  "completenessPercent": null,
+  "coverage": {
+    "totalTiles": 11,
+    "retrievedTiles": [
+      "mx-caribbean",
+      "na-se-east",
+      "na-nw",
+      "na-nc",
+      "na-ne-west",
+      "hawaii"
+    ],
+    "missingTiles": [
+      "na-sw",
+      "na-tx-ok",
+      "na-se-west",
+      "na-ne-east",
+      "ak-ca-north"
+    ],
+    "complete": false
+  },
+  "note": "Verified 6/11 bounded source tiles. Other areas are not represented. Hours are mapped, not live opening status. Dedicated compact 24-hour pharmacy directory. Only OSM features explicitly tagged 24/7, 00:00-24:00, or 24h are included, with mapper-entered addresses preserved verbatim (missing addresses stay blank). Real-world pharmacy completeness is unknown.",
+  "types": {
+    "node": 514,
+    "way": 212,
+    "relation": 0
+  },
+  "compression": {
+    "before": 32165,
+    "after": 32165,
+    "saved": 0,
+    "decodedSha256": "1143278d70e53decad0242424fd2de9bfed129f234bb326bb469f115dd75109c",
+    "roundTrip": "exact fields, types, identities and coordinates"
+  }
+}

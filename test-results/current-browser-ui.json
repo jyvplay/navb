@@ -1,0 +1,25 @@
+{
+  "testedAt": "2026-12-18T12:30:47.098Z",
+  "passed": true,
+  "checks": 6,
+  "errors": [],
+  "network": {
+    "regionalGraphs": 247,
+    "neighborhoods": 46,
+    "directedShards": 293,
+    "countyFiles": 3233,
+    "countyCatalog": 3233,
+    "countyRoadFeatures": 17864880,
+    "censusStateFiles": 52,
+    "censusStateCatalog": 52,
+    "cityWindows": 106,
+    "connectedGroups": 37,
+    "exactJoins": 1055,
+    "staleJoins": 0,
+    "largestGroup": 138
+  },
+  "database": {
+    "roadWayIds": 2274216,
+    "taggedAddressNodes": 2508290
+  }
+}

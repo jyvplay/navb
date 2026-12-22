@@ -1,0 +1,1943 @@
+{
+  "generatedAt": "2026-12-18T07:37:49.282Z",
+  "rounds": 10,
+  "perRound": 10,
+  "baseSeed": 1,
+  "passed": 43,
+  "total": 122,
+  "graph": {
+    "nodes": 68210,
+    "edges": 97943,
+    "footprintBytes": 7286996,
+    "decodeMs": 393
+  },
+  "gazetteerCoverage": {
+    "≤2km": 9978,
+    "≤5km": 593,
+    "≤10km": 128,
+    "≤15km": 21,
+    "≤25km": 4,
+    ">25km": 3
+  },
+  "uncoveredTownsOver20k": [],
+  "results": [
+    {
+      "label": "fixed",
+      "from": "New York City, NY",
+      "to": "Los Angeles, CA",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 3936,
+      "roadKm": 4457,
+      "durationMin": 2505,
+      "steps": 75,
+      "points": 1888,
+      "computeMs": 41,
+      "states": 36467,
+      "startSnapM": 7,
+      "endSnapM": 25
+    },
+    {
+      "label": "fixed",
+      "from": "Miami, FL",
+      "to": "Seattle, WA",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 4395,
+      "roadKm": 5360,
+      "durationMin": 3017,
+      "steps": 89,
+      "points": 2292,
+      "computeMs": 39,
+      "states": 32999,
+      "startSnapM": 156,
+      "endSnapM": 17
+    },
+    {
+      "label": "fixed",
+      "from": "Boston, MA",
+      "to": "San Diego, CA",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 4150,
+      "roadKm": 4855,
+      "durationMin": 2737,
+      "steps": 102,
+      "points": 2227,
+      "computeMs": 25,
+      "states": 41110,
+      "startSnapM": 9,
+      "endSnapM": 32
+    },
+    {
+      "label": "fixed",
+      "from": "Toronto, ON",
+      "to": "Vancouver, BC",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 3359,
+      "roadKm": 4363,
+      "durationMin": 2468,
+      "steps": 77,
+      "points": 2140,
+      "computeMs": 14,
+      "states": 27053,
+      "startSnapM": 205,
+      "endSnapM": 103
+    },
+    {
+      "label": "fixed",
+      "from": "Mexico City, Mexico City",
+      "to": "Chicago, IL",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 2718,
+      "roadKm": 3380,
+      "durationMin": 2055,
+      "steps": 72,
+      "points": 1181,
+      "computeMs": 6,
+      "states": 9252,
+      "startSnapM": 131,
+      "endSnapM": 416
+    },
+    {
+      "label": "fixed",
+      "from": "Halifax, NS",
+      "to": "Houston, TX",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 3235,
+      "roadKm": 4056,
+      "durationMin": 2288,
+      "steps": 96,
+      "points": 2066,
+      "computeMs": 14,
+      "states": 27542,
+      "startSnapM": 45,
+      "endSnapM": 9
+    },
+    {
+      "label": "fixed",
+      "from": "Anchorage, AK",
+      "to": "Calgary, AB",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 2448,
+      "roadKm": 3418,
+      "durationMin": 2491,
+      "steps": 57,
+      "points": 2017,
+      "computeMs": 2,
+      "states": 772,
+      "startSnapM": 46,
+      "endSnapM": 964
+    },
+    {
+      "label": "fixed",
+      "from": "Portland, ME",
+      "to": "Portland, OR",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 4081,
+      "roadKm": 5130,
+      "durationMin": 2874,
+      "steps": 81,
+      "points": 2400,
+      "computeMs": 17,
+      "states": 36301,
+      "startSnapM": 431,
+      "endSnapM": 59
+    },
+    {
+      "label": "fixed",
+      "from": "Denver, CO",
+      "to": "Atlanta, GA",
+      "ok": true,
+      "problems": [],
+      "gcKm": 1947,
+      "roadKm": 2248,
+      "durationMin": 1257,
+      "steps": 35,
+      "points": 879,
+      "computeMs": 3,
+      "states": 4595,
+      "startSnapM": 76,
+      "endSnapM": 244
+    },
+    {
+      "label": "fixed",
+      "from": "Winnipeg, MB",
+      "to": "Monterrey, Nuevo León",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 2705,
+      "roadKm": 2999,
+      "durationMin": 1758,
+      "steps": 65,
+      "points": 1032,
+      "computeMs": 5,
+      "states": 7567,
+      "startSnapM": 76,
+      "endSnapM": 2
+    },
+    {
+      "label": "r1.1 seed=7919",
+      "from": "Terre Haute, IN",
+      "to": "Winter Springs, FL",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 1322,
+      "roadKm": 1532,
+      "durationMin": 908,
+      "steps": 39,
+      "points": 705,
+      "computeMs": 6,
+      "states": 5168,
+      "startSnapM": 10,
+      "endSnapM": 34
+    },
+    {
+      "label": "r1.2 seed=7919",
+      "from": "Fresno, CA",
+      "to": "East Amherst, NY",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 3537,
+      "roadKm": 4289,
+      "durationMin": 2433,
+      "steps": 55,
+      "points": 1887,
+      "computeMs": 15,
+      "states": 17803,
+      "startSnapM": 232,
+      "endSnapM": 13
+    },
+    {
+      "label": "r1.3 seed=7919",
+      "from": "Ajax, ON",
+      "to": "Apan, Hidalgo",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 3234,
+      "roadKm": 4200,
+      "durationMin": 2550,
+      "steps": 105,
+      "points": 1676,
+      "computeMs": 27,
+      "states": 42944,
+      "startSnapM": 193,
+      "endSnapM": 107
+    },
+    {
+      "label": "r1.4 seed=7919",
+      "from": "Mason City, IA",
+      "to": "Tlajomulco de Zúñiga, Jalisco",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 2696,
+      "roadKm": 3168,
+      "durationMin": 1959,
+      "steps": 71,
+      "points": 1133,
+      "computeMs": 10,
+      "states": 16161,
+      "startSnapM": 26,
+      "endSnapM": 4934
+    },
+    {
+      "label": "r1.5 seed=7919",
+      "from": "Surrey, BC",
+      "to": "Milton, GA",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 3558,
+      "roadKm": 4508,
+      "durationMin": 2559,
+      "steps": 92,
+      "points": 2074,
+      "computeMs": 12,
+      "states": 17740,
+      "startSnapM": 76,
+      "endSnapM": 2950
+    },
+    {
+      "label": "r1.6 seed=7919",
+      "from": "Scotch Plains, NJ",
+      "to": "Ellendale, TN",
+      "ok": true,
+      "problems": [],
+      "gcKm": 1479,
+      "roadKm": 1700,
+      "durationMin": 954,
+      "steps": 35,
+      "points": 906,
+      "computeMs": 7,
+      "states": 9087,
+      "startSnapM": 753,
+      "endSnapM": 1219
+    },
+    {
+      "label": "r1.7 seed=7919",
+      "from": "East Hartford, CT",
+      "to": "Palm Harbor, FL",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 1780,
+      "roadKm": 2020,
+      "durationMin": 1174,
+      "steps": 60,
+      "points": 991,
+      "computeMs": 7,
+      "states": 11676,
+      "startSnapM": 368,
+      "endSnapM": 262
+    },
+    {
+      "label": "r1.8 seed=7919",
+      "from": "Koreatown, CA",
+      "to": "Salvatierra, Guanajuato",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 2304,
+      "roadKm": 2830,
+      "durationMin": 1819,
+      "steps": 58,
+      "points": 1032,
+      "computeMs": 6,
+      "states": 6759,
+      "startSnapM": 430,
+      "endSnapM": 122
+    },
+    {
+      "label": "r1.9 seed=7919",
+      "from": "Franklin, WI",
+      "to": "Fort Hamilton, NY",
+      "ok": true,
+      "problems": [],
+      "gcKm": 1187,
+      "roadKm": 1412,
+      "durationMin": 807,
+      "steps": 42,
+      "points": 842,
+      "computeMs": 5,
+      "states": 5574,
+      "startSnapM": 4,
+      "endSnapM": 264
+    },
+    {
+      "label": "r1.10 seed=7919",
+      "from": "Ladner, BC",
+      "to": "Chesapeake, VA",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 3974,
+      "roadKm": 4952,
+      "durationMin": 2789,
+      "steps": 77,
+      "points": 2593,
+      "computeMs": 12,
+      "states": 23513,
+      "startSnapM": 202,
+      "endSnapM": 112
+    },
+    {
+      "label": "r2.1 seed=112648",
+      "from": "Hastings, MN",
+      "to": "Cloverleaf, TX",
+      "ok": true,
+      "problems": [],
+      "gcKm": 1676,
+      "roadKm": 1998,
+      "durationMin": 1130,
+      "steps": 43,
+      "points": 750,
+      "computeMs": 3,
+      "states": 5797,
+      "startSnapM": 50,
+      "endSnapM": 845
+    },
+    {
+      "label": "r2.2 seed=112648",
+      "from": "Corsicana, TX",
+      "to": "Xicotepec de Juárez, Puebla",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 1323,
+      "roadKm": 1598,
+      "durationMin": 1165,
+      "steps": 35,
+      "points": 693,
+      "computeMs": 2,
+      "states": 4415,
+      "startSnapM": 235,
+      "endSnapM": 491
+    },
+    {
+      "label": "r2.3 seed=112648",
+      "from": "Lodi, NJ",
+      "to": "Bountiful, UT",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 3152,
+      "roadKm": 3496,
+      "durationMin": 1961,
+      "steps": 52,
+      "points": 1533,
+      "computeMs": 10,
+      "states": 23304,
+      "startSnapM": 10,
+      "endSnapM": 1255
+    },
+    {
+      "label": "r2.4 seed=112648",
+      "from": "Pawtucket, RI",
+      "to": "Anaheim, CA",
+      "ok": true,
+      "problems": [],
+      "gcKm": 4130,
+      "roadKm": 4740,
+      "durationMin": 2669,
+      "steps": 91,
+      "points": 2122,
+      "computeMs": 25,
+      "states": 38528,
+      "startSnapM": 193,
+      "endSnapM": 4
+    },
+    {
+      "label": "r2.5 seed=112648",
+      "from": "Eugene, OR",
+      "to": "Belleville, IL",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 2813,
+      "roadKm": 3530,
+      "durationMin": 2005,
+      "steps": 61,
+      "points": 1428,
+      "computeMs": 7,
+      "states": 8819,
+      "startSnapM": 8,
+      "endSnapM": 4
+    },
+    {
+      "label": "r2.6 seed=112648",
+      "from": "Chilpancingo, Guerrero",
+      "to": "Bismarck, ND",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 3255,
+      "roadKm": 4108,
+      "durationMin": 2525,
+      "steps": 84,
+      "points": 1486,
+      "computeMs": 9,
+      "states": 12663,
+      "startSnapM": 317,
+      "endSnapM": 4
+    },
+    {
+      "label": "r2.7 seed=112648",
+      "from": "Rosenberg, TX",
+      "to": "La Piedad de Cabadas, Michoacán",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 1200,
+      "roadKm": 1582,
+      "durationMin": 1116,
+      "steps": 44,
+      "points": 525,
+      "computeMs": 3,
+      "states": 3702,
+      "startSnapM": 9,
+      "endSnapM": 160
+    },
+    {
+      "label": "r2.8 seed=112648",
+      "from": "Prince George, BC",
+      "to": "Ciudad Sabinas Hidalgo, Nuevo León",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 3567,
+      "roadKm": 4566,
+      "durationMin": 2973,
+      "steps": 102,
+      "points": 2002,
+      "computeMs": 14,
+      "states": 21494,
+      "startSnapM": 54,
+      "endSnapM": 108
+    },
+    {
+      "label": "r2.9 seed=112648",
+      "from": "Coon Rapids, MN",
+      "to": "York University Heights, ON",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 1104,
+      "roadKm": 1494,
+      "durationMin": 862,
+      "steps": 42,
+      "points": 674,
+      "computeMs": 5,
+      "states": 6012,
+      "startSnapM": 1303,
+      "endSnapM": 199
+    },
+    {
+      "label": "r2.10 seed=112648",
+      "from": "Brentwood Estates, TN",
+      "to": "San Pedro, Coahuila",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 1918,
+      "roadKm": 2305,
+      "durationMin": 1375,
+      "steps": 60,
+      "points": 815,
+      "computeMs": 7,
+      "states": 9937,
+      "startSnapM": 543,
+      "endSnapM": 297
+    },
+    {
+      "label": "r3.1 seed=217377",
+      "from": "Beverly Cove, MA",
+      "to": "Heroica Ciudad de Juchitán de Zaragoza, Oaxaca",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 3701,
+      "roadKm": 4991,
+      "durationMin": 3214,
+      "steps": 129,
+      "points": 2557,
+      "computeMs": 32,
+      "states": 46694,
+      "startSnapM": 2189,
+      "endSnapM": 1045
+    },
+    {
+      "label": "r3.2 seed=217377",
+      "from": "Sherwood, AR",
+      "to": "Amozoc de Mota, Puebla",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 1845,
+      "roadKm": 2490,
+      "durationMin": 1578,
+      "steps": 75,
+      "points": 957,
+      "computeMs": 7,
+      "states": 9690,
+      "startSnapM": 995,
+      "endSnapM": 169
+    },
+    {
+      "label": "r3.3 seed=217377",
+      "from": "Saint-Bruno-de-Montarville, QC",
+      "to": "Pleasure Ridge Park, KY",
+      "ok": true,
+      "problems": [],
+      "gcKm": 1320,
+      "roadKm": 1527,
+      "durationMin": 872,
+      "steps": 44,
+      "points": 752,
+      "computeMs": 6,
+      "states": 8165,
+      "startSnapM": 115,
+      "endSnapM": 1585
+    },
+    {
+      "label": "r3.4 seed=217377",
+      "from": "Haines City, FL",
+      "to": "Belmont Cragin, IL",
+      "ok": true,
+      "problems": [],
+      "gcKm": 1634,
+      "roadKm": 1887,
+      "durationMin": 1064,
+      "steps": 38,
+      "points": 858,
+      "computeMs": 5,
+      "states": 6053,
+      "startSnapM": 220,
+      "endSnapM": 1822
+    },
+    {
+      "label": "r3.5 seed=217377",
+      "from": "Goose Creek, SC",
+      "to": "Brunswick, OH",
+      "ok": true,
+      "problems": [],
+      "gcKm": 932,
+      "roadKm": 1129,
+      "durationMin": 644,
+      "steps": 27,
+      "points": 759,
+      "computeMs": 2,
+      "states": 2660,
+      "startSnapM": 190,
+      "endSnapM": 34
+    },
+    {
+      "label": "r3.6 seed=217377",
+      "from": "Altamira, Tamaulipas",
+      "to": "Le Plateau-Mont-Royal, QC",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 3388,
+      "roadKm": 4149,
+      "durationMin": 2501,
+      "steps": 81,
+      "points": 1707,
+      "computeMs": 21,
+      "states": 28868,
+      "startSnapM": 331,
+      "endSnapM": 524
+    },
+    {
+      "label": "r3.7 seed=217377",
+      "from": "Panorama Hills, AB",
+      "to": "Antioch, CA",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 1583,
+      "roadKm": 2291,
+      "durationMin": 1414,
+      "steps": 60,
+      "points": 1346,
+      "computeMs": 5,
+      "states": 5385,
+      "startSnapM": 610,
+      "endSnapM": 87
+    },
+    {
+      "label": "r3.8 seed=217377",
+      "from": "Sapulpa, OK",
+      "to": "West Springfield, VA",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 1694,
+      "roadKm": 1962,
+      "durationMin": 1116,
+      "steps": 52,
+      "points": 984,
+      "computeMs": 6,
+      "states": 7776,
+      "startSnapM": 1,
+      "endSnapM": 1578
+    },
+    {
+      "label": "r3.9 seed=217377",
+      "from": "Northdale, FL",
+      "to": "Hanover, MD",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 1344,
+      "roadKm": 1484,
+      "durationMin": 858,
+      "steps": 35,
+      "points": 649,
+      "computeMs": 4,
+      "states": 2544,
+      "startSnapM": 344,
+      "endSnapM": 1000
+    },
+    {
+      "label": "r3.10 seed=217377",
+      "from": "Imperial Beach, CA",
+      "to": "Plainfield, NJ",
+      "ok": true,
+      "problems": [],
+      "gcKm": 3876,
+      "roadKm": 4491,
+      "durationMin": 2536,
+      "steps": 74,
+      "points": 1932,
+      "computeMs": 16,
+      "states": 22014,
+      "startSnapM": 23,
+      "endSnapM": 735
+    },
+    {
+      "label": "r4.1 seed=322106",
+      "from": "Richmond, BC",
+      "to": "Hanover Park, IL",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 2809,
+      "roadKm": 3497,
+      "durationMin": 1966,
+      "steps": 57,
+      "points": 1770,
+      "computeMs": 5,
+      "states": 6747,
+      "startSnapM": 174,
+      "endSnapM": 19
+    },
+    {
+      "label": "r4.2 seed=322106",
+      "from": "Brentwood, TN",
+      "to": "South Old Bridge, NJ",
+      "ok": true,
+      "problems": [],
+      "gcKm": 1188,
+      "roadKm": 1404,
+      "durationMin": 788,
+      "steps": 43,
+      "points": 837,
+      "computeMs": 4,
+      "states": 6018,
+      "startSnapM": 74,
+      "endSnapM": 318
+    },
+    {
+      "label": "r4.3 seed=322106",
+      "from": "Chinatown, CA",
+      "to": "Valle de Bravo, México",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 2987,
+      "roadKm": 3606,
+      "durationMin": 2270,
+      "steps": 79,
+      "points": 1459,
+      "computeMs": 5,
+      "states": 10378,
+      "startSnapM": 113,
+      "endSnapM": 145
+    },
+    {
+      "label": "r4.4 seed=322106",
+      "from": "Silver Firs, WA",
+      "to": "Zapopan, Jalisco",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 3455,
+      "roadKm": 4377,
+      "durationMin": 2615,
+      "steps": 88,
+      "points": 1822,
+      "computeMs": 6,
+      "states": 13292,
+      "startSnapM": 1569,
+      "endSnapM": 43
+    },
+    {
+      "label": "r4.5 seed=322106",
+      "from": "Oak Forest, IL",
+      "to": "Chicoloapan de Juárez, México",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 2683,
+      "roadKm": 3372,
+      "durationMin": 2066,
+      "steps": 73,
+      "points": 1166,
+      "computeMs": 11,
+      "states": 24960,
+      "startSnapM": 40,
+      "endSnapM": 835
+    },
+    {
+      "label": "r4.6 seed=322106",
+      "from": "Coventry, RI",
+      "to": "Barstow, CA",
+      "ok": true,
+      "problems": [],
+      "gcKm": 3981,
+      "roadKm": 4536,
+      "durationMin": 2558,
+      "steps": 81,
+      "points": 2007,
+      "computeMs": 17,
+      "states": 35145,
+      "startSnapM": 74,
+      "endSnapM": 16
+    },
+    {
+      "label": "r4.7 seed=322106",
+      "from": "Middletown, OH",
+      "to": "San Isidro, México",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 2641,
+      "roadKm": 3406,
+      "durationMin": 2075,
+      "steps": 89,
+      "points": 1333,
+      "computeMs": 12,
+      "states": 26808,
+      "startSnapM": 151,
+      "endSnapM": 537
+    },
+    {
+      "label": "r4.8 seed=322106",
+      "from": "Williamsburg, NY",
+      "to": "Biloxi, MS",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 1768,
+      "roadKm": 2017,
+      "durationMin": 1130,
+      "steps": 64,
+      "points": 994,
+      "computeMs": 5,
+      "states": 11112,
+      "startSnapM": 51,
+      "endSnapM": 332
+    },
+    {
+      "label": "r4.9 seed=322106",
+      "from": "Pompano Beach, FL",
+      "to": "Etobicoke, ON",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 1936,
+      "roadKm": 2384,
+      "durationMin": 1379,
+      "steps": 58,
+      "points": 1304,
+      "computeMs": 6,
+      "states": 13584,
+      "startSnapM": 690,
+      "endSnapM": 52
+    },
+    {
+      "label": "r4.10 seed=322106",
+      "from": "Ardmore, OK",
+      "to": "Fort Collins, CO",
+      "ok": true,
+      "problems": [],
+      "gcKm": 999,
+      "roadKm": 1331,
+      "durationMin": 751,
+      "steps": 17,
+      "points": 392,
+      "computeMs": 1,
+      "states": 2075,
+      "startSnapM": 16,
+      "endSnapM": 629
+    },
+    {
+      "label": "r5.1 seed=426835",
+      "from": "Cedar City, UT",
+      "to": "Coral Terrace, FL",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 3349,
+      "roadKm": 4253,
+      "durationMin": 2388,
+      "steps": 62,
+      "points": 1903,
+      "computeMs": 9,
+      "states": 18278,
+      "startSnapM": 90,
+      "endSnapM": 1336
+    },
+    {
+      "label": "r5.2 seed=426835",
+      "from": "North Little Rock, AR",
+      "to": "Coyotepec, México",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 1801,
+      "roadKm": 2292,
+      "durationMin": 1444,
+      "steps": 57,
+      "points": 825,
+      "computeMs": 4,
+      "states": 7579,
+      "startSnapM": 32,
+      "endSnapM": 900
+    },
+    {
+      "label": "r5.3 seed=426835",
+      "from": "Bradford, ON",
+      "to": "Woodburn, OR",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 3386,
+      "roadKm": 4292,
+      "durationMin": 2423,
+      "steps": 72,
+      "points": 1745,
+      "computeMs": 12,
+      "states": 23550,
+      "startSnapM": 30,
+      "endSnapM": 19
+    },
+    {
+      "label": "r5.4 seed=426835",
+      "from": "Benito Juárez, Mexico City",
+      "to": "Lockport, IL",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 2684,
+      "roadKm": 3386,
+      "durationMin": 2082,
+      "steps": 74,
+      "points": 1268,
+      "computeMs": 5,
+      "states": 10250,
+      "startSnapM": 1655,
+      "endSnapM": 4
+    },
+    {
+      "label": "r5.5 seed=426835",
+      "from": "Baie-Comeau, QC",
+      "to": "Santa Rosa Beach, FL",
+      "ok": true,
+      "problems": [],
+      "gcKm": 2587,
+      "roadKm": 3137,
+      "durationMin": 1936,
+      "steps": 76,
+      "points": 1658,
+      "computeMs": 12,
+      "states": 26328,
+      "startSnapM": 688,
+      "endSnapM": 2435
+    },
+    {
+      "label": "r5.6 seed=426835",
+      "from": "Hercules, CA",
+      "to": "Issaquah, WA",
+      "ok": true,
+      "problems": [],
+      "gcKm": 1058,
+      "roadKm": 1267,
+      "durationMin": 716,
+      "steps": 34,
+      "points": 773,
+      "computeMs": 2,
+      "states": 2737,
+      "startSnapM": 991,
+      "endSnapM": 317
+    },
+    {
+      "label": "r5.7 seed=426835",
+      "from": "Hesperia, CA",
+      "to": "Johnston, IA",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 2209,
+      "roadKm": 2597,
+      "durationMin": 1452,
+      "steps": 29,
+      "points": 1177,
+      "computeMs": 3,
+      "states": 4496,
+      "startSnapM": 528,
+      "endSnapM": 2313
+    },
+    {
+      "label": "r5.8 seed=426835",
+      "from": "Citrus Park, FL",
+      "to": "Ixtapa-Zihuatanejo, Guerrero",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 2260,
+      "roadKm": 3635,
+      "durationMin": 2344,
+      "steps": 84,
+      "points": 1583,
+      "computeMs": 11,
+      "states": 17396,
+      "startSnapM": 87,
+      "endSnapM": 846
+    },
+    {
+      "label": "r5.9 seed=426835",
+      "from": "Orangevale, CA",
+      "to": "Central, LA",
+      "ok": true,
+      "problems": [],
+      "gcKm": 2891,
+      "roadKm": 3594,
+      "durationMin": 2016,
+      "steps": 68,
+      "points": 1153,
+      "computeMs": 7,
+      "states": 10398,
+      "startSnapM": 10,
+      "endSnapM": 6826
+    },
+    {
+      "label": "r5.10 seed=426835",
+      "from": "Dover, NH",
+      "to": "Menlo Park, CA",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 4328,
+      "roadKm": 5126,
+      "durationMin": 2873,
+      "steps": 91,
+      "points": 2386,
+      "computeMs": 21,
+      "states": 38176,
+      "startSnapM": 1651,
+      "endSnapM": 5
+    },
+    {
+      "label": "r6.1 seed=531564",
+      "from": "Saint George, UT",
+      "to": "East Harlem, NY",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 3423,
+      "roadKm": 3869,
+      "durationMin": 2170,
+      "steps": 51,
+      "points": 1915,
+      "computeMs": 7,
+      "states": 12268,
+      "startSnapM": 640,
+      "endSnapM": 1
+    },
+    {
+      "label": "r6.2 seed=531564",
+      "from": "Guadalupe, Zacatecas",
+      "to": "Manteca, CA",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 2445,
+      "roadKm": 2860,
+      "durationMin": 1858,
+      "steps": 72,
+      "points": 988,
+      "computeMs": 3,
+      "states": 5588,
+      "startSnapM": 486,
+      "endSnapM": 5
+    },
+    {
+      "label": "r6.3 seed=531564",
+      "from": "Easton, MA",
+      "to": "San Francisco Coaxusco, México",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 3686,
+      "roadKm": 4632,
+      "durationMin": 2770,
+      "steps": 124,
+      "points": 2163,
+      "computeMs": 21,
+      "states": 41787,
+      "startSnapM": 52,
+      "endSnapM": 667
+    },
+    {
+      "label": "r6.4 seed=531564",
+      "from": "Rialto, CA",
+      "to": "Billings, MT",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 1500,
+      "roadKm": 1906,
+      "durationMin": 1126,
+      "steps": 29,
+      "points": 846,
+      "computeMs": 3,
+      "states": 4482,
+      "startSnapM": 35,
+      "endSnapM": 33
+    },
+    {
+      "label": "r6.5 seed=531564",
+      "from": "Guadalupe, Nuevo León",
+      "to": "Plymouth, MN",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 2235,
+      "roadKm": 2521,
+      "durationMin": 1453,
+      "steps": 54,
+      "points": 914,
+      "computeMs": 3,
+      "states": 5143,
+      "startSnapM": 351,
+      "endSnapM": 71
+    },
+    {
+      "label": "r6.6 seed=531564",
+      "from": "Haines City, FL",
+      "to": "San Jorge Pueblo Nuevo, México",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 2078,
+      "roadKm": 3266,
+      "durationMin": 2015,
+      "steps": 68,
+      "points": 1125,
+      "computeMs": 6,
+      "states": 12318,
+      "startSnapM": 220,
+      "endSnapM": 456
+    },
+    {
+      "label": "r6.7 seed=531564",
+      "from": "Saint John, NB",
+      "to": "Plainview, TX",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 3256,
+      "roadKm": 3835,
+      "durationMin": 2206,
+      "steps": 107,
+      "points": 1975,
+      "computeMs": 15,
+      "states": 30209,
+      "startSnapM": 23,
+      "endSnapM": 27
+    },
+    {
+      "label": "r6.8 seed=531564",
+      "from": "Tijuana, Baja California",
+      "to": "Santiago Teyahualco, México",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 2280,
+      "roadKm": 2945,
+      "durationMin": 1885,
+      "steps": 70,
+      "points": 1162,
+      "computeMs": 4,
+      "states": 7800,
+      "startSnapM": 1051,
+      "endSnapM": 2895
+    },
+    {
+      "label": "r6.9 seed=531564",
+      "from": "New Berlin, WI",
+      "to": "Pembroke Pines, FL",
+      "ok": true,
+      "problems": [],
+      "gcKm": 2019,
+      "roadKm": 2337,
+      "durationMin": 1315,
+      "steps": 42,
+      "points": 1030,
+      "computeMs": 6,
+      "states": 10430,
+      "startSnapM": 2,
+      "endSnapM": 584
+    },
+    {
+      "label": "r6.10 seed=531564",
+      "from": "Wasaga Beach, ON",
+      "to": "Parker, CO",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 2109,
+      "roadKm": 2541,
+      "durationMin": 1457,
+      "steps": 39,
+      "points": 882,
+      "computeMs": 5,
+      "states": 9606,
+      "startSnapM": 1010,
+      "endSnapM": 291
+    },
+    {
+      "label": "r7.1 seed=636293",
+      "from": "New Brighton, MN",
+      "to": "South Euclid, OH",
+      "ok": true,
+      "problems": [],
+      "gcKm": 1023,
+      "roadKm": 1224,
+      "durationMin": 699,
+      "steps": 24,
+      "points": 569,
+      "computeMs": 3,
+      "states": 3352,
+      "startSnapM": 48,
+      "endSnapM": 327
+    },
+    {
+      "label": "r7.2 seed=636293",
+      "from": "Atlixco, Puebla",
+      "to": "Junction City, KS",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 2243,
+      "roadKm": 2761,
+      "durationMin": 1728,
+      "steps": 70,
+      "points": 1044,
+      "computeMs": 3,
+      "states": 5140,
+      "startSnapM": 119,
+      "endSnapM": 47
+    },
+    {
+      "label": "r7.3 seed=636293",
+      "from": "Deltona, FL",
+      "to": "Coatepec, Veracruz",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 1905,
+      "roadKm": 3124,
+      "durationMin": 2066,
+      "steps": 65,
+      "points": 1310,
+      "computeMs": 7,
+      "states": 14213,
+      "startSnapM": 1116,
+      "endSnapM": 708
+    },
+    {
+      "label": "r7.4 seed=636293",
+      "from": "Minnetonka Mills, MN",
+      "to": "Okotoks, AB",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 1656,
+      "roadKm": 2031,
+      "durationMin": 1275,
+      "steps": 30,
+      "points": 782,
+      "computeMs": 3,
+      "states": 5361,
+      "startSnapM": 1196,
+      "endSnapM": 147
+    },
+    {
+      "label": "r7.5 seed=636293",
+      "from": "Rock Hill, SC",
+      "to": "Lincoln, RI",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 1140,
+      "roadKm": 1344,
+      "durationMin": 765,
+      "steps": 66,
+      "points": 810,
+      "computeMs": 4,
+      "states": 6989,
+      "startSnapM": 40,
+      "endSnapM": 1342
+    },
+    {
+      "label": "r7.6 seed=636293",
+      "from": "Oak Ridge, TN",
+      "to": "Los Gatos, CA",
+      "ok": true,
+      "problems": [],
+      "gcKm": 3345,
+      "roadKm": 3935,
+      "durationMin": 2250,
+      "steps": 58,
+      "points": 1602,
+      "computeMs": 13,
+      "states": 24609,
+      "startSnapM": 13,
+      "endSnapM": 24
+    },
+    {
+      "label": "r7.7 seed=636293",
+      "from": "San Carlos, CA",
+      "to": "Davie, FL",
+      "ok": true,
+      "problems": [],
+      "gcKm": 4133,
+      "roadKm": 4981,
+      "durationMin": 2788,
+      "steps": 64,
+      "points": 1596,
+      "computeMs": 11,
+      "states": 19286,
+      "startSnapM": 79,
+      "endSnapM": 1802
+    },
+    {
+      "label": "r7.8 seed=636293",
+      "from": "Pine Bluff, AR",
+      "to": "Denver, CO",
+      "ok": true,
+      "problems": [],
+      "gcKm": 1304,
+      "roadKm": 1612,
+      "durationMin": 909,
+      "steps": 28,
+      "points": 549,
+      "computeMs": 5,
+      "states": 2917,
+      "startSnapM": 26,
+      "endSnapM": 76
+    },
+    {
+      "label": "r7.9 seed=636293",
+      "from": "Huauchinango, Puebla",
+      "to": "Woodridge, IL",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 2577,
+      "roadKm": 3240,
+      "durationMin": 2083,
+      "steps": 65,
+      "points": 1340,
+      "computeMs": 6,
+      "states": 10958,
+      "startSnapM": 44,
+      "endSnapM": 355
+    },
+    {
+      "label": "r7.10 seed=636293",
+      "from": "Randolph, NJ",
+      "to": "Bothell, WA",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 3804,
+      "roadKm": 4532,
+      "durationMin": 2552,
+      "steps": 69,
+      "points": 2337,
+      "computeMs": 18,
+      "states": 34455,
+      "startSnapM": 1173,
+      "endSnapM": 160
+    },
+    {
+      "label": "r8.1 seed=741022",
+      "from": "Livingston, NJ",
+      "to": "Santa Rosa Beach, FL",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 1577,
+      "roadKm": 1914,
+      "durationMin": 1120,
+      "steps": 72,
+      "points": 1013,
+      "computeMs": 8,
+      "states": 15302,
+      "startSnapM": 0,
+      "endSnapM": 2435
+    },
+    {
+      "label": "r8.2 seed=741022",
+      "from": "Wildwood, MO",
+      "to": "Columbine, CO",
+      "ok": true,
+      "problems": [],
+      "gcKm": 1247,
+      "roadKm": 1390,
+      "durationMin": 790,
+      "steps": 21,
+      "points": 438,
+      "computeMs": 1,
+      "states": 1436,
+      "startSnapM": 373,
+      "endSnapM": 1679
+    },
+    {
+      "label": "r8.3 seed=741022",
+      "from": "Santo Domingo Tehuantepec, Oaxaca",
+      "to": "Bushwick, NY",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 3398,
+      "roadKm": 4646,
+      "durationMin": 3030,
+      "steps": 114,
+      "points": 2282,
+      "computeMs": 8,
+      "states": 18907,
+      "startSnapM": 22,
+      "endSnapM": 405
+    },
+    {
+      "label": "r8.4 seed=741022",
+      "from": "Natick, MA",
+      "to": "García, Nuevo León",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 3232,
+      "roadKm": 3761,
+      "durationMin": 2155,
+      "steps": 100,
+      "points": 1783,
+      "computeMs": 16,
+      "states": 35224,
+      "startSnapM": 8,
+      "endSnapM": 78
+    },
+    {
+      "label": "r8.5 seed=741022",
+      "from": "Florence, AL",
+      "to": "Glastonbury, CT",
+      "ok": true,
+      "problems": [],
+      "gcKm": 1521,
+      "roadKm": 1759,
+      "durationMin": 1012,
+      "steps": 56,
+      "points": 1031,
+      "computeMs": 5,
+      "states": 10013,
+      "startSnapM": 161,
+      "endSnapM": 40
+    },
+    {
+      "label": "r8.6 seed=741022",
+      "from": "Cheyenne, WY",
+      "to": "Ferry Pass, FL",
+      "ok": true,
+      "problems": [],
+      "gcKm": 1973,
+      "roadKm": 2624,
+      "durationMin": 1500,
+      "steps": 43,
+      "points": 997,
+      "computeMs": 5,
+      "states": 11118,
+      "startSnapM": 131,
+      "endSnapM": 7
+    },
+    {
+      "label": "r8.7 seed=741022",
+      "from": "Piedras Negras, Coahuila",
+      "to": "Margate, FL",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 2020,
+      "roadKm": 2411,
+      "durationMin": 1388,
+      "steps": 36,
+      "points": 770,
+      "computeMs": 3,
+      "states": 5064,
+      "startSnapM": 22,
+      "endSnapM": 475
+    },
+    {
+      "label": "r8.8 seed=741022",
+      "from": "San Bernardino Tlaxcalancingo, Puebla",
+      "to": "Peoria, AZ",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 2129,
+      "roadKm": 2606,
+      "durationMin": 1693,
+      "steps": 68,
+      "points": 1039,
+      "computeMs": 2,
+      "states": 4458,
+      "startSnapM": 104,
+      "endSnapM": 90
+    },
+    {
+      "label": "r8.9 seed=741022",
+      "from": "Avon Lake, OH",
+      "to": "Tewksbury, MA",
+      "ok": true,
+      "problems": [],
+      "gcKm": 899,
+      "roadKm": 1079,
+      "durationMin": 626,
+      "steps": 19,
+      "points": 579,
+      "computeMs": 3,
+      "states": 7335,
+      "startSnapM": 540,
+      "endSnapM": 177
+    },
+    {
+      "label": "r8.10 seed=741022",
+      "from": "Redding, CA",
+      "to": "Salamanca, Guanajuato",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 2995,
+      "roadKm": 3670,
+      "durationMin": 2265,
+      "steps": 70,
+      "points": 1301,
+      "computeMs": 4,
+      "states": 9821,
+      "startSnapM": 97,
+      "endSnapM": 78
+    },
+    {
+      "label": "r9.1 seed=845751",
+      "from": "Ottawa, ON",
+      "to": "Chilpancingo, Guerrero",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 3802,
+      "roadKm": 4817,
+      "durationMin": 2892,
+      "steps": 112,
+      "points": 2061,
+      "computeMs": 21,
+      "states": 44179,
+      "startSnapM": 252,
+      "endSnapM": 317
+    },
+    {
+      "label": "r9.2 seed=845751",
+      "from": "Lynnwood, WA",
+      "to": "Wellington, FL",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 4329,
+      "roadKm": 5291,
+      "durationMin": 2981,
+      "steps": 88,
+      "points": 2266,
+      "computeMs": 12,
+      "states": 25899,
+      "startSnapM": 8,
+      "endSnapM": 2491
+    },
+    {
+      "label": "r9.3 seed=845751",
+      "from": "Sarasota, FL",
+      "to": "Brushy Creek, TX",
+      "ok": true,
+      "problems": [],
+      "gcKm": 1520,
+      "roadKm": 1969,
+      "durationMin": 1120,
+      "steps": 39,
+      "points": 728,
+      "computeMs": 2,
+      "states": 3749,
+      "startSnapM": 31,
+      "endSnapM": 417
+    },
+    {
+      "label": "r9.4 seed=845751",
+      "from": "Strathroy, ON",
+      "to": "Aberdeen, SD",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 1370,
+      "roadKm": 1720,
+      "durationMin": 1041,
+      "steps": 39,
+      "points": 753,
+      "computeMs": 5,
+      "states": 9506,
+      "startSnapM": 687,
+      "endSnapM": 321
+    },
+    {
+      "label": "r9.5 seed=845751",
+      "from": "Rocky River, OH",
+      "to": "Carrollwood, FL",
+      "ok": true,
+      "problems": [],
+      "gcKm": 1494,
+      "roadKm": 1784,
+      "durationMin": 1040,
+      "steps": 49,
+      "points": 1028,
+      "computeMs": 4,
+      "states": 9204,
+      "startSnapM": 323,
+      "endSnapM": 1098
+    },
+    {
+      "label": "r9.6 seed=845751",
+      "from": "Hilton Head, SC",
+      "to": "Oklahoma City, OK",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 1588,
+      "roadKm": 1818,
+      "durationMin": 1085,
+      "steps": 43,
+      "points": 807,
+      "computeMs": 4,
+      "states": 6301,
+      "startSnapM": 13,
+      "endSnapM": 307
+    },
+    {
+      "label": "r9.7 seed=845751",
+      "from": "West Lynchburg, VA",
+      "to": "North Hills, CA",
+      "ok": true,
+      "problems": [],
+      "gcKm": 3536,
+      "roadKm": 4045,
+      "durationMin": 2278,
+      "steps": 68,
+      "points": 1728,
+      "computeMs": 15,
+      "states": 23829,
+      "startSnapM": 34,
+      "endSnapM": 56
+    },
+    {
+      "label": "r9.8 seed=845751",
+      "from": "Tampa, FL",
+      "to": "Elmont, NY",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 1628,
+      "roadKm": 1840,
+      "durationMin": 1056,
+      "steps": 51,
+      "points": 849,
+      "computeMs": 4,
+      "states": 5983,
+      "startSnapM": 3,
+      "endSnapM": 779
+    },
+    {
+      "label": "r9.9 seed=845751",
+      "from": "Wilmington, CA",
+      "to": "Torrington, CT",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 4018,
+      "roadKm": 4651,
+      "durationMin": 2618,
+      "steps": 66,
+      "points": 2262,
+      "computeMs": 16,
+      "states": 29456,
+      "startSnapM": 23,
+      "endSnapM": 46
+    },
+    {
+      "label": "r9.10 seed=845751",
+      "from": "San Francisco del Rincón, Guanajuato",
+      "to": "Urbandale, IA",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 2416,
+      "roadKm": 2798,
+      "durationMin": 1750,
+      "steps": 58,
+      "points": 1007,
+      "computeMs": 3,
+      "states": 6193,
+      "startSnapM": 95,
+      "endSnapM": 296
+    },
+    {
+      "label": "r10.1 seed=950480",
+      "from": "Seaside, CA",
+      "to": "Saginaw, MI",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 3285,
+      "roadKm": 4046,
+      "durationMin": 2292,
+      "steps": 82,
+      "points": 1681,
+      "computeMs": 7,
+      "states": 13044,
+      "startSnapM": 153,
+      "endSnapM": 107
+    },
+    {
+      "label": "r10.2 seed=950480",
+      "from": "Olympia, WA",
+      "to": "Havelock, NC",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 4026,
+      "roadKm": 4884,
+      "durationMin": 2792,
+      "steps": 125,
+      "points": 2610,
+      "computeMs": 16,
+      "states": 24548,
+      "startSnapM": 9,
+      "endSnapM": 331
+    },
+    {
+      "label": "r10.3 seed=950480",
+      "from": "Lake Charles, LA",
+      "to": "Fairland, MD",
+      "ok": true,
+      "problems": [],
+      "gcKm": 1779,
+      "roadKm": 2058,
+      "durationMin": 1152,
+      "steps": 42,
+      "points": 950,
+      "computeMs": 5,
+      "states": 6464,
+      "startSnapM": 1405,
+      "endSnapM": 334
+    },
+    {
+      "label": "r10.4 seed=950480",
+      "from": "Auburn Gresham, IL",
+      "to": "Melrose, MA",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 1369,
+      "roadKm": 1594,
+      "durationMin": 909,
+      "steps": 44,
+      "points": 975,
+      "computeMs": 8,
+      "states": 13035,
+      "startSnapM": 490,
+      "endSnapM": 235
+    },
+    {
+      "label": "r10.5 seed=950480",
+      "from": "Conway, SC",
+      "to": "Mexicali, Baja California",
+      "ok": true,
+      "problems": [],
+      "gcKm": 3371,
+      "roadKm": 3826,
+      "durationMin": 2143,
+      "steps": 54,
+      "points": 1277,
+      "computeMs": 9,
+      "states": 15548,
+      "startSnapM": 7,
+      "endSnapM": 140
+    },
+    {
+      "label": "r10.6 seed=950480",
+      "from": "Carlsbad, NM",
+      "to": "Stanton, CA",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 1290,
+      "roadKm": 1544,
+      "durationMin": 920,
+      "steps": 36,
+      "points": 467,
+      "computeMs": 1,
+      "states": 1865,
+      "startSnapM": 10,
+      "endSnapM": 47
+    },
+    {
+      "label": "r10.7 seed=950480",
+      "from": "Townline, BC",
+      "to": "South Chicago, IL",
+      "ok": true,
+      "problems": [],
+      "gcKm": 2809,
+      "roadKm": 3524,
+      "durationMin": 1977,
+      "steps": 52,
+      "points": 1759,
+      "computeMs": 5,
+      "states": 6629,
+      "startSnapM": 1020,
+      "endSnapM": 1010
+    },
+    {
+      "label": "r10.8 seed=950480",
+      "from": "Tultitlán de Mariano Escobedo, México",
+      "to": "Shelby, NC",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 2452,
+      "roadKm": 3275,
+      "durationMin": 2001,
+      "steps": 69,
+      "points": 1160,
+      "computeMs": 6,
+      "states": 8855,
+      "startSnapM": 1534,
+      "endSnapM": 62
+    },
+    {
+      "label": "r10.9 seed=950480",
+      "from": "League City, TX",
+      "to": "Massillon, OH",
+      "ok": true,
+      "problems": [],
+      "gcKm": 1756,
+      "roadKm": 2124,
+      "durationMin": 1246,
+      "steps": 62,
+      "points": 965,
+      "computeMs": 7,
+      "states": 9902,
+      "startSnapM": 15,
+      "endSnapM": 33
+    },
+    {
+      "label": "r10.10 seed=950480",
+      "from": "Greenburgh, NY",
+      "to": "Palm City, FL",
+      "ok": false,
+      "problems": [
+        "diagnostics not a complete offline road route"
+      ],
+      "gcKm": 1650,
+      "roadKm": 1928,
+      "durationMin": 1093,
+      "steps": 52,
+      "points": 847,
+      "computeMs": 6,
+      "states": 8314,
+      "startSnapM": 27,
+      "endSnapM": 328
+    }
+  ]
+}

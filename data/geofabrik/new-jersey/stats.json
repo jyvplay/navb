@@ -1,0 +1,28 @@
+{
+  "source": "new-jersey.osm.pbf",
+  "sourceSha256": "020c0b2ac6da740cb351522afe2ba16bfdf61a7e6b6fde994ef429302d715c49",
+  "mode": "full",
+  "extractSeconds": 40.9,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 2499628,
+    "ways_kept": 249542,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 24237,
+    "milestones": 106,
+    "openings": 0,
+    "address_nodes": 93066,
+    "nodes_seen": 20577002,
+    "poi_nodes": 15536,
+    "poi_ways": 45157,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "fe733538a49542a2e406a7366a7a3e00611f037673ef64330e691cf8c6bcd981",
+    "restrictions.jsonl.gz": "aeac1c915d6bbe187e5a0f995e81612f6d6f7cdba9200fd98f7f05b4b595aae5",
+    "addresses.jsonl.gz": "371b42ec05c7a27e543fea266b3d05d440e9ef47651f646f179b27639471a856",
+    "pois.jsonl.gz": "35c9dcb2d9d39075a5e2f8467038f9527eb00b07f83939604e17482c47e58f46",
+    "milestones.json": "4f65400937ff6f2211078805d4bc5e9aed16489951f3c882bd1e1ad71107b80e",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

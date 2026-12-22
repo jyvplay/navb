@@ -1,0 +1,29 @@
+{
+  "testedAt": "2026-12-18T12:22:37.220Z",
+  "passed": true,
+  "checks": 20,
+  "cadence": [
+    {
+      "cap": 60,
+      "scheduledFps": 60
+    },
+    {
+      "cap": 30,
+      "scheduledFps": 30
+    },
+    {
+      "cap": 15,
+      "scheduledFps": 15
+    },
+    {
+      "cap": 5,
+      "scheduledFps": 5
+    },
+    {
+      "cap": 1,
+      "scheduledFps": 1
+    }
+  ],
+  "civic": "Unavailable; failure-isolation verified",
+  "physicalWatchTest": false
+}

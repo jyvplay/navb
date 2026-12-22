@@ -1,0 +1,28 @@
+{
+  "source": "prince-edward-island.osm.pbf",
+  "sourceSha256": "08c0f83e392669b84ddf581c19738769e7a4d910cea52bd777e2e64761526e8b",
+  "mode": "full",
+  "extractSeconds": 4.1,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 173390,
+    "ways_kept": 12132,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 253,
+    "milestones": 0,
+    "openings": 0,
+    "address_nodes": 53915,
+    "nodes_seen": 1580088,
+    "poi_nodes": 715,
+    "poi_ways": 2548,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "0a5dd2d7e3da8a51e646ffd3ade6b0188bfcaa30142c8ac7585c66c5470e28aa",
+    "restrictions.jsonl.gz": "2a86ff37a9079bab6b5e529f6e0b93728d0c5fa3e591cde227cf2a567a9bba23",
+    "addresses.jsonl.gz": "479699d568d7b27551ce5a81472311bb24acb1e30bd7d769767a3b118c1dc771",
+    "pois.jsonl.gz": "9fe8074bc1e5a2b5603caa29b14d6862db9bdd11ce305977d7c444915ecf0653",
+    "milestones.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

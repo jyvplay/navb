@@ -1,0 +1,28 @@
+{
+  "source": "northwest-territories.osm.pbf",
+  "sourceSha256": "5135fabb91f28a5eb5b464cbac010ccacd2da76db7f01c97af2a1d9ca4a700c5",
+  "mode": "backbone",
+  "extractSeconds": 15.1,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 2356748,
+    "ways_kept": 535,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 29,
+    "milestones": 0,
+    "openings": 0,
+    "address_nodes": 0,
+    "nodes_seen": 47404405,
+    "poi_nodes": 177,
+    "poi_ways": 469,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "87915a2539a660f7aee1c73dae456198fce3daf28cf7b20b717575a328378c54",
+    "restrictions.jsonl.gz": "0d178b32508cccf5d693d4879d95b42daec153f527ee9c67263e7bba9d6af3d7",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "947f5774e2d29fd3516063f019801fd1ba47ed0b8f9f45410f5a73f65b8c2675",
+    "milestones.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

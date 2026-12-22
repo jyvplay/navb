@@ -1,0 +1,34 @@
+{
+  "id": "us-cityhalls",
+  "path": "/places/us-cityhalls.350a74083cae.bin",
+  "sha256": "350a74083caed6bdb01731a8051940ca2fc12ce92337e9fac7e90ad52b9f4625",
+  "bytes": 539584,
+  "rawBytes": 1711006,
+  "records": 13709,
+  "withTaggedAddress": 7288,
+  "numberAndStreet": 7287,
+  "source": "OpenStreetMap amenity=townhall in US administrative area (ODbL)",
+  "sourceSha256": "61392fb1b6bc1f9a852f0fdbc99c1bbd67a12321d5bdfc53aeb21a93ce4163c4",
+  "retrievedAt": "2026-12-16T06:40:24.404Z",
+  "sourceDataAt": "2026-12-16T06:37:35Z",
+  "bbox": [
+    13.4719715,
+    -170.4840074,
+    71.2892355,
+    145.7545966
+  ],
+  "completenessPercent": null,
+  "note": "Mapped administrative/community halls, not a verified census of every US city hall. Missing address tags remain unknown. Area centers are not verified entrances. No continental address or road coverage is implied.",
+  "types": {
+    "node": 4742,
+    "way": 8854,
+    "relation": 113
+  },
+  "compression": {
+    "before": 603671,
+    "after": 539584,
+    "saved": 64087,
+    "decodedSha256": "417affebefb48642382525640cc149dad67457895b45c684d077ca9c1802a306",
+    "roundTrip": "exact fields, types, identities and coordinates"
+  }
+}

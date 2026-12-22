@@ -1,0 +1,28 @@
+{
+  "source": "illinois.osm.pbf",
+  "sourceSha256": "7b39d3385565e64566cf3525152586e6578ca2ee901072961af19cd40a3dc4bd",
+  "mode": "backbone",
+  "extractSeconds": 42.6,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 6342212,
+    "ways_kept": 107648,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 13357,
+    "milestones": 308,
+    "openings": 70,
+    "address_nodes": 0,
+    "nodes_seen": 49383460,
+    "poi_nodes": 25845,
+    "poi_ways": 81444,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "f6ede0b1cb877c7d5251455f045efcd5eef334308054cba5957159df85508e2a",
+    "restrictions.jsonl.gz": "f042e72dac49bff9ddf804288feb473220fbc4087d9c28db10f1a7076ba23b37",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "56cac3ede048e1ed65c50bd09ce553a86a6443344e3bdb057383290cd7ab6c46",
+    "milestones.json": "f2bde252f043d2ad6da09d47056667ad5492ec0d37e49e655e32e17925662a1e",
+    "openings.json": "ec0aa3f35669a4eb80d92e54b18c1d1fb280f58b0f025404516e5b25c38b452d"
+  }
+}

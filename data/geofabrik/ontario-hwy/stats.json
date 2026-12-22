@@ -1,0 +1,28 @@
+{
+  "source": "ontario.osm.pbf",
+  "sourceSha256": "2078cffafab0067baaef65bdfe430c854998d3ec9c76c371541a0f58191bcc0d",
+  "mode": "backbone",
+  "extractSeconds": 77.2,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 8919535,
+    "ways_kept": 133541,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 11026,
+    "milestones": 34,
+    "openings": 0,
+    "address_nodes": 0,
+    "nodes_seen": 145223189,
+    "poi_nodes": 45747,
+    "poi_ways": 118088,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "1503fffa84e73297346c27f7ca10fc911c447f414cf8ab6f5ac3e843fdf32788",
+    "restrictions.jsonl.gz": "1b90dfda13cdcdc1f9a054a576d965be74ac038f78e4ee24ddf64b906e4c1b41",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "23ae80f123d5f0c8fba87d3ca5e03aee7d7d5f88e7b70661ac82363ca69eda24",
+    "milestones.json": "8871bc8f2ee4ce7f412865f70a16292537c9011d64fe1b44cc669f4606aad3f1",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "testedAt": "2026-12-18T05:26:38.241Z",
+  "passed": true,
+  "device": "205 × 251 Chromium viewport; not a physical Apple Watch",
+  "wristStaticResources": 12,
+  "studioStaticResources": 20,
+  "offlineStartup": true,
+  "offlineDisplaySettings": true,
+  "offlineAerialHashVerified": true,
+  "errors": []
+}

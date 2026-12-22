@@ -1,0 +1,9 @@
+{
+  "testedAt": "2026-12-18T12:27:15.429Z",
+  "passed": true,
+  "bytes": 2104597,
+  "expectedBytes": 2104597,
+  "sha256": "d6975c825c6e425a9ba736934eae0879afd555c57501b584f28a0b474b0b17ee",
+  "status": 200,
+  "badDigestStatus": 409
+}

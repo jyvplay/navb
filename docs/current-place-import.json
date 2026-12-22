@@ -1,0 +1,192 @@
+[
+  {
+    "kind": "pharmacy24",
+    "tile": "mx-caribbean",
+    "source": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+    "bbox": [
+      14,
+      -118.5,
+      24,
+      -65
+    ],
+    "sourceDataAt": "2026-12-18T03:16:50Z",
+    "records": 483
+  },
+  {
+    "kind": "pharmacy24",
+    "tile": "na-sw",
+    "error": "HTTP Error 504: Gateway Time-out"
+  },
+  {
+    "kind": "pharmacy24",
+    "tile": "na-tx-ok",
+    "error": "HTTP Error 504: Gateway Time-out"
+  },
+  {
+    "kind": "pharmacy24",
+    "tile": "na-se-west",
+    "error": "HTTP Error 504: Gateway Time-out"
+  },
+  {
+    "kind": "pharmacy24",
+    "tile": "na-se-east",
+    "source": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+    "bbox": [
+      24,
+      -84,
+      38,
+      -65
+    ],
+    "sourceDataAt": "2026-12-18T03:16:50Z",
+    "records": 88
+  },
+  {
+    "kind": "pharmacy24",
+    "tile": "na-nw",
+    "source": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+    "bbox": [
+      38,
+      -125.5,
+      55,
+      -100
+    ],
+    "sourceDataAt": "2026-12-18T03:16:50Z",
+    "records": 20
+  },
+  {
+    "kind": "pharmacy24",
+    "tile": "na-nc",
+    "source": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+    "bbox": [
+      38,
+      -100,
+      55,
+      -84
+    ],
+    "sourceDataAt": "2026-12-18T03:16:50Z",
+    "records": 60
+  },
+  {
+    "kind": "pharmacy24",
+    "tile": "na-ne-west",
+    "source": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+    "bbox": [
+      38,
+      -84,
+      55,
+      -75
+    ],
+    "sourceDataAt": "2026-12-18T03:17:53Z",
+    "records": 70
+  },
+  {
+    "kind": "pharmacy24",
+    "tile": "na-ne-east",
+    "error": "HTTP Error 504: Gateway Time-out"
+  },
+  {
+    "kind": "pharmacy24",
+    "tile": "ak-ca-north",
+    "error": "HTTP Error 504: Gateway Time-out"
+  },
+  {
+    "kind": "pharmacy24",
+    "tile": "hawaii",
+    "source": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+    "bbox": [
+      18.8,
+      -160.5,
+      22.4,
+      -154.5
+    ],
+    "sourceDataAt": "2026-12-18T03:17:53Z",
+    "records": 5
+  },
+  {
+    "kind": "museum",
+    "tile": "mx-caribbean",
+    "source": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+    "bbox": [
+      14,
+      -118.5,
+      24,
+      -65
+    ],
+    "sourceDataAt": "2026-12-18T03:17:53Z",
+    "records": 2148
+  },
+  {
+    "kind": "museum",
+    "tile": "na-sw",
+    "error": "HTTP Error 504: Gateway Time-out"
+  },
+  {
+    "kind": "museum",
+    "tile": "na-tx-ok",
+    "error": "HTTP Error 504: Gateway Time-out"
+  },
+  {
+    "kind": "museum",
+    "tile": "na-se-west",
+    "source": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+    "bbox": [
+      24,
+      -92,
+      38,
+      -84
+    ],
+    "sourceDataAt": "2026-12-18T03:17:53Z",
+    "records": 1185
+  },
+  {
+    "kind": "museum",
+    "tile": "na-se-east",
+    "error": "HTTP Error 504: Gateway Time-out"
+  },
+  {
+    "kind": "museum",
+    "tile": "na-nw",
+    "error": "HTTP Error 504: Gateway Time-out"
+  },
+  {
+    "kind": "museum",
+    "tile": "na-nc",
+    "source": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+    "bbox": [
+      38,
+      -100,
+      55,
+      -84
+    ],
+    "sourceDataAt": "2026-12-18T03:17:53Z",
+    "records": 3923
+  },
+  {
+    "kind": "museum",
+    "tile": "na-ne-west",
+    "error": "HTTP Error 504: Gateway Time-out"
+  },
+  {
+    "kind": "museum",
+    "tile": "na-ne-east",
+    "source": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+    "bbox": [
+      38,
+      -75,
+      55,
+      -52
+    ],
+    "sourceDataAt": "2026-12-18T03:18:49Z",
+    "records": 3764
+  },
+  {
+    "kind": "museum",
+    "tile": "ak-ca-north",
+    "error": "HTTP Error 504: Gateway Time-out"
+  },
+  {
+    "kind": "museum",
+    "tile": "hawaii",
+    "error": "HTTP Error 504: Gateway Time-out"
+  }
+]

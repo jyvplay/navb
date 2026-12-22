@@ -1,0 +1,28 @@
+{
+  "source": "nova-scotia.osm.pbf",
+  "sourceSha256": "85675be5a01d414f750d09a0ded81450c49eead2526c4d105a05341709a5ac7e",
+  "mode": "backbone",
+  "extractSeconds": 8.5,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 886042,
+    "ways_kept": 12595,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 1629,
+    "milestones": 10,
+    "openings": 0,
+    "address_nodes": 0,
+    "nodes_seen": 12657114,
+    "poi_nodes": 5310,
+    "poi_ways": 7220,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "149fa4303c1f37d894c5edb97f63a563b16732dcb9de1196daa63b798b5b60d0",
+    "restrictions.jsonl.gz": "cb6af01d62222df9bbe3f8613c0808a810b4ae222d65607bd54674de34283398",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "2549ae9d1321e0e0daff793ab1e9c734ba09b2ef7203e92968ce58b9b464cde0",
+    "milestones.json": "597908a807903688d59f323c0623e5011fee38d00689db790a009838fe6cfc90",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

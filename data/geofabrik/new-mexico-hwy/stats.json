@@ -1,0 +1,28 @@
+{
+  "source": "new-mexico.osm.pbf",
+  "sourceSha256": "6e0de7d47ce3e2efb1000787f30ac80c7cc2dc989971a7d3fbce1bd1a01f2a86",
+  "mode": "backbone",
+  "extractSeconds": 14.5,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 1607518,
+    "ways_kept": 21509,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 1106,
+    "milestones": 1790,
+    "openings": 0,
+    "address_nodes": 0,
+    "nodes_seen": 21256158,
+    "poi_nodes": 7855,
+    "poi_ways": 22456,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "980399a68d1774bb8f9e24926f18f20c52333759d38da9385d5a07aaf77a2bbd",
+    "restrictions.jsonl.gz": "7e4676a58ccdcad92afc3ee9b133a2ec46ddee49b9ae585cb0d881ea1ef17fad",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "54337c1591334fbe749702c9a6cc651baa2d68a186082bbf0f52aeeead78febd",
+    "milestones.json": "17db952a349c19f0e1b1ce32a038d521772fa8aecfbe2daa2e1b957eafa95250",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

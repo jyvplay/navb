@@ -1,0 +1,8 @@
+{
+  "status": "partial-deployment",
+  "measuredAt": "2026-12-18T12:19:20.150Z",
+  "hostedCounties": 3233,
+  "countySourceDirectory": 3233,
+  "sourceLineFeatures": 17864880,
+  "note": "Only the listed county files are locally hosted. The upstream national audit in docs/REFERENCE_TIGER_AUDIT.json is historical and does not certify this deployment. See /api/coverage."
+}

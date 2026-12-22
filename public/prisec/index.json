@@ -1,0 +1,1469 @@
+{
+ "version": 1,
+ "states": [
+  {
+   "fips": "02",
+   "state": "AK",
+   "file": "/prisec/AK.eab198a6179f.prs.bin",
+   "bytes": 65598,
+   "rawBytes": 124388,
+   "sha256": "eab198a6179f5d5cc3800eca548a2522bae256391b52b250b242632f096f1ff4",
+   "zipBytes": 1402441,
+   "sourceZipSha256": "4b24a813b65d0ba6d2819a65300864fa6c65ca9d8ed92c65446761c83f795ae3",
+   "nodes": 299,
+   "edges": 489,
+   "km": 8471,
+   "bbox": [
+    55.30469,
+    -151.52467,
+    70.20655,
+    -131.52589
+   ],
+   "classCounts": {
+    "Interstate": 0,
+    "U.S. route": 0,
+    "State route": 204,
+    "County route": 0,
+    "Other": 285
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "01",
+   "state": "AL",
+   "file": "/prisec/AL.695c04bb8900.prs.bin",
+   "bytes": 369051,
+   "rawBytes": 719396,
+   "sha256": "695c04bb8900e0ec8adaad56c5816f7dc767d9058c82fd116bb495e65573febc",
+   "zipBytes": 6415377,
+   "sourceZipSha256": "3be8deb8fe75a54b8f72d05bf81944241ff68a87ce896982265e335346f79a64",
+   "nodes": 6807,
+   "edges": 15625,
+   "km": 37952,
+   "bbox": [
+    30.22951,
+    -88.46824,
+    35.0058,
+    -84.9952
+   ],
+   "classCounts": {
+    "Interstate": 559,
+    "U.S. route": 2925,
+    "State route": 7036,
+    "County route": 472,
+    "Other": 4633
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "05",
+   "state": "AR",
+   "file": "/prisec/AR.092f34d0b51d.prs.bin",
+   "bytes": 438386,
+   "rawBytes": 819924,
+   "sha256": "092f34d0b51de0f4b28a18bdda6fa27e6b194bafa3dd704cbabc8bc081e25a6f",
+   "zipBytes": 8180767,
+   "sourceZipSha256": "1788782da99117e1a1f5d1407c96c2249114636b4244e0e4bf89d2251ca1c164",
+   "nodes": 7495,
+   "edges": 14225,
+   "km": 36834,
+   "bbox": [
+    33.00492,
+    -94.61772,
+    36.49953,
+    -89.73307
+   ],
+   "classCounts": {
+    "Interstate": 555,
+    "U.S. route": 2757,
+    "State route": 6118,
+    "County route": 199,
+    "Other": 4596
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "04",
+   "state": "AZ",
+   "file": "/prisec/AZ.bcea67aff829.prs.bin",
+   "bytes": 127594,
+   "rawBytes": 238232,
+   "sha256": "bcea67aff8295718aa4db38a47e5d7195bd6d45ca62233e6f5a1ebcaffdd3074",
+   "zipBytes": 2599099,
+   "sourceZipSha256": "f9dbe02e34a8715d76421595d9586e68f3f91a534620a61a9d851cd02f236da0",
+   "nodes": 1509,
+   "edges": 2908,
+   "km": 18461,
+   "bbox": [
+    31.33267,
+    -114.78671,
+    37.00151,
+    -109.04523
+   ],
+   "classCounts": {
+    "Interstate": 357,
+    "U.S. route": 458,
+    "State route": 1053,
+    "County route": 29,
+    "Other": 1011
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "06",
+   "state": "CA",
+   "file": "/prisec/CA.c1dc0c1a2b79.prs.bin",
+   "bytes": 624282,
+   "rawBytes": 1162024,
+   "sha256": "c1dc0c1a2b79be4cdfff3110e43c203ef8c06e19f565680e2be94045a312959a",
+   "zipBytes": 12720908,
+   "sourceZipSha256": "c57ce6c837b1d28d28ac60c8fe7cf8ea1705e2a08f26b6d61cda05b66d70efe8",
+   "nodes": 7575,
+   "edges": 16020,
+   "km": 59874,
+   "bbox": [
+    32.54238,
+    -124.26486,
+    42.00545,
+    -114.29889
+   ],
+   "classCounts": {
+    "Interstate": 1531,
+    "U.S. route": 819,
+    "State route": 6451,
+    "County route": 262,
+    "Other": 6957
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "08",
+   "state": "CO",
+   "file": "/prisec/CO.fbca6f3a8f0b.prs.bin",
+   "bytes": 201431,
+   "rawBytes": 399016,
+   "sha256": "fbca6f3a8f0b011929acc871a20a21a9fba7466e5fd9782af6b9101232e6054f",
+   "zipBytes": 3895202,
+   "sourceZipSha256": "2f87c2dc7d177bc788b918c8ac19a684d194f2d1738d232d71321546ce6a9e0e",
+   "nodes": 3225,
+   "edges": 6771,
+   "km": 24498,
+   "bbox": [
+    36.99251,
+    -109.06017,
+    41.00307,
+    -102.04168
+   ],
+   "classCounts": {
+    "Interstate": 624,
+    "U.S. route": 1994,
+    "State route": 1806,
+    "County route": 293,
+    "Other": 2054
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "09",
+   "state": "CT",
+   "file": "/prisec/CT.c39581c22569.prs.bin",
+   "bytes": 198227,
+   "rawBytes": 413236,
+   "sha256": "c39581c225696aa7f0289bfa38b46325feb14286ee7ab20ed8ba7a78ed5f0a96",
+   "zipBytes": 3685211,
+   "sourceZipSha256": "cbaba78af00c1e2ccc89d382f9792a16890ffc50345b178705aeb0054d08a503",
+   "nodes": 3446,
+   "edges": 8809,
+   "km": 13278,
+   "bbox": [
+    40.99414,
+    -73.71797,
+    42.05043,
+    -71.7888
+   ],
+   "classCounts": {
+    "Interstate": 549,
+    "U.S. route": 912,
+    "State route": 3306,
+    "County route": 0,
+    "Other": 4042
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "11",
+   "state": "DC",
+   "file": "/prisec/DC.f66c6c792cd0.prs.bin",
+   "bytes": 5175,
+   "rawBytes": 11728,
+   "sha256": "f66c6c792cd09a3ac7614e7df12e384036baf3904b342e7fc86ea1803657871b",
+   "zipBytes": 84866,
+   "sourceZipSha256": "763b8801e2827dd0660f72e0bc9d7bbd3756d2de529e1cba8273be1fa98b6ea4",
+   "nodes": 158,
+   "edges": 339,
+   "km": 254,
+   "bbox": [
+    38.79241,
+    -77.11675,
+    38.98451,
+    -76.93406
+   ],
+   "classCounts": {
+    "Interstate": 62,
+    "U.S. route": 126,
+    "State route": 4,
+    "County route": 0,
+    "Other": 147
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "10",
+   "state": "DE",
+   "file": "/prisec/DE.3e3aab2eda62.prs.bin",
+   "bytes": 49672,
+   "rawBytes": 122844,
+   "sha256": "3e3aab2eda626904ccea54dd775ba13d7783a0e2bd0d0f6223ec316b8c5ae6b4",
+   "zipBytes": 1229606,
+   "sourceZipSha256": "ea36cdac360ea9ce8d55a6a5c78566a245e9110c234b778be5e811814d9d72cb",
+   "nodes": 1229,
+   "edges": 3353,
+   "km": 4875,
+   "bbox": [
+    38.45123,
+    -75.78889,
+    39.83893,
+    -75.05223
+   ],
+   "classCounts": {
+    "Interstate": 96,
+    "U.S. route": 441,
+    "State route": 1227,
+    "County route": 15,
+    "Other": 1574
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "12",
+   "state": "FL",
+   "file": "/prisec/FL.b7d6f011ea89.prs.bin",
+   "bytes": 458433,
+   "rawBytes": 965644,
+   "sha256": "b7d6f011ea89ac62b8bbbe7af9f1e1c8099dbaec6fb90a7a8dbfa2c3eaf28bbc",
+   "zipBytes": 8556097,
+   "sourceZipSha256": "05d6fbc00795555ce9b909a10a3f05d83067f449ffab6d5210a46b97319ab324",
+   "nodes": 9923,
+   "edges": 26288,
+   "km": 57941,
+   "bbox": [
+    24.55042,
+    -87.51839,
+    31.00082,
+    -80.03505
+   ],
+   "classCounts": {
+    "Interstate": 1210,
+    "U.S. route": 4194,
+    "State route": 11269,
+    "County route": 569,
+    "Other": 9046
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "13",
+   "state": "GA",
+   "file": "/prisec/GA.359b8fc708ed.prs.bin",
+   "bytes": 712448,
+   "rawBytes": 1386596,
+   "sha256": "359b8fc708ed25178297bf5a3652983a0764f3014185992420e543a611131cb3",
+   "zipBytes": 10140073,
+   "sourceZipSha256": "e69c1eb2848c3375e26d9f6acf58c3ce5798716fe39570693d6cb896772af02f",
+   "nodes": 12159,
+   "edges": 30169,
+   "km": 67495,
+   "bbox": [
+    30.36213,
+    -85.59663,
+    34.9991,
+    -80.84139
+   ],
+   "classCounts": {
+    "Interstate": 1121,
+    "U.S. route": 5177,
+    "State route": 13887,
+    "County route": 119,
+    "Other": 9865
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "15",
+   "state": "HI",
+   "file": "/prisec/HI.59b0acbe96b6.prs.bin",
+   "bytes": 55527,
+   "rawBytes": 124420,
+   "sha256": "59b0acbe96b60d4a4a71ed1638d5696cfc7cb44d1414e58d5c7c00326d8c0e8d",
+   "zipBytes": 1500413,
+   "sourceZipSha256": "0cc0d36cc891bf2ead3199bb466a54b6348ac6cb755e26c9a89a1f3d58e85d36",
+   "nodes": 886,
+   "edges": 1919,
+   "km": 4094,
+   "bbox": [
+    19.06507,
+    -159.78001,
+    22.22044,
+    -154.81128
+   ],
+   "classCounts": {
+    "Interstate": 153,
+    "U.S. route": 0,
+    "State route": 878,
+    "County route": 14,
+    "Other": 874
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "19",
+   "state": "IA",
+   "file": "/prisec/IA.800e0cc0e2fd.prs.bin",
+   "bytes": 184433,
+   "rawBytes": 370804,
+   "sha256": "800e0cc0e2fd9cbeb1751dad26e4226ed642def581792189ccafff6ca8e9a03e",
+   "zipBytes": 3095994,
+   "sourceZipSha256": "0ad13e32f7f7dac86234c5315c599010fc2a130113880cd574aca9a31cd2dfdd",
+   "nodes": 4884,
+   "edges": 9405,
+   "km": 26148,
+   "bbox": [
+    40.38535,
+    -96.63278,
+    43.50103,
+    -90.16115
+   ],
+   "classCounts": {
+    "Interstate": 375,
+    "U.S. route": 2644,
+    "State route": 2824,
+    "County route": 333,
+    "Other": 3229
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "16",
+   "state": "ID",
+   "file": "/prisec/ID.76c04b9622e6.prs.bin",
+   "bytes": 106785,
+   "rawBytes": 210916,
+   "sha256": "76c04b9622e66fe8a6307e13528390f1b4606d09b8dac265a52828d2c6a01a86",
+   "zipBytes": 2097417,
+   "sourceZipSha256": "f727323902e9212e156ab3b253c7444dbb65cfe9f1fee828f9d0657d975ec6db",
+   "nodes": 1606,
+   "edges": 3088,
+   "km": 12771,
+   "bbox": [
+    41.99685,
+    -117.04183,
+    49.00056,
+    -111.04398
+   ],
+   "classCounts": {
+    "Interstate": 332,
+    "U.S. route": 782,
+    "State route": 879,
+    "County route": 9,
+    "Other": 1086
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "17",
+   "state": "IL",
+   "file": "/prisec/IL.e11396877750.prs.bin",
+   "bytes": 391733,
+   "rawBytes": 787608,
+   "sha256": "e11396877750b5f6864cbd11f897d066dca6dff9684b06837e19459329c24942",
+   "zipBytes": 6959450,
+   "sourceZipSha256": "db6b0ed502dd216c25dcbcae40a08371aa863f9978dea24445ade74271b0cc97",
+   "nodes": 10164,
+   "edges": 21542,
+   "km": 42124,
+   "bbox": [
+    36.97825,
+    -91.42192,
+    42.50802,
+    -87.51916
+   ],
+   "classCounts": {
+    "Interstate": 1881,
+    "U.S. route": 3329,
+    "State route": 7885,
+    "County route": 933,
+    "Other": 7514
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "18",
+   "state": "IN",
+   "file": "/prisec/IN.1ed0cd5f48c8.prs.bin",
+   "bytes": 312025,
+   "rawBytes": 619016,
+   "sha256": "1ed0cd5f48c85d3ff46b8cb9556955d8286f3b10d3ce8daa6a50132cb134f046",
+   "zipBytes": 6099398,
+   "sourceZipSha256": "d46ced97f7903cb141db495b16dcd443fcf3800b5949b7f0412d6a75cf64dec1",
+   "nodes": 7757,
+   "edges": 15379,
+   "km": 32763,
+   "bbox": [
+    37.78255,
+    -88.03619,
+    41.76064,
+    -84.80216
+   ],
+   "classCounts": {
+    "Interstate": 960,
+    "U.S. route": 2762,
+    "State route": 6213,
+    "County route": 572,
+    "Other": 4872
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "20",
+   "state": "KS",
+   "file": "/prisec/KS.06fae505e726.prs.bin",
+   "bytes": 182133,
+   "rawBytes": 368456,
+   "sha256": "06fae505e7269f3151493a31d47a465e5e16854f93b473d01caab0e5213db9ca",
+   "zipBytes": 3038671,
+   "sourceZipSha256": "23bcc20bc32442915922b7778a984fe2f22d76ecc6e403742c18ccb4b6a46706",
+   "nodes": 4755,
+   "edges": 9104,
+   "km": 29790,
+   "bbox": [
+    36.9936,
+    -102.05096,
+    40.00301,
+    -94.60714
+   ],
+   "classCounts": {
+    "Interstate": 529,
+    "U.S. route": 2572,
+    "State route": 2749,
+    "County route": 192,
+    "Other": 3062
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "21",
+   "state": "KY",
+   "file": "/prisec/KY.0bf217b1fd81.prs.bin",
+   "bytes": 1061596,
+   "rawBytes": 1994332,
+   "sha256": "0bf217b1fd81d1854d6a8abb0f110d859ce97503bfb01471a7e46867316cd216",
+   "zipBytes": 24213595,
+   "sourceZipSha256": "a38493d84d78bd59175613c1a09a213e3db824541dde253829903215bfcec76a",
+   "nodes": 14661,
+   "edges": 31165,
+   "km": 66143,
+   "bbox": [
+    36.49818,
+    -89.38021,
+    39.13406,
+    -82.21871
+   ],
+   "classCounts": {
+    "Interstate": 896,
+    "U.S. route": 4245,
+    "State route": 13149,
+    "County route": 34,
+    "Other": 12841
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "22",
+   "state": "LA",
+   "file": "/prisec/LA.cd1e240ef3d1.prs.bin",
+   "bytes": 539618,
+   "rawBytes": 1050620,
+   "sha256": "cd1e240ef3d18e853bebec69a0b1e1eb4c664b8c277059065e493210907ff2ef",
+   "zipBytes": 8458904,
+   "sourceZipSha256": "cef8be5b7d49f263364c568d5740e2850d9fb4bed9ac618ff4b0a47db6268375",
+   "nodes": 10758,
+   "edges": 23449,
+   "km": 48309,
+   "bbox": [
+    29.10545,
+    -94.04315,
+    33.01956,
+    -89.35327
+   ],
+   "classCounts": {
+    "Interstate": 946,
+    "U.S. route": 2813,
+    "State route": 10275,
+    "County route": 128,
+    "Other": 9287
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "25",
+   "state": "MA",
+   "file": "/prisec/MA.3a04a7692ee0.prs.bin",
+   "bytes": 276390,
+   "rawBytes": 579652,
+   "sha256": "3a04a7692ee0e1021fb6ee075eeed1ac435d2b1e2faa4d12eb2729fdf02b5479",
+   "zipBytes": 4407756,
+   "sourceZipSha256": "77cbf7cc1f7ee8461ffa26be645113bbfeeb63ec73353488b13e926928dd2c24",
+   "nodes": 5485,
+   "edges": 14040,
+   "km": 17290,
+   "bbox": [
+    41.49942,
+    -73.47678,
+    42.8846,
+    -69.95495
+   ],
+   "classCounts": {
+    "Interstate": 861,
+    "U.S. route": 1277,
+    "State route": 5570,
+    "County route": 0,
+    "Other": 6332
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "24",
+   "state": "MD",
+   "file": "/prisec/MD.6e8586b090c0.prs.bin",
+   "bytes": 285539,
+   "rawBytes": 620516,
+   "sha256": "6e8586b090c061edd76129bd48cda4bac33fb31e22f84fb65e926605c14efc86",
+   "zipBytes": 5246194,
+   "sourceZipSha256": "39b060c03ed03c0623cedd098058b96d2a82255e58344910ac63f1d280fc663e",
+   "nodes": 5258,
+   "edges": 14431,
+   "km": 22324,
+   "bbox": [
+    37.96466,
+    -79.48712,
+    39.72299,
+    -75.05223
+   ],
+   "classCounts": {
+    "Interstate": 1042,
+    "U.S. route": 1239,
+    "State route": 5373,
+    "County route": 1,
+    "Other": 6776
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "23",
+   "state": "ME",
+   "file": "/prisec/ME.005e61242442.prs.bin",
+   "bytes": 266855,
+   "rawBytes": 529576,
+   "sha256": "005e6124244226d62a87b4da34efbf05d4a7fd92e2037dec4665e64e77b86657",
+   "zipBytes": 5459890,
+   "sourceZipSha256": "3af03977e7da88a19fc3e13776b9070e62f9d79ae9638ab9e9ffcbceb7c7c268",
+   "nodes": 4863,
+   "edges": 10808,
+   "km": 20603,
+   "bbox": [
+    43.07957,
+    -71.04662,
+    47.35532,
+    -66.98
+   ],
+   "classCounts": {
+    "Interstate": 247,
+    "U.S. route": 1522,
+    "State route": 4510,
+    "County route": 0,
+    "Other": 4529
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "26",
+   "state": "MI",
+   "file": "/prisec/MI.ca16d0aceb4e.prs.bin",
+   "bytes": 245158,
+   "rawBytes": 487740,
+   "sha256": "ca16d0aceb4efde8ced2cf905882afe8ada585ca24f8142723ba5e54ada70d45",
+   "zipBytes": 3298156,
+   "sourceZipSha256": "f8125cf54acfc2614926adbe3c705729bb4d5e59df02c895a749487988a6b26b",
+   "nodes": 5555,
+   "edges": 11318,
+   "km": 29721,
+   "bbox": [
+    41.69812,
+    -90.19237,
+    47.46878,
+    -82.42353
+   ],
+   "classCounts": {
+    "Interstate": 1018,
+    "U.S. route": 1633,
+    "State route": 3979,
+    "County route": 34,
+    "Other": 4654
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "27",
+   "state": "MN",
+   "file": "/prisec/MN.c7844091256b.prs.bin",
+   "bytes": 238646,
+   "rawBytes": 459132,
+   "sha256": "c7844091256b111e027a07e8bb9f9775c832e5e9276642e6e4d08fcd95cbb638",
+   "zipBytes": 4057659,
+   "sourceZipSha256": "34ba8c6dcf40fde18512efb4ba9d3573c50d5af619be9cb517b74edeecd28ac3",
+   "nodes": 5348,
+   "edges": 10209,
+   "km": 29756,
+   "bbox": [
+    43.4995,
+    -97.23724,
+    49.00033,
+    -89.58524
+   ],
+   "classCounts": {
+    "Interstate": 610,
+    "U.S. route": 2161,
+    "State route": 4098,
+    "County route": 421,
+    "Other": 2919
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "29",
+   "state": "MO",
+   "file": "/prisec/MO.842e07748f0c.prs.bin",
+   "bytes": 367525,
+   "rawBytes": 689352,
+   "sha256": "842e07748f0c282190c833889e5314c299edf3baa0c103602f448f73d6194043",
+   "zipBytes": 6057767,
+   "sourceZipSha256": "fb694504806508526b87bccce8f54ca3fa3d297664a4be2e7d54f8037e9526be",
+   "nodes": 7884,
+   "edges": 13729,
+   "km": 35379,
+   "bbox": [
+    35.99677,
+    -95.65277,
+    40.61217,
+    -89.12261
+   ],
+   "classCounts": {
+    "Interstate": 1130,
+    "U.S. route": 3175,
+    "State route": 5457,
+    "County route": 162,
+    "Other": 3805
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "28",
+   "state": "MS",
+   "file": "/prisec/MS.dc07eda9ead6.prs.bin",
+   "bytes": 301448,
+   "rawBytes": 575056,
+   "sha256": "dc07eda9ead6433fe14066e19b2cee7eeeb9384ccc4560e5cedb13329b14a421",
+   "zipBytes": 5932464,
+   "sourceZipSha256": "042b8ecf5d05cde9a6f49e207bfad83874eb2769e23470d63b5de5acdd4561ed",
+   "nodes": 6056,
+   "edges": 11605,
+   "km": 31315,
+   "bbox": [
+    30.23632,
+    -91.54793,
+    34.99608,
+    -88.11363
+   ],
+   "classCounts": {
+    "Interstate": 562,
+    "U.S. route": 2051,
+    "State route": 5218,
+    "County route": 129,
+    "Other": 3645
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "30",
+   "state": "MT",
+   "file": "/prisec/MT.9e2e8ef444f5.prs.bin",
+   "bytes": 120244,
+   "rawBytes": 221280,
+   "sha256": "9e2e8ef444f5d3ad4b3f6f95c0ec1a90eea25ce4a19405272810838172a11a2b",
+   "zipBytes": 2615588,
+   "sourceZipSha256": "d823a3f1f496625bf2e9afee1db612f14fd7227bd1b3bcdc0465ff8cd94a3efb",
+   "nodes": 1528,
+   "edges": 2845,
+   "km": 17935,
+   "bbox": [
+    44.55532,
+    -116.04905,
+    48.99979,
+    -104.04145
+   ],
+   "classCounts": {
+    "Interstate": 386,
+    "U.S. route": 882,
+    "State route": 716,
+    "County route": 10,
+    "Other": 851
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "37",
+   "state": "NC",
+   "file": "/prisec/NC.4d8ffe7bf7b0.prs.bin",
+   "bytes": 544015,
+   "rawBytes": 1018016,
+   "sha256": "4d8ffe7bf7b05d58926767398bc033dbd6fd406eecfe75a8e2ac4321d8e5b13b",
+   "zipBytes": 10389179,
+   "sourceZipSha256": "41cb97bb0334b736b79eab40001f6788e3c81f19f41f2b80d7dc780c05f4daae",
+   "nodes": 8978,
+   "edges": 19071,
+   "km": 45319,
+   "bbox": [
+    33.87776,
+    -84.31763,
+    36.578,
+    -75.46658
+   ],
+   "classCounts": {
+    "Interstate": 1404,
+    "U.S. route": 5713,
+    "State route": 5736,
+    "County route": 10,
+    "Other": 6208
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "38",
+   "state": "ND",
+   "file": "/prisec/ND.669d5c0ed9c6.prs.bin",
+   "bytes": 100256,
+   "rawBytes": 210920,
+   "sha256": "669d5c0ed9c6d2444167c9cc7c66ab96d1bda750e087dc572f422a5c25c00ce9",
+   "zipBytes": 1859480,
+   "sourceZipSha256": "5b63fd0f68357572fdf7ebd931b4b7eeab0f953b4f2fb43ee8c5f43e796aa7a9",
+   "nodes": 2514,
+   "edges": 4994,
+   "km": 22573,
+   "bbox": [
+    45.93529,
+    -104.04887,
+    49.00053,
+    -96.56635
+   ],
+   "classCounts": {
+    "Interstate": 227,
+    "U.S. route": 772,
+    "State route": 1987,
+    "County route": 116,
+    "Other": 1892
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "31",
+   "state": "NE",
+   "file": "/prisec/NE.c1ab0fb1ade0.prs.bin",
+   "bytes": 140827,
+   "rawBytes": 289544,
+   "sha256": "c1ab0fb1ade00f1a0d260fe2723caf99f2975163f3ef154652c7c6fedf341095",
+   "zipBytes": 2508594,
+   "sourceZipSha256": "4a5cb1d3e9be4cdfff40b175bcb041f389b5d0c052c816f50b4b48ff3e87f161",
+   "nodes": 3750,
+   "edges": 7254,
+   "km": 24630,
+   "bbox": [
+    40.00025,
+    -104.05336,
+    43.0014,
+    -95.42047
+   ],
+   "classCounts": {
+    "Interstate": 210,
+    "U.S. route": 1848,
+    "State route": 2461,
+    "County route": 281,
+    "Other": 2454
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "33",
+   "state": "NH",
+   "file": "/prisec/NH.7443287101a7.prs.bin",
+   "bytes": 159959,
+   "rawBytes": 325264,
+   "sha256": "7443287101a7d9cc37096ffdaf26faf32dd81c90af198afb119876e1d63da7b5",
+   "zipBytes": 2518573,
+   "sourceZipSha256": "d4f79ff366eacf1ba13197958a89337965e45f6a01f146d9bb0eb7ff1b5d662e",
+   "nodes": 2621,
+   "edges": 6095,
+   "km": 10829,
+   "bbox": [
+    42.69732,
+    -72.5561,
+    45.25278,
+    -70.71479
+   ],
+   "classCounts": {
+    "Interstate": 260,
+    "U.S. route": 657,
+    "State route": 2548,
+    "County route": 0,
+    "Other": 2630
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "34",
+   "state": "NJ",
+   "file": "/prisec/NJ.653c4716c8bb.prs.bin",
+   "bytes": 149493,
+   "rawBytes": 311268,
+   "sha256": "653c4716c8bb41a29ba9543cec51a41c08bec539480eacbfdc2bbb7a047f8a78",
+   "zipBytes": 2388969,
+   "sourceZipSha256": "fb59e5430a584ae2f857128d900a958573d59c67a20fd0c00ba551909681fe57",
+   "nodes": 3977,
+   "edges": 8157,
+   "km": 11147,
+   "bbox": [
+    38.94787,
+    -75.52065,
+    41.35297,
+    -73.91166
+   ],
+   "classCounts": {
+    "Interstate": 838,
+    "U.S. route": 1319,
+    "State route": 2386,
+    "County route": 320,
+    "Other": 3294
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "35",
+   "state": "NM",
+   "file": "/prisec/NM.3fa1e8ab29bc.prs.bin",
+   "bytes": 204616,
+   "rawBytes": 396056,
+   "sha256": "3fa1e8ab29bc8b742b5f98aa88827af97826dd61cd4474365d1bf6adc3f70544",
+   "zipBytes": 3955082,
+   "sourceZipSha256": "4c8b92eb527171059336d83f323c1b1605d4c5dcdbf3032e0e369b290e1db571",
+   "nodes": 3259,
+   "edges": 6539,
+   "km": 30070,
+   "bbox": [
+    31.33335,
+    -109.04916,
+    36.99997,
+    -103.00213
+   ],
+   "classCounts": {
+    "Interstate": 488,
+    "U.S. route": 1260,
+    "State route": 2493,
+    "County route": 142,
+    "Other": 2156
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "32",
+   "state": "NV",
+   "file": "/prisec/NV.1c82a5044d43.prs.bin",
+   "bytes": 88505,
+   "rawBytes": 177072,
+   "sha256": "1c82a5044d43757e68601ab846a955c2e300f6cf03f9647876fb51ff3c6b894c",
+   "zipBytes": 2039864,
+   "sourceZipSha256": "1cb28a2642325ddce600dca14cbbdb5229437d174359d817abfe50c66af3acc9",
+   "nodes": 1330,
+   "edges": 2834,
+   "km": 14914,
+   "bbox": [
+    35.16943,
+    -120.00558,
+    41.99819,
+    -114.0406
+   ],
+   "classCounts": {
+    "Interstate": 301,
+    "U.S. route": 614,
+    "State route": 934,
+    "County route": 0,
+    "Other": 985
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "36",
+   "state": "NY",
+   "file": "/prisec/NY.0cba3f29a5d9.prs.bin",
+   "bytes": 619987,
+   "rawBytes": 1174500,
+   "sha256": "0cba3f29a5d933c2ba6c1016a81b55f86572e5ccb35dc344c5e36319d34845be",
+   "zipBytes": 8174679,
+   "sourceZipSha256": "ab3bd0b61aace556229921bf70f9c6c3d6453afd4857cf4cf2332403b2a221c1",
+   "nodes": 10833,
+   "edges": 24016,
+   "km": 48118,
+   "bbox": [
+    40.52307,
+    -79.76195,
+    45.01033,
+    -71.86149
+   ],
+   "classCounts": {
+    "Interstate": 1782,
+    "U.S. route": 1808,
+    "State route": 10129,
+    "County route": 341,
+    "Other": 9956
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "39",
+   "state": "OH",
+   "file": "/prisec/OH.8803231a5456.prs.bin",
+   "bytes": 625836,
+   "rawBytes": 1201816,
+   "sha256": "8803231a5456ed63cc7ed9c72fb26dec12baa19a471650f88b29e665e792a477",
+   "zipBytes": 10470086,
+   "sourceZipSha256": "9699e7e85b6b5437a04e1e6ae448a00c654c66a720246291e7a543b2bb13d75a",
+   "nodes": 12170,
+   "edges": 27208,
+   "km": 55066,
+   "bbox": [
+    38.41787,
+    -84.82027,
+    41.96148,
+    -80.51887
+   ],
+   "classCounts": {
+    "Interstate": 1739,
+    "U.S. route": 3839,
+    "State route": 11373,
+    "County route": 218,
+    "Other": 10039
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "40",
+   "state": "OK",
+   "file": "/prisec/OK.6665fec576ad.prs.bin",
+   "bytes": 266775,
+   "rawBytes": 533540,
+   "sha256": "6665fec576adb1687589651d3b192ac0bd3cae75bee360be5dc340b39be2a3d6",
+   "zipBytes": 4606681,
+   "sourceZipSha256": "9ac1546e2cd65e60986e7681c42c2e59def1dec6059ccb4f76bdca761a802b32",
+   "nodes": 6612,
+   "edges": 13422,
+   "km": 35805,
+   "bbox": [
+    33.66337,
+    -103.00229,
+    37.00162,
+    -94.43194
+   ],
+   "classCounts": {
+    "Interstate": 695,
+    "U.S. route": 3418,
+    "State route": 4821,
+    "County route": 105,
+    "Other": 4383
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "41",
+   "state": "OR",
+   "file": "/prisec/OR.c1718d0c252f.prs.bin",
+   "bytes": 270351,
+   "rawBytes": 529248,
+   "sha256": "c1718d0c252fbae0f4b83f78ce4bea7283b786b26a9a69a86d8e32ad128407bc",
+   "zipBytes": 5892837,
+   "sourceZipSha256": "b79ca4c26c245fbe12c4808f116a5d994b0287da9b6a882d7ad55b1a55a08093",
+   "nodes": 3142,
+   "edges": 7044,
+   "km": 27220,
+   "bbox": [
+    41.993,
+    -124.49732,
+    46.23495,
+    -116.83364
+   ],
+   "classCounts": {
+    "Interstate": 375,
+    "U.S. route": 1360,
+    "State route": 2098,
+    "County route": 32,
+    "Other": 3179
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "42",
+   "state": "PA",
+   "file": "/prisec/PA.28aeee517089.prs.bin",
+   "bytes": 880607,
+   "rawBytes": 1665656,
+   "sha256": "28aeee517089882e24ca944d72517e333cb5eb52aa1e002359d51632a61a23cd",
+   "zipBytes": 15478180,
+   "sourceZipSha256": "7e8ee6b0eeabcf2cc2247e800950d6ae29a6123e47ac6942ab9ebb51719b2813",
+   "nodes": 15553,
+   "edges": 33247,
+   "km": 59866,
+   "bbox": [
+    39.71985,
+    -80.51941,
+    42.26755,
+    -74.69535
+   ],
+   "classCounts": {
+    "Interstate": 1891,
+    "U.S. route": 4637,
+    "State route": 11922,
+    "County route": 6,
+    "Other": 14791
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "72",
+   "state": "PR",
+   "file": "/prisec/PR.f9a1a5864147.prs.bin",
+   "bytes": 91184,
+   "rawBytes": 167820,
+   "sha256": "f9a1a5864147f6af41d0fec993b1087f7c44332540f3a45c8d5faf2061779934",
+   "zipBytes": 1129154,
+   "sourceZipSha256": "13c0dd9239e704cce7eef8c672e8c4359e093d39d0a2bbdcc615bcefa89e6ac5",
+   "nodes": 2619,
+   "edges": 2719,
+   "km": 3185,
+   "bbox": [
+    17.94888,
+    -67.25244,
+    18.5006,
+    -65.46572
+   ],
+   "classCounts": {
+    "Interstate": 0,
+    "U.S. route": 0,
+    "State route": 0,
+    "County route": 0,
+    "Other": 2719
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "44",
+   "state": "RI",
+   "file": "/prisec/RI.23f881f04459.prs.bin",
+   "bytes": 47727,
+   "rawBytes": 112584,
+   "sha256": "23f881f04459c1f987958f096c84f91bce7237b19231457f9713d83846e8f949",
+   "zipBytes": 839451,
+   "sourceZipSha256": "d82f44868de385005a55afe7be0d6ff775894df09bd61821831cdd817576286d",
+   "nodes": 1153,
+   "edges": 2965,
+   "km": 3079,
+   "bbox": [
+    41.32911,
+    -71.84104,
+    42.0185,
+    -71.12912
+   ],
+   "classCounts": {
+    "Interstate": 176,
+    "U.S. route": 326,
+    "State route": 1158,
+    "County route": 0,
+    "Other": 1305
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "45",
+   "state": "SC",
+   "file": "/prisec/SC.4346d483f8ca.prs.bin",
+   "bytes": 329055,
+   "rawBytes": 655288,
+   "sha256": "4346d483f8ca6c8f9f4994f191b446886d0deda7595772d3950758415aa0936f",
+   "zipBytes": 7005667,
+   "sourceZipSha256": "2ba35a2e821edf07b72760301efcdfdc9888a30c85f163971c742bbf3542c9fc",
+   "nodes": 6126,
+   "edges": 14306,
+   "km": 33615,
+   "bbox": [
+    32.10407,
+    -83.30659,
+    35.21523,
+    -78.58696
+   ],
+   "classCounts": {
+    "Interstate": 716,
+    "U.S. route": 3170,
+    "State route": 4432,
+    "County route": 34,
+    "Other": 5954
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "46",
+   "state": "SD",
+   "file": "/prisec/SD.915e7445d401.prs.bin",
+   "bytes": 106581,
+   "rawBytes": 213284,
+   "sha256": "915e7445d4016388b7290bde68371b56a7f8021197073d01a67a4eec0455a934",
+   "zipBytes": 3207380,
+   "sourceZipSha256": "898249f883cb97a8d616848b6fa89d2285c4ce864494ee4a9b243689a915a9a3",
+   "nodes": 2364,
+   "edges": 4487,
+   "km": 21529,
+   "bbox": [
+    42.49521,
+    -104.0562,
+    45.94527,
+    -96.45123
+   ],
+   "classCounts": {
+    "Interstate": 221,
+    "U.S. route": 947,
+    "State route": 1647,
+    "County route": 140,
+    "Other": 1532
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "47",
+   "state": "TN",
+   "file": "/prisec/TN.cef2248c3cfd.prs.bin",
+   "bytes": 619864,
+   "rawBytes": 1199824,
+   "sha256": "cef2248c3cfd09e0a63af516d81feda714bec2a2c66ae5b7c8d093a2af3e91f2",
+   "zipBytes": 14117336,
+   "sourceZipSha256": "6273fbb40232c2734984394d2c0d3c70b4988a00d8c710ca011d8d76fbdf62f6",
+   "nodes": 7755,
+   "edges": 21063,
+   "km": 52611,
+   "bbox": [
+    34.98295,
+    -90.12747,
+    36.67634,
+    -81.69614
+   ],
+   "classCounts": {
+    "Interstate": 1057,
+    "U.S. route": 3951,
+    "State route": 8823,
+    "County route": 59,
+    "Other": 7173
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "48",
+   "state": "TX",
+   "file": "/prisec/TX.94afab2051e0.prs.bin",
+   "bytes": 777304,
+   "rawBytes": 1470648,
+   "sha256": "94afab2051e0472299dbb9acb0eb6547c4fc395d0464e773705456ce17953349",
+   "zipBytes": 12181083,
+   "sourceZipSha256": "81cc61c06c126bb7c9f068f660c9e45a9fbfd030382f734d40ede489a21e139e",
+   "nodes": 18591,
+   "edges": 37197,
+   "km": 91680,
+   "bbox": [
+    25.88348,
+    -106.62857,
+    36.50069,
+    -93.51942
+   ],
+   "classCounts": {
+    "Interstate": 2894,
+    "U.S. route": 9434,
+    "State route": 12288,
+    "County route": 216,
+    "Other": 12365
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "49",
+   "state": "UT",
+   "file": "/prisec/UT.8987149d5f9d.prs.bin",
+   "bytes": 143190,
+   "rawBytes": 281224,
+   "sha256": "8987149d5f9dc152d751ec891545f75b0414ec4028ee548b44794cacc10c10ac",
+   "zipBytes": 2677816,
+   "sourceZipSha256": "4a55fb8f43ee3e70c69c6018b7579eeb52907b810901c59b82a94df9af01afff",
+   "nodes": 2526,
+   "edges": 5036,
+   "km": 15411,
+   "bbox": [
+    36.99825,
+    -114.05176,
+    42.00116,
+    -109.04197
+   ],
+   "classCounts": {
+    "Interstate": 513,
+    "U.S. route": 601,
+    "State route": 1960,
+    "County route": 2,
+    "Other": 1960
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "51",
+   "state": "VA",
+   "file": "/prisec/VA.aeb5699c1557.prs.bin",
+   "bytes": 580319,
+   "rawBytes": 1121304,
+   "sha256": "aeb5699c15574b9e95c36b9f0e3e733b53ec709039165d1b4dc60b7b5ca6ecd5",
+   "zipBytes": 10531573,
+   "sourceZipSha256": "b389df13f7a7d65a020fbad3e125a2a7dd206f313d3425be063cdb07ce18cc67",
+   "nodes": 8964,
+   "edges": 22268,
+   "km": 43802,
+   "bbox": [
+    36.54097,
+    -83.65564,
+    39.44079,
+    -75.36584
+   ],
+   "classCounts": {
+    "Interstate": 1490,
+    "U.S. route": 5237,
+    "State route": 5558,
+    "County route": 118,
+    "Other": 9865
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "50",
+   "state": "VT",
+   "file": "/prisec/VT.35e5bd3cfaf6.prs.bin",
+   "bytes": 104528,
+   "rawBytes": 208664,
+   "sha256": "35e5bd3cfaf6e0846513d7f6ef5e736b3fa2157cbdec4da11afb9875eed65b26",
+   "zipBytes": 1891896,
+   "sourceZipSha256": "3a4e363473111195dabff3e387d1094c94666a7bfb71e5cdf8bd7d8b6d1bef32",
+   "nodes": 1666,
+   "edges": 3402,
+   "km": 7350,
+   "bbox": [
+    42.72704,
+    -73.42325,
+    45.01634,
+    -71.50531
+   ],
+   "classCounts": {
+    "Interstate": 243,
+    "U.S. route": 610,
+    "State route": 1363,
+    "County route": 1,
+    "Other": 1185
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "53",
+   "state": "WA",
+   "file": "/prisec/WA.3f94188c548a.prs.bin",
+   "bytes": 206126,
+   "rawBytes": 395240,
+   "sha256": "3f94188c548aa5733caa50bd467c7dea2f80abb74cdc6bbff71c1d5072c91b2d",
+   "zipBytes": 3918863,
+   "sourceZipSha256": "1c5ccca906a11c3e755c9eabe85caf917ce58b23c6d2be7fa7512d0d065a8b3e",
+   "nodes": 3427,
+   "edges": 6209,
+   "km": 19287,
+   "bbox": [
+    45.55962,
+    -124.6384,
+    49.00241,
+    -117.03589
+   ],
+   "classCounts": {
+    "Interstate": 352,
+    "U.S. route": 767,
+    "State route": 2800,
+    "County route": 4,
+    "Other": 2286
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "55",
+   "state": "WI",
+   "file": "/prisec/WI.cc087077e6c6.prs.bin",
+   "bytes": 328736,
+   "rawBytes": 639556,
+   "sha256": "cc087077e6c669debb9962874f684a9f634b6859ebea03ff2b63ea01b27ef20d",
+   "zipBytes": 5130708,
+   "sourceZipSha256": "2c645633de0b0735d7e5aba451841e6a2279ba226c806227ddabaa4150559a65",
+   "nodes": 7510,
+   "edges": 14997,
+   "km": 32254,
+   "bbox": [
+    42.4928,
+    -92.80446,
+    46.81729,
+    -86.97779
+   ],
+   "classCounts": {
+    "Interstate": 716,
+    "U.S. route": 2376,
+    "State route": 6166,
+    "County route": 1323,
+    "Other": 4416
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "54",
+   "state": "WV",
+   "file": "/prisec/WV.4c85ded890d7.prs.bin",
+   "bytes": 344751,
+   "rawBytes": 658064,
+   "sha256": "4c85ded890d7711aaf1f057f68c0a6bf8bbc2e095130a5988f201db74ad3c848",
+   "zipBytes": 6260969,
+   "sourceZipSha256": "3096de14990f217d767068b3f49839f4739e3dbf1819ac1b493d649440938ff9",
+   "nodes": 5807,
+   "edges": 11070,
+   "km": 18205,
+   "bbox": [
+    37.20666,
+    -82.61404,
+    40.6214,
+    -77.71971
+   ],
+   "classCounts": {
+    "Interstate": 360,
+    "U.S. route": 2210,
+    "State route": 4400,
+    "County route": 171,
+    "Other": 3929
+   },
+   "tigerYear": 2026,
+   "installed": true
+  },
+  {
+   "fips": "56",
+   "state": "WY",
+   "file": "/prisec/WY.ce849207f140.prs.bin",
+   "bytes": 130312,
+   "rawBytes": 253440,
+   "sha256": "ce849207f14011592bf7a7f278d02c9e154e08942afd2c75e88ed4f786ec6750",
+   "zipBytes": 2648693,
+   "sourceZipSha256": "684cde4e43ff37cf2646c33e00f1509b0b198ed511400015e1f576dcfb8f4798",
+   "nodes": 1598,
+   "edges": 3214,
+   "km": 18278,
+   "bbox": [
+    40.9972,
+    -111.05452,
+    45.00457,
+    -104.05248
+   ],
+   "classCounts": {
+    "Interstate": 314,
+    "U.S. route": 884,
+    "State route": 957,
+    "County route": 83,
+    "Other": 976
+   },
+   "tigerYear": 2026,
+   "installed": true
+  }
+ ],
+ "totals": {
+  "states": 52,
+  "edges": 637846,
+  "km": 1542241,
+  "bytes": 16046856
+ },
+ "note": "Census primary+secondary centrelines; planning only. Installed means a local file exists and SHA-256 matches; no one-way/turn verification.",
+ "catalogStates": 52
+}

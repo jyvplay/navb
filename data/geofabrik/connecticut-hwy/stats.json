@@ -1,0 +1,28 @@
+{
+  "source": "connecticut.osm.pbf",
+  "sourceSha256": "443398b2dcbe29b6a5d5f9ed23036dd1c663cb0ccdc2c4234b3b1bba1fbc78dd",
+  "mode": "backbone",
+  "extractSeconds": 19.6,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 2703207,
+    "ways_kept": 26893,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 1754,
+    "milestones": 1,
+    "openings": 0,
+    "address_nodes": 0,
+    "nodes_seen": 24786009,
+    "poi_nodes": 7590,
+    "poi_ways": 36860,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "e739871c28f25502628ae102fa1c2c554d2e43f9c858ae045d8dd2c4d8af6de0",
+    "restrictions.jsonl.gz": "96c8a520010496628364d860679c2ab7f25465dbf94580549d1b5375b88790a9",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "6f4eab9bdaca8037cd51b742574ba04d7b5cbdfbaf1bc85894f1e566c226f063",
+    "milestones.json": "d14e6413b5d7e8e78ac737f209cbe22891b63531a88eae27b72f5086c31bd960",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

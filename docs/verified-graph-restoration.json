@@ -1,0 +1,651 @@
+{
+  "measuredAt": "2026-12-18T03:05:58.228957+00:00",
+  "source": "Reference Drive attachments and local base64 neighborhood records; byte count and SHA-256 verified before writing.",
+  "files": [
+    {
+      "path": "public/routing/albuquerque-center.graph.bin",
+      "bytes": 6929,
+      "sha256": "c522ec03f64bdfc15d4633656b938074799dac442764ece207266af1c0e36f10"
+    },
+    {
+      "path": "public/routing/albuquerque-center.addr.bin",
+      "bytes": 2560,
+      "sha256": "ffb9ce111ee1c9f86bffc82ecf60eda66d78de7f8136c87237476d74e73c5e65"
+    },
+    {
+      "path": "public/scenes/albuquerque-center.footprints.bin",
+      "bytes": 25954,
+      "sha256": "fed5af8b2ee04cf968c74358a967408af2474f0ceb75f19bd89538380448fe12"
+    },
+    {
+      "path": "public/routing/austin-center.graph.bin",
+      "bytes": 6906,
+      "sha256": "8eff68098afdec0501a08508423f68194038b9fe6a343dd4fe91771161ddbf26"
+    },
+    {
+      "path": "public/routing/austin-center.addr.bin",
+      "bytes": 6849,
+      "sha256": "011f97136691ef3b741c39164843f98376d1f7bdee30423749b46f2d9daced0b"
+    },
+    {
+      "path": "public/scenes/austin-center.footprints.bin",
+      "bytes": 25739,
+      "sha256": "8af9a47fb2720123ad250999a7fb2614b8ab6b1ac77779f6a18d611cbad9eab9"
+    },
+    {
+      "path": "public/routing/boise-center.graph.bin",
+      "bytes": 7191,
+      "sha256": "46bd61f8d959e11276d5e8a7832898bdc669ce491a4650da8e979adc4c32f1fe"
+    },
+    {
+      "path": "public/routing/boise-center.addr.bin",
+      "bytes": 16131,
+      "sha256": "a824b84327efd8b41d888d91787ec863486e551fef18f457470f14b38cbfb517"
+    },
+    {
+      "path": "public/scenes/boise-center.footprints.bin",
+      "bytes": 26380,
+      "sha256": "7f858c8229f766df36094447003eb14221c0b5eff6b908b6827ce1145e76e933"
+    },
+    {
+      "path": "public/routing/boston-center.graph.bin",
+      "bytes": 10078,
+      "sha256": "13a1d152ca766abffb78534a5a1f40cac84e2a9f7e48bff30f665e38804c744e"
+    },
+    {
+      "path": "public/routing/boston-center.addr.bin",
+      "bytes": 2656,
+      "sha256": "d252f92b39fd947922a81f6d0017026acbb5cfd079830abaf141936408153638"
+    },
+    {
+      "path": "public/scenes/boston-center.footprints.bin",
+      "bytes": 82078,
+      "sha256": "0e5dd2d87da30c4df228f3287eb6dae39f6593d7f5abacba243050d3faef6f77"
+    },
+    {
+      "path": "public/routing/chicago-center.graph.bin",
+      "bytes": 7132,
+      "sha256": "10136fa243a1da3b66ece5070d1be712b084ef5197bc1347f4d1da07b46e9493"
+    },
+    {
+      "path": "public/routing/chicago-center.addr.bin",
+      "bytes": 5800,
+      "sha256": "7971a55cdd8f7ff00768bcb38278575397e39b0d8f4951d95fdf79e6e3e132f6"
+    },
+    {
+      "path": "public/scenes/chicago-center.footprints.bin",
+      "bytes": 46234,
+      "sha256": "f544d33a9f90f390ad3acc0485a00b993a29da5ad958b7beb9e060623aa83729"
+    },
+    {
+      "path": "public/routing/cleveland-center.graph.bin",
+      "bytes": 6302,
+      "sha256": "799a2e4b44b70a829a41bdf6f18ad8c975e6d643f03199d7d64755fa7a6236ad"
+    },
+    {
+      "path": "public/routing/cleveland-center.addr.bin",
+      "bytes": 3027,
+      "sha256": "556776917cd9afade725c55f1dc8cc42776f20830591ad2c14010c016926f70e"
+    },
+    {
+      "path": "public/scenes/cleveland-center.footprints.bin",
+      "bytes": 15985,
+      "sha256": "d39af5041d4bf83a1c25471017b4f12e732eb29dda5e2e6eb5a07cc3c84e0641"
+    },
+    {
+      "path": "public/routing/columbus-center.graph.bin",
+      "bytes": 6319,
+      "sha256": "6d23de5aa6f18597879c00de56cb9f4c6eb03f663ec769ea0e186338a95f85b7"
+    },
+    {
+      "path": "public/routing/columbus-center.addr.bin",
+      "bytes": 3031,
+      "sha256": "c03be1e4d0b777d2bae2c631e4f6659e606aa60b5a7386b595c9337d0e5063ac"
+    },
+    {
+      "path": "public/scenes/columbus-center.footprints.bin",
+      "bytes": 102994,
+      "sha256": "2f3465353341b3bbe06ac49f6c788b2b27f9a2f74a78f16c37f32e5434779efe"
+    },
+    {
+      "path": "public/routing/dallas-center.graph.bin",
+      "bytes": 8583,
+      "sha256": "8b4d4a94d70b067a21074bee9afa34fcfa2e690ca3d8e840f2afd73df9a733c8"
+    },
+    {
+      "path": "public/routing/dallas-center.addr.bin",
+      "bytes": 1652,
+      "sha256": "7340c4c3d16a0ea8c7e027f48fee88a79b1207fc5fb30d930d24cb8e29aedec0"
+    },
+    {
+      "path": "public/scenes/dallas-center.footprints.bin",
+      "bytes": 16361,
+      "sha256": "096c0cda962d093e565100a3cf4bf540a8b121c99469f95dedebb86b5a9695ca"
+    },
+    {
+      "path": "public/routing/denver-center.graph.bin",
+      "bytes": 6656,
+      "sha256": "21a41d1b106b9e0a746d55e0f11fbdb64be453f4b9c9829645acb039e66ce541"
+    },
+    {
+      "path": "public/routing/denver-center.addr.bin",
+      "bytes": 2341,
+      "sha256": "966d827fa85ca844f8e7330805938a9ca2375869dc9df878d29747f1bbcb53f7"
+    },
+    {
+      "path": "public/scenes/denver-center.footprints.bin",
+      "bytes": 125620,
+      "sha256": "31743f2307187a105b22be7e4dee7003de45542d093ad657192add03d13a8b05"
+    },
+    {
+      "path": "public/routing/detroit-center.graph.bin",
+      "bytes": 10830,
+      "sha256": "f509bcd7bafac98b782b19c7559c8b4d9b462a5b6c23fd1199e3dff0a381c814"
+    },
+    {
+      "path": "public/routing/detroit-center.addr.bin",
+      "bytes": 2490,
+      "sha256": "c5c2f7cf9c0cf445541c0968157bd6f87662da0c5f21d16fc8b6e985cd581af3"
+    },
+    {
+      "path": "public/scenes/detroit-center.footprints.bin",
+      "bytes": 24961,
+      "sha256": "4b9a5a8c4f705a1a5fc7dab16ef7dc36063a92439131d1c14233a5be0c339713"
+    },
+    {
+      "path": "public/routing/golden-approach-center.graph.bin",
+      "bytes": 9086,
+      "sha256": "00c1c0959fd384917f6579f09e7804ab162348bb17f666f99356fb560803374d"
+    },
+    {
+      "path": "public/routing/golden-approach-center.addr.bin",
+      "bytes": 695,
+      "sha256": "f0bf592b34e961ff8ccef9717ac29e6635a487600d0fae5b07cca72123cb0bc0"
+    },
+    {
+      "path": "public/scenes/golden-approach-center.footprints.bin",
+      "bytes": 46625,
+      "sha256": "03e1331935a108fa8a094b995757dd5a86da49cffe4ffdcfde0e51affc593e46"
+    },
+    {
+      "path": "public/routing/golden-center.graph.bin",
+      "bytes": 5906,
+      "sha256": "46bf591f3ce1f00b223b813601b1e685017e46248f340afb4e7472d7be5b272c"
+    },
+    {
+      "path": "public/routing/golden-center.addr.bin",
+      "bytes": 1370,
+      "sha256": "96fbcbc21eb586947d1a86a81b8c1f7e7bb16257fcf42b15c4ff07d6ee5b2e26"
+    },
+    {
+      "path": "public/scenes/golden-center.footprints.bin",
+      "bytes": 29726,
+      "sha256": "9e0567a14fa62ac384bf70b9f8e503b190f602c12f6cc9d5c970a96f4c0a086c"
+    },
+    {
+      "path": "public/routing/golden-sixth-center.graph.bin",
+      "bytes": 6844,
+      "sha256": "bd5bfef1390db9efa48e681138683de966cf82546199e019988acc5c2332fa36"
+    },
+    {
+      "path": "public/routing/golden-sixth-center.addr.bin",
+      "bytes": 530,
+      "sha256": "0ef8da59456b452d1bdc04ec20b38e1e564afbd6b0c20956b42c2957c070b9ad"
+    },
+    {
+      "path": "public/scenes/golden-sixth-center.footprints.bin",
+      "bytes": 25005,
+      "sha256": "9fbf5bcd8316dc51baba7318348971690dd55be8f932ca852f0014bfe34801d1"
+    },
+    {
+      "path": "public/routing/golden-south-table-center.graph.bin",
+      "bytes": 10709,
+      "sha256": "90d691330af3c953cea0f740d5154ef87a1a9a085201d6d5362ee4cf5d6277f1"
+    },
+    {
+      "path": "public/routing/golden-south-table-center.addr.bin",
+      "bytes": 1409,
+      "sha256": "c5e075bd8595973b76de4bdeab9ca7cc8aeff2e854345f1dfe272413a8446f92"
+    },
+    {
+      "path": "public/scenes/golden-south-table-center.footprints.bin",
+      "bytes": 65214,
+      "sha256": "5d6203796fbcc48203870ee25ed832464a4aa8b56ed122a204f0802a07fa87fb"
+    },
+    {
+      "path": "public/routing/houston-center.graph.bin",
+      "bytes": 8744,
+      "sha256": "7a4f3ba0be7c02b237a0c3189afc215a738890fb0a318faa78c54cc6a86dcce2"
+    },
+    {
+      "path": "public/routing/houston-center.addr.bin",
+      "bytes": 979,
+      "sha256": "22fe4e3812ef9f52de7931be4026d3bd9ea80fe7f4cf07cd144139a0dc30b986"
+    },
+    {
+      "path": "public/scenes/houston-center.footprints.bin",
+      "bytes": 11689,
+      "sha256": "0afcccfafacc9a23ec39d2f86ad499cc7179c26bc3409937c177a70dde4ad92c"
+    },
+    {
+      "path": "public/routing/indianapolis-center.graph.bin",
+      "bytes": 6887,
+      "sha256": "e20a251a41127c499a0ac159dd827fd25cc2ceb459206482fa398e6f17184d69"
+    },
+    {
+      "path": "public/routing/indianapolis-center.addr.bin",
+      "bytes": 1124,
+      "sha256": "3a1d65e12b55dc9681af797ad38cff76ad0715116468a1154d521ac54723573c"
+    },
+    {
+      "path": "public/scenes/indianapolis-center.footprints.bin",
+      "bytes": 19270,
+      "sha256": "577fc84b80d08a047da21d8a59355d5198bc8fac7b294f5000c0275746eb791e"
+    },
+    {
+      "path": "public/routing/jacksonville-center.graph.bin",
+      "bytes": 6226,
+      "sha256": "62155999f53bc0fc57510f0242e365c86572c88bdcd8889da3ff414957cb273d"
+    },
+    {
+      "path": "public/routing/jacksonville-center.addr.bin",
+      "bytes": 5243,
+      "sha256": "f91133e14c217c733657006c7ab7b957f6b60dab1273b65e47469e35a83ec346"
+    },
+    {
+      "path": "public/scenes/jacksonville-center.footprints.bin",
+      "bytes": 34223,
+      "sha256": "8ff8dfda4f86a08db312835eb1a255581f7bf5d04c20e736b773ba4d6f6b3eb4"
+    },
+    {
+      "path": "public/routing/kansas-city-center.graph.bin",
+      "bytes": 6063,
+      "sha256": "6ea3f41e32ae6087df311d46f611a784bb031a2a8ed025b739650058f7011fe4"
+    },
+    {
+      "path": "public/routing/kansas-city-center.addr.bin",
+      "bytes": 2743,
+      "sha256": "728ef4a8493dcd44e590631fe35a358060b14509ccb2f5f29f6b65869964dd11"
+    },
+    {
+      "path": "public/scenes/kansas-city-center.footprints.bin",
+      "bytes": 21242,
+      "sha256": "7dd62c4ab3c88a5e7a9190c0c9aa223046486935a7a63c580f64c1fc4b07066a"
+    },
+    {
+      "path": "public/routing/los-angeles-center.graph.bin",
+      "bytes": 7044,
+      "sha256": "dd70f2f1b0cd215693587210c129120c16ed2f375b73c36555791bc10a1b5b03"
+    },
+    {
+      "path": "public/routing/los-angeles-center.addr.bin",
+      "bytes": 3053,
+      "sha256": "2b3947f15566775baa38fe61536e5883fb9fd7f40f474cf5868625e65a4388a4"
+    },
+    {
+      "path": "public/scenes/los-angeles-center.footprints.bin",
+      "bytes": 26401,
+      "sha256": "5b6eff4b59fc75f8dd3818ddd493ae2cc1da8f1b2bcc6d02cf482f94850125d9"
+    },
+    {
+      "path": "public/routing/madison-center.graph.bin",
+      "bytes": 8210,
+      "sha256": "dd660c54da879d5ba368188aef71e51fe46d31f0fb0e7d75a88a34b4194e4e29"
+    },
+    {
+      "path": "public/routing/madison-center.addr.bin",
+      "bytes": 3043,
+      "sha256": "c6a18f948439c1c2f2d19550eef4b630cef012433892a8f01f806efd81e79221"
+    },
+    {
+      "path": "public/scenes/madison-center.footprints.bin",
+      "bytes": 104427,
+      "sha256": "d7b0591cc780513363463ead5ad9b0afc060a18c842944f2441c8b8ee5d03629"
+    },
+    {
+      "path": "public/routing/manhattan-center.graph.bin",
+      "bytes": 6861,
+      "sha256": "fbe3b9098ffc55d06acc7aefe89aef2afeada227b0f9f198ac2e9cf491cd62e6"
+    },
+    {
+      "path": "public/routing/manhattan-center.addr.bin",
+      "bytes": 13531,
+      "sha256": "db85460adb31cc7b47078f3cb86a3a1b12b784d4b57c8ea88fdb98fdda0e2a9c"
+    },
+    {
+      "path": "public/scenes/manhattan-center.footprints.bin",
+      "bytes": 88517,
+      "sha256": "0f178f9a95719e413dea23ef22bb469b57f0044ba9ea6cfbb986170f12eec96c"
+    },
+    {
+      "path": "public/routing/miami-center.graph.bin",
+      "bytes": 8062,
+      "sha256": "ec3badd8e3cef5816c990540c7809addc6ccdb4a9c5f4db69df1ab3bed3bdce5"
+    },
+    {
+      "path": "public/routing/miami-center.addr.bin",
+      "bytes": 5388,
+      "sha256": "9c0a3b34a3604c89c725b7080e1578e6add5cf72cd006dee8f9e834f759992b7"
+    },
+    {
+      "path": "public/scenes/miami-center.footprints.bin",
+      "bytes": 27163,
+      "sha256": "9d0d7e7e3f607ee48511f875a8f10fcf9d70d363f5e5bb6f9a59f10cea70aec8"
+    },
+    {
+      "path": "public/routing/milwaukee-center.graph.bin",
+      "bytes": 10826,
+      "sha256": "7bb8d942eda97943531df5d9992ff169e0702a9340635a5de78f57f8513c75cc"
+    },
+    {
+      "path": "public/routing/milwaukee-center.addr.bin",
+      "bytes": 4679,
+      "sha256": "8c2a70fa56a1433923fad838b6300b666df6810a86273034348469750db234c3"
+    },
+    {
+      "path": "public/scenes/milwaukee-center.footprints.bin",
+      "bytes": 87033,
+      "sha256": "d66a875e710b338217dcd40a312b8a20024898fd25963051db5a72f686b9a170"
+    },
+    {
+      "path": "public/routing/minneapolis-center.graph.bin",
+      "bytes": 5454,
+      "sha256": "b38cd5314cf9112f3526b187237dbefaf23debd94fdfd7a1d96fbfc6e5ae6bb5"
+    },
+    {
+      "path": "public/routing/minneapolis-center.addr.bin",
+      "bytes": 3141,
+      "sha256": "1604e4ed37ab457bd3dbbb396d2889cf44b28a930974cc297d889138471dc54d"
+    },
+    {
+      "path": "public/scenes/minneapolis-center.footprints.bin",
+      "bytes": 28854,
+      "sha256": "bc16c81bf526647a82b5ca112cc76a0d017370ecdfa21e81d30ff0e971793b68"
+    },
+    {
+      "path": "public/routing/moab-center.graph.bin",
+      "bytes": 3133,
+      "sha256": "16e7492624a5cbaf2ea162913c50592f0a7cf175aa2a752d339d4b25b5712b27"
+    },
+    {
+      "path": "public/routing/moab-center.addr.bin",
+      "bytes": 1098,
+      "sha256": "5afcfc8296475ee9fe9d23dfcf344c9110bb4fd2150ccd6ab128e040a88089da"
+    },
+    {
+      "path": "public/scenes/moab-center.footprints.bin",
+      "bytes": 14123,
+      "sha256": "eb1a342991e1d242fb76fcfa0f76ab2c962ff0cdb5537a92b1724fee375913ad"
+    },
+    {
+      "path": "public/routing/nashville-center.graph.bin",
+      "bytes": 7008,
+      "sha256": "d181b81d18c00f95b98640f7142098d6b22a7237a07d0dedadeaaa93c760f3ea"
+    },
+    {
+      "path": "public/routing/nashville-center.addr.bin",
+      "bytes": 1134,
+      "sha256": "c8855fd026a140338ef8004b1be13c9ea43bbd8056053209c32e3fed057870be"
+    },
+    {
+      "path": "public/scenes/nashville-center.footprints.bin",
+      "bytes": 15846,
+      "sha256": "ac1894d1e380aaaf12eae4971d48dfe055bca9761549768f94db21e4b6bab110"
+    },
+    {
+      "path": "public/routing/new-orleans-center.graph.bin",
+      "bytes": 7432,
+      "sha256": "ea761f0c04e483cc4a9f57bfb21c2bf39d5f0967cc13cae41442f2918418cf1d"
+    },
+    {
+      "path": "public/routing/new-orleans-center.addr.bin",
+      "bytes": 11214,
+      "sha256": "57fa5cfd4b9636d5ae6233361cbb0f5aa6e46ea32d00332af788a220f9328076"
+    },
+    {
+      "path": "public/scenes/new-orleans-center.footprints.bin",
+      "bytes": 55652,
+      "sha256": "f10d5579ad93571f63e9e629bf3bf983710a40bfbf237c6d73386ceeaa53d655"
+    },
+    {
+      "path": "public/routing/omaha-center.graph.bin",
+      "bytes": 5933,
+      "sha256": "c717587d6604425037ee07ee9e8c99cf447d071e360dd49874026b9734da661f"
+    },
+    {
+      "path": "public/routing/omaha-center.addr.bin",
+      "bytes": 1465,
+      "sha256": "abb658cc5c1103e9300964c46962b6708eb403c760ab06d03fc931289651c6db"
+    },
+    {
+      "path": "public/scenes/omaha-center.footprints.bin",
+      "bytes": 21432,
+      "sha256": "835d0b0579cf8279a51e7a0b63cebc489a96244da96dddf081be3763051723b9"
+    },
+    {
+      "path": "public/routing/philadelphia-center.graph.bin",
+      "bytes": 8850,
+      "sha256": "7da1661e92982da0be0ed8c833a2ccfc03a62faf0b2b23f7206a60d812af0a5f"
+    },
+    {
+      "path": "public/routing/philadelphia-center.addr.bin",
+      "bytes": 4440,
+      "sha256": "c2400dccc150039943c1f0893e0dd458be3dc893182910dc2dfaa312d94cb197"
+    },
+    {
+      "path": "public/scenes/philadelphia-center.footprints.bin",
+      "bytes": 61744,
+      "sha256": "f0a041715b8cee8442d749141ecfb5b5798eb2c031867138bcf6289114e8ea37"
+    },
+    {
+      "path": "public/routing/phoenix-center.graph.bin",
+      "bytes": 6233,
+      "sha256": "bda06e14d55458ab99badd2d47ee6af91c5c6d5c798d9a390f8d42ca9915f470"
+    },
+    {
+      "path": "public/routing/phoenix-center.addr.bin",
+      "bytes": 1526,
+      "sha256": "de7f9d4f344baa587d2391f55ad93050b7b3852edf07dfa342b4de83bfe512cf"
+    },
+    {
+      "path": "public/scenes/phoenix-center.footprints.bin",
+      "bytes": 27300,
+      "sha256": "30efdf17fc96e12d89389eff535f9fabe7aa1b0531f03f2f5b520a0eb9df7ec0"
+    },
+    {
+      "path": "public/routing/pittsburgh-center.graph.bin",
+      "bytes": 7715,
+      "sha256": "7bb6897d3644a6ea2cb524e6c948a286316df0f95f38906c2e79903858c6a0af"
+    },
+    {
+      "path": "public/routing/pittsburgh-center.addr.bin",
+      "bytes": 553,
+      "sha256": "53ae3f85b95c858f1a75869a868fcda0d93c97d56f41f8c6b2851864ed2b707a"
+    },
+    {
+      "path": "public/scenes/pittsburgh-center.footprints.bin",
+      "bytes": 25867,
+      "sha256": "b6d205e1de81dae50dfedc978c88e99be186bb90282272a54fe751764388486f"
+    },
+    {
+      "path": "public/routing/raleigh-center.graph.bin",
+      "bytes": 5248,
+      "sha256": "9fe567a4751df5fcbb7b670ffcbe789ccd16a37e273df6f2a57c64e655ef242e"
+    },
+    {
+      "path": "public/routing/raleigh-center.addr.bin",
+      "bytes": 755,
+      "sha256": "b819a2bb627d3302a7c98172be1b09fedec93dbcf737ca080d009bf8a55075be"
+    },
+    {
+      "path": "public/scenes/raleigh-center.footprints.bin",
+      "bytes": 43534,
+      "sha256": "d5600408d894616bf4ff57def4bd34667f822ea9de4604302e8e376e364fe4f9"
+    },
+    {
+      "path": "public/routing/san-francisco-center.graph.bin",
+      "bytes": 7388,
+      "sha256": "9ad045fedc0e3e66293cd84ab9f8bdd95489e8755af53b6a633f4f26d167265e"
+    },
+    {
+      "path": "public/routing/san-francisco-center.addr.bin",
+      "bytes": 8351,
+      "sha256": "cb46f6c556e348661134607c2bba1b9f3e0e5ae4bd37c0ba538e77aad4efd4f7"
+    },
+    {
+      "path": "public/scenes/san-francisco-center.footprints.bin",
+      "bytes": 55525,
+      "sha256": "fe00628a1b37521f6d2ec354e1c833d437430e1b636108a1d283def67484ff96"
+    },
+    {
+      "path": "public/routing/savannah-center.graph.bin",
+      "bytes": 9228,
+      "sha256": "f63c7a11344d87b8a98557082ed2f7033a8bcd5f238d27d11ab21ac2faa819d8"
+    },
+    {
+      "path": "public/routing/savannah-center.addr.bin",
+      "bytes": 1664,
+      "sha256": "1a1bd61440c3ca4774d3edfe0ce520b2148f14164375fa9ca2b59aa8977c806d"
+    },
+    {
+      "path": "public/scenes/savannah-center.footprints.bin",
+      "bytes": 55912,
+      "sha256": "85300d5ba1a77d3e7717a44fa6769542ecacac977448574aec1e39f3a2515a18"
+    },
+    {
+      "path": "public/routing/seattle-center.graph.bin",
+      "bytes": 10649,
+      "sha256": "ccabf3e8629dfdf52a0545176daff8733e03ea2b79a559d9d8381411470e7ee8"
+    },
+    {
+      "path": "public/routing/seattle-center.addr.bin",
+      "bytes": 9884,
+      "sha256": "a78c8797757d77605dc8614a7a6ee45d1a494bf29406598fd08d274946965fb5"
+    },
+    {
+      "path": "public/scenes/seattle-center.footprints.bin",
+      "bytes": 50457,
+      "sha256": "1d945a65afabb5d94599b4a46827006ef13441e9818cd69c7e2918803d0e8901"
+    },
+    {
+      "path": "public/routing/springfield-center.graph.bin",
+      "bytes": 6069,
+      "sha256": "fbf0ac2724457f262a0ae06d2a99bc4ec32eca817defa21c75a8a7ba3474a249"
+    },
+    {
+      "path": "public/routing/springfield-center.addr.bin",
+      "bytes": 1823,
+      "sha256": "ae8227578aefcf53debf2757dfe7dbef6d3cdd93fd7bb195396315ede5539775"
+    },
+    {
+      "path": "public/scenes/springfield-center.footprints.bin",
+      "bytes": 43637,
+      "sha256": "92e1576601946db01ed795f1eb42523cb17ac3b1aed47a025c06db987ca04e1a"
+    },
+    {
+      "path": "public/routing/st-louis-center.graph.bin",
+      "bytes": 7660,
+      "sha256": "885ad4c7c0ca8ae2bc5ebca7596fde94db449333a5a409a03c46af3671cca88b"
+    },
+    {
+      "path": "public/routing/st-louis-center.addr.bin",
+      "bytes": 1407,
+      "sha256": "dc6816ecaf1f475e41087f4f6019586c7af1bd812b3441c5a0eb55d5fcf6e832"
+    },
+    {
+      "path": "public/scenes/st-louis-center.footprints.bin",
+      "bytes": 19418,
+      "sha256": "830023ef70b2e98ea13a3fa1728a36f2d452a9428352d4a41a554dd3e49cd4d3"
+    },
+    {
+      "path": "public/routing/tulsa-center.graph.bin",
+      "bytes": 8468,
+      "sha256": "22ab6361bdf49dc0f800dde37c6f21d09f2cd800d894a32acd7ee3509f00324f"
+    },
+    {
+      "path": "public/routing/tulsa-center.addr.bin",
+      "bytes": 1179,
+      "sha256": "16b3cc8e1639b9418f2e2d283c813a59b5cee1eedcd99bb3b6554bb3515815de"
+    },
+    {
+      "path": "public/scenes/tulsa-center.footprints.bin",
+      "bytes": 14144,
+      "sha256": "da089504dfa7c8bf4579d3acc93cdc00469015c06405282a5ce42ca5bf89d2c3"
+    },
+    {
+      "path": "public/routing/wichita-center.graph.bin",
+      "bytes": 4862,
+      "sha256": "f7e0df4c5d191c65687c3d0984107e4937c39ad2dbca62cd50e15a28ae2b9d1f"
+    },
+    {
+      "path": "public/routing/wichita-center.addr.bin",
+      "bytes": 966,
+      "sha256": "4d58ffb0155b3f320b7576a0aa2d0176b924d4321b628c90f09e8b1571445b90"
+    },
+    {
+      "path": "public/scenes/wichita-center.footprints.bin",
+      "bytes": 12378,
+      "sha256": "d0818862d21a5f0daa86c53bb275da4ce17db8d2d26e9e3b548285657860ebc6"
+    },
+    {
+      "path": "public/routing/rhode-island.graph.bin",
+      "bytes": 2051304,
+      "sha256": "0e0cae45a9440faa63da8f3b1927518f2a4eb2fbaa8ab05ba87b32a5034d0b82"
+    },
+    {
+      "path": "public/routing/new-hampshire.graph.bin",
+      "bytes": 5240302,
+      "sha256": "39e5b234f5cd51a24772e6f131f3a97edcde78335884818a517982e8f7c8d4b4"
+    },
+    {
+      "path": "public/routing/rhode-island.addr.bin",
+      "bytes": 44936,
+      "sha256": "44e58bfb15ab5c45fab9e8d384b392ff5b574c58e597075ee3769475e5e43c29"
+    },
+    {
+      "path": "public/routing/delaware.graph.bin",
+      "bytes": 2177534,
+      "sha256": "eb79897221dd8c4d8690db0fa3bfcf596649324d9cdcfd1caff321a36997de2d"
+    },
+    {
+      "path": "public/routing/maine.graph.bin",
+      "bytes": 6413995,
+      "sha256": "4414ce85252fb1aa705745dabda069f88fa980173781ecef5c33003a51838937"
+    },
+    {
+      "path": "public/routing/new-hampshire.addr.bin",
+      "bytes": 153936,
+      "sha256": "ac6f166bf4c3d1bc999431e4c015c486ba1c9b58173eb4dbeefb1f437934b7c1"
+    },
+    {
+      "path": "public/routing/delaware.addr.bin",
+      "bytes": 82348,
+      "sha256": "a1a5e640f5f074bc10c5c66ae1e1e6c1e89723811e27cd36df41ea17c50ff377"
+    },
+    {
+      "path": "public/routing/vermont.graph.bin",
+      "bytes": 4060121,
+      "sha256": "8dd3c827591cf02e18aa2b0c52b6807110a909c25321f7e30a8ee46a82dda014"
+    },
+    {
+      "path": "public/routing/maine.addr.bin",
+      "bytes": 4382407,
+      "sha256": "0cb5340d54af04be42f4cba2c30b2300baeda5aa99f43109ef783cb678a8a5de"
+    },
+    {
+      "path": "public/routing/vermont.addr.bin",
+      "bytes": 2126754,
+      "sha256": "0667d3f4071592b8295ad564e8a7265fe092437a1698430dfd7868b626c62b19"
+    },
+    {
+      "path": "public/routing/south-dakota.graph.bin",
+      "bytes": 5237867,
+      "sha256": "761e8379899177a72b4f550862fb83396ff280b12081fa1de33c8e9491cfc987"
+    },
+    {
+      "path": "public/routing/south-dakota.addr.bin",
+      "bytes": 85690,
+      "sha256": "7324e0f17c1be48b669c29c290ea76dc5334e3e420887ff9efaebe567e81c6c1"
+    }
+  ]
+}

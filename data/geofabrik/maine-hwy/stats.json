@@ -1,0 +1,28 @@
+{
+  "source": "maine.osm.pbf",
+  "sourceSha256": "728894ecf133c88017e0c9e3c287f22ed34808dbb5f90f0041b2b7e03719a895",
+  "mode": "backbone",
+  "extractSeconds": 8.5,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 757747,
+    "ways_kept": 13455,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 678,
+    "milestones": 1,
+    "openings": 0,
+    "address_nodes": 0,
+    "nodes_seen": 12826847,
+    "poi_nodes": 5270,
+    "poi_ways": 16429,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "283a8d0139e72216d5b6ef6ffe725779f65ada3ed2842c5bec2873c427a1f330",
+    "restrictions.jsonl.gz": "649344b5da08a03302b9db162fc8c603065b302a9f54b9ca2984143f3afad249",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "9eba25d99bb2068553616de6e71dbc102c69cedfaa8e51720f2710bf96fd3746",
+    "milestones.json": "a50157c8d8761bdeef112a5daa1cdbefb451bf1e28b4bfa70095967b8e0480b1",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

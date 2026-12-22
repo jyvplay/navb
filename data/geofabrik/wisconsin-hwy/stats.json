@@ -1,0 +1,28 @@
+{
+  "source": "wisconsin.osm.pbf",
+  "sourceSha256": "c067e71c34868f442c041a03a391c514f4def0fe36b7dbd174d022c7d0bc5a74",
+  "mode": "backbone",
+  "extractSeconds": 30,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 4090538,
+    "ways_kept": 82285,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 8766,
+    "milestones": 13,
+    "openings": 10,
+    "address_nodes": 0,
+    "nodes_seen": 39292440,
+    "poi_nodes": 13303,
+    "poi_ways": 52059,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "12c31f054450ad59ae2df146113d0c4fc5462bd9387837cb997e8af427a32e7b",
+    "restrictions.jsonl.gz": "e817221e6142699212e10e14f5d5b0d495e0a4389e7c536ee2d89ae0707a77f1",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "69c95b2e4eac871ab1f2df3fbe124ddce389f7d19b0fdd194caa9dd28fcf158b",
+    "milestones.json": "3a857b2af24a38bbacef32d3b6f40bae57e4debbd8d3ce06d455f80d2f209836",
+    "openings.json": "b8b004aae39a8688044d5ca79386835c9b8f3ec467fdc765e48d29a63bae0d02"
+  }
+}

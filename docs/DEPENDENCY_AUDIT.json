@@ -1,0 +1,20 @@
+{
+  "at": "2026-12-18T03:29:42.350Z",
+  "all": {
+    "info": 0,
+    "low": 0,
+    "moderate": 13,
+    "high": 0,
+    "critical": 0,
+    "total": 13
+  },
+  "production": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "note": "Registry advisory snapshot. Remaining advisories belong to development tooling. This is not certification of application security."
+}

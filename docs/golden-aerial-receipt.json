@@ -1,0 +1,353 @@
+{
+  "builtAt": "2026-12-18T07:34:53.883Z",
+  "source": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer",
+  "area": "Four exact 3×3 tile windows around Golden, CO only",
+  "policy": "USGS / USDA NAIP CONUS cached imagery: public-domain; original JPEG bytes kept unchanged. Not a live survey.",
+  "windows": [
+    {
+      "id": "approach",
+      "path": "/demo-tiles/golden-approach.jpgs",
+      "bytes": 304741,
+      "sha256": "5765b2217a41dff4eedd760900b7b31c05b6e06dfe40e65ce0f4cd1be778231a",
+      "bounds": {
+        "west": -105.2105712890625,
+        "south": 39.719863485497626,
+        "east": -105.194091796875,
+        "north": 39.73253798438173
+      },
+      "tiles": [
+        {
+          "z": 16,
+          "x": 13615,
+          "y": 24874,
+          "bytes": 32826,
+          "sha256": "330b725094bb5e4f8587d6c533dfae10c6b1358bf2fb8f40c54e8e4973b0a883",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/16/24874/13615"
+        },
+        {
+          "z": 16,
+          "x": 13616,
+          "y": 24874,
+          "bytes": 32339,
+          "sha256": "8104e707dada5fc91b35cf2e3b0424d6cdf816a5c5844a947b6c7618fb65df14",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/16/24874/13616"
+        },
+        {
+          "z": 16,
+          "x": 13617,
+          "y": 24874,
+          "bytes": 30677,
+          "sha256": "c87ee6a948b44a87e2917f50f208a02002c7f6d27828d64edd095f2193c577fc",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/16/24874/13617"
+        },
+        {
+          "z": 16,
+          "x": 13615,
+          "y": 24875,
+          "bytes": 35664,
+          "sha256": "77588a12b49a02be5adfdd92b455d5d2057391a5a637883ce14874a00550e738",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/16/24875/13615"
+        },
+        {
+          "z": 16,
+          "x": 13616,
+          "y": 24875,
+          "bytes": 35328,
+          "sha256": "4d81560b4064a0f4ed10c753c250741813b0b3e0388a24b40fba0d9f5b43fb43",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/16/24875/13616"
+        },
+        {
+          "z": 16,
+          "x": 13617,
+          "y": 24875,
+          "bytes": 30560,
+          "sha256": "c19d75b43f9a894de5b211d7981cc475ae82ceede946fbe3f4cafe492f70be6b",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/16/24875/13617"
+        },
+        {
+          "z": 16,
+          "x": 13615,
+          "y": 24876,
+          "bytes": 35942,
+          "sha256": "94a2da0cf3e2c463877c501bffbec558c8f4918b5ea526ecb96649b1f651d2e5",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/16/24876/13615"
+        },
+        {
+          "z": 16,
+          "x": 13616,
+          "y": 24876,
+          "bytes": 39289,
+          "sha256": "ae5d473dac56cbb1e455d2ad3770333b3996ba547d99dbe322363f9d808e0b32",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/16/24876/13616"
+        },
+        {
+          "z": 16,
+          "x": 13617,
+          "y": 24876,
+          "bytes": 32076,
+          "sha256": "91a1fa48f626e7a62c866737466206b19504b60d308996df0c6ae94ac747620f",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/16/24876/13617"
+        }
+      ]
+    },
+    {
+      "id": "destination",
+      "path": "/demo-tiles/golden-destination.jpgs",
+      "bytes": 318123,
+      "sha256": "ca9574a356a10ce28a417959e5bdaaf3f7749c9678e427fa4ce1c4bc51392cf2",
+      "bounds": {
+        "west": -105.22705078125,
+        "south": 39.74943369178246,
+        "east": -105.2105712890625,
+        "north": 39.76210275375138
+      },
+      "tiles": [
+        {
+          "z": 16,
+          "x": 13612,
+          "y": 24867,
+          "bytes": 37482,
+          "sha256": "38a12186abdc654037cc66d7db92b61ed00026639be62b795b1f2c1e0338b224",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/16/24867/13612"
+        },
+        {
+          "z": 16,
+          "x": 13613,
+          "y": 24867,
+          "bytes": 35318,
+          "sha256": "62913ad7e2ac280a5421af25b1238c1e67dbc91659fea968fd706c544b57a9d4",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/16/24867/13613"
+        },
+        {
+          "z": 16,
+          "x": 13614,
+          "y": 24867,
+          "bytes": 29865,
+          "sha256": "1635d00a479de36f339a0bd0c57f96564d59abd4ba04a9f23151cdf7c54da31a",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/16/24867/13614"
+        },
+        {
+          "z": 16,
+          "x": 13612,
+          "y": 24868,
+          "bytes": 38269,
+          "sha256": "8929b19854fedeb96cc3da5eab90b9ff61f08740be4043f218d08d544703b62d",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/16/24868/13612"
+        },
+        {
+          "z": 16,
+          "x": 13613,
+          "y": 24868,
+          "bytes": 36128,
+          "sha256": "53ef41ccf6f976ccb1c646c8bb9706c99d711d6b35ca284a916ea6d2f357bd25",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/16/24868/13613"
+        },
+        {
+          "z": 16,
+          "x": 13614,
+          "y": 24868,
+          "bytes": 27150,
+          "sha256": "2d104b660637742de47fa7f0306397adf488db8eb004d4916e26d977c8834982",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/16/24868/13614"
+        },
+        {
+          "z": 16,
+          "x": 13612,
+          "y": 24869,
+          "bytes": 38058,
+          "sha256": "e1f09b4e285411e16ed006435cd4125924b321befb6902d44d0e2f89586f5e58",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/16/24869/13612"
+        },
+        {
+          "z": 16,
+          "x": 13613,
+          "y": 24869,
+          "bytes": 38978,
+          "sha256": "f9c08f18ea1edf80bf75f2fbdb707a0db0b0a5b25162340ee84f3cb079638107",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/16/24869/13613"
+        },
+        {
+          "z": 16,
+          "x": 13614,
+          "y": 24869,
+          "bytes": 36835,
+          "sha256": "a0b94b08f5ef84e12697e881a1aa3579f4e463378f7a4928b99e36f879edad2e",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/16/24869/13614"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "path": "/demo-tiles/golden-region.jpgs",
+      "bytes": 228488,
+      "sha256": "77f18a6ba07f1529e85e1d088496c480e352a15073a86081b6ef24fd087c1b9d",
+      "bounds": {
+        "west": -105.29296875,
+        "south": 39.6395375643667,
+        "east": -105.029296875,
+        "north": 39.84228602074339
+      },
+      "tiles": [
+        {
+          "z": 12,
+          "x": 850,
+          "y": 1553,
+          "bytes": 23503,
+          "sha256": "fbcbc7c6eec855fd73d492046e41300faf1f794daa93011746f7bc1e2eee1207",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/12/1553/850"
+        },
+        {
+          "z": 12,
+          "x": 851,
+          "y": 1553,
+          "bytes": 25273,
+          "sha256": "0dd4b4d4b38f2423a4ab1a39d68396c0dcd70cb76f754010bd0c36e35705c8c2",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/12/1553/851"
+        },
+        {
+          "z": 12,
+          "x": 852,
+          "y": 1553,
+          "bytes": 23987,
+          "sha256": "c144b3d4609643d68671a60c19750738b527f8ea7b6f09839f184c3f5773a103",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/12/1553/852"
+        },
+        {
+          "z": 12,
+          "x": 850,
+          "y": 1554,
+          "bytes": 27063,
+          "sha256": "45a26720325fa4202975703380e329ce3131dda0ad11a08721c6ef0f17f9049e",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/12/1554/850"
+        },
+        {
+          "z": 12,
+          "x": 851,
+          "y": 1554,
+          "bytes": 25663,
+          "sha256": "424f3e167e27ed2b0cfd4025280649b44f09abb159aabd6df02f939903f30083",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/12/1554/851"
+        },
+        {
+          "z": 12,
+          "x": 852,
+          "y": 1554,
+          "bytes": 24479,
+          "sha256": "668d54e851424b3b45b8113a06bb9bf2eaec267c51fc55182013f53ad2bbb109",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/12/1554/852"
+        },
+        {
+          "z": 12,
+          "x": 850,
+          "y": 1555,
+          "bytes": 26491,
+          "sha256": "65b10eca0d42fb902414d285f58311bbe62288e2383af6e2c4e9b049e3140e27",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/12/1555/850"
+        },
+        {
+          "z": 12,
+          "x": 851,
+          "y": 1555,
+          "bytes": 26114,
+          "sha256": "794a76bd8138b70c4aee0ebf96692ae9a106970a8cf0a931c5f9ecdb5246a044",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/12/1555/851"
+        },
+        {
+          "z": 12,
+          "x": 852,
+          "y": 1555,
+          "bytes": 25875,
+          "sha256": "7b3509864705cc1afc369d9f542f466736c3213d4d4c61e2855aff117daf7f72",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/12/1555/852"
+        }
+      ]
+    },
+    {
+      "id": "corridor",
+      "path": "/demo-tiles/golden-corridor.jpgs",
+      "bytes": 286624,
+      "sha256": "55b5197df23b93bce06ef1305b663e2d642c31d4a3da212c5d84d0e77764c847",
+      "bounds": {
+        "west": -105.22705078125,
+        "south": 39.70718665682655,
+        "east": -105.1611328125,
+        "north": 39.75787999202175
+      },
+      "tiles": [
+        {
+          "z": 14,
+          "x": 3403,
+          "y": 6217,
+          "bytes": 36740,
+          "sha256": "111098370ddc24498e1b97691158e0d4196936362fedabbcc04cef9cb50ed475",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/14/6217/3403"
+        },
+        {
+          "z": 14,
+          "x": 3404,
+          "y": 6217,
+          "bytes": 23771,
+          "sha256": "eb02bf4a833a3075ab70762d411763a2e7ad54ef0f9e2e5b6847d3545237ea90",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/14/6217/3404"
+        },
+        {
+          "z": 14,
+          "x": 3405,
+          "y": 6217,
+          "bytes": 26193,
+          "sha256": "d5047d1ccaffb60afc415d941c19a1be80aaf9e9139fc8d5ee8233d7ed4c4a82",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/14/6217/3405"
+        },
+        {
+          "z": 14,
+          "x": 3403,
+          "y": 6218,
+          "bytes": 32651,
+          "sha256": "ceb3ff126fa939ea5e857d741f4e068e228a32e82c8b218dd51bb34a12fd3739",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/14/6218/3403"
+        },
+        {
+          "z": 14,
+          "x": 3404,
+          "y": 6218,
+          "bytes": 35885,
+          "sha256": "8a06b6038d5938b3d0960f650147df02bdad55057a7ee30ac131bb8c3d5704b9",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/14/6218/3404"
+        },
+        {
+          "z": 14,
+          "x": 3405,
+          "y": 6218,
+          "bytes": 35107,
+          "sha256": "8eb3cbd030bbcbde5357225ed39bd6cad84428cd49c161b8eaf3202c43ffa2ae",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/14/6218/3405"
+        },
+        {
+          "z": 14,
+          "x": 3403,
+          "y": 6219,
+          "bytes": 32037,
+          "sha256": "67e489fbf6320a5410a12b4b6a337780d85a887f12aad53c337623579da9a978",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/14/6219/3403"
+        },
+        {
+          "z": 14,
+          "x": 3404,
+          "y": 6219,
+          "bytes": 31594,
+          "sha256": "abd1ac1c76763e9e0a0180a4579c9673b1c3006874b549ef38ca4541786c8a76",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/14/6219/3404"
+        },
+        {
+          "z": 14,
+          "x": 3405,
+          "y": 6219,
+          "bytes": 32606,
+          "sha256": "506e55b4594d7dd7da7adc2e1f39fac05ee0408bbc28c4548a3314bfc461bb11",
+          "sourceUrl": "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/14/6219/3405"
+        }
+      ]
+    }
+  ],
+  "failed": []
+}

@@ -1,0 +1,28 @@
+{
+  "source": "puerto-rico.osm.pbf",
+  "sourceSha256": "decf570741c562fd1a1dd43b51f67142670564ff857049503e1b978cc2c2705d",
+  "mode": "backbone",
+  "extractSeconds": 7.2,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 1775468,
+    "ways_kept": 15808,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 456,
+    "milestones": 12,
+    "openings": 0,
+    "address_nodes": 0,
+    "nodes_seen": 11191229,
+    "poi_nodes": 5263,
+    "poi_ways": 11152,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "61ae8d24678b38051bd34b096d536522c8cb12a5e299abc84d8bb0901aee27d3",
+    "restrictions.jsonl.gz": "66a978250979016db273b0260f94c20fac415efb03b030e64a30661d930ee3c9",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "e5e312ef75e1ba52641f2d4a1df394883088cdd5e51878ebcf0cb0e822d3ca5b",
+    "milestones.json": "1fda6ebe623accea57370865dd4c953c8e02e06e194436c877cff51159a0cdcf",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

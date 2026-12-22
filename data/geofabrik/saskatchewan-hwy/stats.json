@@ -1,0 +1,28 @@
+{
+  "source": "saskatchewan.osm.pbf",
+  "sourceSha256": "0b6984e79258ab9a283f5362f33332c7e516c405825a4aea2285a8ffaf18e80c",
+  "mode": "backbone",
+  "extractSeconds": 8.9,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 1223183,
+    "ways_kept": 12384,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 958,
+    "milestones": 76,
+    "openings": 0,
+    "address_nodes": 0,
+    "nodes_seen": 16815841,
+    "poi_nodes": 4817,
+    "poi_ways": 7529,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "bdf0c855e09c7513e326207621deaa0f8dd1500305b41af8458c81a95124541f",
+    "restrictions.jsonl.gz": "8f97be7eec37cc2b2bcbb959db2b786b2d188a5531a9f348219e3e155997cb11",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "209d290d3aef840e9ba09b56f52d3a5e769fd89910d42d06117b03aca1901b57",
+    "milestones.json": "1cde35382f821e3a935406a2d9c1825805903395662af2844b9ac1954cd200a9",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

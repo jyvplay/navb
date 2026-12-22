@@ -1,0 +1,28 @@
+{
+  "source": "michigan.osm.pbf",
+  "sourceSha256": "bc111476105e4e8548a566680688b3753a17ef28817f9a2cdc10a0e66db1f096",
+  "mode": "backbone",
+  "extractSeconds": 36.2,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 5186839,
+    "ways_kept": 72857,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 8325,
+    "milestones": 268,
+    "openings": 0,
+    "address_nodes": 0,
+    "nodes_seen": 44535239,
+    "poi_nodes": 22314,
+    "poi_ways": 90591,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "f386244b401f36b9740dbae19aea7eea63c6414342455cf04d90cb491268a569",
+    "restrictions.jsonl.gz": "b3d944c33b851f33aaedd95acfb74ca5ee98505e26cd57ad37f3f3a58b358fa7",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "e85194a14cc5586143bf6c8b0890ebbd952be4a3afbd520301164d67f6332831",
+    "milestones.json": "7fa0c8ae28df0e20a33c20694ad3364d4e7da81ca6fd23b79d964056428f9630",
+    "openings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+}

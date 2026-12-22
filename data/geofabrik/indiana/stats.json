@@ -1,0 +1,23 @@
+{
+  "source": "indiana.osm.pbf",
+  "sourceSha256": "3f3b80163fc13f06f7d5e4c5746488313b5a97243cbb632e0914b5d8c7785e79",
+  "extractSeconds": 49,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 3423968,
+    "ways_kept": 307415,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 7233,
+    "milestones": 54,
+    "openings": 2,
+    "address_nodes": 218813,
+    "nodes_seen": 29115622
+  },
+  "files": {
+    "ways.jsonl.gz": "7f18ca165472fc26c412abe08afc15b1b12aa369f3bfb530b4ef2da22554fcbe",
+    "restrictions.jsonl.gz": "08566eaaa852141b894c4b0a13b870d1859fbc6a7135f17f600134c8e4c9d0b5",
+    "addresses.jsonl.gz": "bbfa92e4c801f075853efe502081e5b4eda742c105e9773623b4236c83e002f5",
+    "milestones.json": "f8fe16478478ca1267aaf6345b41cb8b604445ce85dee9cf2d96c9d3eff1cc07",
+    "openings.json": "2e36606dd0c70eaca5eb72bc2045bf95972089190a3a22eb29dd3a49d846feed"
+  }
+}

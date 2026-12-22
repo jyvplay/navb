@@ -1,0 +1,28 @@
+{
+  "source": "nebraska.osm.pbf",
+  "sourceSha256": "ab0246d1e9bd0f0630162994dad1f08d572ef66bc45397dbc2f74a4ac6c1425b",
+  "mode": "backbone",
+  "extractSeconds": 10.5,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 1347761,
+    "ways_kept": 21445,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 985,
+    "milestones": 5,
+    "openings": 9,
+    "address_nodes": 0,
+    "nodes_seen": 14780753,
+    "poi_nodes": 7671,
+    "poi_ways": 15104,
+    "poi_ways_missing_coords": 0
+  },
+  "files": {
+    "ways.jsonl.gz": "c49d9d7211ed29f681f433427a71a1c74c31c9de3fd3ee0a738edc6af8001672",
+    "restrictions.jsonl.gz": "92306ca19fef6b90a952af3945684915dc458abafd57f89d6665a43f271a7e25",
+    "addresses.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "pois.jsonl.gz": "b4242bcc8df0ade241a801ddb39eefb7c8c84581b919d68578cb1398d8f79547",
+    "milestones.json": "c701a70cc34235b2a4595842a06f593008186263f3a53a85eee3870d9ec90fa5",
+    "openings.json": "89300fcf334755782e6469239d6d2939c684f52a046112ca67baa49ac5f325b9"
+  }
+}

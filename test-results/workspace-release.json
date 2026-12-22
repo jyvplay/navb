@@ -1,0 +1,29 @@
+{
+  "testedAt": "2026-12-18T05:25:45.712Z",
+  "browser": "Desktop Chromium, CPU renderer; not watchOS hardware",
+  "checks": [
+    "Reference glance layout and complete advanced controls render without horizontal overflow",
+    "Visible Simple-mode Full controls button returns directly to the detailed HUD",
+    "Simple Glance Full controls button restores the detailed runtime HUD without opening a menu",
+    "Full runtime DEMO controls, F1 telemetry, and simulation pause work cleanly",
+    "Destination orbit starts and stops",
+    "Layer toggles update the shared watch state",
+    "Late GPS callbacks cannot overwrite edited endpoint coordinates",
+    "Arbitrary coordinate pair calculates a mapped local route",
+    "PostgreSQL saved journey survives a full reload",
+    "Saved journeys are owner-scoped; cross-workspace deletion is rejected",
+    "Confirmed deletion removes only the selected journey",
+    "All 52 PRISEC state-route chunks are hosted and listed",
+    "North America 24-hour pharmacies .bin saved with verified SHA-256 receipt",
+    "North America museum POI .bin saved with verified SHA-256 receipt",
+    "205px wrist-only entry and persisted low-power display control",
+    "Offline wrist reload and saved na-pharmacy24 .bin SHA-256 readback"
+  ],
+  "errors": [],
+  "preparedRoute": {
+    "km": 0.3389,
+    "origin": "39.75814, -105.22227",
+    "label": "39.756365, -105.225483"
+  },
+  "passed": true
+}

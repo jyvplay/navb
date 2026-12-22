@@ -1,0 +1,23 @@
+{
+  "source": "virginia.osm.pbf",
+  "sourceSha256": "3ece5b9865d40cea6a379709d9fba3efcce999d32158509bfe1e1b7ac53870d4",
+  "extractSeconds": 84.5,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 5071259,
+    "ways_kept": 359359,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 11133,
+    "milestones": 1915,
+    "openings": 2,
+    "address_nodes": 400909,
+    "nodes_seen": 56398999
+  },
+  "files": {
+    "ways.jsonl.gz": "90c55710d846524bb90b3a966f7d17f5bbdc9faab845f0e07300cae6178e9727",
+    "restrictions.jsonl.gz": "bb74b11d3198280d558db3352ff20e87786278273c5e904ca7b99b0983350c81",
+    "addresses.jsonl.gz": "142aaa4fb976667ef4946fe900a7bb73f94003585c92d89c1fb153d9ff653e95",
+    "milestones.json": "a333d72169aae3405023d443ca2004849006a0ef303b5f94168bdee503956810",
+    "openings.json": "7bd2a589b23e171d28cad643454fbe34d8e85b55940be300cced5ba31b941613"
+  }
+}

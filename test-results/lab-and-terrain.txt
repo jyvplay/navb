@@ -1,0 +1,7 @@
+PASS Denver→Salt Lake inside-lane potential is a positive real number
+PASS ahead shrinks as the vehicle progresses and reaches 0 at the destination
+PASS per-bend credit never exceeds 25 m cap and matches d·θ formula
+PASS measured vs assumed lane bends are reported and sum to bends
+PASS NYC→LA (2,700+ mi) potential is larger than Denver→SLC
+PASS straight two-point route has zero potential (no invented number)
+PASS USGS_3DEP tile URL encodes a 256x256 Web-Mercator window with rasterFunction

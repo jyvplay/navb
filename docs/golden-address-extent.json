@@ -1,0 +1,15 @@
+{
+  "id": "golden-front-range-local",
+  "clipBounds": [
+    39.68,
+    -105.29,
+    39.82,
+    -105.12
+  ],
+  "inputRecords": 245787,
+  "retainedMappedAddresses": 780,
+  "discardedOutsideClip": 245007,
+  "sourceSha256": "85adbd06fef52c565f0e36e4a7c66cd54b0b10ee5aee9eb05210680b6081b785",
+  "allPointsInside": true,
+  "note": "Only supplied point records are retained. No invented address, interpolation or road-access link."
+}

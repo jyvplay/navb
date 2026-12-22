@@ -1,0 +1,75 @@
+{
+  "retrievedAt": "2026-12-18T03:21:30.157Z",
+  "sourceDataAt": "2026-12-18T03:18:49Z",
+  "sha256": "d0cc38eb7ccc7a9b052cac0f202f9eba4090b23ff58ce288c16ae2fd3766cea8",
+  "bytes": 5457498,
+  "tiles": [
+    {
+      "tile": "mx-caribbean",
+      "bbox": [
+        14,
+        -118.5,
+        24,
+        -65
+      ],
+      "endpoint": "cached-verified-tile",
+      "records": 2148,
+      "bytes": 230713
+    },
+    {
+      "tile": "na-se-west",
+      "bbox": [
+        24,
+        -92,
+        38,
+        -84
+      ],
+      "endpoint": "cached-verified-tile",
+      "records": 1185,
+      "bytes": 167288
+    },
+    {
+      "tile": "na-nc",
+      "bbox": [
+        38,
+        -100,
+        55,
+        -84
+      ],
+      "endpoint": "cached-verified-tile",
+      "records": 3923,
+      "bytes": 528691
+    },
+    {
+      "tile": "na-ne-east",
+      "bbox": [
+        38,
+        -75,
+        55,
+        -52
+      ],
+      "endpoint": "cached-verified-tile",
+      "records": 3764,
+      "bytes": 515465
+    }
+  ],
+  "coverage": {
+    "retrievedTiles": [
+      "mx-caribbean",
+      "na-se-west",
+      "na-nc",
+      "na-ne-east"
+    ],
+    "missingTiles": [
+      "na-sw",
+      "na-tx-ok",
+      "na-se-east",
+      "na-nw",
+      "na-ne-west",
+      "ak-ca-north",
+      "hawaii"
+    ],
+    "totalTiles": 11,
+    "complete": false
+  }
+}

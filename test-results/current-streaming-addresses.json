@@ -1,0 +1,122 @@
+{
+  "testedAt": "2026-12-18T12:22:31.253Z",
+  "passed": true,
+  "cases": 96,
+  "sourceRows": 2500007,
+  "maxAvoidedTypedArrayBytes": 37930104,
+  "packs": [
+    {
+      "region": "colorado",
+      "addresses": 245787,
+      "rawBytes": 3840079,
+      "avoidedTypedArrayBytes": 8848332,
+      "lastRecordLookupMs": 93.34
+    },
+    {
+      "region": "connecticut",
+      "addresses": 1053614,
+      "rawBytes": 15272363,
+      "avoidedTypedArrayBytes": 37930104,
+      "lastRecordLookupMs": 316.18
+    },
+    {
+      "region": "delaware",
+      "addresses": 8116,
+      "rawBytes": 144217,
+      "avoidedTypedArrayBytes": 292176,
+      "lastRecordLookupMs": 5.56
+    },
+    {
+      "region": "district-of-columbia",
+      "addresses": 21773,
+      "rawBytes": 352923,
+      "avoidedTypedArrayBytes": 783828,
+      "lastRecordLookupMs": 6.74
+    },
+    {
+      "region": "golden-front-range-local",
+      "addresses": 780,
+      "rawBytes": 15080,
+      "avoidedTypedArrayBytes": 28080,
+      "lastRecordLookupMs": 0.38
+    },
+    {
+      "region": "maine",
+      "addresses": 525960,
+      "rawBytes": 7906081,
+      "avoidedTypedArrayBytes": 18934560,
+      "lastRecordLookupMs": 149.82
+    },
+    {
+      "region": "maryland",
+      "addresses": 195641,
+      "rawBytes": 2986452,
+      "avoidedTypedArrayBytes": 7043076,
+      "lastRecordLookupMs": 68.88
+    },
+    {
+      "region": "massachusetts",
+      "addresses": 36386,
+      "rawBytes": 642022,
+      "avoidedTypedArrayBytes": 1309896,
+      "lastRecordLookupMs": 13
+    },
+    {
+      "region": "new-brunswick",
+      "addresses": 18269,
+      "rawBytes": 301040,
+      "avoidedTypedArrayBytes": 657684,
+      "lastRecordLookupMs": 6.16
+    },
+    {
+      "region": "new-hampshire",
+      "addresses": 16396,
+      "rawBytes": 262899,
+      "avoidedTypedArrayBytes": 590256,
+      "lastRecordLookupMs": 5.52
+    },
+    {
+      "region": "new-jersey",
+      "addresses": 93066,
+      "rawBytes": 1546616,
+      "avoidedTypedArrayBytes": 3350376,
+      "lastRecordLookupMs": 29.06
+    },
+    {
+      "region": "new-mexico",
+      "addresses": 20870,
+      "rawBytes": 374047,
+      "avoidedTypedArrayBytes": 751320,
+      "lastRecordLookupMs": 8.68
+    },
+    {
+      "region": "rhode-island",
+      "addresses": 3712,
+      "rawBytes": 71719,
+      "avoidedTypedArrayBytes": 133632,
+      "lastRecordLookupMs": 1.56
+    },
+    {
+      "region": "vermont",
+      "addresses": 243969,
+      "rawBytes": 3784357,
+      "avoidedTypedArrayBytes": 8782884,
+      "lastRecordLookupMs": 88.84
+    },
+    {
+      "region": "west-virginia",
+      "addresses": 7674,
+      "rawBytes": 143578,
+      "avoidedTypedArrayBytes": 276264,
+      "lastRecordLookupMs": 2.88
+    },
+    {
+      "region": "wyoming",
+      "addresses": 7994,
+      "rawBytes": 144459,
+      "avoidedTypedArrayBytes": 287784,
+      "lastRecordLookupMs": 2.87
+    }
+  ],
+  "note": "Exact WNA1 reader equivalence for first, quartile, middle and last records; missing numbers never interpolated. 36 bytes/address of typed column allocation avoided, plus unsplit number strings. One payload is still inflated. Server timing is not watch timing."
+}

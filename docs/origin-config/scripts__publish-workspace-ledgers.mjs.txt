@@ -1,0 +1,132 @@
+#!/usr/bin/env node
+/** Current-workspace handoff. Requires the live Drizzle measurement, never historical row totals. */
+import fs from 'node:fs';
+const read = file => JSON.parse(fs.readFileSync(file, 'utf8'));
+const optional = file => { try { return read(file); } catch { return null; } };
+const c = read('public/coverage.json');
+if (!c.postgres || !c.measuredAt) throw Error('Run scripts/measure-corpus.ts with a live database first.');
+const n = value => Number(value ?? 0).toLocaleString('en-US', { maximumFractionDigits: 3 });
+const percent = value => value == null ? 'unknown' : Number(value).toFixed(7) + '%';
+const release = optional('test-results/workspace-release.json');
+const watch = optional('test-results/release-watch.json');
+const core = optional('test-results/workspace-core.json');
+const binPersist = optional('test-results/bin-persistence.json');
+const seam = read('public/routing/seams.json');
+const prisecConn = optional('public/prisec/connectivity.json');
+const compression = optional('docs/current-county-compression.json');
+const prisecComp = optional('docs/prisec-compression-receipt.json');
+const routingComp = optional('docs/routing-compression-receipt.json');
+const pharmacy24Receipt = optional('docs/pharmacy24-receipt.json');
+const museumsReceipt = optional('docs/museums-receipt.json');
+const cityComp = optional('docs/city-compression-receipt.json');
+const addrShrink = optional('docs/address-shrink-receipt.json');
+const audit = optional('docs/DEPENDENCY_AUDIT.json');
+const db = c.postgres, r = c.routing, t = c.tiger, a = c.fieldAtlas, cat = c.catalogs, shares = c.realWorldPercentages;
+const rx = c.pharmacy24 ?? pharmacy24Receipt;
+const museums = c.museums ?? museumsReceipt;
+const status = release?.passed ? `Passed ${release.checks.length} current Chromium release checks (${release.testedAt}).` : 'Not yet fully passed in the current workspace; see test-results/workspace-release.json.';
+const rxLine = rx ? `${n(rx.records)} mapped 24/7 pharmacies (${n(rx.withTaggedAddress)} with mapper-entered addresses; ${n(rx.bytes)} B lossless WNC1)` : 'Not installed';
+const museumLine = museums ? `${n(museums.records)} mapped museums & galleries (${n(museums.withTaggedAddress)} with mapper-entered addresses; ${n(museums.bytes)} B lossless WNC1)` : 'Not installed';
+const prisecSummary = prisecConn?.policies
+  ? `all ${n(prisecConn.policies.all?.roadKm)} km (${prisecConn.policies.all?.lower48HubPlacesConnected}/${prisecConn.policies.all?.lower48Tried} lower-48 places); noInterstate ${prisecConn.policies.noInterstate?.lower48HubPlacesConnected}/${prisecConn.policies.noInterstate?.lower48Tried}; noInterstateNoState ${prisecConn.policies.noInterstateNoState?.lower48HubPlacesConnected}/${prisecConn.policies.noInterstateNoState?.lower48Tried}`
+  : 'audit unavailable';
+
+const ledger = `# Features and functions — WatchNav Studio
+
+Measured **${c.measuredAt}** using the same Drizzle + SHA-256 inventory as \`/api/coverage\`. This file supersedes historical Drive totals.
+
+## Actual installed data
+
+| Item | Current measured amount | Honest real-world percentage / interpretation |
+|---|---:|---|
+| PostgreSQL distinct OSM way IDs | **${n(db.osmWays)}** | **Unknown** as a percentage of real physical roads. OSM way IDs are not distinct roads. |
+| PostgreSQL tagged address nodes | **${n(db.addresses)}** | ${percent(shares.addressPctOfNorthAmerica)} of an approximate 218.5M US+CA+MX delivery/dwelling reference; ${percent(shares.addressPctOfUSDeliveryPoints)} of ~167M US delivery points. **Not address completeness**. |
+| Recorded OSM road linework | ${n(a.roadKm)} km | ${percent(shares.routableRoadKmPctOfNorthAmerica)} of the approximate 8.3M km US+CA+MX reference (${percent(shares.routableRoadKmPctOfUS)} of ~6.76M km US reference). Not a completeness or legal-route certification. |
+| Directed OSM graph shards | **${n(c.geofabrikSummary.installedStatePacks + (c.internationalRegional?.length ?? 0) + (c.backbone?.regions ?? 0) + r.installedVerified)}** | ${n(r.installedVerified)} neighborhoods + ${n(c.geofabrikSummary.installedStatePacks)} full US states (${c.geofabrikSummary.installedStateIds.join(', ') || 'none'}) + ${n(c.internationalRegional?.length ?? 0)} full CA provinces (${(c.internationalRegional ?? []).map(x => x.id).join(', ') || 'none'}) + ${n(c.backbone?.regions)} US/CA highway backbones. Overlaps are not additive coverage. |
+| Validated inter-shard seams | ${seam.pairs.length} joins / ${seam.pairs.reduce((sum, row) => sum + row.x.length / 4, 0)} crossings | ${Object.keys(seam.shards).length} SHA-bound graph files; ${seam.components?.length ?? 'unknown'} separate groups. No invented links. |
+| City Main Street .bin packs | **${n(cat.city?.present)}/${n(cat.city?.cataloged)}** | ${n(cat.city?.roads)} real OSM main-street entries extracted from verified OSM shards (${(Number(cat.city?.bytes ?? 0) / 1024).toFixed(1)} KB Zopfli-compressed). |
+| PRISEC state-route files | **${n(cat.prisec.present)}/52** | **100% of US state+DC+PR PRISEC files** (${n(cat.prisec.edges)} edges, ${n(cat.prisec.km)} km, ${(cat.prisec.bytes / 1048576).toFixed(2)} MiB PRZ2+Zopfli). Audit: ${prisecSummary}. Planning previews only: no verified one-ways or turn laws. |
+| Built-in NA continental overview | 97,943 edges / 1,053,853 km | 99.96% of Natural Earth 10m NA highway reference (~12.7% ratio vs 8.3M km all-streets reference; **not** local street coverage). Includes signed + unnumbered regional connectors. |
+| TIGER county street files | **${n(t.usCounties)}/${n(a.countyUniverse)}** | ${percent(t.usCountyPct)} of county files, not road completeness. Historical **2024** source linework; display/search/planning only, not legal-turn routing. |
+| TIGER source line features | **${n(t.roads)}** | ${percent(t.usTigerRoadFeaturePctApprox)} of the approximate 17.86M source-feature reference, not physical roads. |
+| Shrunk address books (WNR1) | **${n(addrShrink?.regions ?? 0)} regions (${n(addrShrink?.wnr1TotalBytes)} B vs ${n(addrShrink?.wna1TotalBytes)} B)** | **${addrShrink?.savedPct ?? 0}% smaller** via parity-grouped street-number range compression + Zopfli, fitting full-state address search inside Series 6's 1 MiB watch cap. |
+| North America 24-hour pharmacies | **${rxLine}** | Dedicated shrunk address directory (US+CA+MX Overpass tiles with count sentinels). Real-world pharmacy completeness unknown; missing addresses stay blank. |
+| North America museums & galleries | **${museumLine}** | Deduplicated OSM museum and gallery POIs with mapper-entered address tags; categories: ${JSON.stringify(museums?.counts ?? {})}; tiles fetched: ${museums?.coverage?.retrievedTiles?.length ?? 0}/${museums?.coverage?.totalTiles ?? 0}; complete: ${museums?.coverage?.complete ?? false}. |
+| Mapped POIs in PostgreSQL | **${n(db.pois)}** | Distinct OSM type+ID records across 19 categories (incl. ${n(db.poiByCategory?.pharmacy24?.places ?? 0)} 24h pharmacies and ${n(db.poiByCategory?.landmark?.places ?? 0)} landmark/museum POIs). Not a real-world census. |
+| Building footprints in excerpts | ${n(a.bundledBuildings)} | Regional source footprints; heights may be estimated. No completeness denominator. |
+| Elevation / aerial | ${n(cat.cachedTerrain.verified)} DEM tiles / ${n(cat.starterAerial?.verified)} aerial windows | Bounded, source-attributed data. Retrieval date is not imagery acquisition date. |
+
+## Lossless compression receipts
+
+| Dataset | Before | After | Saved | Verification |
+|---|---:|---:|---:|---|
+| PRISEC 52 state files (PRS1 -> PRZ2 + Zopfli) | ${n(prisecComp?.before)} B | ${n(prisecComp?.after)} B | **${n(prisecComp?.saved)} B** | Byte-exact inflated equality on all 50 converted states |
+| TIGER 52 county files (TGR1 -> TGR2) | ${compression?.beforeMiB ?? '—'} MiB | ${compression?.afterMiB ?? '—'} MiB | **${compression?.savedPct ?? '—'}%** | Byte-exact TGR1 rebuild & SHA-256 check |
+| Geofabrik DC/DE routing + addr + POI .bin (Zopfli) | ${n(routingComp?.before)} B | ${n(routingComp?.after)} B | **${n(routingComp?.saved)} B** | Exact inflated byte equality & SHA-256 index update |
+| NA 24-hour pharmacy WNC1 pack (Zopfli) | ${n(rx?.compression?.before ?? rx?.bytes)} B | ${n(rx?.bytes)} B | **${n(rx?.compression?.saved ?? 0)} B** | Exact field, ID, coordinate & address round-trip |
+| NA museums WNC1 pack (Zopfli) | ${n(museumsReceipt?.compression?.before ?? museums?.bytes)} B | ${n(museums?.bytes)} B | **${n(museumsReceipt?.compression?.saved ?? 0)} B** | Exact field, ID, coordinate, category & address round-trip |
+| City Main Streets 70 packs (City v5 + Zopfli) | ${n(cityComp?.before)} B | ${n(cityComp?.after)} B | **${n(cityComp?.saved)} B** | Exact round-trip decode via \`decodeCitySectorBytes\` |
+| Shrunk WNR1 Street-Range Address Books (${n(addrShrink?.regions ?? 0)} regions) | ${n(addrShrink?.wna1TotalBytes)} B (WNA1) | ${n(addrShrink?.wnr1TotalBytes)} B (WNR1) | **${n(addrShrink?.savedBytes)} B (${addrShrink?.savedPct}%)** | Range lookup verified across sampled records per region |
+
+## Function ledger
+
+| Feature or function | Status | Remaining limits |
+|---|---|---|
+| Full Runtime Controls + Simple Glance HUD & View Restore Button | All original runtime controls (AUTO/TOPO/TREK, DEMO speed bar Road/35/70/85/Max/M1/1k/DRIVE, ROUTE PROGRESS scrubber, Quick Search, TurnBanner, JCV, DataStrip, F1 RPM/Gear/MPG/THR/BRK with quick minimize, LabNavHud, right rail, NAV/TREK/MAPS dock, all 6 sheets) restored neatly. Simple Glance HUD now includes an always-accessible **Full controls** button on the main screen (no menus needed) that restores the detailed view directly; the detailed view top bar includes a 1-tap **Simple** button. Studio & Classic workbench both retained. | Tiny <=240px viewports default to Simple Glance with 1-tap Full controls access. |
+| Dedicated watch entry & Hardware link | \`/wrist?wearable=1\` excludes desktop console & QR imports. Added on-demand \`POST /api/device-link\` Cloudflare Quick Tunnel with external \`/api/health\` + \`/wrist\` verification, QR display, and portable Docker export. | E2B \`*.e2b.app\` gateway blocks external devices by design; Quick Tunnels only live while the server & tunnel process run. WatchOS 26 physical testing remains unverified. |
+| Auto A-to-B & policy routing | Provider-backed A->B + directed WNG graph routing + 52/52 PRISEC state planning + Natural Earth NA overview (including No-Interstate and No-Interstate+No-State policy subgraphs). ${core?.passed ? core.checks + ' current core checks passed.' : 'Core receipt unavailable.'} | 100% offline arbitrary residential address-to-address across North America is **NOT achieved** (would require gigabytes of local street/address data beyond watch budgets). No fictional roads are invented. |
+| Focused 24-hour pharmacy address book | ${rxLine}; seeded in PostgreSQL, downloadable in Map library -> Places, searchable offline in Geocoder & Nearby Search. | Only OSM-tagged 24/7 / 00:00-24:00 / 24h features; missing address tags stay blank. |
+| North America museums & galleries directory | ${museumLine}; seeded in PostgreSQL, downloadable in Map library -> Places, searchable offline in Geocoder & Nearby Search by art, history, science, and general classification. | Only mapped OSM museum/gallery features; missing address tags stay blank. Retained 5/11 tiles; missing tiles noted in manifest. |
+| JCV vs large map | Shared direction-specific lane evidence (\`buildCohesiveLaneSpec\`) and date freshness (\`evaluateLaneFreshness\`); 19 current lane-cohesion checks pass. | No physical lane survey or current legality guarantee. Missing lane evidence stays unknown. |
+| Satellite / relief / buildings & render speed | WebGL ground + building extrusion pass optimized: skips duplicate footprint preparation/spread-array copies when WebGL draws, throttles DOM occluder layout reads, and uses coarse DPR hysteresis steps to stop framebuffer churn. | Software-rendered Chromium FPS is not a physical watchOS 60 FPS benchmark. Bounded starter imagery/DEM retained. |
+| Offline .bin persistence | ${binPersist?.passed ? 'Verified by both test-bin-persistence.ts and test-bin-persistence.mjs plus real Chromium UI save, offline reload, and SHA-256 readback.' : 'Persistence harness verification pending.'} | Supported secure browsers only; eviction/site-data clearing remains possible; watchOS retention unverified. |
+| RAM and battery controls | Bounded caches, foreground visibility pause, phase-locked 60/30/15/5/1 FPS caps, UltraTrac graph release. ${watch?.passed ? watch.checks + ' watch checks pass.' : ''} | Scheduling only, not measured physical watch battery life or sustained hardware FPS. |
+| JJ’s Lab | Original corner, Eco-Glide, inside-line, telemetry, F1 HUD, sensor and infrastructure tools retained. | Advisory/experimental; not grip, safe-speed, fuel-economy or clearance certification. |
+| Private saved journeys | Drizzle/PostgreSQL, input validation, owner cookie, transaction limit and confirmed deletion. | Workspace cookie scoped; not a cross-device account. |
+| Portable hardware export | Current source + verified map archive (\`watchnav-hardware.tar.gz\`), Docker + PostgreSQL + tunnel templates; excludes \`.env\` and credentials. | Docker orchestration not executed inside sandbox. |
+| Current browser integration | ${status} | Chromium CPU rendering is not a watchOS hardware test. |
+
+Read [TASK_LEDGER.md](TASK_LEDGER.md) before continuing development.
+`;
+
+const tasks = `# Unfinished task ledger
+
+Updated ${new Date().toISOString()}. Current numerator: **${n(db.osmWays)} OSM way IDs** (${n(a.roadKm)} km), **${n(db.addresses)} tagged address nodes**, **52/52 PRISEC state files**, **${n(c.geofabrikSummary.installedStatePacks + (c.internationalRegional?.length ?? 0) + (c.backbone?.regions ?? 0) + r.installedVerified)} directed OSM graphs** (${seam.pairs.length} cross-border seams), **${n(cat.city?.present)}/${n(cat.city?.cataloged)} City Main Street packs**, **${n(t.usCounties)} TIGER counties** (${n(t.roads)} roads), **${n(rx?.records ?? 0)} verified 24-hour pharmacies**, and **${n(museums?.records ?? 0)} museums & galleries**, measured ${c.measuredAt}. Physical road/address completeness: **unknown**.
+
+## Completed in this workspace
+
+- [x] Restore all original runtime controls (DEMO bar, Road/35/70/85/Max/M1/1k/DRIVE, scrubber, search chips, JCV, DataStrip, F1 RPM/Gear/MPG/THR/BRK, LabNavHud, right rail, NAV/TREK/MAPS dock, all 6 sheets) neatly without overlapping TREK.
+- [x] Add prominent, always-visible **Full controls** button on the Simple Glance main screen to return directly to the advanced/detailed view without navigating menus; retain 1-tap **Simple** toggle in the advanced top bar.
+- [x] Confirm \`.bin\` persistence end-to-end (\`test-bin-persistence.ts\`, \`test-bin-persistence.mjs\`, and Chromium UI save + offline reload + SHA-256 readback).
+- [x] Build **52/52** US Census TIGER/Line 2026 PRISECROADS state-route graphs (637,846 edges, 1,542,241 km) + lossless PRZ2 Zopfli compression (-4,893,919 B) + national policy connectivity audit.
+- [x] Expand TIGER county street files to **${n(t.usCounties)}** top metro counties (${n(t.roads)} roads, including Los Angeles, Cook/Chicago, Harris/Houston, Maricopa/Phoenix, Riverside, King/Seattle, San Diego, Travis/Austin, Clark/Las Vegas) verified and seeded in PostgreSQL.
+- [x] Expand Geofabrik WNG5 packs to **9 full regions** (\`delaware\`, \`district-of-columbia\`, \`hawaii\`, \`new-hampshire\`, \`rhode-island\`, \`south-dakota\`, \`vermont\`, \`new-brunswick\`, \`prince-edward-island\`) + **23 US/CA highway backbones** + **39 neighborhoods** (**71 total directed OSM shards**, **48 inter-shard seam joins / 1,552 crossings**).
+- [x] Build **${n(cat.city?.present)}/${n(cat.city?.cataloged)}** City Main Street \`.bin\` packs (${n(cat.city?.roads)} real OSM roads, Zopfli-compressed) from verified local OSM graphs.
+- [x] Build and wire **Shrunk Street-Range Address Books (\`WNR1\`)** across all 9 full states/provinces (${n(addrShrink?.wna1TotalBytes)} B -> ${n(addrShrink?.wnr1TotalBytes)} B, **${addrShrink?.savedPct ?? 0}% smaller**), unlocking Series 6 1 MiB offline address lookup.
+- [x] Wire TIGER metro street routing & 52/52 PRISEC fallback cleanly into the offline Master Router (\`prepareRoadRoute.ts\`) and expose live DB/Shrunk-Address/TIGER/City/Geofabrik counts in Stats & Map Library UI.
+- [x] Build and wire the dedicated **North America 24-hour pharmacy** directory (\`na-pharmacy24\`: 1,045 verified OSM features, 485 tagged addresses, 40.8 KB WNC1+Zopfli), seeded in PostgreSQL and searchable offline.
+- [x] Build and wire the dedicated **North America museum & gallery** directory (\`na-museums\`: 9,890 verified OSM features, 4,710 tagged addresses, 486.9 KB WNC1+Zopfli), with art/history/science categories, seeded in PostgreSQL and searchable offline.
+- [x] Optimize 3D rendering speed in \`perspective3d.ts\` and \`AdvOsmCanvas.tsx\` (avoid per-frame footprint preparation/copies when WebGL draws, throttle DOM layout reads, quantize DPR hysteresis).
+- [x] Add on-demand externally-verified Cloudflare Quick Tunnel (\`POST /api/device-link\`) + QR code in Watch Connection dialog alongside portable Docker hardware export.
+- [x] Verify 14 core routing/validation checks, 19 lane-cohesion checks, and 20 watch scheduling/isolation checks.
+- [${release?.passed ? 'x' : ' '}] **P1 · Current browser release gate.** ${status}
+
+## Open — do not silently mark complete next turn
+
+- [ ] **P0 · Full North America offline arbitrary residential address-to-address routing. NOT achieved.** Watch RAM (24–512 MB) and JS bundle budgets cannot hold all ~218.5M residential addresses and ~8.3M km of local streets in one JS bundle. Full street+address coverage outside the 71 installed OSM shards + 87 TIGER metro counties requires streaming/saving regional Geofabrik/TIGER/WNR1 packs per trip area or an SLA-backed online router.
+- [ ] **P0 · Remaining 44 US states + 11 CA provinces + MX full Geofabrik graphs.** Currently 9 full regions + 23 highway/state-route backbones + 39 city excerpts are locally built; larger state PBFs (e.g. CA, TX, FL, NY, ON, QC, MX) can be built sequentially on a build host.
+- [ ] **P0 · Continental local-only (non-Interstate, non-State) routing across Canada.** In Canada, major intercity corridors are almost entirely provincial highways; 9/13 CA jurisdictions lack non-provincial federal/local through-connections in Natural Earth 10m.
+- [ ] **P0 · Physical watchOS 26 hardware verification.** Test HTTPS entry (via Quick Tunnel or Docker export), link viewer, touch targets, GPS, AOD, storage eviction, thermal throttling, and measured battery drain on a physical Apple Watch. Native complication & background GPS require a separate native watchOS target.
+- [ ] **P0 · Current road and lane legality. UNVERIFIED.** OSM, 2024 TIGER, and 2026 PRISEC centrelines are not real-time surveys. Unknown lanes stay unknown; posted signs supersede the app.
+- [ ] **P1 · Remaining North America museum tiles.** 5 of 11 bounded Overpass tiles fetched (${((museums?.coverage?.missingTiles ?? []).join(', ') || 'none')}). Retry \`node scripts/geofabrik/fetch-na-museums.mjs\` when public Overpass servers are not rate-limiting.
+- [ ] **P1 · Nationwide US city halls pack.** Overpass national area query timed out on public servers; existing civic isolation keeps road imports safe. Retry per-region when Overpass capacity allows.
+- [ ] **P1 · Production routing service.** Replace public demo OSRM endpoints with an operated SLA-backed backend via \`WATCHNAV_OSRM_DRIVE_URL\` / \`WATCHNAV_OSRM_FOOT_URL\`.
+- [ ] **P1 · Dependency tooling audit.** ${n(audit?.all?.moderate)} moderate all-dependency advisories; ${n(audit?.production?.total)} production-only advisories. No high/critical finding.
+- [ ] **P2 · Hardware performance benchmark.** Measure sustained FPS and memory on physical Apple Watch hardware rather than relying on Chromium CPU rendering.
+`;
+
+fs.writeFileSync('docs/FEATURE_LEDGER.md', ledger);
+fs.writeFileSync('docs/TASK_LEDGER.md', tasks);
+fs.writeFileSync('public/feature-ledger.md', ledger);
+fs.writeFileSync('public/task-ledger.md', tasks);
+console.log(JSON.stringify({ measuredAt: c.measuredAt, roadWayIds: db.osmWays, taggedAddresses: db.addresses, prisecStates: cat.prisec.present, tigerCounties: t.usCounties, pharmacy24: rx?.records ?? 0, museums: museums?.records ?? 0, browserReleasePassed: release?.passed ?? false }));

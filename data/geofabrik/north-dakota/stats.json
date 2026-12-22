@@ -1,0 +1,23 @@
+{
+  "source": "north-dakota.osm.pbf",
+  "sourceSha256": "56ac73ab1e18b5909ee18ac3558914457191b70f8a2b289814447790109f0c0f",
+  "extractSeconds": 12.5,
+  "extractor": "scripts/geofabrik/extract.mjs (node, pbf decoded in-process)",
+  "counts": {
+    "ways_seen": 975314,
+    "ways_kept": 60255,
+    "ways_dropped_missing_coords": 0,
+    "relations_restriction": 1000,
+    "milestones": 0,
+    "openings": 1,
+    "address_nodes": 3470,
+    "nodes_seen": 16127319
+  },
+  "files": {
+    "ways.jsonl.gz": "94420491a2af26833ec090ec41bc2a02e2907d7983dadd479588e91fb1013880",
+    "restrictions.jsonl.gz": "d3c675accdcfdd09e8d7a1a84fcbeb68f38395cd7da43f7577116de72bf1d2db",
+    "addresses.jsonl.gz": "615d664b68b17412f14287a284697677a39343ac3d532a449aaf27bbf2ca7390",
+    "milestones.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "openings.json": "a9d3325df4b5564d31621f97bab33b603bbd2179a69341fd2d5d790a73126450"
+  }
+}

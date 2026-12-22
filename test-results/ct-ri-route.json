@@ -1,0 +1,11 @@
+{
+  "testedAt": "2026-12-18T05:21:52.231Z",
+  "passed": true,
+  "km": 117.34827628845684,
+  "regions": [
+    "connecticut",
+    "rhode-island"
+  ],
+  "snapFromM": 0,
+  "snapToM": 18
+}
